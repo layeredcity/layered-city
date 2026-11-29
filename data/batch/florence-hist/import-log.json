@@ -1,0 +1,21 @@
+{
+ "mode": "dry-run",
+ "city": "Florence",
+ "started": "2026-11-29T06:58:37.779Z",
+ "created": [
+  "podcast: Murder in the cathedral",
+  "podcast: The flood of 1966",
+  "podcast: Savonarola"
+ ],
+ "skipped": [
+  "city: Florence already exists"
+ ],
+ "channels": [],
+ "drafts": [],
+ "warnings": [
+  "podcast \"Murder in the cathedral\": no Apple match, using a search link",
+  "podcast \"Savonarola\": no Apple match, using a search link"
+ ],
+ "errors": [],
+ "finished": "2026-11-29T06:58:39.246Z"
+}
