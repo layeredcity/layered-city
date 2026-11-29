@@ -1,21 +1,20 @@
 {
  "mode": "import",
  "city": "Seville",
- "started": "2026-11-29T17:03:09.760Z",
+ "started": "2026-11-29T17:14:30.205Z",
  "created": [
-  "podcast: Magellan sails from Seville",
-  "podcast: Christopher Columbus"
+  "podcast: The Spanish Inquisition"
  ],
  "skipped": [
-  "city: Seville already exists"
+  "city: Seville already exists",
+  "podcast: Magellan sails from Seville (already in Seville)",
+  "podcast: Christopher Columbus (already in Seville)"
  ],
  "channels": [],
  "drafts": [],
  "warnings": [
   "podcast \"The Spanish Inquisition\": no Apple match, using a search link"
  ],
- "errors": [
-  "podcast \"The Spanish Inquisition\": POST /entries: 422 {\"sys\":{\"type\":\"Error\",\"id\":\"InvalidEntry\"},\"message\":\"Validation error\",\"details\":{\"errors\":[{\"name\":\"type\",\"value\":\"Wed, 14 Ja\",\"type\":\"Date\",\"details\":\"The type of \\\"value\\\" is incorrect, expected type: Date\",\"path\":[\"fields\",\"originalPublishDate\",\"en-US\"]}]},\"requestId\":\"3045cace-bd35-4855-b18e-5147d3e0b0e9\"}"
- ],
- "finished": "2026-11-29T17:03:13.059Z"
+ "errors": [],
+ "finished": "2026-11-29T17:14:32.169Z"
 }
