@@ -1,18 +1,16 @@
 {
- "mode": "dry-run",
+ "mode": "import",
  "city": "Budapest",
- "started": "2026-11-29T06:55:59.749Z",
+ "started": "2026-11-29T16:44:04.128Z",
  "created": [
   "video: The Hungarian Revolution of 1956"
  ],
  "skipped": [
   "city: Budapest already exists"
  ],
- "channels": [
-  "video: History Matters"
- ],
+ "channels": [],
  "drafts": [],
  "warnings": [],
  "errors": [],
- "finished": "2026-11-29T06:56:00.947Z"
+ "finished": "2026-11-29T16:44:05.950Z"
 }
