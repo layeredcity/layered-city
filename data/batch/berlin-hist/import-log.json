@@ -1,0 +1,19 @@
+{
+ "mode": "dry-run",
+ "city": "Berlin",
+ "started": "2026-11-29T06:53:21.905Z",
+ "created": [
+  "podcast: Christo wraps the Reichstag",
+  "podcast: A treehouse on the Wall",
+  "podcast: Bowie at the Wall",
+  "podcast: Storming the Stasi headquarters"
+ ],
+ "skipped": [
+  "city: Berlin already exists"
+ ],
+ "channels": [],
+ "drafts": [],
+ "warnings": [],
+ "errors": [],
+ "finished": "2026-11-29T06:53:23.448Z"
+}
