@@ -3,9 +3,10 @@
  "cities": [
   {
    "city": "Glasgow",
-   "added": 0,
+   "added": 15,
    "missing": [],
-   "error": "Error: POST /users/rnee/playlists: 403 {\"error\":{\"status\":403,\"message\":\"Forbidden\"}}"
+   "created": true,
+   "url": "https://open.spotify.com/playlist/2ESq6zqwCmuflANDc6QCPQ"
   }
  ]
 }
