@@ -1,0 +1,20 @@
+{
+ "mode": "dry-run",
+ "city": "Seville",
+ "started": "2026-11-29T07:15:36.256Z",
+ "created": [
+  "podcast: Magellan sails from Seville",
+  "podcast: The Spanish Inquisition",
+  "podcast: Christopher Columbus"
+ ],
+ "skipped": [
+  "city: Seville already exists"
+ ],
+ "channels": [],
+ "drafts": [],
+ "warnings": [
+  "podcast \"The Spanish Inquisition\": no Apple match, using a search link"
+ ],
+ "errors": [],
+ "finished": "2026-11-29T07:15:37.430Z"
+}
