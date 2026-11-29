@@ -2,6 +2,61 @@
  "city": "Rome",
  "pins": [
   {
+   "id": "5P8x9jA2KCImJe42Uwsu21",
+   "title": "Why the Vatican is a country",
+   "type": "video",
+   "place": "Lateran Palace",
+   "url": "https://www.youtube.com/watch?v=yNTsWFMLW-U",
+   "creator": null,
+   "channel": "History Matters",
+   "lat": 41.8867,
+   "lon": 12.5062
+  },
+  {
+   "id": "0H7vTSuhwpmC4yLzDMrBV",
+   "title": "Under the Colosseum",
+   "type": "video",
+   "place": "Colosseum",
+   "url": "https://www.youtube.com/watch?v=sp2_kgCeYlI",
+   "creator": null,
+   "channel": "toldinstone",
+   "lat": 41.8902,
+   "lon": 12.4922
+  },
+  {
+   "id": "4uYoEWFTcL6Gkzx88XyZ57",
+   "title": "Inside the Mausoleum of Augustus",
+   "type": "video",
+   "place": "Mausoleum of Augustus",
+   "url": "https://www.youtube.com/watch?v=lf2lCU_QIpc",
+   "creator": null,
+   "channel": "toldinstone",
+   "lat": 41.906,
+   "lon": 12.4764
+  },
+  {
+   "id": "1XRRc30SBBms0gLICa9o5r",
+   "title": "The necropolis under St. Peter’s",
+   "type": "video",
+   "place": "Vatican Necropolis (Scavi)",
+   "url": "https://www.youtube.com/watch?v=HdqkEokbhCQ",
+   "creator": null,
+   "channel": "toldinstone",
+   "lat": 41.9017,
+   "lon": 12.4541
+  },
+  {
+   "id": "1PaVm5h2S31Up0jaihpCe0",
+   "title": "The Colosseum",
+   "type": "podcast",
+   "place": "Colosseum",
+   "url": "https://open.spotify.com/search/The%20Rest%20is%20History%20The%20Colosseum%3A%20Rome's%20Arena%20of%20Death",
+   "creator": null,
+   "channel": "The Rest is History",
+   "lat": 41.8902,
+   "lon": 12.4922
+  },
+  {
    "id": "dPX1fzhpb5qdSHt84AkXe",
    "title": "The Stufetta of Cardinal Bibbiena",
    "type": "podcast",

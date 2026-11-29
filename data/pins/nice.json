@@ -2,6 +2,94 @@
  "city": "Nice",
  "pins": [
   {
+   "id": "3u5obRRzSJFuYWBZa6VNRQ",
+   "title": "Promenade des Anglais (Live)",
+   "type": "music",
+   "place": "Le Negresco",
+   "url": "https://open.spotify.com/search/Bernard%20Lavilliers%20Promenade%20des%20Anglais%20%28Live%29",
+   "creator": "Bernard Lavilliers",
+   "channel": null,
+   "lat": 43.6946,
+   "lon": 7.2583
+  },
+  {
+   "id": "2XpZ1aCVUIv1Z7zyDtHbq5",
+   "title": "Monaco",
+   "type": "music",
+   "place": "Prince’s Palace of Monaco",
+   "url": "https://open.spotify.com/search/Jean-Fran%C3%A7ois%20Maurice%20Monaco",
+   "creator": "Jean-François Maurice",
+   "channel": null,
+   "lat": 43.7311,
+   "lon": 7.4203
+  },
+  {
+   "id": "5ceZ3SfQyX1PqfXJExtc9m",
+   "title": "Just Need Your Love",
+   "type": "music",
+   "place": "Promenade des Anglais",
+   "url": "https://open.spotify.com/search/Hyphen%20Hyphen%20Just%20Need%20Your%20Love",
+   "creator": "Hyphen Hyphen",
+   "channel": null,
+   "lat": 43.6946,
+   "lon": 7.2583
+  },
+  {
+   "id": "6jGKNtx62d7vj3OJL4PZe8",
+   "title": "Folk Forms No. 1 (Live)",
+   "type": "music",
+   "place": "Jardin de la Pinède, Juan-les-Pins",
+   "url": "https://open.spotify.com/search/Charles%20Mingus%20Folk%20Forms%20No.%201%20%28Live%29",
+   "creator": "Charles Mingus",
+   "channel": null,
+   "lat": 43.5674,
+   "lon": 7.115
+  },
+  {
+   "id": "7HSDCJrxq90yTEVCUvuRTX",
+   "title": "Jolie môme",
+   "type": "music",
+   "place": "Casino de Monte-Carlo",
+   "url": "https://open.spotify.com/search/L%C3%A9o%20Ferr%C3%A9%20Jolie%20m%C3%B4me",
+   "creator": "Léo Ferré",
+   "channel": null,
+   "lat": 43.7391,
+   "lon": 7.4281
+  },
+  {
+   "id": "1tXRPBRnNMHbFHxYB5GKRa",
+   "title": "Un homme et une femme",
+   "type": "music",
+   "place": "Place Masséna",
+   "url": "https://open.spotify.com/search/Francis%20Lai%20Un%20homme%20et%20une%20femme",
+   "creator": "Francis Lai",
+   "channel": null,
+   "lat": 43.6975,
+   "lon": 7.2702
+  },
+  {
+   "id": "30jDYJgyKpgptOj2KIizIZ",
+   "title": "24 Caprices, Op. 1: No. 24 in A minor",
+   "type": "music",
+   "place": "Rue de la Préfecture, Paganini’s last home",
+   "url": "https://open.spotify.com/search/Niccol%C3%B2%20Paganini%2024%20Caprices%2C%20Op.%201%3A%20No.%2024%20in%20A%20minor",
+   "creator": "Niccolò Paganini",
+   "channel": null,
+   "lat": 43.6967,
+   "lon": 7.2755
+  },
+  {
+   "id": "2KodQiSJ8AzTPofDcINB02",
+   "title": "Why Monaco still exists",
+   "type": "video",
+   "place": "Prince’s Palace of Monaco",
+   "url": "https://www.youtube.com/watch?v=gPkZefBA7v8",
+   "creator": null,
+   "channel": "History Matters",
+   "lat": 43.7311,
+   "lon": 7.4203
+  },
+  {
    "id": "3pAvn2XCPIHMujYz8okwm6",
    "title": "The carnival",
    "type": "video",

@@ -2,6 +2,83 @@
  "city": "Sofia",
  "pins": [
   {
+   "id": "5yOo1IEWMS4MqvyRnHIOec",
+   "title": "Nedelya sutrin",
+   "type": "music",
+   "place": "Mladost",
+   "url": "https://open.spotify.com/search/Upsurt%20Nedelya%20sutrin",
+   "creator": "Upsurt",
+   "channel": null,
+   "lat": 42.6549,
+   "lon": 23.3724
+  },
+  {
+   "id": "7w2lP8H18RJH2vjdNK7GIa",
+   "title": "Bate Goyko",
+   "type": "music",
+   "place": "Vitosha Boulevard",
+   "url": "https://open.spotify.com/search/Hipodil%20Bate%20Goyko",
+   "creator": "Hipodil",
+   "channel": null,
+   "lat": 42.6859,
+   "lon": 23.3179
+  },
+  {
+   "id": "LkyhgvhyCdF3Ai96T2J5T",
+   "title": "Zvun",
+   "type": "music",
+   "place": "National Palace of Culture",
+   "url": "https://open.spotify.com/search/Shturcite%20Zvun",
+   "creator": "Shturcite",
+   "channel": null,
+   "lat": 42.6852,
+   "lon": 23.319
+  },
+  {
+   "id": "4ij7V18y3SmcPmhFTV8Vpf",
+   "title": "Boyanskiyat maistor",
+   "type": "music",
+   "place": "Boyana Church",
+   "url": "https://open.spotify.com/search/Lili%20Ivanova%20Boyanskiyat%20maistor",
+   "creator": "Lili Ivanova",
+   "channel": null,
+   "lat": 42.6446,
+   "lon": 23.2662
+  },
+  {
+   "id": "2Xsghu24AI4FfiSHNjW0aE",
+   "title": "Arlekino",
+   "type": "music",
+   "place": "Bulgarian National Radio",
+   "url": "https://open.spotify.com/search/Emil%20Dimitrov%20Arlekino",
+   "creator": "Emil Dimitrov",
+   "channel": null,
+   "lat": 42.6845,
+   "lon": 23.3327
+  },
+  {
+   "id": "2fTMUk97RuFXIvAWZ4wG9I",
+   "title": "Don Carlo: “Ella giammai m’amò”",
+   "type": "music",
+   "place": "Alexander Nevsky Cathedral",
+   "url": "https://open.spotify.com/search/Boris%20Christoff%20Don%20Carlo%3A%20%E2%80%9CElla%20giammai%20m%E2%80%99am%C3%B2%E2%80%9D",
+   "creator": "Boris Christoff",
+   "channel": null,
+   "lat": 42.696,
+   "lon": 23.3325
+  },
+  {
+   "id": "6e0oyKxQgJ46rN5LJMC8Zv",
+   "title": "The king who came back",
+   "type": "podcast",
+   "place": "Vrana Palace",
+   "url": "https://open.spotify.com/search/Witness%20History%20Last%20King%20of%20Bulgaria",
+   "creator": null,
+   "channel": "Witness History",
+   "lat": 42.64,
+   "lon": 23.4323
+  },
+  {
    "id": "ZOv3cAAtpj2eIO8khf4Np",
    "title": "The death of Tsar Boris",
    "type": "video",

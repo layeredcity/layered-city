@@ -2,6 +2,61 @@
  "city": "Salzburg",
  "pins": [
   {
+   "id": "1KfOGFliFjM2ik9GyK2PiB",
+   "title": "Sonnentanz",
+   "type": "music",
+   "place": "Mönchsberg",
+   "url": "https://open.spotify.com/search/Klangkarussell%20Sonnentanz",
+   "creator": "Klangkarussell",
+   "channel": null,
+   "lat": 47.7997,
+   "lon": 13.0388
+  },
+  {
+   "id": "4MGH9VGQnEDuCnHknobjqK",
+   "title": "Requiem in D minor, K. 626: Introitus",
+   "type": "music",
+   "place": "Karajan’s birthplace",
+   "url": "https://open.spotify.com/search/Herbert%20von%20Karajan%20Requiem%20in%20D%20minor%2C%20K.%20626%3A%20Introitus",
+   "creator": "Herbert von Karajan",
+   "channel": null,
+   "lat": 47.8025,
+   "lon": 13.0426
+  },
+  {
+   "id": "5xeMmo1SxXObrxhfInYA8T",
+   "title": "In meinem Sinn",
+   "type": "music",
+   "place": "Salzburg Cathedral",
+   "url": "https://open.spotify.com/search/Paul%20Hofhaimer%20In%20meinem%20Sinn",
+   "creator": "Paul Hofhaimer",
+   "channel": null,
+   "lat": 47.7979,
+   "lon": 13.0466
+  },
+  {
+   "id": "2tuRMIfcV6BRpxfKjobfh5",
+   "title": "Symphony in G major “Neue Lambacher”",
+   "type": "music",
+   "place": "Mozart Residence",
+   "url": "https://open.spotify.com/search/Leopold%20Mozart%20Symphony%20in%20G%20major%20%E2%80%9CNeue%20Lambacher%E2%80%9D",
+   "creator": "Leopold Mozart",
+   "channel": null,
+   "lat": 47.8026,
+   "lon": 13.0439
+  },
+  {
+   "id": "K6EOSyQRdeC9EGyUgQFOl",
+   "title": "Requiem in C minor: Introitus",
+   "type": "music",
+   "place": "Salzburg Cathedral",
+   "url": "https://open.spotify.com/search/Michael%20Haydn%20Requiem%20in%20C%20minor%3A%20Introitus",
+   "creator": "Michael Haydn",
+   "channel": null,
+   "lat": 47.7979,
+   "lon": 13.0466
+  },
+  {
    "id": "5dkA2oB2VR8XDsWNthmWIn",
    "title": "Paracelsus",
    "type": "podcast",
