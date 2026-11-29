@@ -1,0 +1,19 @@
+{
+ "mode": "dry-run",
+ "city": "London",
+ "started": "2026-11-29T07:04:25.289Z",
+ "created": [
+  "podcast: St. Paul’s Watch",
+  "video: A pharaoh’s coffin in a townhouse"
+ ],
+ "skipped": [
+  "city: London already exists"
+ ],
+ "channels": [],
+ "drafts": [],
+ "warnings": [
+  "podcast \"St. Paul’s Watch\": no Apple match, using a search link"
+ ],
+ "errors": [],
+ "finished": "2026-11-29T07:04:26.824Z"
+}
