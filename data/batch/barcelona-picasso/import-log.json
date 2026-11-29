@@ -1,0 +1,23 @@
+{
+ "mode": "dry-run",
+ "city": "Barcelona",
+ "started": "2026-11-29T19:43:01.467Z",
+ "created": [
+  "podcast: Picasso’s bohemian youth",
+  "podcast: Picasso’s Blue Period",
+  "podcast: Picasso at Els Quatre Gats",
+  "video: The Barcelona of young Picasso"
+ ],
+ "skipped": [
+  "city: Barcelona already exists"
+ ],
+ "channels": [
+  "podcast: Legacy",
+  "podcast: Art as Experience: Podcasts",
+  "podcast: ArtHoles"
+ ],
+ "drafts": [],
+ "warnings": [],
+ "errors": [],
+ "finished": "2026-11-29T19:43:02.709Z"
+}
