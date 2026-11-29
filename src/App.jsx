@@ -2593,7 +2593,7 @@ export default function App() {
         />
         {selectedStory && (
           <div ref={modalAnchorRef} className={'story-modal-anchor' + (selectedStory.location ? '' : ' story-modal-anchor--center')}>
-            <StoryModal story={selectedStory} onClose={() => setSelectedStory(null)} onOpenMedia={setMediaStory} omdbData={omdbData} bookData={bookData} onOpenStory={setSelectedStory} omdbCache={omdbCache} bookCache={bookCache} />
+            <StoryModal key={selectedStory.id} story={selectedStory} onClose={() => setSelectedStory(null)} onOpenMedia={setMediaStory} omdbData={omdbData} bookData={bookData} onOpenStory={setSelectedStory} omdbCache={omdbCache} bookCache={bookCache} />
             {selectedStory.location && <div className="story-modal-arrow" />}
           </div>
         )}
