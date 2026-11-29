@@ -73,7 +73,7 @@ const lines = fs.readFileSync('data/spotify/run', 'utf8').split('\n').map(l => l
 const log = { user: me.display_name, cities: [] }
 for (const line of lines) {
   const [city, flag] = line.split('|').map(s => s.trim())
-  const entry = { city, added: 0, missing: [] }
+  const entry = { city, added: 0, missing: [], matched: [] }
   try {
     const c = (await cma(`/entries?content_type=city&fields.cityName=${encodeURIComponent(city)}&limit=1`)).items[0]
     if (!c) throw new Error('no such city')
@@ -90,7 +90,7 @@ for (const line of lines) {
     for (const s of stories) {
       const title = s.fields.storyTitle?.[L], artist = s.fields.creatorName?.[L] || ''
       const tr = await findTrack(title, artist)
-      if (tr) uris.push(tr.uri); else entry.missing.push(`${artist} – ${title}`)
+      if (tr) { uris.push(tr.uri); entry.matched.push(`${artist} – ${title}  →  ${tr.artists.map(a => a.name).join(', ')} – ${tr.name}`) } else entry.missing.push(`${artist} – ${title}`)
       await sleep(150)
     }
     let pid = ids[city]
