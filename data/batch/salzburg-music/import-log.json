@@ -1,0 +1,20 @@
+{
+ "mode": "dry-run",
+ "city": "Salzburg",
+ "started": "2026-11-29T17:28:49.595Z",
+ "created": [
+  "music: Requiem in C minor: Introitus",
+  "music: Symphony in G major “Neue Lambacher”",
+  "music: In meinem Sinn",
+  "music: Requiem in D minor, K. 626: Introitus",
+  "music: Sonnentanz"
+ ],
+ "skipped": [
+  "city: Salzburg already exists"
+ ],
+ "channels": [],
+ "drafts": [],
+ "warnings": [],
+ "errors": [],
+ "finished": "2026-11-29T17:28:50.896Z"
+}
