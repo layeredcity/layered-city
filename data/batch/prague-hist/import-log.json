@@ -1,0 +1,22 @@
+{
+ "mode": "dry-run",
+ "city": "Prague",
+ "started": "2026-11-29T07:11:26.914Z",
+ "created": [
+  "podcast: The defenestrations of Prague",
+  "podcast: East Germans camp in an embassy garden",
+  "podcast: Clinton plays the saxophone",
+  "podcast: The Golem of Prague",
+  "podcast: The emperor’s cabinet of curiosities"
+ ],
+ "skipped": [
+  "city: Prague already exists"
+ ],
+ "channels": [],
+ "drafts": [],
+ "warnings": [
+  "podcast \"The Golem of Prague\": no Apple match, using a search link"
+ ],
+ "errors": [],
+ "finished": "2026-11-29T07:11:28.372Z"
+}
