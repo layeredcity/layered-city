@@ -1,0 +1,19 @@
+{
+ "mode": "dry-run",
+ "city": "Granada",
+ "started": "2026-11-29T07:00:39.595Z",
+ "created": [
+  "podcast: Granada, city of three faiths",
+  "podcast: The Reconquista and the Alhambra"
+ ],
+ "skipped": [
+  "city: Granada already exists"
+ ],
+ "channels": [],
+ "drafts": [],
+ "warnings": [
+  "podcast \"The Reconquista and the Alhambra\": no Apple match, using a search link"
+ ],
+ "errors": [],
+ "finished": "2026-11-29T07:00:40.830Z"
+}
