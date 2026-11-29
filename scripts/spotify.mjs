@@ -70,8 +70,39 @@ async function findTrack(title, artist) {
 }
 // Hand fixes: {"City|Artist – Title": "spotify:track:…"} picks a track; null leaves the song out.
 const OVR = fs.existsSync('data/spotify/overrides.json') ? JSON.parse(fs.readFileSync('data/spotify/overrides.json', 'utf8')) : {}
+
+// Cover: the city's hero photo, as a square JPEG under Spotify's 256 KB limit.
+async function uploadCover(c, pid) {
+  const assetId = c.fields.cityHeroImage?.[L]?.sys?.id
+  if (!assetId) return 'no hero image'
+  const a = await cma(`/assets/${assetId}`)
+  const file = a.fields.file?.[L]?.url
+  for (const [w, q] of [[640, 80], [640, 65], [500, 60], [400, 50], [300, 45]]) {
+    const b = Buffer.from(await (await fetch(`https:${file}?w=${w}&h=${w}&fit=fill&fm=jpg&q=${q}`)).arrayBuffer())
+    const b64 = b.toString('base64')
+    if (b64.length < 250000) { await sp(`/playlists/${pid}/images`, { method: 'PUT', body: b64, headers: { 'Content-Type': 'image/jpeg' } }); return true }
+  }
+  return 'image too large'
+}
+const hasCustomCover = async pid => { const im = await sp(`/playlists/${pid}/images`); return !!(im && im.length && !/mosaic\.scdn\.co/.test(im[0].url)) }
 const me = await sp('/me')
 const ids = fs.existsSync('data/spotify/playlists.json') ? JSON.parse(fs.readFileSync('data/spotify/playlists.json', 'utf8')) : {}
+if (process.env.MODE === 'covers') {
+  const out = []
+  for (const [city, pid] of Object.entries(ids)) {
+    const r = { city }
+    try {
+      if (await hasCustomCover(pid)) { r.status = 'ok'; out.push(r); continue }
+      const c = (await cma(`/entries?content_type=city&fields.cityName=${encodeURIComponent(city)}&limit=1`)).items[0]
+      for (let i = 0; i < 3; i++) { r.upload = await uploadCover(c, pid); await sleep(8000); if (await hasCustomCover(pid)) { r.status = 'fixed'; break } }
+      r.status ||= 'still missing'
+    } catch (e) { r.status = String(e).slice(0, 200) }
+    out.push(r)
+  }
+  fs.writeFileSync('data/spotify/covers-log.json', JSON.stringify(out, null, 1))
+  console.log(JSON.stringify(out.filter(x => x.status !== 'ok')))
+  process.exit(0)
+}
 const lines = fs.readFileSync('data/spotify/run', 'utf8').split('\n').map(l => l.trim()).filter(l => l && !l.startsWith('#'))
 const log = { user: me.display_name, cities: [] }
 for (const line of lines) {
@@ -109,20 +140,7 @@ for (const line of lines) {
       entry.created = true
     } else if (flag !== 'rebuild') { entry.skipped = 'playlist exists; use "City|rebuild" to refresh it'; log.cities.push(entry); continue }
     else await sp(`/playlists/${pid}`, { method: 'PUT', body: JSON.stringify(meta) })
-    // Cover: the city's hero photo, as a square JPEG under Spotify's 256 KB limit.
-    try {
-      const assetId = c.fields.cityHeroImage?.[L]?.sys?.id
-      if (assetId) {
-        const a = await cma(`/assets/${assetId}`)
-        const file = a.fields.file?.[L]?.url
-        let img = null
-        for (const q of [80, 65, 50, 35]) {
-          const b = Buffer.from(await (await fetch(`https:${file}?w=640&h=640&fit=fill&fm=jpg&q=${q}`)).arrayBuffer())
-          if (b.length * 4 / 3 < 256000) { img = b; break }
-        }
-        if (img) { await sp(`/playlists/${pid}/images`, { method: 'PUT', body: img.toString('base64'), headers: { 'Content-Type': 'image/jpeg' } }); entry.cover = true }
-      }
-    } catch (e) { entry.coverError = String(e).slice(0, 200) }
+    try { entry.cover = await uploadCover(c, pid) } catch (e) { entry.coverError = String(e).slice(0, 200) }
     const tb = JSON.stringify({ uris: uris.slice(0, 100) })
     await sp(`/playlists/${pid}/items`, { method: 'PUT', body: tb }).catch(() => sp(`/playlists/${pid}/tracks`, { method: 'PUT', body: tb }))
     entry.added = uris.length

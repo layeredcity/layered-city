@@ -4,7 +4,7 @@ name: Spotify playlists
 on:
   workflow_dispatch:
     inputs:
-      mode: { description: 'auth or playlists', default: 'playlists' }
+      mode: { description: 'auth, playlists, or covers', default: 'playlists' }
       code: { description: 'Sign-in code (auth only)', default: '' }
   push:
     branches: [main]
