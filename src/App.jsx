@@ -1923,6 +1923,18 @@ export default function App() {
   const [hoverCity, setHoverCity] = useState(null)
   const [threadCity, setThreadCity] = useState(null)
   useEffect(() => { if (leftTab !== 'threads') { setThreadCity(null); setHoverCity(null) } }, [leftTab])
+  // Threads view: the web of threads out of the selected city, as links to
+  // every other city those threads pass through, weighted by how many.
+  const threadWeb = useMemo(() => {
+    if (!threadCity) return null
+    const counts = {}
+    for (const t of THREADS) {
+      const set = THREAD_CITIES[t.slug]
+      if (!set.has(threadCity)) continue
+      for (const name of set) if (name !== threadCity) counts[name] = (counts[name] || 0) + 1
+    }
+    return { city: threadCity, links: Object.entries(counts).map(([name, n]) => ({ name, n })) }
+  }, [threadCity])
   const threadGroups = threadCity
     ? THREAD_GROUPS.map(([k, list]) => [k, list.filter(t => THREAD_CITIES[t.slug].has(threadCity))]).filter(([, l]) => l.length)
     : THREAD_GROUPS
@@ -2575,6 +2587,7 @@ export default function App() {
           aboutPhotos={leftTab === 'about' && !openThreadSlug ? ABOUT_PHOTOS : null}
           threadCounts={THREAD_CITY_COUNTS}
           threadCity={threadCity}
+          threadWeb={threadsMapMode ? threadWeb : null}
           onThreadCityHover={setHoverCity}
           onThreadCityClick={name => setThreadCity(c => c === name ? null : name)}
           threadPreview={threadsMapMode ? hoverThread : null}

@@ -52,7 +52,7 @@ const LANDMARK_PIN_SVGS = {
   landmark: LP('M12 1a8 8 0 0 1 8 8c0 5.5-6.2 12.4-7.3 13.6a1 1 0 0 1-1.4 0C10.2 21.4 4 14.5 4 9a8 8 0 0 1 8-8Zm0 4.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7Z'),
 }
 
-export default function MapboxMap({ city, cities, allStories, stories, omdbCache, bookCache, focusStory, onStoryPin, onStoryClick, onCityClick, shownKey, onReady, threadPreview, threadMode, threadCounts, threadCity, onThreadCityHover, onThreadCityClick, aboutPhotos }) {
+export default function MapboxMap({ city, cities, allStories, stories, omdbCache, bookCache, focusStory, onStoryPin, onStoryClick, onCityClick, shownKey, onReady, threadPreview, threadMode, threadCounts, threadCity, threadWeb, onThreadCityHover, onThreadCityClick, aboutPhotos }) {
   const containerRef = useRef(null)
   const mapRef = useRef(null)
   const markersRef = useRef([])
@@ -395,6 +395,51 @@ export default function MapboxMap({ city, cities, allStories, stories, omdbCache
     })
   }
   useEffect(applyThreadCity, [threadCity, threadMode])
+
+  // Threads view: with a city selected, faint arcs run from it to every other
+  // city its threads pass through (thicker for more shared threads), and the
+  // cities its threads never reach dim. Hovering a thread in the list takes
+  // over with that thread's own route.
+  useEffect(() => {
+    const map = mapRef.current
+    if (!map) return
+    const clear = () => {
+      if (map.getLayer('thread-web')) map.removeLayer('thread-web')
+      if (map.getSource('thread-web')) map.removeSource('thread-web')
+      cityElsRef.current.forEach(({ wrapper }) => wrapper.classList.remove('is-web-dim', 'is-web-linked'))
+    }
+    const draw = () => {
+      clear()
+      if (!threadWeb || threadPreview) return
+      const pos = Object.fromEntries((cities || []).filter(c => c.coordinates).map(c => [c.name, [c.coordinates.lon, c.coordinates.lat]]))
+      const from = pos[threadWeb.city]
+      if (!from) return
+      const linked = new Set(threadWeb.links.map(l => l.name))
+      cityElsRef.current.forEach(({ name, wrapper }) => {
+        wrapper.classList.toggle('is-web-linked', linked.has(name))
+        wrapper.classList.toggle('is-web-dim', name !== threadWeb.city && !linked.has(name))
+      })
+      // A gentle arc: a quadratic curve bowed to one side of the straight line.
+      const arc = (a, b) => {
+        const mx = (a[0] + b[0]) / 2, my = (a[1] + b[1]) / 2
+        const dx = b[0] - a[0], dy = b[1] - a[1]
+        const c = [mx - dy * 0.18, my + dx * 0.18]
+        const pts = []
+        for (let i = 0; i <= 24; i++) {
+          const t = i / 24, u = 1 - t
+          pts.push([u * u * a[0] + 2 * u * t * c[0] + t * t * b[0], u * u * a[1] + 2 * u * t * c[1] + t * t * b[1]])
+        }
+        return pts
+      }
+      const features = threadWeb.links.filter(l => pos[l.name]).map(l => ({ type: 'Feature', properties: { n: l.n }, geometry: { type: 'LineString', coordinates: arc(from, pos[l.name]) } }))
+      map.addSource('thread-web', { type: 'geojson', data: { type: 'FeatureCollection', features } })
+      map.addLayer({ id: 'thread-web', type: 'line', source: 'thread-web', layout: { 'line-cap': 'round' },
+        paint: { 'line-color': ROUTE_COLOR, 'line-width': ['interpolate', ['linear'], ['get', 'n'], 1, 1.2, 4, 3, 8, 4.5], 'line-opacity': 0, 'line-opacity-transition': { duration: 400 } } })
+      requestAnimationFrame(() => { if (map.getLayer('thread-web')) map.setPaintProperty('thread-web', 'line-opacity', 0.45) })
+    }
+    if (styleReadyRef.current || map.loaded()) draw()
+    else map.once('load', draw)
+  }, [threadWeb, threadPreview, cities])
 
   // Threads view: hovering a thread in the list draws its route on the map.
   // The map itself stays where it is; cities off the route fade back.

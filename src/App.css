@@ -1374,3 +1374,6 @@ html[data-vt] .panel-story { transition: none !important; }
 img:not([data-loaded]) { opacity: 0; }
 img { transition: opacity 0.25s ease; }
 @media (prefers-reduced-motion: reduce) { img { transition: none; } }
+
+/* Threads view, city selected: cities its threads never reach dim. */
+.city-marker-wrap.is-thread-mode.is-web-dim .city-marker { opacity: 0.25 !important; }
