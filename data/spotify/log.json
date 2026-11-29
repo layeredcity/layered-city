@@ -1,0 +1,11 @@
+{
+ "user": "ryannee",
+ "cities": [
+  {
+   "city": "Glasgow",
+   "added": 0,
+   "missing": [],
+   "error": "Error: POST /users/rnee/playlists: 403 {\"error\":{\"status\":403,\"message\":\"Forbidden\"}}"
+  }
+ ]
+}
