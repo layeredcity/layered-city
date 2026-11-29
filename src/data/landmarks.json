@@ -290,7 +290,10 @@
     "Vondelpark",
     "Vondelpark main entrance, Stadhouderskade"
    ],
-   "description": "The city’s best-known park, opened in 1865 just south of the centre, with ponds, lawns and cycle paths."
+   "description": "The city’s best-known park, opened in 1865 just south of the centre, with ponds, lawns and cycle paths.",
+   "take": {
+    "text": "If you’re too intimidated to join the thousands of cyclists on Amsterdam’s streets, Vondelpark is a less nerve-wracking option for a bike ride."
+   }
   },
   {
    "id": "resistance-museum",
@@ -432,7 +435,10 @@
    "places": [
     "Sagrada Família basilica"
    ],
-   "description": "Gaudí’s vast basilica, under construction since 1882, with tree-like columns inside and stained glass that fills it with colour."
+   "description": "Gaudí’s vast basilica, under construction since 1882, with tree-like columns inside and stained glass that fills it with colour.",
+   "take": {
+    "text": "Give yourself plenty of time to enjoy the basilica’s quirky details. There’s no building quite like it on Earth."
+   }
   },
   {
    "id": "placa-de-catalunya",
@@ -659,7 +665,10 @@
    "places": [
     "Neues Museum"
    ],
-   "description": "A museum on Museum Island, rebuilt after war damage, with Egyptian and prehistoric collections. The bust of Nefertiti is here."
+   "description": "A museum on Museum Island, rebuilt after war damage, with Egyptian and prehistoric collections. The bust of Nefertiti is here.",
+   "take": {
+    "text": "If you notice a lull in visitors to the Nefertiti room, try to have a moment alone with her, face to face."
+   }
   },
   {
    "id": "pergamon-museum",
@@ -669,7 +678,10 @@
     "Pergamon Museum",
     "Ishtar Gate, Pergamon Museum"
    ],
-   "description": "The museum on Museum Island with the Ishtar Gate of Babylon and the Pergamon Altar. It is closed for a long renovation."
+   "description": "The museum on Museum Island with the Ishtar Gate of Babylon and the Pergamon Altar. It is closed for a long renovation.",
+   "take": {
+    "text": "The Ishtar Gate and the processional way leading up to it are among my favorite things in any museum in Europe."
+   }
   },
   {
    "id": "lustgarten",
@@ -687,7 +699,10 @@
    "places": [
     "Brandenburg Gate"
    ],
-   "description": "The 18th-century city gate at the end of Unter den Linden, cut off just inside East Berlin while the Wall stood."
+   "description": "The 18th-century city gate at the end of Unter den Linden, cut off just inside East Berlin while the Wall stood.",
+   "take": {
+    "text": "If it’s open, pop into the nearby DZ Bank building to see its spectacular interior, designed by Frank Gehry."
+   }
   },
   {
    "id": "reichstag",
@@ -696,7 +711,10 @@
    "places": [
     "Reichstag building"
    ],
-   "description": "The German parliament building, with a glass dome you can climb for free if you book ahead."
+   "description": "The German parliament building, with a glass dome you can climb for free if you book ahead.",
+   "take": {
+    "text": "The guided tour inside is worthwhile for learning how modern Germany grapples with its tumultuous political past."
+   }
   },
   {
    "id": "alexanderplatz",
@@ -715,7 +733,10 @@
    "places": [
     "Potsdamer Platz"
    ],
-   "description": "A busy square cut in two by the Wall and rebuilt in the 1990s with office towers and the Sony Center."
+   "description": "A busy square cut in two by the Wall and rebuilt in the 1990s with office towers and the Sony Center.",
+   "take": {
+    "text": "Touristy and commercial, but architecturally interesting anyway. Don’t miss the preserved pieces of the Berlin Wall nearby."
+   }
   },
   {
    "id": "checkpoint-charlie",
@@ -724,7 +745,10 @@
    "places": [
     "Checkpoint Charlie"
    ],
-   "description": "The best-known crossing point between East and West Berlin during the Cold War, with a replica guard hut."
+   "description": "The best-known crossing point between East and West Berlin during the Cold War, with a replica guard hut.",
+   "take": {
+    "text": "Today’s Checkpoint Charlie is mostly a symbolic remnant of the Cold War, so it’s worth learning a bit about its history before you visit."
+   }
   },
   {
    "id": "berghain",
@@ -751,7 +775,10 @@
    "places": [
     "Stasi Museum"
    ],
-   "description": "The former headquarters of East Germany’s secret police, with the minister’s offices kept as they were."
+   "description": "The former headquarters of East Germany’s secret police, with the minister’s offices kept as they were.",
+   "take": {
+    "text": "I strongly recommend watching the movie “The Lives of Others” before a visit."
+   }
   },
   {
    "id": "victory-column",
@@ -787,7 +814,10 @@
    "places": [
     "DDR Museum"
    ],
-   "description": "A hands-on museum about everyday life in East Germany, beside the Spree opposite Museum Island."
+   "description": "A hands-on museum about everyday life in East Germany, beside the Spree opposite Museum Island.",
+   "take": {
+    "text": "A small but mighty museum full of well-curated glimpses into life in the former East Germany."
+   }
   }
  ],
  "Brussels": [
@@ -798,7 +828,10 @@
    "places": [
     "Grand-Place"
    ],
-   "description": "The city’s central square, surrounded by ornate guild houses and the Gothic town hall."
+   "description": "The city’s central square, surrounded by ornate guild houses and the Gothic town hall.",
+   "take": {
+    "text": "For me, this is one of the most beautiful and atmospheric squares in all of Europe."
+   }
   },
   {
    "id": "comic-strip-center",
@@ -853,7 +886,10 @@
     "Royal Museums of Fine Arts of Belgium",
     "Magritte Museum"
    ],
-   "description": "Belgium’s main art museums, from Flemish old masters to the Magritte Museum, in connected buildings near Place Royale."
+   "description": "Belgium’s main art museums, from Flemish old masters to the Magritte Museum, in connected buildings near Place Royale.",
+   "take": {
+    "text": "Don’t miss the fun details in the delightfully weird triptych by Hieronymus Bosch, and the similarly quirky characters in paintings by the artist he inspired, Pieter Bruegel the Elder."
+   }
   }
  ],
  "Bucharest": [
@@ -874,7 +910,10 @@
     "Palace of the Parliament"
    ],
    "description": "Ceaușescu’s enormous government palace, one of the largest buildings in the world, built over a cleared historic district. Guided tours run inside.",
-   "photoFile": "Bucureşti . Palatul parlamentului from Bulevardul unirii. June 1996 (3402687988).jpg"
+   "photoFile": "Bucureşti . Palatul parlamentului from Bulevardul unirii. June 1996 (3402687988).jpg",
+   "take": {
+    "text": "It’s hard to visit this oppressive building without mourning the countless homes, businesses, parks, and churches destroyed to build it. A travesty."
+   }
   },
   {
    "id": "romanian-athenaeum",
@@ -951,7 +990,10 @@
    "places": [
     "Great Market Hall"
    ],
-   "description": "Budapest’s largest covered market, from 1897, with produce and paprika stalls downstairs and food counters and souvenirs upstairs."
+   "description": "Budapest’s largest covered market, from 1897, with produce and paprika stalls downstairs and food counters and souvenirs upstairs.",
+   "take": {
+    "text": "Plenty of touristy stalls hawk paprika and souvenirs, but it still has real workaday shops and old-world charm. Don’t miss the dingy, aromatic basement shops near the modern supermarket."
+   }
   },
   {
    "id": "liberty-bridge",
@@ -4113,7 +4155,10 @@
     "Titanic slipways, Queen’s Island"
    ],
    "description": "A museum on the story of the Titanic, at the head of the slipways where the ship was built. The slipways are now an open plaza.",
-   "photoSearch": "Titanic Belfast museum building"
+   "photoSearch": "Titanic Belfast museum building",
+   "take": {
+    "text": "There’s not much to see on the dock outside, but the museum inside is a high-tech, memorable experience."
+   }
   },
   {
    "id": "drawing-offices",
