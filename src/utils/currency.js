@@ -10,6 +10,7 @@ const COUNTRY_CURRENCY = {
   Austria: 'EUR',
   Belgium: 'EUR',
   'Bosnia and Herzegovina': 'BAM',
+  'Bosnia & Herzegovina': 'BAM',
   Bulgaria: 'EUR', // joined the euro on January 1, 2026
   Croatia: 'EUR',
   Czechia: 'CZK',

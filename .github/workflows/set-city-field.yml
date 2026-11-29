@@ -1,0 +1,27 @@
+# Sets a field on city entries in Contentful. See scripts/set-city-field.mjs.
+name: Set city field
+on:
+  push:
+    branches: [main]
+    paths: [data/run-set-city-field]
+permissions:
+  contents: write
+jobs:
+  set:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node scripts/set-city-field.mjs
+        env:
+          CONTENTFUL_MANAGEMENT_TOKEN: ${{ secrets.CONTENTFUL_MANAGEMENT_TOKEN }}
+      - if: always()
+        run: |
+          git add data/set-city-field-log.json || true
+          git diff --cached --quiet && exit 0
+          git config user.name "Layered City set field"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Set city field log"
+          git pull --rebase origin main
+          git push origin HEAD:main
