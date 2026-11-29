@@ -1,0 +1,30 @@
+# Builds the site on GitHub and uploads the result to Netlify, so Netlify
+# build minutes aren't used. The VITE_ settings are read from the site's
+# environment variables on Netlify, so they live in one place.
+# Needs repo secrets NETLIFY_AUTH_TOKEN and NETLIFY_SITE_ID.
+name: Deploy to Netlify
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: ['src/**', 'public/**', 'index.html', 'package.json', 'package-lock.json', 'vite.config.js']
+concurrency:
+  group: deploy
+  cancel-in-progress: true
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
+      NETLIFY_SITE_ID: ${{ secrets.NETLIFY_SITE_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - name: Read build settings from Netlify
+        run: |
+          npx -y netlify-cli env:list --plain --context production > .env.production
+          grep -c '^VITE_' .env.production
+      - run: npm run build
+      - run: npx -y netlify-cli deploy --prod --dir=dist --message "GitHub ${GITHUB_SHA::7}"
