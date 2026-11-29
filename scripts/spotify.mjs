@@ -68,6 +68,8 @@ async function findTrack(title, artist) {
   }
   return null
 }
+// Hand fixes: {"City|Artist – Title": "spotify:track:…"} picks a track; null leaves the song out.
+const OVR = fs.existsSync('data/spotify/overrides.json') ? JSON.parse(fs.readFileSync('data/spotify/overrides.json', 'utf8')) : {}
 const me = await sp('/me')
 const ids = fs.existsSync('data/spotify/playlists.json') ? JSON.parse(fs.readFileSync('data/spotify/playlists.json', 'utf8')) : {}
 const lines = fs.readFileSync('data/spotify/run', 'utf8').split('\n').map(l => l.trim()).filter(l => l && !l.startsWith('#'))
@@ -90,6 +92,8 @@ for (const line of lines) {
     const uris = []
     for (const s of stories) {
       const title = s.fields.storyTitle?.[L], artist = s.fields.creatorName?.[L] || ''
+      const ok = `${city}|${artist} – ${title}`
+      if (ok in OVR) { if (OVR[ok]) { uris.push(OVR[ok]); entry.matched.push(`${artist} – ${title}  →  (override)`) } continue }
       const tr = await findTrack(title, artist)
       if (tr) { uris.push(tr.uri); entry.matched.push(`${artist} – ${title}  →  ${tr.artists.map(a => a.name).join(', ')} – ${tr.name}`) } else entry.missing.push(`${artist} – ${title}`)
       await sleep(150)
