@@ -1,11 +1,9 @@
 {
- "mode": "dry-run",
+ "mode": "import",
  "city": "Florence",
- "started": "2026-11-29T06:58:37.779Z",
+ "started": "2026-11-29T16:46:45.395Z",
  "created": [
-  "podcast: Murder in the cathedral",
-  "podcast: The flood of 1966",
-  "podcast: Savonarola"
+  "podcast: The flood of 1966"
  ],
  "skipped": [
   "city: Florence already exists"
@@ -16,6 +14,9 @@
   "podcast \"Murder in the cathedral\": no Apple match, using a search link",
   "podcast \"Savonarola\": no Apple match, using a search link"
  ],
- "errors": [],
- "finished": "2026-11-29T06:58:39.246Z"
+ "errors": [
+  "podcast \"Murder in the cathedral\": POST /entries: 422 {\"sys\":{\"type\":\"Error\",\"id\":\"InvalidEntry\"},\"message\":\"Validation error\",\"details\":{\"errors\":[{\"name\":\"type\",\"value\":\"Wed, 31 Ma\",\"type\":\"Date\",\"details\":\"The type of \\\"value\\\" is incorrect, expected type: Date\",\"path\":[\"fields\",\"originalPublishDate\",\"en-US\"]}]},\"requestId\":\"7a0703e5-55bc-418c-827c-55233f84799c\"}",
+  "podcast \"Savonarola\": POST /entries: 422 {\"sys\":{\"type\":\"Error\",\"id\":\"InvalidEntry\"},\"message\":\"Validation error\",\"details\":{\"errors\":[{\"name\":\"type\",\"value\":\"Mon, 05 Ap\",\"type\":\"Date\",\"details\":\"The type of \\\"value\\\" is incorrect, expected type: Date\",\"path\":[\"fields\",\"originalPublishDate\",\"en-US\"]}]},\"requestId\":\"df8e74d9-ed52-455e-9f6d-683746ceb9fc\"}"
+ ],
+ "finished": "2026-11-29T16:46:47.651Z"
 }
