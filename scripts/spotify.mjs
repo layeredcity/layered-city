@@ -15,6 +15,7 @@
 // SPOTIFY_CLIENT_SECRET and CONTENTFUL_MANAGEMENT_TOKEN.
 import fs from 'node:fs'
 import crypto from 'node:crypto'
+import { slugify } from '../src/utils/slugify.js'
 const ID = process.env.SPOTIFY_CLIENT_ID, SECRET = process.env.SPOTIFY_CLIENT_SECRET
 const REDIRECT = 'https://layeredcity.com/'
 const TOKEN_FILE = 'data/spotify/token.enc'
@@ -39,7 +40,7 @@ if (t.refresh_token) fs.writeFileSync(TOKEN_FILE, enc(t.refresh_token))
 const sleep = ms => new Promise(r => setTimeout(r, ms))
 async function sp(path, opts = {}) {
   for (let i = 0; i < 6; i++) {
-    const r = await fetch(path.startsWith('http') ? path : 'https://api.spotify.com/v1' + path, { ...opts, headers: { Authorization: 'Bearer ' + t.access_token, 'Content-Type': 'application/json' } })
+    const r = await fetch(path.startsWith('http') ? path : 'https://api.spotify.com/v1' + path, { ...opts, headers: { Authorization: 'Bearer ' + t.access_token, 'Content-Type': 'application/json', ...(opts.headers || {}) } })
     if (r.status === 429) { await sleep(1000 * (+r.headers.get('retry-after') || 2)); continue }
     const j = r.status === 204 ? null : await r.json().catch(() => null)
     if (!r.ok) throw new Error(`${opts.method || 'GET'} ${path}: ${r.status} ${JSON.stringify(j)?.slice(0, 300)}`)
@@ -93,15 +94,31 @@ for (const line of lines) {
       if (tr) { uris.push(tr.uri); entry.matched.push(`${artist} – ${title}  →  ${tr.artists.map(a => a.name).join(', ')} – ${tr.name}`) } else entry.missing.push(`${artist} – ${title}`)
       await sleep(150)
     }
+    const meta = { name: `Layered City: ${city}`, description: `The guidebook companion for curious travelers in Europe. Curated and written by Ryan Nee. http://www.layeredcity.com/${slugify(city)}` }
     let pid = ids[city]
     if (!pid) {
-      const body = JSON.stringify({ name: `${city} · Layered City`, public: true, description: `Songs tied to places in ${city}, oldest first. Each one is pinned on the map at layeredcity.com.` })
+      const body = JSON.stringify({ ...meta, public: true })
       // Spotify moved playlist creation to /me/playlists in 2026; try that first.
       let first
       const pl = await sp('/me/playlists', { method: 'POST', body }).catch(e => { first = e; return sp(`/users/${me.id}/playlists`, { method: 'POST', body }) }).catch(e => { throw new Error(`${first} | ${e}`) })
       pid = ids[city] = pl.id
       entry.created = true
     } else if (flag !== 'rebuild') { entry.skipped = 'playlist exists; use "City|rebuild" to refresh it'; log.cities.push(entry); continue }
+    else await sp(`/playlists/${pid}`, { method: 'PUT', body: JSON.stringify(meta) })
+    // Cover: the city's hero photo, as a square JPEG under Spotify's 256 KB limit.
+    try {
+      const assetId = c.fields.cityHeroImage?.[L]?.sys?.id
+      if (assetId) {
+        const a = await cma(`/assets/${assetId}`)
+        const file = a.fields.file?.[L]?.url
+        let img = null
+        for (const q of [80, 65, 50, 35]) {
+          const b = Buffer.from(await (await fetch(`https:${file}?w=640&h=640&fit=fill&fm=jpg&q=${q}`)).arrayBuffer())
+          if (b.length * 4 / 3 < 256000) { img = b; break }
+        }
+        if (img) { await sp(`/playlists/${pid}/images`, { method: 'PUT', body: img.toString('base64'), headers: { 'Content-Type': 'image/jpeg' } }); entry.cover = true }
+      }
+    } catch (e) { entry.coverError = String(e).slice(0, 200) }
     const tb = JSON.stringify({ uris: uris.slice(0, 100) })
     await sp(`/playlists/${pid}/items`, { method: 'PUT', body: tb }).catch(() => sp(`/playlists/${pid}/tracks`, { method: 'PUT', body: tb }))
     entry.added = uris.length
