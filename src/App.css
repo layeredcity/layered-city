@@ -1369,3 +1369,8 @@ html[data-vt] .panel-story { transition: none !important; }
 .dig-deeper__note { margin: 0 0 12px; font-size: 14px; line-height: 1.5; color: #4A5872; }
 .dig-deeper .thread-pill { background: var(--white); border-color: rgb(205 220 243); }
 .dig-deeper .thread-pills { display: flex; }
+
+/* Images fade in as they load (src/main.jsx marks them with data-loaded). */
+img:not([data-loaded]) { opacity: 0; }
+img { transition: opacity 0.25s ease; }
+@media (prefers-reduced-motion: reduce) { img { transition: none; } }
