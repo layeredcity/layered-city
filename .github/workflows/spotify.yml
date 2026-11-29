@@ -1,0 +1,36 @@
+# City playlists on Spotify. See scripts/spotify.mjs.
+# Sign-in: dispatch with mode=auth and the code. Playlists: edit data/spotify/run.
+name: Spotify playlists
+on:
+  workflow_dispatch:
+    inputs:
+      mode: { description: 'auth or playlists', default: 'playlists' }
+      code: { description: 'Sign-in code (auth only)', default: '' }
+  push:
+    branches: [main]
+    paths: [data/spotify/run]
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node scripts/spotify.mjs
+        env:
+          MODE: ${{ inputs.mode || 'playlists' }}
+          CODE: ${{ inputs.code }}
+          SPOTIFY_CLIENT_ID: ${{ secrets.SPOTIFY_CLIENT_ID }}
+          SPOTIFY_CLIENT_SECRET: ${{ secrets.SPOTIFY_CLIENT_SECRET }}
+          CONTENTFUL_MANAGEMENT_TOKEN: ${{ secrets.CONTENTFUL_MANAGEMENT_TOKEN }}
+      - if: always()
+        run: |
+          git add data/spotify || true
+          git diff --cached --quiet && exit 0
+          git config user.name "Layered City Spotify"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Spotify playlists log"
+          git pull --rebase origin main
+          git push origin HEAD:main
