@@ -1,7 +1,7 @@
 {
- "mode": "dry-run",
+ "mode": "import",
  "city": "Rome",
- "started": "2026-11-29T07:13:47.630Z",
+ "started": "2026-11-29T17:01:24.979Z",
  "created": [
   "podcast: The Colosseum",
   "video: The necropolis under St. Peter’s",
@@ -12,11 +12,9 @@
  "skipped": [
   "city: Rome already exists"
  ],
- "channels": [
-  "video: History Matters"
- ],
+ "channels": [],
  "drafts": [],
  "warnings": [],
  "errors": [],
- "finished": "2026-11-29T07:13:49.029Z"
+ "finished": "2026-11-29T17:01:29.474Z"
 }
