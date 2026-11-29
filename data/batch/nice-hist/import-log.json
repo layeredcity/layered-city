@@ -1,18 +1,16 @@
 {
- "mode": "dry-run",
+ "mode": "import",
  "city": "Nice",
- "started": "2026-11-29T07:09:38.233Z",
+ "started": "2026-11-29T16:57:58.437Z",
  "created": [
   "video: Why Monaco still exists"
  ],
  "skipped": [
   "city: Nice already exists"
  ],
- "channels": [
-  "video: History Matters"
- ],
+ "channels": [],
  "drafts": [],
  "warnings": [],
  "errors": [],
- "finished": "2026-11-29T07:09:39.631Z"
+ "finished": "2026-11-29T16:58:01.079Z"
 }
