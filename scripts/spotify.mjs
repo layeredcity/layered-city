@@ -95,11 +95,14 @@ for (const line of lines) {
     }
     let pid = ids[city]
     if (!pid) {
-      const pl = await sp(`/users/${me.id}/playlists`, { method: 'POST', body: JSON.stringify({ name: `${city} · Layered City`, public: true, description: `Songs tied to places in ${city}, oldest first. Each one is pinned on the map at layeredcity.com.` }) })
+      const body = JSON.stringify({ name: `${city} · Layered City`, public: true, description: `Songs tied to places in ${city}, oldest first. Each one is pinned on the map at layeredcity.com.` })
+      // Spotify moved playlist creation to /me/playlists in 2026; try that first.
+      const pl = await sp('/me/playlists', { method: 'POST', body }).catch(() => sp(`/users/${me.id}/playlists`, { method: 'POST', body }))
       pid = ids[city] = pl.id
       entry.created = true
     } else if (flag !== 'rebuild') { entry.skipped = 'playlist exists; use "City|rebuild" to refresh it'; log.cities.push(entry); continue }
-    await sp(`/playlists/${pid}/tracks`, { method: 'PUT', body: JSON.stringify({ uris: uris.slice(0, 100) }) })
+    const tb = JSON.stringify({ uris: uris.slice(0, 100) })
+    await sp(`/playlists/${pid}/items`, { method: 'PUT', body: tb }).catch(() => sp(`/playlists/${pid}/tracks`, { method: 'PUT', body: tb }))
     entry.added = uris.length
     const url = `https://open.spotify.com/playlist/${pid}`
     entry.url = url
