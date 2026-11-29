@@ -1,0 +1,22 @@
+{
+ "mode": "dry-run",
+ "city": "Rome",
+ "started": "2026-11-29T07:13:47.630Z",
+ "created": [
+  "podcast: The Colosseum",
+  "video: The necropolis under St. Peter’s",
+  "video: Inside the Mausoleum of Augustus",
+  "video: Under the Colosseum",
+  "video: Why the Vatican is a country"
+ ],
+ "skipped": [
+  "city: Rome already exists"
+ ],
+ "channels": [
+  "video: History Matters"
+ ],
+ "drafts": [],
+ "warnings": [],
+ "errors": [],
+ "finished": "2026-11-29T07:13:49.029Z"
+}
