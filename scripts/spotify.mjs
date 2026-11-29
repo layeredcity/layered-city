@@ -97,7 +97,8 @@ for (const line of lines) {
     if (!pid) {
       const body = JSON.stringify({ name: `${city} · Layered City`, public: true, description: `Songs tied to places in ${city}, oldest first. Each one is pinned on the map at layeredcity.com.` })
       // Spotify moved playlist creation to /me/playlists in 2026; try that first.
-      const pl = await sp('/me/playlists', { method: 'POST', body }).catch(() => sp(`/users/${me.id}/playlists`, { method: 'POST', body }))
+      let first
+      const pl = await sp('/me/playlists', { method: 'POST', body }).catch(e => { first = e; return sp(`/users/${me.id}/playlists`, { method: 'POST', body }) }).catch(e => { throw new Error(`${first} | ${e}`) })
       pid = ids[city] = pl.id
       entry.created = true
     } else if (flag !== 'rebuild') { entry.skipped = 'playlist exists; use "City|rebuild" to refresh it'; log.cities.push(entry); continue }
