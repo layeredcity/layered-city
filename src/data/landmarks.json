@@ -196,7 +196,10 @@
    "places": [
     "Rijksmuseum"
    ],
-   "description": "The Netherlands’ national museum, in a grand 1885 building: Rembrandt’s The Night Watch, Vermeer and Dutch Golden Age art."
+   "description": "The Netherlands’ national museum, in a grand 1885 building: Rembrandt’s The Night Watch, Vermeer and Dutch Golden Age art.",
+   "take": {
+    "text": "Take a break from the paintings to enjoy the architectural details in the staircases, floors, and ceilings."
+   }
   },
   {
    "id": "centraal-station",
@@ -226,7 +229,10 @@
    "places": [
     "Van Gogh Museum"
    ],
-   "description": "The world’s largest collection of Van Gogh’s paintings, drawings and letters, on Museumplein."
+   "description": "The world’s largest collection of Van Gogh’s paintings, drawings and letters, on Museumplein.",
+   "take": {
+    "text": "The museum is organized chronologically, so it’s worth knowing a little about Van Gogh’s distinct periods to better understand what you’re seeing."
+   }
   },
   {
    "id": "oude-kerk",
@@ -253,7 +259,10 @@
    "places": [
     "Anne Frank House"
    ],
-   "description": "The canal house where Anne Frank and her family hid from the Nazis for two years. The secret annexe is now a museum."
+   "description": "The canal house where Anne Frank and her family hid from the Nazis for two years. The secret annexe is now a museum.",
+   "take": {
+    "text": "For me, the Anne Frank House makes the Holocaust less enormous and abstract by showing how it disrupted and destroyed ordinary families. Consider reading her diary before you go."
+   }
   },
   {
    "id": "bloemenmarkt",
@@ -291,7 +300,10 @@
     "Dutch Resistance Museum"
    ],
    "description": "A museum about the Dutch Resistance and daily life in Amsterdam under German occupation in the Second World War.",
-   "photoSearch": true
+   "photoSearch": true,
+   "take": {
+    "text": "A fabulous museum for anyone interested in World War II. It pairs nicely with the Anne Frank House for a broader view of the Nazi occupation of the Netherlands."
+   }
   },
   {
    "id": "leidseplein",
@@ -4102,7 +4114,10 @@
     "Cupar Way peace wall",
     "Peace wall, Cupar Way"
    ],
-   "description": "A high wall of concrete and steel between the Catholic Falls and Protestant Shankill areas, covered in murals and visitors’ messages."
+   "description": "A high wall of concrete and steel between the Catholic Falls and Protestant Shankill areas, covered in murals and visitors’ messages.",
+   "take": {
+    "text": "If you’re interested in the Troubles, it’s worth spending a day wandering on foot along both Falls Road (the Catholic, nationalist, and Irish republican side) and Shankill Road (the Protestant, unionist, and loyalist side). There are also well-regarded black taxi tours of the area."
+   }
   },
   {
    "id": "stormont",
