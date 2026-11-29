@@ -2,8 +2,222 @@
  "user": "ryannee",
  "cities": [
   {
-   "city": "Glasgow",
+   "city": "Amsterdam",
+   "added": 0,
+   "missing": [],
+   "matched": [],
+   "skipped": "already has a playlist: https://open.spotify.com/playlist/5YlPZ2PckOqHMDwlvKgDwm?si=e142ef0d59ab4f88"
+  },
+  {
+   "city": "Athens",
+   "added": 0,
+   "missing": [],
+   "matched": [],
+   "skipped": "already has a playlist: https://open.spotify.com/playlist/77SEti5mmXgnCl77lOlwQG?si=e93c43a05a204803"
+  },
+  {
+   "city": "Barcelona",
+   "added": 0,
+   "missing": [],
+   "matched": [],
+   "skipped": "already has a playlist: https://open.spotify.com/playlist/7A78Uok9nHOpu8qRQMVtXb?si=efe6f9d06e7b4253"
+  },
+  {
+   "city": "Belfast",
+   "added": 11,
+   "missing": [
+    "Kate Bush – My Lagan Love"
+   ],
+   "matched": [
+    "Ruby Murray – Softly, Softly  →  Ruby Murray – Softly Softly",
+    "Them – Gloria  →  Them, Van Morrison – Gloria (Stereo Version)",
+    "Van Morrison – Cyprus Avenue  →  Van Morrison – Cyprus Avenue - 1999 Remaster",
+    "Don Fardon – Belfast Boy  →  Don Fardon – Belfast Boy",
+    "Led Zeppelin – Stairway to Heaven  →  Led Zeppelin – Stairway to Heaven - Remaster",
+    "Rudi – Big Time  →  Rudi – Big Time",
+    "Stiff Little Fingers – Alternative Ulster  →  Stiff Little Fingers – Alternative Ulster",
+    "James Galway – Annie’s Song  →  John Denver, James Galway, National Philharmonic Orchestra, Charles Gerhardt – Annie's Song",
+    "Van Morrison & The Chieftains – I’ll Tell Me Ma  →  Van Morrison, The Chieftains – I'll Tell Me Ma",
+    "Kneecap – C.E.A.R.T.A.  →  KNEECAP – C.E.A.R.T.A",
+    "Bicep – Glue  →  BICEP – Glue"
+   ],
+   "created": true,
+   "cover": true,
+   "url": "https://open.spotify.com/playlist/63FtRR0yP3zLxj4B9PjP4t"
+  },
+  {
+   "city": "Belgrade",
+   "added": 0,
+   "missing": [],
+   "matched": [],
+   "skipped": "already has a playlist: https://open.spotify.com/playlist/3ayrHwoHIObVfXJfjvH06Z?si=8571bfb18ca64380"
+  },
+  {
+   "city": "Berlin",
+   "added": 0,
+   "missing": [],
+   "matched": [],
+   "skipped": "already has a playlist: https://open.spotify.com/playlist/1LsDsepFwxnc5JsnTQxaus?si=b6e7a969b452484d"
+  },
+  {
+   "city": "Bordeaux",
+   "added": 7,
+   "missing": [],
+   "matched": [
+    "Henri Sauguet – Les Forains  →  Henri Sauguet, Dario Müller – Les forains: VI. Galop (Arr. for Piano)",
+    "Les Hurlements d’Léo – La nuit, le jour  →  Les Hurlements d'Léo, Erwan Naour, Laurent Kebous – La nuit, le jour",
+    "Noir Désir – Le vent nous portera  →  Noir Désir – Le vent nous portera",
+    "Kap Bambino – Dead Lazers  →  Kap Bambino – Dead Lazers",
+    "Kid Bombardos – I’m Gonna Try  →  Kid Bombardos – I'm Gonna Try",
+    "Th Da Freak – Old Ladies of the Blocks  →  Th Da Freak – Old Ladies of the Blocks",
+    "Odezenne – Nucléaire  →  Odezenne – Nucléaire"
+   ],
+   "created": true,
+   "cover": true,
+   "url": "https://open.spotify.com/playlist/3ziWJt5NMZ6Nn02iAP18S7"
+  },
+  {
+   "city": "Bruges",
+   "added": 6,
+   "missing": [],
+   "matched": [
+    "Jacob Obrecht – Missa de Sancto Donatiano  →  Jacob Obrecht, Cappella Pratensis – Missa de Sancto Donatiano: III. Kyrie",
+    "Erich Wolfgang Korngold – Die tote Stadt: Glück, das mir verblieb  →  Erich Wolfgang Korngold, Ilona Steingruber, Anton Dermota, Alfred Poell, Rosl Schwaiger, Austrian State Radio Orchestra – Die tote Stadt, Op. 12, Act I: Gluck, das mir verblieb",
+    "Jacques Brel – Marieke  →  Jacques Brel – Marieke",
+    "Carter Burwell – Prologue  →  Carter Burwell – Prologue",
+    "Bloedend Hart – Brugse Wals  →  Bloedend Hart – Brugse Wals",
+    "De Brugse Strangers – West-Vlaanderen  →  De Brugse Strangers – West-Vlaanderen"
+   ],
+   "created": true,
+   "cover": true,
+   "url": "https://open.spotify.com/playlist/4Nfg0fwvnlN6w0oCboTIz8"
+  },
+  {
+   "city": "Brussels",
    "added": 15,
+   "missing": [],
+   "matched": [
+    "Toots Thielemans – Bluesette  →  Toots Thielemans – Bluesette",
+    "Jacques Brel – Bruxelles  →  Jacques Brel – Bruxelles",
+    "Sœur Sourire – Dominique  →  The Singing Nun (Soeur Sourire) – Dominique",
+    "Plastic Bertrand – Ça plane pour moi  →  Plastic Bertrand – Ca Plane Pour Moi",
+    "Telex – Moskow Diskow  →  Telex – Moskow Diskow - Remastered",
+    "Front 242 – Headhunter  →  Front 242 – Headhunter V1.0",
+    "Vaya Con Dios – Nah Neh Nah  →  Vaya Con Dios – Nah Neh Nah",
+    "Marka – Accouplés  →  Marka – Accouplés",
+    "Ghinzu – Do You Read Me?  →  Ghinzu – Do You Read Me",
+    "Stromae – Formidable  →  Stromae – Formidable",
+    "Oscar and the Wolf – Strange Entity  →  Oscar and the Wolf – Strange Entity",
+    "Hamza – Life  →  Hamza – Life",
+    "Damso – Macarena  →  Damso – Θ. Macarena",
+    "Lous and the Yakuza – Dilemme  →  Lous and The Yakuza – Dilemme",
+    "Angèle – Bruxelles je t’aime  →  Angèle – Bruxelles je t’aime"
+   ],
+   "created": true,
+   "cover": true,
+   "url": "https://open.spotify.com/playlist/1cIm26pcXGb1v9i5b0U1pU"
+  },
+  {
+   "city": "Bucharest",
+   "added": 15,
+   "missing": [],
+   "matched": [
+    "George Enescu – Romanian Rhapsody No. 1  →  George Enescu, London Symphony Orchestra, Antal Doráti – Romanian Rhapsody No. 1 in A Major, Op. 11 No. 1",
+    "Grigoraș Dinicu – Ciocârlia  →  Grigoras Dinicu, Roman Patkoló – Ciocarlia",
+    "Cristian Vasile – Zaraza  →  Cristian Vasile – Zaraza",
+    "Maria Tănase – Cine iubește și lasă  →  Maria Tănase – Cine Iubește Și Lasă",
+    "Sfinx – Om bun  →  Sfinx – Om Bun",
+    "Iris – Pe ape  →  Iris – Pe ape",
+    "Vama Veche – Nu am chef azi  →  Vama Veche – Nu Am Chef Azi - Original",
+    "Holograf – Ochii tăi  →  Holograf – Ochii tăi",
+    "B.U.G. Mafia – Un 2 și trei de 0  →  B.U.G. Mafia, ViLLy – Un 2 Si Trei De 0",
+    "Edward Maya – Stereo Love  →  Edward Maya, Vika Jigulina – Stereo Love",
+    "Subcarpați – Underground Folclor  →  Subcarpaţi – Underground Folclor",
+    "Florin Salam – Saint Tropez  →  Florin Salam – Saint Tropez",
+    "Delia – Pe aripi de vânt  →  Delia, Kaira – Pe aripi de vant",
+    "Șatra B.E.N.Z. – Bernabeu  →  Satra B.E.N.Z. – Bernabeu",
+    "Killa Fonic – Miami Bici  →  Killa Fonic – Miami Bici"
+   ],
+   "created": true,
+   "cover": true,
+   "url": "https://open.spotify.com/playlist/4x5se2F0BxxwFZwoweNCPQ"
+  },
+  {
+   "city": "Budapest",
+   "added": 0,
+   "missing": [],
+   "matched": [],
+   "skipped": "already has a playlist: https://open.spotify.com/playlist/33EzHk3vZN7kYq9Q2xtvUs?si=380c75d582a34807"
+  },
+  {
+   "city": "Copenhagen",
+   "added": 0,
+   "missing": [],
+   "matched": [],
+   "skipped": "already has a playlist: https://open.spotify.com/playlist/6lyU7DUEIk20NlTZyg5HDR?si=a351413eabbf4a1c"
+  },
+  {
+   "city": "Dublin",
+   "added": 0,
+   "missing": [],
+   "matched": [],
+   "skipped": "already has a playlist: https://open.spotify.com/playlist/6TMfOXIAP1u9kL7D2y9oan?si=ce2c0c3f09e3464b"
+  },
+  {
+   "city": "Dubrovnik",
+   "added": 10,
+   "missing": [],
+   "matched": [
+    "Luka Sorkočević – Symphony No. 3 in D major  →  Luka Sorkočević, Salzburger Hofmusik, Wolfgang Brunner – Symphony No. 3 in D Major: I. Allegro",
+    "Dubrovački trubaduri – Jedan dan  →  Dubrovački Trubaduri – Jedan Dan",
+    "Tereza Kesovija – U Dubrovniku mom  →  Tereza Kesovija – U Dubrovniku Mom",
+    "Tereza Kesovija – Muzika i ti  →  Tereza Kesovija – Muzika I Ti",
+    "Meri Cetinić – Ljubav u Dubrovniku  →  Meri Cetinic – Ljubav U Dubrovniku",
+    "Klapa Lindo – U pohvalu gradu Dubrovniku  →  Klapa Linđo – U Pohvalu Gradu Dubrovniku",
+    "Klapa Maestral – Dubrovnik spava  →  Klapa Maestral – Dubrovnik Spava",
+    "Ibrica Jusić – Jubi san vašu ćer  →  Ibrica Jusic – Jubi San Vašu Ćer",
+    "Ramin Djawadi – Main Title  →  Ramin Djawadi – Main Title",
+    "Ivo Robić – Pjesma Dubrovniku  →  Ivo Robic – Pjesma Dubrovniku"
+   ],
+   "created": true,
+   "cover": true,
+   "url": "https://open.spotify.com/playlist/6yipdF5dknMEs3mGwt1rvQ"
+  },
+  {
+   "city": "Edinburgh",
+   "added": 15,
+   "missing": [],
+   "matched": [
+    "Robert Burns – Auld Lang Syne  →  Robert Burns, Gordon Kennedy – Auld Lang Syne",
+    "Hamish Henderson – The Freedom Come-All-Ye  →  Hamish Henderson – 25. The Freedom Come-All-Ye",
+    "The Corries – Flower of Scotland  →  The Corries – Flower Of Scotland",
+    "Bay City Rollers – Shang-a-Lang  →  Bay City Rollers – Shang-a-Lang",
+    "The Rezillos – Top of the Pops  →  The Rezillos – Top of the Pops",
+    "Josef K – Sorry for Laughing  →  Josef K – Sorry for Laughing",
+    "The Proclaimers – Sunshine on Leith  →  The Proclaimers – Sunshine on Leith",
+    "Tommy Smith – Golden Eagle  →  Tommy Smith – Golden Eagle",
+    "Boards of Canada – Roygbiv  →  Boards of Canada – Roygbiv",
+    "Idlewild – Roseability  →  Idlewild – Roseability",
+    "Django Django – Default  →  Django Django – Default",
+    "Nina Nesbitt – Stay Out  →  Nina Nesbitt – Stay Out",
+    "Withered Hand – New Gods  →  Withered Hand – New Gods - 2022 Remaster",
+    "Young Fathers – Get Up  →  Young Fathers – GET UP",
+    "Hamish Hawk – Angel Numbers  →  Hamish Hawk – Angel Numbers"
+   ],
+   "created": true,
+   "cover": true,
+   "url": "https://open.spotify.com/playlist/10wEm5yi7zEXtFpUB20D2f"
+  },
+  {
+   "city": "Florence",
+   "added": 0,
+   "missing": [],
+   "matched": [],
+   "skipped": "already has a playlist: https://open.spotify.com/playlist/4bYy7yxzpzEjhcIdkcT62F?si=671e9be3fa874ab1"
+  },
+  {
+   "city": "Glasgow",
+   "added": 0,
    "missing": [],
    "matched": [
     "Will Fyffe – I Belong to Glasgow  →  Will Fyffe – I Belong To Glasgow",
@@ -22,8 +236,731 @@
     "Glasvegas – Geraldine  →  Glasvegas – Geraldine",
     "CHVRCHES – The Mother We Share  →  CHVRCHES – The Mother We Share"
    ],
+   "skipped": "playlist exists; use \"City|rebuild\" to refresh it"
+  },
+  {
+   "city": "Granada",
+   "added": 12,
+   "missing": [],
+   "matched": [
+    "Isaac Albéniz – Granada (Serenata)  →  Isaac Albéniz, Alicia de Larrocha – Suite española No. 1, Op. 47: Granada (Serenata)",
+    "Francisco Tárrega – Recuerdos de la Alhambra  →  Francisco Tárrega, Andrés Segovia – Recuerdos De La Alhambra",
+    "Claude Debussy – Estampes: La soirée dans Grenade  →  Claude Debussy, Pascal Rogé – Estampes: La Soirée dans Grenade",
+    "Manuel de Falla – Noches en los jardines de España: En el Generalife  →  Manuel de Falla, Alicia de Larrocha, Orchestre de la Suisse Romande, Sergiu Comissiona – Noches en los jardines de España: 1. En el generalife",
+    "Agustín Lara – Granada  →  Agustín Lara, Plácido Domingo, London Symphony Orchestra, Marcel Peeters – Granada (Orch. Peeters)",
+    "Leonard Cohen – Take This Waltz  →  Leonard Cohen – Take This Waltz - Paris Version",
+    "Carlos Cano – Alacena de las monjas  →  Carlos Cano – Alacena de las Monjas",
+    "Enrique Morente & Lagartija Nick – Omega  →  Enrique Morente, Lagartija Nick, Miguel Angel Cortés – Omega (Poema Para Los Muertos) - Remastered 2016",
+    "Los Planetas – Un buen día  →  Los Planetas – Un Buen Dia",
+    "Estrella Morente – En lo alto del cerro (Tangos) [Live]  →  Estrella Morente – En lo alto del cerro (Tangos)",
+    "Niños Mutantes – Errante (Canción mutante)  →  Niños Mutantes – Errante (Canción Mutante)",
+    "Lori Meyers – Océanos  →  Lori Meyers – Océanos"
+   ],
+   "created": true,
    "cover": true,
-   "url": "https://open.spotify.com/playlist/2ESq6zqwCmuflANDc6QCPQ"
+   "url": "https://open.spotify.com/playlist/5OGxG5hWGGiEgeW9XoIe9A"
+  },
+  {
+   "city": "Helsinki",
+   "added": 15,
+   "missing": [],
+   "matched": [
+    "Jean Sibelius – Finlandia, Op. 26  →  Jean Sibelius, Berliner Philharmoniker, Herbert von Karajan – Finlandia, Op. 26",
+    "Annikki Tähti – Muistatko Monrepos’n  →  Annikki Tähti – Muistatko Monrepos'n",
+    "Wigwam – Fairyport  →  Wigwam – Fairyport - Live at Liisankatu Studios, Helsinki, October 10th 1973",
+    "Hurriganes – Get On  →  Hurriganes – Get On",
+    "Hanoi Rocks – Malibu Beach Nightmare  →  Hanoi Rocks – Malibu Beach Nightmare",
+    "Ultra Bra – Ampukaa komissaarit, nuo hullut koirat!  →  Ultra Bra – Ampukaa Komissaarit, Nuo Hullut Koirat!",
+    "Apocalyptica – Nothing Else Matters  →  Apocalyptica – Nothing Else Matters",
+    "HIM – Join Me in Death  →  HIM – Join Me In Death",
+    "Bomfunk MC’s – Freestyler  →  Bomfunk MC's – Freestyler",
+    "Fintelligens – Voittamaton  →  Fintelligens – Voittamaton",
+    "The Rasmus – In the Shadows  →  The Rasmus – In the Shadows",
+    "Kaija Saariaho – Ciel d’hiver  →  Kaija Saariaho, Finnish Radio Symphony Orchestra, Hannu Lintu – Ciel d'hiver (After \"Orion\" Movement II)",
+    "Alma – Chasing Highs  →  ALMA, Felix Cartal – Chasing Highs - Felix Cartal Remix",
+    "Ege Zulu – Oi maamme Helsinki  →  Ege Zulu – Oi maamme Helsinki",
+    "Käärijä – Cha Cha Cha  →  Käärijä – Cha Cha Cha"
+   ],
+   "created": true,
+   "cover": true,
+   "url": "https://open.spotify.com/playlist/6oZLVYjeM7XAIMphRvxkdJ"
+  },
+  {
+   "city": "Istanbul",
+   "added": 15,
+   "missing": [],
+   "matched": [
+    "Tanburi Cemil Bey – Çeçen Kızı  →  Tanburi Cemil Bey – Çeçen Kızı (Kemençe - Tanbur)",
+    "Müzeyyen Senar – Benzemez Kimse Sana  →  Müzeyyen Senar – Benzemez Kimse Sana",
+    "Münir Nurettin Selçuk – Aziz İstanbul  →  Münir Nurettin Selçuk – Aziz İstanbul",
+    "Zeki Müren – Manolyam  →  Zeki Müren – Manolyam",
+    "Orhan Gencebay – Bir Teselli Ver  →  Orhan Gencebay – Bir Teselli Ver",
+    "Erkin Koray – Cemalım  →  Erkin Koray, Barış K – Cemalım - Barış K Edit",
+    "Barış Manço – Gülpembe  →  Barış Manço – Gülpembe",
+    "Sezen Aksu – Firuze  →  Sezen Aksu – Firuze",
+    "Selim Sesler – Şehnaz Longa  →  Selim Sesler – Şehnaz Longa",
+    "Teoman – İstanbul’da Sonbahar  →  Teoman – İstanbul'da Sonbahar",
+    "Mercan Dede – Ab-ı Rû  →  Mercan Dede – Ab-ı Rû",
+    "Baba Zula – Tavus Havası  →  Baba Zula – Tavus Havası",
+    "Ceza – Suspus  →  Ceza – Suspus",
+    "Gaye Su Akyol – İstikrarlı Hayal Hakikattir  →  Gaye Su Akyol – İstikrarlı Hayal Hakikattir",
+    "Uzi – Krvn  →  UZI – Krvn"
+   ],
+   "created": true,
+   "cover": true,
+   "url": "https://open.spotify.com/playlist/1tEonndWMwnjBF4pC07mdt"
+  },
+  {
+   "city": "Kraków",
+   "added": 13,
+   "missing": [
+    "Mordechai Gebirtig – Es brent",
+    "Ewa Demarczyk – Karuzela z Madonnami"
+   ],
+   "matched": [
+    "Krzysztof Penderecki – Threnody to the Victims of Hiroshima  →  Krzysztof Penderecki, Cracow Philharmonic Orchestra, Wojciech Czepiel – Threnody to the Victims of Hiroshima",
+    "Marek Grechuta – Dni, których nie znamy  →  Marek Grechuta – Dni, których nie znamy",
+    "Zbigniew Seifert – Man of the Light  →  Zbigniew Seifert – Man of the Light",
+    "Maanam – Krakowski spleen  →  Maanam – Krakowski spleen",
+    "Zbigniew Wodecki – Zacznij od Bacha  →  Zbigniew Wodecki – Zacznij od Bacha",
+    "Grzegorz Turnau – Naprawdę nie dzieje się nic  →  Grzegorz Turnau – Naprawdę nie dzieje się nic",
+    "Tomasz Stańko – Litania  →  Tomasz Stanko Septet – Litania",
+    "Kroke – The Secrets of the Life Tree  →  Kroke – The Secrets of Life Tree",
+    "Świetliki – Filandia  →  Swietliki – Filandia MMXXIV",
+    "Rycerzyki – Czerwiec  →  Rycerzyki – Czerwiec",
+    "Hańba! – Nikt nam nie zrobił nic  →  Hańba! – Nikt nam nie zrobił nic",
+    "Szaran – HUTA (gasną światła)  →  Szaran, SHDØW, Hubi – HUTA (gasną światła)",
+    "Coals – primabalerina  →  Coals, Hubert. – primabalerina"
+   ],
+   "created": true,
+   "cover": true,
+   "url": "https://open.spotify.com/playlist/3RElg1eAqKapM07JFY8BCF"
+  },
+  {
+   "city": "Lisbon",
+   "added": 0,
+   "missing": [],
+   "matched": [],
+   "skipped": "already has a playlist: https://open.spotify.com/playlist/5uYSOutZqLY6O5J9xitYNG?si=b780df5860a34c22"
+  },
+  {
+   "city": "Liverpool",
+   "added": 13,
+   "missing": [],
+   "matched": [
+    "Gerry and the Pacemakers – You’ll Never Walk Alone  →  Gerry & The Pacemakers – You'll Never Walk Alone",
+    "Cilla Black – Anyone Who Had a Heart  →  Cilla Black – Anyone Who Had a Heart - 2003 Remaster",
+    "Gerry and the Pacemakers – Ferry Cross the Mersey  →  Gerry & The Pacemakers – Ferry Cross the Mersey",
+    "The Beatles – Penny Lane  →  The Beatles – Penny Lane - Remastered 2009",
+    "The Beatles – Strawberry Fields Forever  →  The Beatles – Strawberry Fields Forever - Remastered 2009",
+    "The Beatles – Maggie Mae  →  The Beatles – Maggie Mae - Remastered 2009",
+    "The Real Thing – Children of the Ghetto  →  The Real Thing – Children Of The Ghetto",
+    "Orchestral Manoeuvres in the Dark – Electricity  →  Orchestral Manoeuvres In The Dark – Electricity",
+    "Frankie Goes to Hollywood – Relax  →  Frankie Goes To Hollywood – Relax",
+    "Echo & the Bunnymen – The Killing Moon  →  Echo & the Bunnymen – The Killing Moon",
+    "The Farm – All Together Now  →  The Farm – All Together Now",
+    "The Coral – Dreaming of You  →  The Coral – Dreaming of You",
+    "The Wombats – Let’s Dance to Joy Division  →  The Wombats – Let's Dance to Joy Division"
+   ],
+   "created": true,
+   "cover": true,
+   "url": "https://open.spotify.com/playlist/6BECtjBWNRzZQiLcFet1JB"
+  },
+  {
+   "city": "Ljubljana",
+   "added": 7,
+   "missing": [],
+   "matched": [
+    "Jacobus Gallus – Ecce quomodo moritur justus  →  Jacobus Gallus, Sächsisches Vocalensemble, Matthias Jung – Ecce quomodo moritur justus",
+    "Stanko Premrl – Zdravljica  →  France Prešeren, Stanko Premrl, The Electro Classic Project – Zdravljica - Cover",
+    "Buldožer – Život, to je feferon  →  Buldožer – Život, To Je Feferon",
+    "Pankrti – Lublana je bulana  →  Pankrti – Lublana je bulana",
+    "Laibach – Opus Dei  →  Laibach – Opus Dei (Life Is Life) - 2024 Remaster",
+    "Magnifico – Ljubljana – Portorož  →  Magnifico – Ljubljana - Portorož",
+    "Umek – Ljubljana (Album Edit)  →  UMEK – Ljubljana - Album Edit"
+   ],
+   "created": true,
+   "cover": true,
+   "url": "https://open.spotify.com/playlist/1h6fhhcFGBo0bBjL3BH1ni"
+  },
+  {
+   "city": "London",
+   "added": 0,
+   "missing": [],
+   "matched": [],
+   "skipped": "already has a playlist: https://open.spotify.com/playlist/6VMh8tdRzkA3FxJpt9FSZk?si=71fb33aa6462411b"
+  },
+  {
+   "city": "Lyon",
+   "added": 10,
+   "missing": [],
+   "matched": [
+    "Charles-Marie Widor – Symphony No. 5: Toccata  →  Charles-Marie Widor, Bertalan Hock – Organ Symphony No. 5 in F Minor, Op. 42 No. 1: V. Toccata",
+    "Aristide Bruant – Le Chant des canuts  →  Aristide Bruant, Arsys Bourgogne – Le chant des canuts",
+    "Jean-Michel Jarre – Oxygène, Pt. 4  →  Jean-Michel Jarre – Oxygène, Pt. 4",
+    "Jeff Buckley – Mojo Pin (Live at the Théâtre de Fourvière)  →  Jeff Buckley – Mojo Pin - Live at the Theatre de Fourvière, Lyon, France - July 1995",
+    "Louis Sclavis – Ceux qui veillent la nuit  →  Louis Sclavis Trio – Ceux qui veillent la nuit",
+    "Agoria – Les violons ivres  →  Agoria – Les Violons Ivres",
+    "Woodkid – Run Boy Run  →  Woodkid – Run Boy Run",
+    "Gesaffelstein – Pursuit  →  Gesaffelstein – Pursuit",
+    "Les Discrets – Lyon – Paris 7h34  →  Les Discrets – Lyon - Paris 7h34",
+    "Starshooter – Quel bel avenir  →  Starshooter – Quel bel avenir"
+   ],
+   "created": true,
+   "cover": true,
+   "url": "https://open.spotify.com/playlist/5iJk4YU9V5MDMnidOD8AK8"
+  },
+  {
+   "city": "Madrid",
+   "added": 0,
+   "missing": [],
+   "matched": [],
+   "skipped": "already has a playlist: https://open.spotify.com/playlist/1e36rJ9sXYbbyUli7BOQoa?si=e190c41cb38d432f"
+  },
+  {
+   "city": "Manchester",
+   "added": 15,
+   "missing": [],
+   "matched": [
+    "Gracie Fields – Sally  →  Gracie Fields – Sally",
+    "Ewan MacColl – Dirty Old Town  →  Ewan MacColl – Dirty Old Town",
+    "The Hollies – Bus Stop  →  The Hollies – Bus Stop",
+    "Buzzcocks – Ever Fallen in Love (With Someone You Shouldn’t’ve)  →  Buzzcocks – Ever Fallen in Love (With Someone You Shouldn't've?) - 1996 Remastered Version",
+    "The Fall – Totally Wired  →  The Fall – Totally Wired",
+    "Joy Division – Love Will Tear Us Apart  →  Joy Division – Love Will Tear Us Apart",
+    "New Order – Blue Monday  →  New Order – Blue Monday",
+    "The Smiths – This Charming Man  →  The Smiths – This Charming Man - 2011 Remaster",
+    "A Guy Called Gerald – Voodoo Ray  →  A Guy Called Gerald – Voodoo Ray",
+    "The Stone Roses – I Wanna Be Adored  →  The Stone Roses – I Wanna Be Adored - Remastered 2009",
+    "Happy Mondays – Step On  →  Happy Mondays – Step On",
+    "M People – Moving on Up  →  M People – Moving on Up",
+    "Oasis – Live Forever  →  Oasis – Live Forever",
+    "Elbow – One Day Like This  →  Elbow – One Day Like This",
+    "Aitch – Taste (Make It Shake)  →  Aitch – Taste (Make It Shake)"
+   ],
+   "created": true,
+   "cover": true,
+   "url": "https://open.spotify.com/playlist/4QYf3uNvYHzBRlEVoVyfrj"
+  },
+  {
+   "city": "Marseille",
+   "added": 15,
+   "missing": [],
+   "matched": [
+    "Alibert – Cane… Cane… Canebière  →  Alibert – Cane..cane ... canebière",
+    "IAM – Je danse le Mia  →  IAM – Je danse le Mia",
+    "Massilia Sound System – Ma ville est malade  →  Massilia Sound System – Ma Ville Est Malade",
+    "Fonky Family – Art de rue  →  Fonky Family – Art de rue",
+    "Patrick Fiori – Marseille  →  Patrick Fiori, Jacques Veneruso – Marseille (with Jacques Veneruso)",
+    "Moussu T e lei Jovents – Mademoiselle Marseille  →  Moussu T E Lei Jovents – Mademoiselle marseille",
+    "Keny Arkana – La rage  →  Keny Arkana – La rage",
+    "Watcha Clan – Balkan Qoulou  →  Watcha Clan – Balkan Qoulou",
+    "Soprano – Cosmo  →  Soprano – Cosmo",
+    "Jul – Tchikita  →  Jul – Tchikita",
+    "Kid Francescoli – Moon (And It Went Like)  →  Kid Francescoli, Julia Minkin – Moon (And It Went Like)",
+    "L’Algérino – Va Bene  →  L'Algérino – Va Bene - Extrait de la BOF de \"Taxi 5\"",
+    "SCH – Otto  →  SCH – Otto",
+    "13 Organisé – Bande organisée  →  Kofs, Soso Maness, Elams, Jul, SCH, Naps, Solda, Houari, 13 Organisé – Bande organisée",
+    "Soso Maness – Petrouchka  →  Soso Maness, PLK – Petrouchka (feat. PLK)"
+   ],
+   "created": true,
+   "cover": true,
+   "url": "https://open.spotify.com/playlist/6pVRc0mW5KjGG2gZxVdfXU"
+  },
+  {
+   "city": "Milan",
+   "added": 15,
+   "missing": [],
+   "matched": [
+    "Wolfgang Amadeus Mozart – Mitridate, re di Ponto, K. 87: Overture  →  Wolfgang Amadeus Mozart, Mozarteum Orchestra Salzburg, Leopold Hager – Mitridate, re di Ponto, K.87: Overture",
+    "Gaetano Donizetti – L’elisir d’amore: Una furtiva lagrima  →  Gaetano Donizetti, Luciano Pavarotti, English Chamber Orchestra, Richard Bonynge – L'elisir d'amore, Act II: Una furtiva lagrima",
+    "Giuseppe Verdi – Nabucco: Va, pensiero  →  Giuseppe Verdi, Renato Cellini, Robert Shaw Chorale, RCA Victor Orchestra – Nabucco: Va pensiero",
+    "Giuseppe Verdi – Messa da Requiem: Dies irae  →  Giuseppe Verdi, Riccardo Muti, Coro Del Teatro Alla Scala Di Milano, Orchestra del Teatro alla Scala, Milano – Verdi: Messa da Requiem: II. Dies irae",
+    "Giacomo Puccini – Madama Butterfly: Un bel dì vedremo  →  Giacomo Puccini, Maria Callas, Herbert von Karajan, Orchestra del Teatro alla Scala, Milano – Puccini: Madama Butterfly, Act 2: \"Un bel dì vedremo\" (Butterfly)",
+    "Giovanni D’Anzi – O mia bela Madunina  →  Giovanni D'Anzi, Luigi Magistrelli, Laura Magistrelli, Cristina Romanò – O mia bela Madunina",
+    "Ornella Vanoni – Ma mi  →  Ornella Vanoni – Ma mi",
+    "Giorgio Gaber – Porta Romana  →  Giorgio Gaber – Porta Romana",
+    "Adriano Celentano – Il ragazzo della via Gluck  →  Adriano Celentano – Il Ragazzo Della Via Gluck",
+    "Enzo Jannacci – Vengo anch’io. No, tu no  →  Enzo Jannacci – Vengo anch'io no tu no",
+    "Roberto Vecchioni – Luci a San Siro  →  Roberto Vecchioni – Luci a San Siro - 2024 Remaster",
+    "Marracash – Badabum Cha Cha  →  Marracash – Badabum Cha Cha",
+    "Sfera Ebbasta – Tran Tran  →  Sfera Ebbasta – Tran Tran",
+    "Ghali – Cara Italia  →  Ghali – Cara Italia",
+    "Mahmood – Soldi  →  Mahmood – Soldi"
+   ],
+   "created": true,
+   "cover": true,
+   "url": "https://open.spotify.com/playlist/7upKAjvGcA0nUIC1QB0ye6"
+  },
+  {
+   "city": "Munich",
+   "added": 13,
+   "missing": [
+    "Franzl Lang – Solang der alte Peter",
+    "Maxl Graf – In München steht ein Hofbräuhaus"
+   ],
+   "matched": [
+    "Orlando di Lasso – Lagrime di San Pietro: Il magnanimo Pietro  →  Orlando di Lasso, Studio de musique ancienne de Montréal, Christopher Jackson – Lagrime di San Pietro: Il magnanimo Pietro",
+    "Wolfgang Amadeus Mozart – Idomeneo, K. 366: Overture  →  Wolfgang Amadeus Mozart, Sir Charles Mackerras, Scottish Chamber Orchestra, Dunedin Consort, Ian Page, Ursula Smith – Mozart: Idomeneo, K. 366: Overture",
+    "Richard Wagner – Tristan und Isolde: Prelude  →  Richard Wagner, London Symphony Orchestra, Yondani Butt – Tristan und Isolde: Prelude und Liebestod",
+    "Richard Strauss – Morgen!  →  Richard Strauss, Jessye Norman, Gewandhausorchester, Kurt Masur – Morgen!, Op. 27 No. 4 (Version with Orchestra)",
+    "Carl Orff – Carmina Burana: O Fortuna  →  Carl Orff, Michael Tilson Thomas, The Cleveland Orchestra Chorus, The Cleveland Orchestra – Carmina Burana: O Fortuna",
+    "Amon Düül II – Archangels Thunderbird  →  Amon Düül II – Archangels Thunderbird",
+    "Donna Summer – I Feel Love  →  Donna Summer – I Feel Love",
+    "Spider Murphy Gang – Skandal im Sperrbezirk  →  Spider Murphy Gang – Skandal im Sperrbezirk",
+    "Konstantin Wecker – Die weiße Rose  →  Konstantin Wecker – Die weiße Rose",
+    "Münchener Freiheit – Ohne dich (schlaf’ ich heut’ Nacht nicht ein)  →  Münchener Freiheit – Ohne Dich (schlaf' ich heut Nacht nicht ein)",
+    "Freddie Mercury – Living on My Own  →  Freddie Mercury, Serge Ramaekers, Carl Ward, Colin Peter – Living On My Own - No More Brothers Radio Mix",
+    "Sportfreunde Stiller – Ich, Roque  →  Sportfreunde Stiller – Ich, Roque",
+    "Moop Mama – Stadt die immer schläft  →  Moop Mama – Stadt die immer schläft"
+   ],
+   "created": true,
+   "cover": true,
+   "url": "https://open.spotify.com/playlist/5LXQUHPt0aDy3Hk8paEReh"
+  },
+  {
+   "city": "Naples",
+   "added": 14,
+   "missing": [
+    "Enzo Avitabile & Bottari – Salvamm’ o munno"
+   ],
+   "matched": [
+    "Luciano Pavarotti – Funiculì Funiculà  →  Luigi Denza, Luciano Pavarotti, Orchestra del Teatro Comunale di Bologna, Anton Guadagno – Funiculì-Funiculà (Orch. Chiaramello)",
+    "Enrico Caruso – ‘O Sole Mio  →  Enrico Caruso – O Sole Mio",
+    "Massimo Ranieri – Santa Lucia Luntana  →  Massimo Ranieri – Santa Lucia luntana",
+    "Mario Merola – ‘O Zappatore  →  Mario Merola – Zappatore",
+    "Nuova Compagnia di Canto Popolare – Tammurriata Nera  →  Nuova Compagnia Di Canto Popolare – Tammurriata Nera",
+    "Roberto Murolo – Munasterio ’e Santa Chiara  →  Roberto Murolo – Munasterio 'e Santa Chiara",
+    "Totò – Malafemmena  →  Totò, Ilio Barontini – Malafemmena",
+    "Renato Carosone – Tu vuo’ fa’ l’americano  →  Renato Carosone – Tu Vuo Fa 'L'Americano - From \"The American\" Soundtrack",
+    "Pino Daniele – Napule è  →  Pino Daniele – Napule È",
+    "Nino D’Angelo – Nu jeans e ’na maglietta  →  Nino D'Angelo – Nu Jeans E 'Na Maglietta",
+    "99 Posse – Curre curre guagliò  →  99 Posse – Curre curre guagliò",
+    "Almamegretta – Figli di Annibale  →  Almamegretta – Figli di Annibale",
+    "Liberato – Nove Maggio  →  LIBERATO – NOVE MAGGIO",
+    "Nu Genea – Tienatè  →  Nu Genea – Tienaté"
+   ],
+   "created": true,
+   "cover": true,
+   "url": "https://open.spotify.com/playlist/5u2fWU20gxHNDFQEVs6dJh"
+  },
+  {
+   "city": "Nice",
+   "added": 10,
+   "missing": [
+    "Menica Rondelly – Nissa la Bella"
+   ],
+   "matched": [
+    "Niccolò Paganini – 24 Caprices, Op. 1: No. 24 in A minor  →  Niccolò Paganini, Itzhak Perlman – Paganini: 24 Caprices, Op. 1: No. 24 in A Minor",
+    "Hector Berlioz – Le Roi Lear, Op. 4  →  Hector Berlioz, Andrew Davis, Bergen Philharmonic Orchestra – Le Roi Lear, Op. 4, H. 53",
+    "Sidney Bechet – Petite Fleur  →  Sidney Bechet – Petite Fleur",
+    "Charles Mingus – Folk Forms No. 1 (Live)  →  Charles Mingus – Folk Forms, No. 1 - Remastered",
+    "Léo Ferré – Jolie môme  →  Léo Ferré – Jolie môme",
+    "Francis Lai – Un homme et une femme  →  Nicole Croisille, Pierre Barouh, Francis Lai – Un homme et une femme",
+    "The Rolling Stones – Tumbling Dice  →  The Rolling Stones – Tumbling Dice",
+    "Jean-François Maurice – Monaco  →  Jean-Francois Maurice – Monaco",
+    "Bernard Lavilliers – Promenade des Anglais (Live)  →  Bernard Lavilliers – Promenade Des Anglais - Live / 1980",
+    "Hyphen Hyphen – Just Need Your Love  →  Hyphen Hyphen – Just Need Your Love"
+   ],
+   "created": true,
+   "cover": true,
+   "url": "https://open.spotify.com/playlist/7fdhXAISeuSaI9ve3ssXFt"
+  },
+  {
+   "city": "Oslo",
+   "added": 14,
+   "missing": [
+    "Jokke & Valentinerne – Alt kan repareres"
+   ],
+   "matched": [
+    "Johan Svendsen – Romance for Violin and Orchestra, Op. 26  →  Johan Svendsen, Norwegian Chamber Orchestra – Romance for Violin and Orchestra, Op. 26",
+    "a-ha – Take On Me  →  a-ha – Take On Me - MTV Unplugged",
+    "Lillebjørn Nilsen – Alexander Kiellands plass  →  Lillebjørn Nilsen – Alexander Kiellands Plass",
+    "Jan Garbarek – Brother Wind  →  Jan Garbarek Group – Brother Wind March",
+    "Satyricon – Mother North  →  Satyricon – Mother North",
+    "Turbonegro – The Age of Pamparius  →  Turbonegro – The Age Of Pamparius",
+    "Madrugada – Majesty  →  Madrugada – Majesty",
+    "Madcon – Beggin’  →  Madcon – Beggin'",
+    "Todd Terje – Inspector Norse  →  Todd Terje – Inspector Norse",
+    "Karpe – Påfugl  →  Karpe, Yosef Wolde-Mariam – Påfugl",
+    "Cezinando – Håper du har plass  →  Cezinando – Håper du har plass",
+    "Anna of the North – Lovers  →  Anna of the North – Lovers",
+    "girl in red – i wanna be your girlfriend  →  girl in red – i wanna be your girlfriend",
+    "Undergrunn – Italia  →  UNDERGRUNN – Italia"
+   ],
+   "created": true,
+   "cover": true,
+   "url": "https://open.spotify.com/playlist/2iQpoyfefcyXKPFpjxUx7b"
+  },
+  {
+   "city": "Paris",
+   "added": 0,
+   "missing": [],
+   "matched": [],
+   "skipped": "already has a playlist: https://open.spotify.com/playlist/28sHac4zoNUWvABEanAXpL?si=82626568c8c94fe8"
+  },
+  {
+   "city": "Porto",
+   "added": 12,
+   "missing": [],
+   "matched": [
+    "Guilhermina Suggia – Cello Concerto in D major (Haydn)  →  Joseph Haydn, Guilhermina Suggia, Sir John Barbirolli – Cello Concerto No. 2 in D Major, Hob. VIIb:2: II. Adagio (Live)",
+    "Sérgio Godinho – Liberdade  →  Sergio Godinho – Liberdade",
+    "Rui Veloso – Chico Fininho  →  Rui Veloso – Chico Fininho",
+    "Táxi – Chiclete  →  Taxi – Chiclete",
+    "GNR – Dunas  →  GNR – Dunas",
+    "Rui Veloso – Porto Sentido  →  Rui Veloso – Porto sentido",
+    "Pedro Abrunhosa & Bandemónio – Tudo o que eu te dou  →  Pedro Abrunhosa, Os Bandemónio – Tudo O Que Eu Te Dou",
+    "Clã – Problema de Expressão  →  Clã – Problema de expressão",
+    "Ornatos Violeta – Ouvi Dizer  →  Ornatos Violeta – Ouvi Dizer",
+    "Dealema – Tributo  →  Dealema – Tributo",
+    "Expensive Soul – O Amor É Mágico  →  Expensive Soul – O Amor É Mágico",
+    "Capicua – Vayorken  →  Capicua – Vayorken"
+   ],
+   "created": true,
+   "cover": true,
+   "url": "https://open.spotify.com/playlist/7BtfQCmzxY1GjMoi32d5ao"
+  },
+  {
+   "city": "Prague",
+   "added": 14,
+   "missing": [
+    "The Ecstasy of Saint Theresa – Fluidum"
+   ],
+   "matched": [
+    "Wolfgang Amadeus Mozart – Don Giovanni, K. 527: Overture  →  Wolfgang Amadeus Mozart, Berliner Philharmoniker, Herbert von Karajan – Don Giovanni, K. 527: Overture",
+    "Bedřich Smetana – Vltava (Má vlast, No. 2)  →  Bedřich Smetana, Polish National Radio Symphony Orchestra, Antoni Wit – Má vlast, JB 1:112: No. 2, Vltava (My Country: Moldau)",
+    "Antonín Dvořák – Songs My Mother Taught Me (Gypsy Songs, Op. 55)  →  Antonín Dvořák, Yo-Yo Ma, Kathryn Stott – Songs My Mother Taught Me (from \"Gypsy Songs\", Op. 55, No. 4)",
+    "Jaroslav Ježek – Bugatti Step  →  Jaroslav Ježek, Gottlieb Wallisch – Bugatti-Step",
+    "Olympic – Želva  →  Olympic – Želva",
+    "Marta Kubišová – Modlitba pro Martu  →  Marta Kubišová – Modlitba Pro Martu",
+    "Karel Gott – Lady Karneval  →  Karel Gott – Lady Karneval",
+    "The Plastic People of the Universe – Muchomůrky bílé  →  The Plastic People Of The Universe – Muchomůrky bílé - Live",
+    "Vladimír Mišík – Stříhali dohola malého chlapečka  →  Vladimír Mišík, ETC. – Stříhali dohola malého chlapečka",
+    "Lucie – Amerika  →  Lucie – Amerika",
+    "PSH – Praha  →  PSH, LA4, DJ Wich – Praha",
+    "Floex – Veronika’s Dream  →  Floex – Veronika's Dream",
+    "Yzomandias – Kokalero  →  Yzomandias – Kokalero",
+    "NobodyListen, Emma Smetana & Jordan Haj – Higher  →  Emma Smetana, Jordan Haj, NobodyListen – Higher"
+   ],
+   "created": true,
+   "cover": true,
+   "url": "https://open.spotify.com/playlist/1Z8Ae5kHmjLXFyNTtpJklG"
+  },
+  {
+   "city": "Reykjavík",
+   "added": 15,
+   "missing": [],
+   "matched": [
+    "Jón Leifs – Minni Íslands (Iceland Overture), Op. 9  →  Jón Leifs, Mótettukórinn, Iceland Symphony Orchestra, En Shao – Minni Islands (Iceland Overture), Op. 9",
+    "Megas – Spáðu í mig  →  Megas – Spáðu í mig",
+    "Purrkur Pillnikk – Ekki enn  →  Purrkur Pillnikk – Ekki enn",
+    "Mezzoforte – Garden Party  →  Mezzoforte – Garden Party",
+    "The Sugarcubes – Birthday  →  The Sugarcubes – Birthday",
+    "GusGus – Believe  →  GusGus – Believe",
+    "Björk – Jóga  →  Björk – Joga",
+    "Sigur Rós – Svefn-g-englar  →  Sigur Rós – Svefn-g-englar",
+    "múm – Green Grass of Tunnel  →  múm – Green Green Grass Of Tunnel",
+    "Emilíana Torrini – Jungle Drum  →  Emilíana Torrini – Jungle Drum",
+    "Ólafur Arnalds – Near Light  →  Ólafur Arnalds – Near Light",
+    "Of Monsters and Men – Little Talks  →  Of Monsters and Men – Little Talks",
+    "Kaleo – Way Down We Go  →  KALEO – Way down We Go",
+    "Emmsjé Gauti – Reykjavík  →  Emmsjé Gauti – Reykjavík",
+    "Laufey – From the Start  →  Laufey – From The Start"
+   ],
+   "created": true,
+   "cover": true,
+   "url": "https://open.spotify.com/playlist/3QOqYPfKL7ahgmwhg6WtGZ"
+  },
+  {
+   "city": "Riga",
+   "added": 9,
+   "missing": [
+    "Raimonds Pauls – Million Roses",
+    "Various artists – Atmostas Baltija"
+   ],
+   "matched": [
+    "Richard Wagner – Der fliegende Holländer: Overture  →  Richard Wagner, ORF Radio-Symphonieorchester Wien, Pinchas Steinberg – Der fliegende Holländer, WWV 63: Der fliegende Holländer (the Flying Dutchman): Overture",
+    "Jāzeps Vītols – Gaismas pils  →  Jāzeps Vītols, Riga Chamber Choir Ave Sol, Imants Kokars – Gaismas pils",
+    "Zodiac – Pacific  →  Zodiac – Pacific",
+    "Laima Vaikule – Вернисаж (Vernissage)  →  Laima Vaikule – Вернисаж",
+    "Pērkons – Balāde par gulbi  →  Pērkons – Balāde Par Gulbi",
+    "Brainstorm – Maybe  →  Brainstorm – Maybe",
+    "Ēriks Ešenvalds – Only in Sleep  →  Ēriks Ešenvalds, The Pacific Lutheran Choir Of The West, Richard Nance – Only in Sleep",
+    "Carnival Youth – Vasara bez internetiem  →  Carnival Youth – Vasara bez internetiem",
+    "Latvian Song and Dance Festival – Pūt, vējiņi  →  Latvian Trad – Pūt, Vējiņi"
+   ],
+   "created": true,
+   "cover": true,
+   "url": "https://open.spotify.com/playlist/29jXRCzRdfBwmwfiFB6Ezf"
+  },
+  {
+   "city": "Rome",
+   "added": 0,
+   "missing": [],
+   "matched": [],
+   "skipped": "already has a playlist: https://open.spotify.com/playlist/7MBvPmc6acRiHvz2yBPuMU?si=6707c823538c4252"
+  },
+  {
+   "city": "Salzburg",
+   "added": 9,
+   "missing": [
+    "Paul Hofhaimer – In meinem Sinn"
+   ],
+   "matched": [
+    "Heinrich Ignaz Franz Biber – Missa Salisburgensis  →  Heinrich Ignaz Franz von Biber, La Stagione Armonica, Sergio Balestracci – Missa Salisburgensis: I. Kyrie",
+    "Leopold Mozart – Symphony in G major “Neue Lambacher”  →  Leopold Mozart, L'Orfeo Barockorchester, Michi Gaigg – Symphony in G Major, Eisen G16, \"Neue Lambacher\": I. Allegro",
+    "Michael Haydn – Requiem in C minor: Introitus  →  Michael Haydn, Carolyn Sampson, Hilary Summers, James Gilchrist, Peter Harvey, Choir of The King's Consort, The King's Consort, Robert King – Requiem in C Minor, MH 155: I. Introitus: Requiem aeternam – Kyrie eleison",
+    "Wolfgang Amadeus Mozart – Divertimento in D major, K. 136  →  Wolfgang Amadeus Mozart, I Musici – Divertimento in D major, K. 136: 1. Allegro",
+    "Wolfgang Amadeus Mozart – Coronation Mass, K. 317  →  Wolfgang Amadeus Mozart, Sylvia McNair, Delores Ziegler, Hans Peter Blochwitz, Andreas Schmidt, Sigurd Brauns, RIAS Kammerchor, Marcus Creed, Berliner Philharmoniker, James Levine – Mass in C Major, K. 317 \"Coronation Mass\": I. Kyrie",
+    "Franz Xaver Gruber – Stille Nacht, heilige Nacht  →  Franz Xaver Gruber, Dresdner Kreuzchor, Roderich Kreile – Stille Nacht, heilige Nacht",
+    "Julie Andrews – Do-Re-Mi  →  Julie Andrews, Nicholas Hammond, Debbie Turner, Duane Chase, Heather Menzies, Angela Cartwright, Kym Karath, Charmian Carr – Do-Re-Mi",
+    "Herbert von Karajan – Requiem in D minor, K. 626: Introitus  →  Wolfgang Amadeus Mozart, Leontyne Price, Wiener Singverein, Wiener Philharmoniker, Herbert von Karajan – Requiem in D Minor, K. 626: Introitus. Requiem aeternam (Live)",
+    "Klangkarussell – Sonnentanz  →  Klangkarussell – Sonnentanz"
+   ],
+   "created": true,
+   "cover": true,
+   "url": "https://open.spotify.com/playlist/6ojPihG6IuSCFCbLAWWgwC"
+  },
+  {
+   "city": "Sarajevo",
+   "added": 13,
+   "missing": [],
+   "matched": [
+    "Maurice Ravel – Boléro  →  Maurice Ravel, Berliner Philharmoniker, Kirill Petrenko – Boléro, M. 81",
+    "Indexi – Balada  →  Indexi – Balada",
+    "Safet Isović – Oj Safete Sajo, Sarajlijo  →  Safet Isović – Oj Safete Sajo, Sarajlijo",
+    "Zabranjeno pušenje – Anarhija All Over Baščaršija (Demo 1983)  →  Zabranjeno pušenje – Anarhija All Over Baščaršija - Demo 1983",
+    "Kemal Monteno – Sarajevo, ljubavi moja  →  Kemal Monteno – Sarajevo, Ljubavi Moja",
+    "Bijelo Dugme – Lipe cvatu  →  Bijelo Dugme – Lipe cvatu",
+    "Plavi orkestar – Suada  →  Plavi Orkestar – Suada",
+    "Crvena jabuka – Zovu nas ulice  →  Crvena Jabuka – Zovu nas ulice",
+    "David Wilde – The Cellist of Sarajevo  →  David Wilde, Yo-Yo Ma – The Cellist of Sarajevo, Op. 12",
+    "Passengers – Miss Sarajevo  →  Passengers, Luciano Pavarotti – Miss Sarajevo",
+    "Dino Merlin – Sredinom  →  Dino Merlin – Sredinom",
+    "Damir Imamović – Kradem ti se  →  Damir Imamovic – Kradem Ti Se",
+    "Himzo Polovina – Kad ja pođoh na Bembašu  →  Himzo Polovina – Kad Ja Pođoh Na Bembašu"
+   ],
+   "created": true,
+   "cover": true,
+   "url": "https://open.spotify.com/playlist/5X6ughDNYgmswFQhCPjGWH"
+  },
+  {
+   "city": "Seville",
+   "added": 14,
+   "missing": [
+    "Silvio y Luzbel – Al Este del Edén"
+   ],
+   "matched": [
+    "Niña de los Peines – Canción del Ole (Bulerías)  →  La Niña de los Peines – Canción Del Ole (bulerías)",
+    "Manolo Caracol – La Salvaora  →  Lola Flores, Manolo Caracol – La salvaora",
+    "Smash – El Garrotín  →  Smash – El Garrotin",
+    "Amigos de Gines – El Adiós (Algo se muere en el alma)  →  Amigos De Gines – El adiós",
+    "Lole y Manuel – Todo es de color  →  Lole Y Manuel – Todo es de color",
+    "Triana – Abre la puerta  →  Triana – Abre la puerta",
+    "Isabel Pantoja – Marinero de Luces  →  Isabel Pantoja – Marinero de Luces",
+    "Pata Negra – Pasa la Vida  →  Pata Negra – Pasa la Vida - Remasterizada",
+    "Reincidentes – Mili Kk  →  Reincidentes – Mili KK",
+    "Kiko Veneno – Echo de menos  →  Kiko Veneno – Echo de Menos",
+    "Los del Río – Macarena  →  Los Del Rio – Macarena",
+    "SFDK – S.e.v.i.l.l.a.  →  SFDK – S.e.v.i.l.l.a.",
+    "Derby Motoreta’s Burrito Kachimba – Aliento de Dragón  →  Derby Motoreta’s Burrito Kachimba – Aliento De Dragón",
+    "Califato ¾ – Buleríâ del aire acondiçionao (Versión Maxi)  →  Califato ¾, Miguelito García – Buleríâ del aire acondiçionao (feat. Miguelito García) - Versión Maxi"
+   ],
+   "created": true,
+   "cover": true,
+   "url": "https://open.spotify.com/playlist/2n959oH31gbWfS77QrOyGZ"
+  },
+  {
+   "city": "Sofia",
+   "added": 6,
+   "missing": [
+    "Shturcite – Zvun",
+    "Upsurt – Nedelya sutrin"
+   ],
+   "matched": [
+    "Pancho Vladigerov – Vardar  →  Pancho Vladigerov, BNR Symphony Orchestra, Alexander Vladigerov – Vardar - Bulgarian Rhapsody, Op.16",
+    "Boris Christoff – Don Carlo: “Ella giammai m’amò”  →  Giuseppe Verdi, Carlo Maria Giulini, Boris Christoff, Orchestra of the Royal Opera House, Covent Garden – Don Carlo, Act III Scene 2: Ella giammai m'amo! (Philip)",
+    "Emil Dimitrov – Arlekino  →  Emil Dimitrov – Arlekino",
+    "Le Mystère des Voix Bulgares – Kalimankou Denkou  →  Bulgarian State Television Female Choir – Kalimankou Denkou (The Evening Gathering)",
+    "Hipodil – Bate Goyko  →  Hipodil – Bate Goyko",
+    "Lili Ivanova – Boyanskiyat maistor  →  Lilit Hovhannisyan – Изгнанная"
+   ],
+   "created": true,
+   "cover": true,
+   "url": "https://open.spotify.com/playlist/6GSHy6TKdKSFhQXN1Pfd72"
+  },
+  {
+   "city": "Stockholm",
+   "added": 0,
+   "missing": [],
+   "matched": [],
+   "skipped": "already has a playlist: https://open.spotify.com/playlist/1PqWpcKU1FlhwqOJmdl22v?si=df539b1c70164809"
+  },
+  {
+   "city": "Tallinn",
+   "added": 8,
+   "missing": [
+    "Gustav Ernesaks – Mu isamaa on minu arm",
+    "Tanel Padar & Dave Benton – Everybody"
+   ],
+   "matched": [
+    "Veljo Tormis – Raua needmine  →  Veljo Tormis, Tampereen Laulajat, Paavo Hyökki, Tero Harjuniemi, Tuukka Haapaniemi – Raua needmine",
+    "Arvo Pärt – Spiegel im Spiegel  →  Arvo Pärt, Angèle Dubeau, La Pietà – Spiegel im spiegel",
+    "Alo Mattiisen – Ei ole üksi ükski maa  →  Alo Mattiisen – Ei ole üksi ükski maa",
+    "Getter Jaani – Rockefeller Street  →  Getter Jaani – Rockefeller Street (New Nightcore) [#Rockefellerstreet Remix]",
+    "Ewert and The Two Dragons – Good Man Down  →  Ewert and the Two Dragons – Good Man Down",
+    "Metsatöll – See on see maa  →  Metsatöll – See On See Maa",
+    "Ludwig Göransson – Rainy Night in Tallinn  →  Ludwig Göransson – RAINY NIGHT IN TALLINN",
+    "Jüri Pootsmann – Millal käisid Sa viimati Tallinnas?  →  Jüri Pootsmann – Millal käisid Sa viimati Tallinnas?"
+   ],
+   "created": true,
+   "cover": true,
+   "url": "https://open.spotify.com/playlist/5jnRoVYuWDvq0tUvooIOuq"
+  },
+  {
+   "city": "Valletta",
+   "added": 9,
+   "missing": [
+    "Nicolò Isouard – Cendrillon: Overture"
+   ],
+   "matched": [
+    "Robert Samut – L-Innu Malti  →  Robert Samut, Berliner Philharmoniker, Herbert von Karajan – Lil din l-art helwa \"L-Innu Malti\" (National Anthem of Malta)",
+    "Mary Spiteri – Little Child  →  Mary Spiteri – Little Child - ESC 1992",
+    "The Tramps – Xemx  →  The Tramps – Xemx",
+    "Ira Losco – 7th Wonder  →  Ira Losco – 7th Wonder",
+    "Joseph Calleja – Rigoletto: “La donna è mobile”  →  Giuseppe Verdi, Joseph Calleja, Orchestra Sinfonica di Milano Giuseppe Verdi, Riccardo Chailly – Rigoletto / Act 3: La donna è mobile",
+    "Vitalic – Valletta Fanfares  →  Vitalic – Valletta Fanfares",
+    "Brikkuni – Fil-bar ta’ taħt il-knisja  →  Brikkuni – Fil-Bar Ta' Taht Il-Knisja",
+    "Destiny – Je me casse  →  Destiny – Je me casse",
+    "Charles Camilleri – Knights of Malta Ballet Suite: Overture  →  Charles Camilleri, Bournemouth Symphony Orchestra, Brian Schembri – Knights of Malta Ballet Suite: Overture"
+   ],
+   "created": true,
+   "cover": true,
+   "url": "https://open.spotify.com/playlist/6ZxS7ijbF2ZKKOLVzf74tU"
+  },
+  {
+   "city": "Venice",
+   "added": 14,
+   "missing": [
+    "Antonio Lamberti (traditional) – La biondina in gondoleta"
+   ],
+   "matched": [
+    "Giovanni Gabrieli – Sonata pian’ e forte  →  Giovanni Gabrieli, Musica Fiata, Roland Wilson – Sonata pian e forte",
+    "Claudio Monteverdi – L’incoronazione di Poppea: Pur ti miro  →  Claudio Monteverdi, Pianca Luca, Roberta Invernizzi, Sonia Prina, Ensemble Claudiana – L'incoronazione di Poppea: \"Pur ti miro\"",
+    "Tomaso Albinoni – Oboe Concerto in D minor, Op. 9 No. 2: II. Adagio  →  Tomaso Albinoni, David Reichenberg, The English Concert, Trevor Pinnock – Oboe Concerto in D Minor, Op. 9 No. 2: II. Adagio",
+    "Antonio Vivaldi – The Four Seasons, Spring, RV 269: I. Allegro  →  Antonio Vivaldi, Itzhak Perlman, Israel Philharmonic Orchestra – Vivaldi: The Four Seasons, Violin Concerto in E Major, Op. 8 No. 1, RV 269 \"Spring\": I. Allegro",
+    "Giuseppe Verdi – La traviata: Libiamo ne’ lieti calici  →  Giuseppe Verdi, Ileana Cotrubas, Plácido Domingo, Chor der Bayerischen Staatsoper, Bavarian State Orchestra, Carlos Kleiber – La traviata, Act I: Libiamo ne' lieti calici \"Brindisi\"",
+    "Richard Wagner – Tristan und Isolde, Act 2: O sink hernieder, Nacht der Liebe  →  Richard Wagner, Margaret Price, René Kollo, Staatskapelle Dresden, Carlos Kleiber – Tristan und Isolde, Act II: O sink hernieder, Nacht der Liebe",
+    "Jacques Offenbach – Les contes d’Hoffmann: Barcarolle (Belle nuit, ô nuit d’amour)  →  Jacques Offenbach, Nicolai Gedda, Elisabeth Schwarzkopf, Victoria de los Ángeles, Gianna D'Angelo, Christiane Gayraud, Jacques Pruvost, Robert Geay, George London, Michel Sénéchal – Les Contes d'Hoffmann (1989 Digital Remaster), Act III: Entr'acte et Barcarolle: Belle nuit, ô nuit d'amour (Une voix/Giulietta/Choeurs)",
+    "Franz Liszt – La lugubre gondola  →  Franz Liszt, Khatia Buniatishvili – La lugubre gondola, S. 200",
+    "Charles Aznavour – Que c’est triste Venise  →  Charles Aznavour – Que c'est triste Venise",
+    "Luigi Nono – …sofferte onde serene…  →  Luigi Nono, Markus Hinterhäuser, SWR Experimentalstudio – …sofferte onde serene…",
+    "Francesco Guccini – Venezia  →  Francesco Guccini – Venezia - Live",
+    "Pitura Freska – Pin Floi  →  Pitura Freska – Pin Floi - Remastered 2011",
+    "Angelo Branduardi – Nelle paludi di Venezia Francesco si fermò per pregare e tutto tacque  →  Angelo Branduardi, Madredeus – Nelle paludi di Venezia Francesco si fermò per pregare e tutto tacque",
+    "Roberto Vecchioni – La bellezza  →  Roberto Vecchioni – La Bellezza (Gustav E Tadzio)"
+   ],
+   "created": true,
+   "cover": true,
+   "url": "https://open.spotify.com/playlist/0J6bfis2szfAnQIQK2IqnQ"
+  },
+  {
+   "city": "Vienna",
+   "added": 15,
+   "missing": [],
+   "matched": [
+    "Wolfgang Amadeus Mozart – Eine kleine Nachtmusik  →  Wolfgang Amadeus Mozart, Berliner Philharmoniker, Herbert von Karajan – Eine kleine Nachtmusik, K. 525: I. Allegro",
+    "Ludwig van Beethoven – Symphony No. 9 (“Ode to Joy”)  →  Ludwig van Beethoven, Ruxandra Donose, Manfred Fink, Claudio Otelli, Hasmik Papian, Nicolaus Esterhazy Chorus, Nicolaus Esterhazy Sinfonia, Béla Drahos – Symphony No. 9 in D Minor, Op. 125 \"Choral\": Ode to Joy",
+    "Franz Schubert – Ave Maria  →  Franz Schubert, Renée Fleming, Royal Philharmonic Orchestra, Andreas Delfs – Ave Maria, D. 839",
+    "Johann Strauss I – Radetzky March  →  Johann Strauss I, Berlin Radio Symphony Orchestra – Radetzky March",
+    "Johann Strauss II – The Blue Danube  →  Johann Strauss II, London Philharmonic Orchestra, David Parry – The Blue Danube",
+    "Gustav Mahler – Symphony No. 5 (Adagietto)  →  Gustav Mahler, Berliner Philharmoniker, Claudio Abbado – Symphony No. 5: IV. Adagietto. Sehr langsam",
+    "Franz Lehár – The Merry Widow  →  Franz Lehár, Viktor Léon, Leo Stein, Adrian Ross, Vladimir Karmirski, Melbourne Symphony Orchestra, Yvonne Kenny – The Merry Widow, Act II: Vilja-Lied",
+    "Rudolf Sieczyński – Wien, du Stadt meiner Träume  →  Rudolf Sieczynski, Jonas Kaufmann, Ádám Fischer, Wiener Philharmoniker – Wien, Du Stadt meiner Träume (Wien, Wien, nur du allein)",
+    "Anton Karas – The Third Man Theme  →  Anton Karas – The Third Man Theme",
+    "Georg Kreisler – Tauben vergiften  →  Georg Kreisler – Tauben vergiften",
+    "Falco – Rock Me Amadeus  →  Falco – Rock Me Amadeus",
+    "Kruder & Dorfmeister – High Noon  →  Kruder & Dorfmeister – High Noon",
+    "Wanda – Bologna  →  Wanda – Bologna",
+    "Conchita Wurst – Rise Like a Phoenix  →  Conchita Wurst – Rise Like A Phoenix",
+    "Voodoo Jürgens – Heite grob ma Tote aus  →  Voodoo Jürgens – Heite grob ma Tote aus"
+   ],
+   "created": true,
+   "cover": true,
+   "url": "https://open.spotify.com/playlist/1RZRbwRGTSCMqh86NVjjrF"
+  },
+  {
+   "city": "Vilnius",
+   "added": 10,
+   "missing": [
+    "Hirsh Glik – Zog nit keyn mol"
+   ],
+   "matched": [
+    "Mikalojus Konstantinas Čiurlionis – Miške (In the Forest)  →  Mikalojus Konstantinas Čiurlionis, Slovenská filharmónia, Juozas Domarkas – Miske (In the Forest): Miške",
+    "Jascha Heifetz – Chaconne in G minor  →  Tomaso Antonio Vitali, Jascha Heifetz, Richard Ellsasser – Chaconne in G Minor",
+    "Frank Zappa – Peaches en Regalia  →  Frank Zappa – Peaches En Regalia",
+    "The Ganelin Trio – It’s Too Good to Be Jazz  →  The Ganelin Trio – It's Too Good to Be Jazz",
+    "Vytautas Kernagis – Baltas paukštis  →  Vytautas Kernagis – Baltas paukštis",
+    "Robert Paul Abelson – Vilne (Vilna)  →  Robert Paul Abelson & Joyce Rosenzweig – Vilne (Vilna)",
+    "Alina Orlova – Vaiduokliai  →  Alina Orlova – Vaiduokliai",
+    "Marijonas Mikutavičius – Trys milijonai  →  Marijonas Mikutavičius – Trys Milijonai",
+    "The Roop – Discoteque  →  THE ROOP – Discoteque",
+    "Foje – Geltoni krantai  →  FOJE – Geltoni Krantai"
+   ],
+   "created": true,
+   "cover": true,
+   "url": "https://open.spotify.com/playlist/0HGKlnb6KIcLgQAL5Rkhaz"
+  },
+  {
+   "city": "Warsaw",
+   "added": 12,
+   "missing": [
+    "Fryderyk Chopin – Polonaise in A-flat major, Op. 53 “Heroic”"
+   ],
+   "matched": [
+    "Stanisław Moniuszko – Halka: Mazur  →  Stanisław Moniuszko, Warsaw Philharmonic Orchestra, Antoni Wit – Halka: Mazurka",
+    "Mieczysław Fogg – Ta ostatnia niedziela  →  Mieczysław Fogg – Ta ostatnia niedziela",
+    "Krzysztof Komeda Quintet – Kattorna  →  Krzysztof Komeda, Komeda Quintet, Zbigniew Namysłowski – Kattorna",
+    "Czesław Niemen – Sen o Warszawie  →  Jan Marian Szczerbinski, Czeslaw Niemen Wydrzycki, Julian Tuwim, Marek Piotr Gaszyński, Grohman Orchestra, Krzysztof Herdzin – Wspomnienie / Sen O Warszawie",
+    "David Bowie – Warszawa  →  David Bowie – Warszawa - 2017 Remaster",
+    "Lady Pank – Mniej niż zero  →  Lady Pank – Mniej niż zero",
+    "Pezet / Noon – Ukryty w mieście krzyk  →  Pezet, NOON – Ukryty w Mieście Krzyk",
+    "Janusz Olejniczak – Ballade No. 1 in G minor, Op. 23 (The Pianist)  →  Frédéric Chopin, Janusz Olejniczak – Ballade No. 1 in G Minor, Op. 23",
+    "Lao Che – Godzina W  →  Lao Che – Godzina W",
+    "Taco Hemingway – Następna stacja  →  Taco Hemingway, Rumak – Następna stacja",
+    "Mata – Patointeligencja  →  Mata – Patointeligencja",
+    "sanah – Szampan  →  sanah – Szampan"
+   ],
+   "created": true,
+   "cover": true,
+   "url": "https://open.spotify.com/playlist/6xL4CI7ofLVYPuJ32eSbj1"
+  },
+  {
+   "city": "Zurich",
+   "added": 14,
+   "missing": [
+    "Les Sauterelles – Heavenly Club"
+   ],
+   "matched": [
+    "Richard Wagner – Träume (Wesendonck Lieder, No. 5)  →  Richard Wagner, Kathrin Zukowski, KammerMusikKöln – Wesendonck Lieder, WWV 91 (Arr. Fontanelli for Voice and Ensemble): No. 5, Träume",
+    "Hugo Ball – Karawane  →  Hugo Ball, Julia Barthe – Karawane",
+    "Paul Burkhard – O mein Papa  →  Paul Burkhard, Ensemble Zürilieder – O mein Papa",
+    "Kleenex / LiLiPUT – Ain’t You  →  Kleenex – Ain't you",
+    "Double – The Captain of Her Heart  →  Double – The Captain of Her Heart",
+    "Yello – Oh Yeah  →  Yello – Oh Yeah",
+    "Celtic Frost – Circle of the Tyrants  →  Celtic Frost – Circle of the Tyrants",
+    "Baby Jail – Tubel Trophy  →  Baby Jail – Tubel Trophy",
+    "Bligg – Rosalie  →  Bligg – Rosalie",
+    "Sophie Hunger – Le Vent Nous Portera  →  Sophie Hunger – Le vent nous portera",
+    "Klaus Johann Grobe – Ein guter Tag  →  Klaus Johann Grobe – Ein guter Tag",
+    "Crimer – Brotherlove  →  CRIMER – Brotherlove",
+    "Black Sea Dahu – White Creatures  →  Black Sea Dahu – White Creatures",
+    "Xen & EAZ – Motivé  →  XEN, EAZ – Motivé"
+   ],
+   "created": true,
+   "cover": true,
+   "url": "https://open.spotify.com/playlist/3nDIcnHOqftY25Tm9BEFQN"
   }
  ]
 }
