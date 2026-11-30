@@ -1,18 +1,18 @@
 {
- "fetched": "2026-11-30T06:07:06.288Z",
+ "fetched": "2026-11-30T11:48:41.482Z",
  "status": {
   "wieninfo-now": {
    "url": "https://www.wien.info/en/now-on",
    "final": "https://www.wien.info/en/now-on",
    "http": 200,
-   "chars": 14785,
+   "chars": 14638,
    "jsonLdEvents": 0
   },
   "wieninfo-events": {
    "url": "https://www.wien.info/en/now-on/event-search",
    "final": "https://www.wien.info/en/now-on/event-search",
    "http": 200,
-   "chars": 11149,
+   "chars": 11002,
    "jsonLdEvents": 0
   },
   "visitingvienna-dec": {
@@ -61,7 +61,7 @@
    "url": "https://konzerthaus.at/en/program-and-tickets",
    "final": "https://konzerthaus.at/en/program-and-tickets",
    "http": 200,
-   "chars": 5185,
+   "chars": 5189,
    "jsonLdEvents": 0
   },
   "burgtheater": {
@@ -96,7 +96,7 @@
    "url": "https://www.filmmuseum.at/en",
    "final": "https://www.filmmuseum.at/en",
    "http": 200,
-   "chars": 40615,
+   "chars": 40648,
    "jsonLdEvents": 0
   },
   "albertina": {
@@ -124,7 +124,7 @@
    "url": "https://www.leopoldmuseum.org/en/exhibitions",
    "final": "https://www.leopoldmuseum.org/en/exhibitions/current",
    "http": 200,
-   "chars": 7771,
+   "chars": 7783,
    "jsonLdEvents": 0
   },
   "mak": {
@@ -166,21 +166,21 @@
    "url": "https://www.mqw.at/en/program",
    "final": "https://www.mqw.at/en/program/events/",
    "http": 200,
-   "chars": 22396,
+   "chars": 22388,
    "jsonLdEvents": 0
   },
   "porgy": {
    "url": "https://www.porgy.at/events/upcoming",
    "final": "https://www.porgy.at/events/upcoming",
    "http": 200,
-   "chars": 37974,
+   "chars": 38099,
    "jsonLdEvents": 0
   },
   "arena": {
    "url": "https://www.arena.wien/",
    "final": "https://arena.wien/",
    "http": 200,
-   "chars": 5333,
+   "chars": 5512,
    "jsonLdEvents": 0
   },
   "wuk": {
@@ -194,7 +194,7 @@
    "url": "https://tqw.at/en/",
    "final": "https://www.tqw.at/en/",
    "http": 200,
-   "chars": 10583,
+   "chars": 10829,
    "jsonLdEvents": 0
   },
   "mak-events": {
@@ -208,35 +208,35 @@
    "url": "https://www.wien.info/en/now-on/autumn-in-vienna",
    "final": "https://www.wien.info/en/now-on/autumn-in-vienna",
    "http": 200,
-   "chars": 17817,
+   "chars": 17670,
    "jsonLdEvents": 0
   },
   "wieninfo-fall-culture": {
    "url": "https://www.wien.info/en/art-culture/museums-exhibitions/culture-in-vienna-in-fall-343868",
    "final": "https://www.wien.info/en/art-culture/museums-exhibitions/culture-in-vienna-in-fall-343868",
    "http": 200,
-   "chars": 25354,
+   "chars": 25207,
    "jsonLdEvents": 0
   },
   "wieninfo-art-on-display": {
    "url": "https://www.wien.info/en/art-culture/museums-exhibitions/art-on-display-in-vienna-339648",
    "final": "https://www.wien.info/en/art-culture/museums-exhibitions/art-on-display-in-vienna-339648",
    "http": 200,
-   "chars": 25081,
+   "chars": 24934,
    "jsonLdEvents": 0
   },
   "wieninfo-christmas": {
    "url": "https://www.wien.info/en/now-on/christmas/christmas-markets-342664",
    "final": "https://www.wien.info/en/now-on/christmas/christmas-markets-342664",
    "http": 200,
-   "chars": 25182,
+   "chars": 25035,
    "jsonLdEvents": 0
   },
   "wieninfo-design-fairs": {
    "url": "https://www.wien.info/en/now-on/autumn-in-vienna/design-fairs-autumn-344296",
    "final": "https://www.wien.info/en/now-on/autumn-in-vienna/design-fairs-autumn-344296",
    "http": 200,
-   "chars": 16027,
+   "chars": 15880,
    "jsonLdEvents": 0
   },
   "konzerthaus-2": {
@@ -362,14 +362,14 @@
    "url": "https://www.wiener-staatsoper.at/en/calendar/2026/december/",
    "final": "https://www.wiener-staatsoper.at/en/calendar/2026/december/",
    "http": 200,
-   "chars": 85851,
+   "chars": 86011,
    "jsonLdEvents": 0
   },
   "burgtheater-dec": {
    "url": "https://www.burgtheater.at/spielplan?date=2026-12",
    "final": "https://www.burgtheater.at/spielplan?date=2026-12",
    "http": 200,
-   "chars": 34838,
+   "chars": 34480,
    "jsonLdEvents": 0
   },
   "albertina-home": {
@@ -383,21 +383,21 @@
    "url": "https://www.volksoper.at/spielplan/dezember-2026.de.html",
    "final": "https://www.volksoper.at/spielplan/dezember-2026.de.html",
    "http": 200,
-   "chars": 21920,
+   "chars": 21984,
    "jsonLdEvents": 0
   },
   "wieninfo-winter-mq": {
    "url": "https://www.wien.info/en/now-on/christmas/winter-im-mq-366126",
    "final": "https://www.wien.info/en/now-on/christmas/winter-im-mq-366126",
    "http": 200,
-   "chars": 15465,
+   "chars": 15318,
    "jsonLdEvents": 0
   },
   "wieninfo-bernini": {
    "url": "https://www.wien.info/en/now-on/events/bernini-painter-and-sculptor-1137564",
    "final": "https://www.wien.info/en/now-on/events/bernini-painter-and-sculptor-1137564",
    "http": 200,
-   "chars": 16062,
+   "chars": 15915,
    "jsonLdEvents": 0
   }
  }
