@@ -4,7 +4,7 @@
 import fs from 'node:fs'; import path from 'node:path'
 import { execFileSync } from 'node:child_process'
 import { createRequire } from 'node:module'
-const { chromium } = createRequire('/home/claude/.npm-global/lib/node_modules/')('playwright')
+const { chromium } = createRequire(import.meta.url)(process.env.PLAYWRIGHT_PATH || 'playwright')
 const [,, cfgPath, photo, flyDir, voiceDir, out, ...only] = process.argv
 const R = JSON.parse(fs.readFileSync(cfgPath, 'utf8'))
 const here = path.dirname(new URL(import.meta.url).pathname)
@@ -22,6 +22,7 @@ const fit = (k, min) => voice.length ? Math.max(min, LEAD[k] + vlen(k) + TAIL[k]
 const len = { a: fit('a', 3.6), b: fit('b', FLY), c: fit('c', 6.4), d: fit('d', 3.4), e: fit('e', 3.2) }
 const S = { a: 0 }; S.b = len.a; S.c = S.b + len.b; S.d = S.c + len.c; S.e = S.d + len.d; S.end = S.e + len.e
 const PIN = S.b + FLY - 1.0 // the pin drops as the zoom settles
+const chan = R.channelImage && fs.existsSync(path.join(path.dirname(cfgPath), R.channelImage)) ? path.resolve(path.dirname(cfgPath), R.channelImage) : null
 const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;')
 const font = f => 'file://' + path.join(here, 'fonts', f)
 const html = `<!doctype html><html><head><style>
@@ -50,11 +51,15 @@ body{width:1080px;height:1920px;overflow:hidden;background:#0d2661;font-family:P
 #c p{font-size:54px;line-height:1.38}
 #c .kicker{margin-bottom:44px}
 #d{background:#153B8F}
-#d .card{position:absolute;left:80px;right:80px;top:560px;background:#fff;color:#0d2661;border-radius:36px;padding:64px 60px}
+#d .card{position:absolute;left:80px;right:80px;top:440px;background:#fff;color:#0d2661;border-radius:36px;padding:64px 60px}
 #d .card .kicker{color:#C8412A;font-size:30px}
+#d .chan{display:flex;align-items:center;gap:36px;padding-bottom:40px;margin-bottom:8px;border-bottom:2px solid #e3e8f2}
+#d .chan img{width:220px;height:220px;border-radius:26px;flex-shrink:0;box-shadow:0 4px 16px rgba(13,38,97,.15)}
+#d .show{font-size:46px;font-weight:600;margin-top:12px;line-height:1.15}
+#d .pub{font-size:32px;color:#4a5a7a;margin-top:6px}
 #d h2{font-family:DMS;font-weight:400;font-size:76px;line-height:1.08;margin:28px 0 30px}
 #d .meta{font-size:38px;color:#4a5a7a}
-#d .note{position:absolute;left:80px;right:80px;top:1240px;font-size:38px;line-height:1.4;color:rgba(255,255,255,.85)}
+#d .note{position:absolute;left:80px;right:80px;top:1340px;font-size:38px;line-height:1.4;color:rgba(255,255,255,.85)}
 #e{background:#153B8F;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 90px 140px}
 #e img{width:260px;height:260px;margin-bottom:70px}
 #e p{font-size:46px;line-height:1.35;color:rgba(255,255,255,.88)}
@@ -62,10 +67,10 @@ body{width:1080px;height:1920px;overflow:hidden;background:#0d2661;font-family:P
 </style></head><body>
 <div class="layer" id="photo"><img src="file://${photo}"></div>
 <div class="layer" id="shadeA"></div><div class="layer" id="shadeC"></div>
-<div class="layer" id="a"><img class="logo" src="file://${here}/logo.png"><div class="kicker">${esc(R.city)}</div><h1>${esc(R.title)}</h1><div class="credit">${esc(R.photoCredit)}</div></div>
+<div class="layer" id="a"><img class="logo" src="file://${here}/logo.png"><div class="kicker">${esc(R.city)}${R.year ? ' · ' + esc(R.year) : ''}</div><h1>${esc(R.title)}</h1><div class="credit">${esc(R.photoCredit)}</div></div>
 <div class="layer" id="map"><img id="mapimg"><div id="pin"><div class="ring"></div><div class="dot"></div></div><div id="tag">${esc(R.place)}<small>${esc(R.city)}</small></div><div id="mapcredit">© Mapbox © OpenStreetMap</div></div>
 <div class="layer" id="c"><div class="body"><div class="kicker">${esc(R.title)}</div><p>${esc(R.description)}</p></div><div class="credit">${esc(R.photoCredit)}</div></div>
-<div class="layer" id="d"><div class="card"><div class="kicker">${esc(R.kind)}</div><h2>${esc(R.episode)}</h2><div class="meta">${esc(R.show)} · ${R.minutes} min</div></div><div class="note">Pinned at the ${esc(R.place)} on the Layered City map of ${esc(R.city)}.</div></div>
+<div class="layer" id="d"><div class="card">${chan ? `<div class="chan"><img src="file://${chan}"><div><div class="kicker">${esc(R.kind)}</div><div class="show">${esc(R.show)}</div>${R.publisher ? `<div class="pub">${esc(R.publisher)}</div>` : ''}</div></div>` : `<div class="kicker">${esc(R.kind)}</div>`}<h2>${esc(R.episode)}</h2><div class="meta">${chan ? '' : esc(R.show) + ' · '}${R.minutes} min</div></div><div class="note">Pinned at the ${esc(R.place)} on the Layered City map of ${esc(R.city)}.</div></div>
 <div class="layer" id="e"><img src="file://${here}/logo.png"><p>The guidebook companion for curious travelers in Europe</p><div class="url">${esc(R.url)}</div></div>
 <script>
 const S=${JSON.stringify(S)}, PIN=${PIN}, FLYN=${fly.length}, FLYDIR=${JSON.stringify(flyDir)}, FLYF=${JSON.stringify(fly)};
@@ -104,11 +109,11 @@ window.setT=async t=>{
   $('e').style.opacity=t<S.e?0:cl((t-S.e)/0.5);
 };
 </script></body></html>`
-fs.writeFileSync(path.join(here, 'reel.html'), html)
-fs.mkdirSync(out, { recursive: true })
+const page_html = path.join(out, 'reel.html')
+fs.mkdirSync(out, { recursive: true }); fs.writeFileSync(page_html, html)
 const browser = await chromium.launch()
 const page = await browser.newPage({ viewport: { width: 1080, height: 1920 }, deviceScaleFactor: 1 })
-await page.goto('file://' + path.join(here, 'reel.html'))
+await page.goto('file://' + page_html)
 await page.evaluate(() => document.fonts.ready)
 await page.waitForFunction(() => [...document.images].every(i => i.complete || !i.src))
 const shot = async (t, file) => { await page.evaluate(t => window.setT(t), t); await page.screenshot({ path: file, type: 'jpeg', quality: 92 }) }
