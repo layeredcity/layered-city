@@ -1,0 +1,29 @@
+# Narration for social reels. See scripts/reel-voice.mjs. Needs ELEVENLABS_API_KEY.
+name: Reel voice
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: [data/reels/voice-run, data/reels/*.json, scripts/reel-voice.mjs]
+permissions:
+  contents: write
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: |
+          which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+          node scripts/reel-voice.mjs
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+      - run: |
+          git add data/reels
+          git diff --cached --quiet && exit 0
+          git config user.name "Layered City reels"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Reel voice"
+          git pull --rebase origin main
+          git push origin HEAD:main
