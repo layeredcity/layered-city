@@ -1,16 +1,25 @@
-// Renders a reel: node render.mjs <reel.json> <photo> <flyFramesDir> <outDir> [frames...]
+// Renders a reel: node render.mjs <reel.json> <photo> <flyFramesDir> <voiceDir|-> <outDir> [stills at t...]
+// With a voice folder (from scripts/reel-voice.mjs), each scene lasts as long as
+// its narration needs, and the clips are mixed in at the scene starts.
 import fs from 'node:fs'; import path from 'node:path'
 import { execFileSync } from 'node:child_process'
 import { createRequire } from 'node:module'
 const { chromium } = createRequire('/home/claude/.npm-global/lib/node_modules/')('playwright')
-const [,, cfgPath, photo, flyDir, out, ...only] = process.argv
+const [,, cfgPath, photo, flyDir, voiceDir, out, ...only] = process.argv
 const R = JSON.parse(fs.readFileSync(cfgPath, 'utf8'))
 const here = path.dirname(new URL(import.meta.url).pathname)
 const FPS = 30
 const fly = fs.readdirSync(flyDir).filter(f => f.endsWith('.jpg')).sort()
 const FLY = fly.length / FPS
-// Scene boundaries (seconds). Crossfades sit at the start of each scene.
-const S = { a: 0, b: 3.6, c: 3.6 + FLY, d: 3.6 + FLY + 6.4, e: 3.6 + FLY + 6.4 + 3.4, end: 3.6 + FLY + 6.4 + 3.4 + 3.2 }
+// Scene lengths (seconds). Crossfades sit at the start of each scene. Each
+// voice clip starts LEAD seconds into its scene and leaves TAIL after it.
+const voice = voiceDir && voiceDir !== '-' ? JSON.parse(fs.readFileSync(path.join(voiceDir, 'index.json'), 'utf8')) : []
+const vlen = k => voice.filter(v => v.scene === k).reduce((a, v) => a + v.seconds + 0.35, 0)
+const LEAD = { a: 0.7, b: 1.0, c: 0.8, d: 0.9, e: 0.8 }, TAIL = { a: 0.9, b: 0.6, c: 1.4, d: 1.2, e: 1.8 }
+const fit = (k, min) => voice.length ? Math.max(min, LEAD[k] + vlen(k) + TAIL[k]) : min
+const len = { a: fit('a', 3.6), b: fit('b', FLY), c: fit('c', 6.4), d: fit('d', 3.4), e: fit('e', 3.2) }
+const S = { a: 0 }; S.b = len.a; S.c = S.b + len.b; S.d = S.c + len.c; S.e = S.d + len.d; S.end = S.e + len.e
+const PIN = S.b + FLY - 1.0 // the pin drops as the zoom settles
 const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;')
 const font = f => 'file://' + path.join(here, 'fonts', f)
 const html = `<!doctype html><html><head><style>
@@ -57,7 +66,7 @@ body{width:1080px;height:1920px;overflow:hidden;background:#0d2661;font-family:P
 <div class="layer" id="d"><div class="card"><div class="kicker">${esc(R.kind)}</div><h2>${esc(R.episode)}</h2><div class="meta">${esc(R.show)} · ${R.minutes} min</div></div><div class="note">Pinned at the ${esc(R.place)} on the Layered City map of ${esc(R.city)}.</div></div>
 <div class="layer" id="e"><img src="file://${here}/logo.png"><p>The guidebook companion for curious travelers in Europe</p><div class="url">${esc(R.url)}</div></div>
 <script>
-const S=${JSON.stringify(S)}, FLYN=${fly.length}, FLYDIR=${JSON.stringify(flyDir)}, FLYF=${JSON.stringify(fly)};
+const S=${JSON.stringify(S)}, PIN=${PIN}, FLYN=${fly.length}, FLYDIR=${JSON.stringify(flyDir)}, FLYF=${JSON.stringify(fly)};
 const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)), io=t=>t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2, out=t=>1-Math.pow(1-t,3);
 const $=id=>document.getElementById(id);
 const back=t=>{const x=1-t;return 1-(x*x*(2.6*x-1.6))};
@@ -77,10 +86,10 @@ window.setT=async t=>{
   $('map').style.opacity=t<S.b?0:(t<S.c?mIn:mOut);
   const fi=Math.round(cl((t-S.b)*30,0,FLYN-1)); const src='file://'+FLYDIR+'/'+FLYF[fi];
   if($('mapimg').getAttribute('src')!==src){$('mapimg').src=src; await $('mapimg').decode().catch(()=>{});}
-  const pinT=cl((t-(S.c-1.3))/0.45);
+  const pinT=cl((t-PIN)/0.45);
   $('pin').style.transform='translateY('+(-120*(1-back(pinT)))+'px)'; $('pin').style.opacity=pinT>0?1:0;
-  const rT=cl((t-(S.c-0.85))/0.9); $('pin').querySelector('.ring').style.transform='scale('+(1+2.2*rT)+')'; $('pin').querySelector('.ring').style.opacity=rT>0?1-rT:0;
-  const tagT=out(cl((t-(S.c-0.9))/0.5)); $('tag').style.opacity=tagT; $('tag').style.transform='translateX(-50%) translateY('+(20*(1-tagT))+'px)';
+  const rT=cl((t-PIN-0.45)/0.9); $('pin').querySelector('.ring').style.transform='scale('+(1+2.2*rT)+')'; $('pin').querySelector('.ring').style.opacity=rT>0?1-rT:0;
+  const tagT=out(cl((t-PIN-0.4)/0.5)); $('tag').style.opacity=tagT; $('tag').style.transform='translateX(-50%) translateY('+(20*(1-tagT))+'px)';
   // C: description
   $('shadeC').style.opacity=t<S.c?0:1;
   const cT=out(cl((t-S.c-0.3)/0.8)); $('c').style.opacity=t<S.c?0:(t<S.d?cT:1-cl((t-S.d)/0.5));
@@ -116,5 +125,19 @@ for (let k = 0; k < 5; k++) {
   fs.renameSync(tmp, fin); list.push(`file '${fin}'`)
 }
 fs.writeFileSync(path.join(out, 'list.txt'), list.join('\n'))
-execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', path.join(out, 'list.txt'), '-c', 'copy', '-movflags', '+faststart', path.join(out, `${R.slug}.mp4`)])
+const silent = path.join(out, `${R.slug}-silent.mp4`)
+execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', path.join(out, 'list.txt'), '-c', 'copy', '-movflags', '+faststart', silent])
+if (voice.length) {
+  // Each clip is delayed to its place in the timeline; lines in one scene follow each other.
+  const ins = [], f = []; let at = {}
+  voice.forEach((v, i) => {
+    const t0 = at[v.scene] ?? S[v.scene] + LEAD[v.scene]; at[v.scene] = t0 + v.seconds + 0.35
+    ins.push('-i', path.join(voiceDir, `${v.n}.mp3`)); const ms = Math.round(t0 * 1000)
+    f.push(`[${i + 1}:a]aresample=48000,adelay=${ms}|${ms}[v${i}]`)
+  })
+  f.push(`${voice.map((_, i) => `[v${i}]`).join('')}amix=inputs=${voice.length}:normalize=0,apad,atrim=end=${S.end.toFixed(3)}[a]`)
+  const tmp = path.join(out, `${R.slug}.tmp.mp4`)
+  execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', silent, ...ins, '-filter_complex', f.join(';'), '-map', '0:v', '-map', '[a]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '160k', '-ac', '2', '-movflags', '+faststart', tmp])
+  fs.renameSync(tmp, path.join(out, `${R.slug}.mp4`))
+} else fs.renameSync(silent, path.join(out, `${R.slug}.mp4`))
 console.log('done', total, 'frames', S)
