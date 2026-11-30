@@ -5,7 +5,7 @@
   "place": "Reichstag building",
   "description": "In June 1995, after more than 20 years of lobbying, the artists Christo and Jeanne-Claude wrapped the empty Reichstag in silver fabric for two weeks, before it was rebuilt as the home of the German parliament.",
   "kind": "Podcast",
-  "show": "Witness History · BBC World Service",
+  "show": "Witness History",
   "episode": "How Christo wrapped the Reichstag",
   "minutes": 9,
   "photoCredit": "Photo: Matthew Field (edit by Waugsberg), GFDL 1.2, via Wikimedia Commons",
@@ -14,7 +14,7 @@
     {
       "who": "m",
       "scene": "a",
-      "text": "Berlin. Christo wraps the Reichstag."
+      "text": "Berlin, 1995. Christo wraps the Reichstag."
     },
     {
       "who": "m",
@@ -29,12 +29,15 @@
     {
       "who": "m",
       "scene": "d",
-      "text": "To hear the whole story, listen to “How Christo wrapped the Reichstag,” a nine-minute episode of Witness History, a podcast from the BBC World Service."
+      "text": "Listen to the nine-minute episode, “How Christo wrapped the Reichstag,” from Witness History, a podcast from the BBC World Service."
     },
     {
       "who": "f",
       "scene": "e",
       "text": "Layered City is the guidebook companion for curious travelers in Europe. Find more stories from Berlin at layeredcity dot com."
     }
-  ]
+  ],
+  "year": "1995",
+  "channelImage": "berlin-christo-channel.webp",
+  "publisher": "BBC World Service"
 }
