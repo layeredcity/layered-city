@@ -1,0 +1,48 @@
+{
+ "id": "iMvFt786Yakj20OsMTK7q",
+ "fields": {
+  "storyTitle": "Christo wraps the Reichstag",
+  "numberOfMinutes": 9,
+  "numberOfSeconds": 9,
+  "storyDescription": "In June 1995, after more than 20 years of lobbying, the artists Christo and Jeanne-Claude wrapped the empty Reichstag in silver fabric for two weeks, before it was rebuilt as the home of the German parliament.",
+  "storyLocation": {
+   "lat": 52.5186,
+   "lon": 13.3762
+  },
+  "locationName": "Reichstag building",
+  "channel": {
+   "sys": {
+    "type": "Link",
+    "linkType": "Entry",
+    "id": "4NjKHD6Gx1hwMa7PG9n3M0"
+   }
+  },
+  "relatedCity": {
+   "sys": {
+    "type": "Link",
+    "linkType": "Entry",
+    "id": "7yyENi6aHTD3x8fUf9PqVi"
+   }
+  },
+  "mediaUrl": "https://open.spotify.com/search/Witness%20History%20How%20Christo%20wrapped%20the%20Reichstag",
+  "secondaryUrl": "https://podcasts.apple.com/us/podcast/how-christo-wrapped-the-reichstag/id339986758?i=1000476623654",
+  "originalPublishDate": "2020-06-03",
+  "mediaType": "podcast"
+ },
+ "channel": {
+  "id": "4NjKHD6Gx1hwMa7PG9n3M0",
+  "fields": {
+   "channelName": "Witness History",
+   "publisherName": "BBC",
+   "channelIcon": {
+    "sys": {
+     "type": "Link",
+     "linkType": "Asset",
+     "id": "7L7YIbqkJa6JlVRnPrxwXH"
+    }
+   },
+   "mediaType": "podcast"
+  }
+ },
+ "channelImage": "berlin-christo-channel.webp"
+}
