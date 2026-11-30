@@ -1,18 +1,18 @@
 {
- "fetched": "2026-11-30T05:58:36.606Z",
+ "fetched": "2026-11-30T06:05:49.983Z",
  "status": {
   "visitberlin-calendar": {
    "url": "https://www.visitberlin.de/en/event-calendar-berlin",
    "final": "https://www.visitberlin.de/en/event-calendar-berlin",
    "http": 200,
-   "chars": 23112,
+   "chars": 22890,
    "jsonLdEvents": 0
   },
   "visitberlin-christmas": {
    "url": "https://www.visitberlin.de/en/christmas-markets-berlin",
    "final": "https://www.visitberlin.de/en/christmas-markets-berlin",
    "http": 200,
-   "chars": 13281,
+   "chars": 13104,
    "jsonLdEvents": 0
   },
   "exberliner": {
@@ -61,15 +61,12 @@
    "url": "https://www.berliner-ensemble.de/index.php/en/schedule",
    "final": "https://www.berliner-ensemble.de/index.php/en/schedule",
    "http": 200,
-   "chars": 19489,
+   "chars": 19629,
    "jsonLdEvents": 0
   },
   "schaubuehne": {
    "url": "https://www.schaubuehne.de/en/start/index.html",
-   "final": "https://www.schaubuehne.de/en/start/index.html",
-   "http": 200,
-   "chars": 10601,
-   "jsonLdEvents": 0
+   "error": "fetch failed"
   },
   "gorki": {
    "url": "https://www.gorki.de/en/schedule",
@@ -229,7 +226,7 @@
    "url": "https://www.berliner-ensemble.de/index.php/en/schedule?page=1",
    "final": "https://www.berliner-ensemble.de/index.php/en/schedule?page=1",
    "http": 200,
-   "chars": 18915,
+   "chars": 19015,
    "jsonLdEvents": 0
   },
   "reg-mauerpark": {
@@ -266,6 +263,24 @@
    "http": 200,
    "chars": 20777,
    "jsonLdEvents": 0
+  },
+  "staatsoper-dec-2": {
+   "url": "https://www.staatsoper-berlin.de/en/programme/08-12-2026/",
+   "final": "https://www.staatsoper-berlin.de/en/programme/08-12-2026/",
+   "http": 200,
+   "chars": 18925,
+   "jsonLdEvents": 0
+  },
+  "staatsoper-late-dec": {
+   "url": "https://www.staatsoper-berlin.de/en/programme/23-12-2026/",
+   "final": "https://www.staatsoper-berlin.de/en/programme/23-12-2026/",
+   "http": 200,
+   "chars": 20110,
+   "jsonLdEvents": 0
+  },
+  "schaubuehne-surtitles": {
+   "url": "https://www.schaubuehne.de/en/start/seiten/uebertitel.html",
+   "error": "fetch failed"
   }
  }
 }
