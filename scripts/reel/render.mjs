@@ -15,11 +15,12 @@ const FLY = fly.length / FPS
 // voice clip starts LEAD seconds into its scene and leaves TAIL after it.
 const voice = voiceDir && voiceDir !== '-' ? JSON.parse(fs.readFileSync(path.join(voiceDir, 'index.json'), 'utf8')) : []
 const vlen = k => voice.filter(v => v.scene === k).reduce((a, v) => a + v.seconds + 0.35, 0)
-const LEAD = { a: 0.7, b: 1.0, c: 0.8, d: 0.9, e: 0.8 }, TAIL = { a: 0.9, b: 0.6, c: 1.4, d: 1.2, e: 1.8 }
+const LEAD = { a: 0.7, b: 1.0, c: 0.8, d: 1.0, e: 0.8 }, TAIL = { a: 0.9, b: 0.6, c: 0.7, d: 1.4, e: 1.8 }
+const HOLD = 1.6 // seconds the map holds on the pin and its label
 // The map line is timed to end just as the pin drops, after the zoom has done its work.
-LEAD.b = Math.max(1.0, FLY - 1.0 - vlen('b') + 0.6)
+LEAD.b = Math.max(0.8, FLY - 1.0 - vlen('b') + 0.8)
 const fit = (k, min) => voice.length ? Math.max(min, LEAD[k] + vlen(k) + TAIL[k]) : min
-const len = { a: fit('a', 3.6), b: fit('b', FLY), c: fit('c', 6.4), d: fit('d', 3.4), e: fit('e', 3.2) }
+const len = { a: fit('a', 3.6), b: Math.max(fit('b', 0), FLY + HOLD), c: fit('c', 6.4), d: fit('d', 3.4), e: fit('e', 3.2) }
 const S = { a: 0 }; S.b = len.a; S.c = S.b + len.b; S.d = S.c + len.c; S.e = S.d + len.d; S.end = S.e + len.e
 const PIN = S.b + FLY - 1.0 // the pin drops as the zoom settles
 const chan = R.channelImage && fs.existsSync(path.join(path.dirname(cfgPath), R.channelImage)) ? path.resolve(path.dirname(cfgPath), R.channelImage) : null
@@ -47,11 +48,10 @@ body{width:1080px;height:1920px;overflow:hidden;background:#0d2661;font-family:P
 #tag{position:absolute;left:50%;top:1030px;transform:translateX(-50%);background:#fff;color:#0d2661;border-radius:22px;padding:22px 34px;font-size:38px;font-weight:600;white-space:nowrap;box-shadow:0 10px 30px rgba(0,0,0,.25)}
 #tag small{display:block;font-size:26px;font-weight:400;color:#4a5a7a;margin-top:4px}
 #mapcredit{position:absolute;right:24px;bottom:24px;font-size:20px;color:rgba(0,0,0,.6);background:rgba(255,255,255,.8);padding:4px 10px;border-radius:6px}
-#c .body{position:absolute;left:80px;right:80px;top:420px}
+#c .body{position:absolute;left:80px;right:80px;top:420px;transform-origin:0 0}
 #c p{font-size:54px;line-height:1.38}
 #c .kicker{margin-bottom:44px}
-#d{background:#153B8F}
-#d .card{position:absolute;left:80px;right:80px;top:440px;background:#fff;color:#0d2661;border-radius:36px;padding:64px 60px}
+#d .card{position:absolute;left:80px;right:80px;top:880px;background:#fff;color:#0d2661;border-radius:36px;padding:64px 60px}
 #d .card .kicker{color:#C8412A;font-size:30px}
 #d .chan{display:flex;align-items:center;gap:36px;padding-bottom:40px;margin-bottom:8px;border-bottom:2px solid #e3e8f2}
 #d .chan img{width:220px;height:220px;border-radius:26px;flex-shrink:0;box-shadow:0 4px 16px rgba(13,38,97,.15)}
@@ -70,7 +70,7 @@ body{width:1080px;height:1920px;overflow:hidden;background:#0d2661;font-family:P
 <div class="layer" id="a"><img class="logo" src="file://${here}/logo.png"><div class="kicker">${esc(R.city)}${R.year ? ' · ' + esc(R.year) : ''}</div><h1>${esc(R.title)}</h1><div class="credit">${esc(R.photoCredit)}</div></div>
 <div class="layer" id="map"><img id="mapimg"><div id="pin"><div class="ring"></div><div class="dot"></div></div><div id="tag">${esc(R.place)}<small>${esc(R.city)}</small></div><div id="mapcredit">© Mapbox © OpenStreetMap</div></div>
 <div class="layer" id="c"><div class="body"><div class="kicker">${esc(R.title)}</div><p>${esc(R.description)}</p></div><div class="credit">${esc(R.photoCredit)}</div></div>
-<div class="layer" id="d"><div class="card">${chan ? `<div class="chan"><img src="file://${chan}"><div><div class="kicker">${esc(R.kind)}</div><div class="show">${esc(R.show)}</div>${R.publisher ? `<div class="pub">${esc(R.publisher)}</div>` : ''}</div></div>` : `<div class="kicker">${esc(R.kind)}</div>`}<h2>${esc(R.episode)}</h2><div class="meta">${chan ? '' : esc(R.show) + ' · '}${R.minutes} min</div></div><div class="note">Pinned at the ${esc(R.place)} on the Layered City map of ${esc(R.city)}.</div></div>
+<div class="layer" id="d"><div class="card">${chan ? `<div class="chan"><img src="file://${chan}"><div><div class="kicker">${esc(R.kind)}</div><div class="show">${esc(R.show)}</div>${R.publisher ? `<div class="pub">${esc(R.publisher)}</div>` : ''}</div></div>` : `<div class="kicker">${esc(R.kind)}</div>`}<h2>${esc(R.episode)}</h2><div class="meta">${chan ? '' : esc(R.show) + ' · '}${R.minutes} min</div></div></div>
 <div class="layer" id="e"><img src="file://${here}/logo.png"><p>The guidebook companion for curious travelers in Europe</p><div class="url">${esc(R.url)}</div></div>
 <script>
 const S=${JSON.stringify(S)}, PIN=${PIN}, FLYN=${fly.length}, FLYDIR=${JSON.stringify(flyDir)}, FLYF=${JSON.stringify(fly)};
@@ -99,12 +99,14 @@ window.setT=async t=>{
   const tagT=out(cl((t-PIN-0.4)/0.5)); $('tag').style.opacity=tagT; $('tag').style.transform='translateX(-50%) translateY('+(20*(1-tagT))+'px)';
   // C: description
   $('shadeC').style.opacity=t<S.c?0:1;
-  const cT=out(cl((t-S.c-0.3)/0.8)); $('c').style.opacity=t<S.c?0:(t<S.d?cT:1-cl((t-S.d)/0.5));
-  $('c').querySelector('.body').style.transform='translateY('+(30*(1-cT))+'px)';
+  // The description slides up and shrinks to make room for the media card.
+  const cT=out(cl((t-S.c-0.3)/0.8)), u=io(cl((t-S.d)/0.9));
+  const fadeE=1-cl((t-S.e)/0.5);
+  $('c').style.opacity=t<S.c?0:cT*fadeE;
+  $('c').querySelector('.body').style.transform='translateY('+(30*(1-cT)-u*240)+'px) scale('+(1-0.16*u)+')';
   // D: media card
-  const dT=cl((t-S.d)/0.5); $('d').style.opacity=t<S.d?0:dT;
-  const cardT=out(cl((t-S.d-0.25)/0.7)); $('d').querySelector('.card').style.transform='translateY('+(60*(1-cardT))+'px)'; $('d').querySelector('.card').style.opacity=cardT;
-  $('d').querySelector('.note').style.opacity=out(cl((t-S.d-0.7)/0.7));
+  $('d').style.opacity=t<S.d?0:fadeE;
+  const cardT=out(cl((t-S.d-0.3)/0.8)); $('d').querySelector('.card').style.transform='translateY('+(500*(1-cardT))+'px)'; $('d').querySelector('.card').style.opacity=cl(cardT*2);
   // E: end card
   $('e').style.opacity=t<S.e?0:cl((t-S.e)/0.5);
 };

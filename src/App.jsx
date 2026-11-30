@@ -612,7 +612,7 @@ function RyanTake({ take, onDark }) {
   if (!take?.text) return null
   return (
     <div className={'ryan-take' + (onDark ? ' ryan-take--dark' : '')}>
-      <img className="ryan-take__avatar" src="/ryan-avatar.webp" alt="Ryan" width="40" height="40" />
+      <img className="ryan-take__avatar" src="/ryan-avatar.webp" alt="Ryan" width="40" height="62" />
       <div className="ryan-take__body">
         <div className="ryan-take__label">Ryan’s take</div>
         <p className="ryan-take__text">{take.text}</p>
