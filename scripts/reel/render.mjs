@@ -16,6 +16,8 @@ const FLY = fly.length / FPS
 const voice = voiceDir && voiceDir !== '-' ? JSON.parse(fs.readFileSync(path.join(voiceDir, 'index.json'), 'utf8')) : []
 const vlen = k => voice.filter(v => v.scene === k).reduce((a, v) => a + v.seconds + 0.35, 0)
 const LEAD = { a: 0.7, b: 1.0, c: 0.8, d: 0.9, e: 0.8 }, TAIL = { a: 0.9, b: 0.6, c: 1.4, d: 1.2, e: 1.8 }
+// The map line is timed to end just as the pin drops, after the zoom has done its work.
+LEAD.b = Math.max(1.0, FLY - 1.0 - vlen('b') + 0.6)
 const fit = (k, min) => voice.length ? Math.max(min, LEAD[k] + vlen(k) + TAIL[k]) : min
 const len = { a: fit('a', 3.6), b: fit('b', FLY), c: fit('c', 6.4), d: fit('d', 3.4), e: fit('e', 3.2) }
 const S = { a: 0 }; S.b = len.a; S.c = S.b + len.b; S.d = S.c + len.c; S.e = S.d + len.d; S.end = S.e + len.e
