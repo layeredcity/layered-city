@@ -1,5 +1,5 @@
 // Map fly-in clip for social reels: Mapbox GL (the app's style) in headless
-// Chromium, zooming from Europe down to a story's pin, one screenshot per frame.
+// Chromium, zooming from the city down to a story’s pin, one screenshot per frame.
 // data/reels/run: one "slug|lon|lat" per line. Writes data/reels/<slug>-fly.mp4
 // (1080x1920, 30 fps, no pin: the pin stays at the center and is drawn later).
 import fs from 'node:fs'
@@ -7,8 +7,8 @@ import { execFileSync } from 'node:child_process'
 import { chromium } from 'playwright'
 
 const T = process.env.VITE_MAPBOX_TOKEN
-const FPS = 30, HOLD_A = 0.6, FLY = 6.4, HOLD_B = 0.6
-const Z0 = 3.4, Z1 = 15.6
+const FPS = 30, HOLD_A = 0.5, FLY = 4.6, HOLD_B = 0.6
+const Z0 = 11.2, Z1 = 15.6
 const ease = t => t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2
 
 const html = `<!doctype html><html><head>
