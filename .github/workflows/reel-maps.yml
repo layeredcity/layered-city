@@ -1,0 +1,30 @@
+# Static maps for social reels. See scripts/reel-maps.mjs. Needs NETLIFY_AUTH_TOKEN
+# and NETLIFY_SITE_ID (the Mapbox token is read from the site's settings).
+name: Reel maps
+on:
+  push:
+    branches: [main]
+    paths: [data/reels/run]
+permissions:
+  contents: write
+jobs:
+  maps:
+    runs-on: ubuntu-latest
+    env:
+      NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
+      NETLIFY_SITE_ID: ${{ secrets.NETLIFY_SITE_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: |
+          echo "VITE_MAPBOX_TOKEN=$(npx -y netlify-cli env:get VITE_MAPBOX_TOKEN --context production)" >> "$GITHUB_ENV"
+      - run: node scripts/reel-maps.mjs
+      - run: |
+          git add data/reels
+          git diff --cached --quiet && exit 0
+          git config user.name "Layered City reels"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Reel maps"
+          git pull --rebase origin main
+          git push origin HEAD:main
