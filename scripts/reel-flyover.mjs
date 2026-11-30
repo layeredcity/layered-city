@@ -7,7 +7,7 @@ import { execFileSync } from 'node:child_process'
 import { chromium } from 'playwright'
 
 const T = process.env.VITE_MAPBOX_TOKEN
-const FPS = 30, HOLD_A = 0.4, FLY = 4.2, HOLD_B = 0.4
+const FPS = 30, HOLD_A = 0.6, FLY = 6.4, HOLD_B = 0.6
 const Z0 = 3.4, Z1 = 15.6
 const ease = t => t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2
 
