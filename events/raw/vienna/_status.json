@@ -1,5 +1,5 @@
 {
- "fetched": "2026-11-30T05:53:17.158Z",
+ "fetched": "2026-11-30T05:59:51.559Z",
  "status": {
   "wieninfo-now": {
    "url": "https://www.wien.info/en/now-on",
@@ -197,13 +197,6 @@
    "chars": 10583,
    "jsonLdEvents": 0
   },
-  "staatsoper-nov": {
-   "url": "https://www.wiener-staatsoper.at/en/calendar/2026/november/",
-   "final": "https://www.wiener-staatsoper.at/en/calendar/2026/november/",
-   "http": 200,
-   "chars": 105566,
-   "jsonLdEvents": 0
-  },
   "mak-events": {
    "url": "https://www.mak.at/en",
    "final": "https://www.mak.at/en",
@@ -286,20 +279,6 @@
    "final": "https://www.khm.at/en/exhibitions/upcoming",
    "http": 200,
    "chars": 6291,
-   "jsonLdEvents": 0
-  },
-  "burgtheater-nov": {
-   "url": "https://www.burgtheater.at/spielplan?date=2026-11",
-   "final": "https://www.burgtheater.at/spielplan?date=2026-11",
-   "http": 200,
-   "chars": 5850,
-   "jsonLdEvents": 0
-  },
-  "musikverein-nov": {
-   "url": "https://spielplan.musikverein.at/spielplan?month=2026-11",
-   "final": "https://spielplan.musikverein.at/spielplan?month=2026-11",
-   "http": 200,
-   "chars": 2970,
    "jsonLdEvents": 0
   },
   "reg-flohmarkt": {
@@ -398,6 +377,27 @@
    "final": "https://www.albertina.at/en/",
    "http": 200,
    "chars": 2770,
+   "jsonLdEvents": 0
+  },
+  "volksoper-dec": {
+   "url": "https://www.volksoper.at/spielplan/dezember-2026.de.html",
+   "final": "https://www.volksoper.at/spielplan/dezember-2026.de.html",
+   "http": 200,
+   "chars": 21920,
+   "jsonLdEvents": 0
+  },
+  "wieninfo-winter-mq": {
+   "url": "https://www.wien.info/en/now-on/christmas/winter-im-mq-366126",
+   "final": "https://www.wien.info/en/now-on/christmas/winter-im-mq-366126",
+   "http": 200,
+   "chars": 15465,
+   "jsonLdEvents": 0
+  },
+  "wieninfo-bernini": {
+   "url": "https://www.wien.info/en/now-on/events/bernini-painter-and-sculptor-1137564",
+   "final": "https://www.wien.info/en/now-on/events/bernini-painter-and-sculptor-1137564",
+   "http": 200,
+   "chars": 16062,
    "jsonLdEvents": 0
   }
  }

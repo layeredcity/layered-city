@@ -1,11 +1,11 @@
 {
- "fetched": "2026-11-30T05:51:57.997Z",
+ "fetched": "2026-11-30T05:58:36.606Z",
  "status": {
   "visitberlin-calendar": {
    "url": "https://www.visitberlin.de/en/event-calendar-berlin",
    "final": "https://www.visitberlin.de/en/event-calendar-berlin",
    "http": 200,
-   "chars": 23436,
+   "chars": 23112,
    "jsonLdEvents": 0
   },
   "visitberlin-christmas": {
@@ -30,8 +30,8 @@
    "jsonLdEvents": 0
   },
   "deutsche-oper": {
-   "url": "https://deutscheoperberlin.de/en_EN/calendar?month=2026-11",
-   "final": "https://deutscheoperberlin.de/en_EN/calendar?month=2026-11",
+   "url": "https://deutscheoperberlin.de/en_EN/calendar?month=2026-12",
+   "final": "https://deutscheoperberlin.de/en_EN/calendar?month=2026-12",
    "http": 200,
    "chars": 4414,
    "jsonLdEvents": 0
@@ -89,7 +89,7 @@
    "url": "https://www.volksbuehne.berlin/en",
    "final": "https://www.volksbuehne-berlin.de/en/",
    "http": 200,
-   "chars": 28759,
+   "chars": 28690,
    "jsonLdEvents": 0
   },
   "hau": {
@@ -225,13 +225,6 @@
    "chars": 14202,
    "jsonLdEvents": 0
   },
-  "staatsoper-nov": {
-   "url": "https://www.staatsoper-berlin.de/en/programme/01-11-2026/",
-   "final": "https://www.staatsoper-berlin.de/en/programme/01-11-2026/",
-   "http": 404,
-   "chars": 6503,
-   "jsonLdEvents": 0
-  },
   "berliner-ensemble-2": {
    "url": "https://www.berliner-ensemble.de/index.php/en/schedule?page=1",
    "final": "https://www.berliner-ensemble.de/index.php/en/schedule?page=1",
@@ -244,13 +237,6 @@
    "final": "https://www.visitberlin.de/en/flea-market-mauerpark",
    "http": 200,
    "chars": 8772,
-   "jsonLdEvents": 0
-  },
-  "deutsche-oper-dec": {
-   "url": "https://deutscheoperberlin.de/en_EN/calendar?month=2026-12",
-   "final": "https://deutscheoperberlin.de/en_EN/calendar?month=2026-12",
-   "http": 200,
-   "chars": 4414,
    "jsonLdEvents": 0
   },
   "staatsoper-dec": {
@@ -267,18 +253,18 @@
    "chars": 36974,
    "jsonLdEvents": 0
   },
-  "staatsoper-mid-nov": {
-   "url": "https://www.staatsoper-berlin.de/en/programme/16-11-2026/",
-   "final": "https://www.staatsoper-berlin.de/en/programme/16-11-2026/",
-   "http": 404,
-   "chars": 6503,
-   "jsonLdEvents": 0
-  },
   "hkw-home": {
    "url": "https://www.hkw.de/en",
    "final": "https://www.hkw.de/en",
    "http": 200,
    "chars": 4203,
+   "jsonLdEvents": 0
+  },
+  "staatsoper-mid-dec": {
+   "url": "https://www.staatsoper-berlin.de/en/programme/16-12-2026/",
+   "final": "https://www.staatsoper-berlin.de/en/programme/16-12-2026/",
+   "http": 200,
+   "chars": 20777,
    "jsonLdEvents": 0
   }
  }
