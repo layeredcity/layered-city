@@ -2,6 +2,7 @@
 # and NETLIFY_SITE_ID (the Mapbox token is read from the site's settings).
 name: Reel maps
 on:
+  workflow_dispatch:
   push:
     branches: [main]
     paths: [data/reels/run]
