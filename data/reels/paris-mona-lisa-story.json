@@ -1,0 +1,67 @@
+{
+ "id": "2CKJTf2tNwQ8GHGSnDNZhv",
+ "fields": {
+  "storyTitle": "The theft of the Mona Lisa",
+  "numberOfMinutes": 9,
+  "numberOfSeconds": 0,
+  "storyDescription": "In 1911, a sly thief named Vincenzo Peruggia walked out of the Louvre with the Mona Lisa tucked underneath his coat. This episode of BBC’s Witness History explains how the investigation itself propelled Leonardo’s painting into worldwide fame.",
+  "qualityRating": 4,
+  "storyLocation": {
+   "lon": 2.3353802155914405,
+   "lat": 48.86020060951363
+  },
+  "locationName": "Louvre Museum",
+  "channel": {
+   "sys": {
+    "type": "Link",
+    "linkType": "Entry",
+    "id": "4NjKHD6Gx1hwMa7PG9n3M0"
+   }
+  },
+  "relatedCity": {
+   "sys": {
+    "type": "Link",
+    "linkType": "Entry",
+    "id": "1ux0eVM7GaOWvv40Fd1aGP"
+   }
+  },
+  "categories": [
+   {
+    "sys": {
+     "type": "Link",
+     "linkType": "Entry",
+     "id": "6mZBG8WG2BdeE1pUPhOK7C"
+    }
+   },
+   {
+    "sys": {
+     "type": "Link",
+     "linkType": "Entry",
+     "id": "7rPyY7PDsyJujJYp2rYlue"
+    }
+   }
+  ],
+  "mediaUrl": "https://overcast.fm/+JJ0I82JYE",
+  "secondaryUrl": "https://podcasts.apple.com/us/podcast/stealing-the-mona-lisa/id509997439?i=1000343210514",
+  "originalPublishDate": "2011-08-22T00:00+01:00",
+  "expirationDate": "2040-09-01T00:00+01:00",
+  "hostIsFemale": true,
+  "hostIsAPersonOfColor": false
+ },
+ "channel": {
+  "id": "4NjKHD6Gx1hwMa7PG9n3M0",
+  "fields": {
+   "channelName": "Witness History",
+   "publisherName": "BBC",
+   "channelIcon": {
+    "sys": {
+     "type": "Link",
+     "linkType": "Asset",
+     "id": "7L7YIbqkJa6JlVRnPrxwXH"
+    }
+   },
+   "mediaType": "podcast"
+  }
+ },
+ "channelImage": "paris-mona-lisa-channel.webp"
+}
