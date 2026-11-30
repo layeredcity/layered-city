@@ -1,5 +1,5 @@
 // Static map images for social reels, from Mapbox (same style as the app).
-// data/reels/run: one "slug|lon|lat" per line. Writes, per slug,
+// data/reels/run: one "slug|lon|lat|File:Commons_photo.jpg" per line (photo optional). Writes, per slug,
 // data/reels/<slug>-wide.png (the region) and data/reels/<slug>-close.png
 // (the streets around the pin), each 1080x1920 at 2x.
 import fs from 'node:fs'
@@ -7,7 +7,14 @@ const T = process.env.VITE_MAPBOX_TOKEN
 const style = 'mapbox/streets-v12'
 const lines = fs.readFileSync('data/reels/run', 'utf8').split('\n').filter(l => l.includes('|'))
 for (const l of lines) {
-  const [slug, lon, lat] = l.split('|').map(s => s.trim())
+  const [slug, lon, lat, photo] = l.split('|').map(s => s.trim())
+  if (photo) {
+    // A large copy of a Wikimedia Commons file, e.g. "File:Berlin_reichstag_west_panorama_2.jpg".
+    const u = `https://commons.wikimedia.org/w/index.php?title=Special:FilePath/${encodeURIComponent(photo.replace(/^File:/, ''))}&width=4000`
+    const r = await fetch(u, { headers: { 'User-Agent': 'LayeredCityReels/1.0 (https://layeredcity.com)' } })
+    if (r.ok) { fs.writeFileSync(`data/reels/${slug}-photo.jpg`, Buffer.from(await r.arrayBuffer())); console.log(`::notice::${slug}-photo.jpg`) }
+    else console.log(`::error::${slug} photo: ${r.status}`)
+  }
   for (const [name, zoom] of [['wide', 4.6], ['mid', 10.5], ['close', 15.2]]) {
     const url = `https://api.mapbox.com/styles/v1/${style}/static/${lon},${lat},${zoom},0/540x960@2x?access_token=${T}&logo=false&attribution=false`
     const r = await fetch(url, { headers: { Referer: 'https://layeredcity.com/' } })
