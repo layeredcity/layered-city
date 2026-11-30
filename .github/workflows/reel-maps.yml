@@ -20,9 +20,9 @@ jobs:
         with: { node-version: 22 }
       - run: |
           echo "VITE_MAPBOX_TOKEN=$(npx -y netlify-cli env:get VITE_MAPBOX_TOKEN --context production)" >> "$GITHUB_ENV"
-      - run: node scripts/reel-story.mjs
-        env:
-          CONTENTFUL_DELIVERY_TOKEN: ${{ secrets.CONTENTFUL_DELIVERY_TOKEN }}
+      - run: |
+          export CONTENTFUL_DELIVERY_TOKEN="$(npx -y netlify-cli env:get VITE_CONTENTFUL_TOKEN --context production)"
+          node scripts/reel-story.mjs
       - run: node scripts/reel-maps.mjs
       - run: |
           npm i --no-save playwright@1.48.2
