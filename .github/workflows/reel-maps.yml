@@ -21,6 +21,11 @@ jobs:
           echo "VITE_MAPBOX_TOKEN=$(npx -y netlify-cli env:get VITE_MAPBOX_TOKEN --context production)" >> "$GITHUB_ENV"
       - run: node scripts/reel-maps.mjs
       - run: |
+          npm i --no-save playwright@1.48.2
+          npx playwright install --with-deps chromium
+          sudo apt-get install -y ffmpeg >/dev/null
+      - run: node scripts/reel-flyover.mjs
+      - run: |
           git add data/reels
           git diff --cached --quiet && exit 0
           git config user.name "Layered City reels"
