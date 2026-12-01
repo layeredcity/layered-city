@@ -1,39 +1,206 @@
 {
-"p92-0":["Alhambra Granada view","Alhambra Sierra Nevada","Surrender of Granada Pradilla"],
-"p92-1":["Santa Cruz Seville street","Barrio Santa Cruz Sevilla","Judería Sevilla"],
-"p92-2":["Villa La Petraia","Villa Medicea di Careggi","Lorenzo de Medici Vasari portrait"],
-"p92-3":["Collegium Maius Kraków courtyard","Collegium Maius","Jagiellonian University Collegium Maius"],
-"p92-4":["Palos de la Frontera monasterio La Rábida","Archivo General de Indias","Columbus departure Palos 1492"],
-"p92-5":["Castel Sant'Angelo","Borgia Apartments Vatican","Pinturicchio Borgia apartments"],
-"p92-6":["Largo de São Domingos Lisboa","Igreja de São Domingos Lisboa","Lisbon 1506 massacre memorial"],
-"p92-7":["Saló del Tinell Barcelona","Plaça del Rei Barcelona","Columbus Monument Barcelona"],
-"p92-hero":["Alhambra Granada sunset","Columbus monument Barcelona","Surrender of Granada painting"],
-"p48-0":["Chetham's Library reading room","Chetham's Library Manchester","Communist Manifesto first edition 1848"],
-"p48-1":["Révolution de 1848 Paris barricade","Lamartine Hôtel de Ville 1848","February Revolution 1848 Paris painting"],
-"p48-2":["Revolution 1848 Vienna barricade","Wiener Revolution 1848","Metternich 1848"],
-"p48-3":["Hungarian National Museum Budapest","Magyar Nemzeti Múzeum","Petőfi National Song museum steps 1848"],
-"p48-4":["Cinque giornate di Milano","Five Days of Milan 1848","Monumento alle Cinque Giornate"],
-"p48-5":["Lola Montez Stieler","Nymphenburg Gallery of Beauties","Ludwig I Bavaria"],
-"p48-6":["Janiculum Garibaldi monument","Gianicolo Garibaldi","Roman Republic 1849 defense"],
-"p48-hero":["Revolution 1848 barricade painting","1848 revolution Berlin barricade","Märzrevolution 1848"],
-"p18-0":["Paasitorni Helsinki","Finnish Civil War 1918 Helsinki","Helsinki 1918"],
-"p18-1":["Municipal House Prague","Obecní dům","28 October 1918 Prague"],
-"p18-2":["Budapest Aster Revolution 1918","Őszirózsás forradalom","Budapest Parliament 1918"],
-"p18-3":["Kurt Eisner memorial Munich","Munich revolution 1918","Kurt Eisner"],
-"p18-4":["Philipp Scheidemann Reichstag balcony 1918","Reichstag 9 November 1918","November Revolution 1918 Berlin"],
-"p18-5":["Belweder Warsaw","Piłsudski 1918 Warsaw","Belvedere Palace Warsaw"],
-"p18-6":["Austrian Parliament Vienna","Parlament Wien Ringstraße","Republic of German-Austria proclamation 1918"],
-"p18-7":["Gamla Bíó Reykjavík","Reykjavík 1918","Katla eruption 1918"],
-"p18-8":["Constance Markievicz","St Stephen's Green Dublin","Dublin 1918 election"],
-"p18-hero":["Armistice day 1918 celebrations","11 November 1918 crowds","Compiègne armistice 1918"],
-"p45-0":["Siege of Budapest 1945","Budapest Castle Hill","Budapest 1945 ruins"],
-"p45-1":["Riesenrad Wien","Wiener Riesenrad Prater","Vienna 1945 ruins"],
-"p45-2":["Piazzale Loreto Milano","Piazzale Loreto","Milan 1945 liberation"],
-"p45-3":["Dachau concentration camp memorial","KZ-Gedenkstätte Dachau","Dachau gate Arbeit macht frei"],
-"p45-4":["Raising a flag over the Reichstag","Reichstag 1945","Berlin 1945 ruins Brandenburg Gate"],
-"p45-5":["Amsterdam liberation May 1945","Hongerwinter 1944 Amsterdam","Canadian troops Amsterdam 1945"],
-"p45-6":["Czech Radio building Vinohradská","Prague uprising 1945","Prague May 1945 barricade"],
-"p45-7":["Warsaw Old Town Market Square","Warsaw Old Town 1945","Warsaw Castle Square Sigismund Column"],
-"p45-8":["Ullanlinna Helsinki","Moomin Tove Jansson","Tove Jansson Helsinki"],
-"p45-hero":["Berlin 1945 ruins","Warsaw 1945 ruins","VE Day 1945"]
+"y0": [
+"Sarajevo siege 1992",
+"Sarajevo Holiday Inn siege",
+"Vijećnica Sarajevo"
+],
+"y1": [
+"House of Flowers Belgrade",
+"Kuća cveća Tito"
+],
+"y2": [
+"Zetra Olympic Hall Sarajevo",
+"Sarajevo 1984 Winter Olympics",
+"Trebević bobsleigh track"
+],
+"y3": [
+"Republic Square Ljubljana",
+"Ten-Day War Slovenia 1991",
+"Trg republike Ljubljana"
+],
+"y4": [
+"Dubrovnik 1991 shelling",
+"Siege of Dubrovnik",
+"Fort Imperial Srđ Dubrovnik"
+],
+"y5": [
+"Holiday Inn Sarajevo",
+"Sarajevo tunnel museum",
+"Sniper Alley Sarajevo"
+],
+"y6": [
+"Srebrenica Potočari memorial",
+"Srebrenica genocide memorial"
+],
+"y7": [
+"RTS building Belgrade bombing",
+"Generalštab Belgrade ruins",
+"NATO bombing Belgrade 1999"
+],
+"y8": [
+"National Assembly Belgrade",
+"House of the National Assembly of Serbia"
+],
+"a0": [
+"Court of the Lions Alhambra",
+"Alhambra Granada panorama",
+"Generalife Granada"
+],
+"a1": [
+"Muralla árabe de Madrid",
+"Muslim walls Madrid Cuesta de la Vega"
+],
+"a2": [
+"El Bañuelo Granada",
+"Albaicín Granada",
+"Realejo Granada"
+],
+"a3": [
+"Castelo de São Jorge Lisboa",
+"São Jorge Castle Lisbon"
+],
+"a4": [
+"Giralda Sevilla",
+"Giralda Seville Cathedral"
+],
+"a5": [
+"Patio de los Leones",
+"Alhambra Hall of the Abencerrajes",
+"Alhambra muqarnas"
+],
+"a6": [
+"Patio de las Doncellas Alcázar Sevilla",
+"Real Alcázar Sevilla Mudéjar"
+],
+"a7": [
+"La rendición de Granada Pradilla",
+"Surrender of Granada 1492 painting"
+],
+"a8": [
+"Embarque de los moriscos",
+"Expulsión de los moriscos",
+"Albaicín Granada view"
+],
+"a9": [
+"Mdina Malta",
+"Mdina gate Malta",
+"Valletta street Malta"
+],
+"f0": [
+"Ghent Altarpiece open",
+"Groeninge Museum Bruges",
+"Bruges canal Jan van Eyckplein"
+],
+"f1": [
+"Madonna with Canon van der Paele",
+"Jan van Eyck van der Paele"
+],
+"f2": [
+"Arnolfini Portrait van Eyck",
+"National Gallery London Trafalgar"
+],
+"f3": [
+"Descent from the Cross Rogier van der Weyden Prado",
+"Rogier van der Weyden Descent"
+],
+"f4": [
+"Memling Saint John Altarpiece",
+"Sint-Janshospitaal Brugge"
+],
+"f5": [
+"Garden of Earthly Delights Bosch",
+"Bosch Garden of Earthly Delights Prado"
+],
+"f6": [
+"Fall of the Rebel Angels Bruegel",
+"Bruegel Fall of the Rebel Angels Brussels"
+],
+"f7": [
+"Hunters in the Snow Bruegel",
+"Bruegel Hunters in the Snow"
+],
+"f8": [
+"Rubens Descent from the Cross Antwerp",
+"Rubens Kruisafneming Antwerpen"
+],
+"b0": [
+"Baltic Way 1989",
+"Baltic chain 1989",
+"Freedom Monument Riga"
+],
+"b1": [
+"Latvian National Theatre Riga",
+"Nacionālais teātris Rīga"
+],
+"b2": [
+"Balti jaam Tallinn",
+"Deportation wagon memorial Estonia",
+"Tallinn Baltic Station"
+],
+"b3": [
+"Museum of Occupations and Freedom Fights Vilnius",
+"KGB building Vilnius",
+"Genocide Victims Museum Vilnius"
+],
+"b4": [
+"Tallinn Song Festival Grounds",
+"Lauluväljak Tallinn",
+"Estonian Song Festival"
+],
+"b5": [
+"Freedom Monument Riga",
+"Brīvības piemineklis"
+],
+"b6": [
+"Vilnius TV Tower",
+"January 13 1991 Vilnius",
+"Seimas barricades 1991"
+],
+"b7": [
+"Barricades Riga 1991",
+"Bastejkalns Riga",
+"Riga 1991 barricades"
+],
+"b8": [
+"Bronze Soldier Tallinn",
+"Bronze Soldier of Tallinn Defence Forces Cemetery"
+],
+"r0": [
+"Gilleleje harbour",
+"Danish Jews rescue boat 1943",
+"Raoul Wallenberg memorial"
+],
+"r1": [
+"Aristides de Sousa Mendes Bordeaux",
+"Quai Louis XVIII Bordeaux",
+"Place des Quinconces Bordeaux"
+],
+"r2": [
+"Warsaw Zoo villa Żabiński",
+"Willa Żabińskich",
+"Warsaw ghetto wall Sienna Street"
+],
+"r3": [
+"Oskar Schindler factory Kraków",
+"Schindler's Factory museum"
+],
+"r4": [
+"Old National Assembly Sofia",
+"National Assembly building Sofia",
+"Dimitar Peshev"
+],
+"r5": [
+"St. Peter's Square Rome",
+"Saint Peter's Square colonnade"
+],
+"r6": [
+"Danish Jewish Museum Copenhagen",
+"Øresund Gilleleje fishing boats",
+"Gilleleje"
+],
+"r7": [
+"Raoul Wallenberg memorial Budapest",
+"Glass House Budapest Vadász utca",
+"Budapest Shoes on the Danube"
+]
 }

@@ -28,7 +28,10 @@ const QUALITY_LABELS = ['', 'Fair', 'Decent', 'Good', 'Very good', 'Top rated']
 
 
 // Thread copy with typographic quotes; slugs and image file names stay as written.
-const THREADS = THREADS_DATA.map(t => JSON.parse(JSON.stringify(t), (k, v) => (typeof v === 'string' && k !== 'slug' && k !== 'image' ? smartQuotes(v) : v)))
+// Threads marked `draft` stay hidden unless the address has ?drafts, so new
+// threads can be reviewed on the live site before they're listed.
+const SHOW_DRAFTS = typeof window !== 'undefined' && new URLSearchParams(window.location.search).has('drafts')
+const THREADS = THREADS_DATA.filter(t => !t.draft || SHOW_DRAFTS).map(t => JSON.parse(JSON.stringify(t), (k, v) => (typeof v === 'string' && k !== 'slug' && k !== 'image' ? smartQuotes(v) : v)))
 
 // Threads for the home list, grouped under their kind in the order the
 // kinds first appear in threads.json.

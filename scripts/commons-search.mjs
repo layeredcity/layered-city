@@ -22,7 +22,7 @@ for (const [key, queries] of Object.entries(Q)) {
     const pages = Object.values(d.query?.pages || {}).sort((a, b) => a.index - b.index)
     for (const p of pages) {
       const ii = p.imageinfo?.[0]
-      if (!ii || ii.width < 1000 || ii.width < ii.height * 1.15 || found.some(f => f.title === p.title)) continue
+      if (!ii || Math.max(ii.width, ii.height) < 1000 || (!key.startsWith('f') && ii.width < ii.height * 1.15) || found.some(f => f.title === p.title)) continue
       found.push({ title: p.title.replace(/^File:/, ''), w: ii.width, h: ii.height, thumb: ii.thumburl })
       if (found.length >= 8 * queries.length && found.length >= 8) break
     }
