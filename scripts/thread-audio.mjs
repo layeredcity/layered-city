@@ -123,6 +123,10 @@ try {
         : `${idOf(VOICES.body)}|${model}|${groups[0].text}`)).digest('hex').slice(0, 12)
       const prev = old.segments[n]
       if (prev && prev.hash === hash) { segments.push(prev); continue }
+      // A chapter added, removed, or moved shifts the numbering; an unchanged
+      // recording elsewhere in the old list is reused rather than recorded again.
+      const moved = old.segments.find(s => s?.hash === hash)
+      if (moved) { segments.push(moved); continue }
       // Threads listed in `keep` hold on to their existing recordings even when
       // the text changes slightly (a spelling pass), as long as the chapter's
       // sentences still line up with the recorded timings.
@@ -163,12 +167,12 @@ try {
         await run('ffmpeg', ['-y', ...clips.flatMap(f => ['-i', f]), '-filter_complex', filter, '-map', '[out]', '-c:a', 'libmp3lame', '-b:a', '128k', '-ar', '44100', `${dir}/${file}`])
         dur = await duration(`${dir}/${file}`)
       }
-      if (prev?.file && prev.file !== file) await fs.rm(`${dir}/${prev.file}`, { force: true })
       segments.push({ file, hash, dur: Math.round(dur * 100) / 100, marks: marks.map(m => ({ key: m.key, t: Math.round(m.t * 100) / 100 })) })
       console.log(`::notice::${job.dir} #${n}: ${groups.reduce((c, g) => c + g.text.length, 0)} chars, ${dur.toFixed(1)}s`)
     }
-    // Drop files for segments that no longer exist.
-    for (const s of old.segments.slice(segments.length)) if (s?.file) await fs.rm(`${dir}/${s.file}`, { force: true })
+    // Drop recordings no segment uses any more (replaced, or their chapter removed).
+    const kept = new Set(segments.map(s => s.file))
+    for (const s of old.segments) if (s?.file && !kept.has(s.file)) await fs.rm(`${dir}/${s.file}`, { force: true })
     await fs.writeFile(`${dir}/index.json`, JSON.stringify({ voice: idOf(VOICES.body), titleVoice: two ? idOf(VOICES.title) : undefined, model, segments }, null, 1))
   }
 } finally {
