@@ -6,6 +6,9 @@ import { fetchCities, fetchStoriesForCity, fetchFoodsForCity, fetchWordsForCity 
 import { groupWords, preambleBullets, cityLanguage, SLOT_NOTE } from './utils/words'
 import { fetchOmdbData } from './utils/omdb'
 import omdbSnapshot from './data/omdb.json'
+// Ryan’s take on individual stories, by Contentful story ID: { id: { title, text } }.
+// The title is only there to make the file readable.
+import STORY_TAKES from './data/story-takes.json'
 import { fetchBook } from './utils/bookcover'
 import MapboxMap from './components/MapboxMap'
 import MiniMap from './components/MiniMap'
@@ -1600,6 +1603,7 @@ function StoryDetails({ story, omdbData, onOpenMedia }) {
             <p className="story-modal__desc">{story.description}</p>
           </>
         )}
+        <RyanTake take={STORY_TAKES[story.id]} />
         <div className="story-modal__meta">
           {isMovieOrTV ? (
             omdbData?.rating && (
@@ -2721,6 +2725,7 @@ export default function App() {
                       <p className="story-modal__desc">{s.description}</p>
                     </>
                   )}
+                  <RyanTake take={STORY_TAKES[s.id]} />
                   <div className="story-modal__meta">
                     {t === 'book' ? (
                       s.goodreadsRating ? (
