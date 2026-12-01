@@ -86,7 +86,7 @@ async function loadSharp() {
 export default async function prerender() {
   if (!TOKEN) { console.warn('[prerender] no Contentful token; skipping'); return }
   const shell = await fs.readFile(path.join(DIST, 'index.html'), 'utf8')
-  const threads = JSON.parse(await fs.readFile('src/data/threads.json', 'utf8'))
+  const threads = JSON.parse(await fs.readFile('src/data/threads.json', 'utf8')).filter(t => !t.draft) // drafts stay out of the sitemap
   const photos = JSON.parse(await fs.readFile('src/data/thread-photos.json', 'utf8'))
   const sharp = await loadSharp()
 
