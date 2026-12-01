@@ -3,7 +3,7 @@
 // {cities} is replaced with the live number of cities.
 // `tip: true` adds the tip button under that answer. The entry stays hidden
 // until TIP_URL is set (a Ko-fi or Buy Me a Coffee page).
-export const TIP_URL = ''
+export const TIP_URL = 'https://ko-fi.com/layeredcity'
 
 export default [
   {
