@@ -146,7 +146,10 @@ window.setT=async t=>{
   const cT=out(cl((t-S.c-0.3)/0.8)), u=io(cl((t-S.d)/0.9));
   const fadeE=1-cl((t-S.e)/0.5);
   $('c').style.opacity=t<S.c?0:cT*fadeE;
-  $('c').querySelector('.body').style.transform='translateY('+(30*(1-cT)-u*240)+'px) scale('+(1-0.16*u)+')';
+  // Shrink just enough that the paragraph clears the card with room to spare.
+  const body=$('c').querySelector('.body'), card=$('d').querySelector('.card');
+  const fitS=Math.min(0.84,(card.offsetTop-70-170)/body.offsetHeight);
+  body.style.transform='translateY('+(30*(1-cT)-u*(body.offsetTop-170))+'px) scale('+(1-(1-fitS)*u)+')';
   // D: media card
   $('d').style.opacity=t<S.d?0:fadeE;
   const cardT=out(cl((t-S.d-0.3)/0.8)); $('d').querySelector('.card').style.transform='translateY('+(500*(1-cardT))+'px)'; $('d').querySelector('.card').style.opacity=cl(cardT*2);
