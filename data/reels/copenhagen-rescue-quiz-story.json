@@ -1,0 +1,60 @@
+{
+ "id": "5OkSJZQwQymiXRQjxtwlxB",
+ "fields": {
+  "storyTitle": "The rescue of the Danish Jews",
+  "numberOfMinutes": 8,
+  "numberOfSeconds": 54,
+  "storyDescription": "This report from Witness History explains how Jews fled by boat from occupied Denmark to neutral Sweden once the Nazis invaded in April 1940. The small Danish Jewish Museum has more on the valiant efforts that saved 95% of Danish Jews from the Holocaust.",
+  "qualityRating": 4,
+  "storyLocation": {
+   "lon": 12.58226,
+   "lat": 55.67427
+  },
+  "locationName": "Danish Jewish Museum",
+  "channel": {
+   "sys": {
+    "type": "Link",
+    "linkType": "Entry",
+    "id": "4NjKHD6Gx1hwMa7PG9n3M0"
+   }
+  },
+  "relatedCity": {
+   "sys": {
+    "type": "Link",
+    "linkType": "Entry",
+    "id": "2xDHEPpY9If68wuvjEOxK4"
+   }
+  },
+  "categories": [
+   {
+    "sys": {
+     "type": "Link",
+     "linkType": "Entry",
+     "id": "7rPyY7PDsyJujJYp2rYlue"
+    }
+   }
+  ],
+  "mediaUrl": "https://overcast.fm/+L1D1Yyulw",
+  "secondaryUrl": "https://podcasts.apple.com/us/podcast/danish-jews-escape-the-holocaust/id1345477018?i=1000401601865",
+  "originalPublishDate": "2015-10-14T00:00+00:00",
+  "expirationDate": "2040-11-01T00:00+00:00",
+  "hostIsFemale": true,
+  "hostIsAPersonOfColor": false
+ },
+ "channel": {
+  "id": "4NjKHD6Gx1hwMa7PG9n3M0",
+  "fields": {
+   "channelName": "Witness History",
+   "publisherName": "BBC",
+   "channelIcon": {
+    "sys": {
+     "type": "Link",
+     "linkType": "Asset",
+     "id": "7L7YIbqkJa6JlVRnPrxwXH"
+    }
+   },
+   "mediaType": "podcast"
+  }
+ },
+ "channelImage": "copenhagen-rescue-quiz-channel.png"
+}

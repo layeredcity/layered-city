@@ -1,0 +1,48 @@
+{
+ "id": "GhtksIE6oSd12qctwtsl6",
+ "fields": {
+  "storyTitle": "Where quarantine began",
+  "numberOfMinutes": 25,
+  "numberOfSeconds": 44,
+  "storyDescription": "Maritime historian Lincoln Paine on the history of quarantine. In 1377 Ragusa ordered arrivals from plague areas to wait 30 days before entering. The Lazareti, finished in the 1640s, housed travelers and cargo during that wait.",
+  "storyLocation": {
+   "lat": 42.6417,
+   "lon": 18.1153
+  },
+  "locationName": "Lazareti",
+  "channel": {
+   "sys": {
+    "type": "Link",
+    "linkType": "Entry",
+    "id": "2TbnAXnxjT8ORACJa3yUAy"
+   }
+  },
+  "relatedCity": {
+   "sys": {
+    "type": "Link",
+    "linkType": "Entry",
+    "id": "1x9TJmG6kc6xQrbjDIfmaI"
+   }
+  },
+  "mediaUrl": "https://open.spotify.com/search/The%20EI%20Podcast%20The%20History%20of%20Quarantine%20with%20Lincoln%20Paine",
+  "secondaryUrl": "https://podcasts.apple.com/us/podcast/the-history-of-quarantine-with-lincoln-paine/id1524774362?i=1000514368659",
+  "originalPublishDate": "2020-07-01",
+  "mediaType": "podcast"
+ },
+ "channel": {
+  "id": "2TbnAXnxjT8ORACJa3yUAy",
+  "fields": {
+   "channelName": "The EI Podcast",
+   "publisherName": "Engelsberg Ideas",
+   "channelIcon": {
+    "sys": {
+     "type": "Link",
+     "linkType": "Asset",
+     "id": "1NGUMXTLp5uTLY4xwZaiL3"
+    }
+   },
+   "mediaType": "podcast"
+  }
+ },
+ "channelImage": "dubrovnik-quarantine-quiz-channel.png"
+}
