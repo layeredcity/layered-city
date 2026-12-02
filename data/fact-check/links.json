@@ -1,9 +1,9 @@
 {
- "checked": "2026-11-26",
- "stories": 3808,
- "links": 5377,
- "broken": 66,
- "check": 19,
+ "checked": "2026-12-02",
+ "stories": 4568,
+ "links": 6549,
+ "broken": 67,
+ "check": 28,
  "problems": [
   {
    "id": "2XZqrpIyvIqkc1sbSrVi0L",
@@ -46,16 +46,6 @@
    "final": "https://podcasts.apple.com/us/podcast/amsterdam-jordaan-walk/id615032974?i=1000135093657"
   },
   {
-   "id": "5GHdGTpIrY1ACbqB8k2B3Y",
-   "city": "Amsterdam",
-   "title": "Red Light District walk with travel writer Rick Steves",
-   "field": "secondaryUrl",
-   "url": "https://podcasts.apple.com/us/podcast/amsterdam-red-light-district-walk/id615032974?i=1000135093655",
-   "verdict": "broken",
-   "status": 404,
-   "final": "https://podcasts.apple.com/us/podcast/amsterdam-red-light-district-walk/id615032974?i=1000135093655"
-  },
-  {
    "id": "JGCE0BesNYMqooFSBbyah",
    "city": "Amsterdam",
    "title": "Amsterdam city walk with travel writer Rick Steves",
@@ -64,6 +54,16 @@
    "verdict": "broken",
    "status": 404,
    "final": "https://overcast.fm/+6eWA_8Dk"
+  },
+  {
+   "id": "5GHdGTpIrY1ACbqB8k2B3Y",
+   "city": "Amsterdam",
+   "title": "Red Light District walk with travel writer Rick Steves",
+   "field": "secondaryUrl",
+   "url": "https://podcasts.apple.com/us/podcast/amsterdam-red-light-district-walk/id615032974?i=1000135093655",
+   "verdict": "broken",
+   "status": 404,
+   "final": "https://podcasts.apple.com/us/podcast/amsterdam-red-light-district-walk/id615032974?i=1000135093655"
   },
   {
    "id": "JGCE0BesNYMqooFSBbyah",
@@ -366,16 +366,6 @@
    "final": "https://overcast.fm/+LLgFSO3I"
   },
   {
-   "id": "6tXTkMdS3WutGAUqE8DcD8",
-   "city": "London",
-   "title": "British Library tour with travel writer Rick Steves",
-   "field": "secondaryUrl",
-   "url": "https://podcasts.apple.com/us/podcast/england-british-library/id354697208?i=1000080685672",
-   "verdict": "broken",
-   "status": 404,
-   "final": "https://podcasts.apple.com/us/podcast/england-british-library/id354697208?i=1000080685672"
-  },
-  {
    "id": "34n5jECGVovrbI1NFPWmHJ",
    "city": "London",
    "title": "Westminster tour with travel writer Rick Steves",
@@ -394,6 +384,16 @@
    "verdict": "broken",
    "status": 404,
    "final": "https://overcast.fm/+LLiIEpfg"
+  },
+  {
+   "id": "6tXTkMdS3WutGAUqE8DcD8",
+   "city": "London",
+   "title": "British Library tour with travel writer Rick Steves",
+   "field": "secondaryUrl",
+   "url": "https://podcasts.apple.com/us/podcast/england-british-library/id354697208?i=1000080685672",
+   "verdict": "broken",
+   "status": 404,
+   "final": "https://podcasts.apple.com/us/podcast/england-british-library/id354697208?i=1000080685672"
   },
   {
    "id": "34n5jECGVovrbI1NFPWmHJ",
@@ -444,6 +444,16 @@
    "verdict": "broken",
    "status": 404,
    "final": "https://overcast.fm/+NsRGLm3sU"
+  },
+  {
+   "id": "4c1TmKvvU61jP3bBzyWWx8",
+   "city": "Lyon",
+   "title": "Ampère",
+   "field": "mediaUrl",
+   "url": "https://www.youtube.com/watch?v=7ZbYSDykDjI",
+   "verdict": "broken",
+   "status": 403,
+   "note": "YouTube video removed or private"
   },
   {
    "id": "2HfdtCqfBtor5QkjNSFQEx",
@@ -596,26 +606,6 @@
    "final": "https://overcast.fm/+LLkvNCwk"
   },
   {
-   "id": "UDqLQoYqcDJw7h3NwsrSX",
-   "city": "Paris",
-   "title": "Musée d’Orsay tour with travel writer Rick Steves",
-   "field": "mediaUrl",
-   "url": "https://overcast.fm/+LLkJf3Ic",
-   "verdict": "broken",
-   "status": 404,
-   "final": "https://overcast.fm/+LLkJf3Ic"
-  },
-  {
-   "id": "UDqLQoYqcDJw7h3NwsrSX",
-   "city": "Paris",
-   "title": "Musée d’Orsay tour with travel writer Rick Steves",
-   "field": "secondaryUrl",
-   "url": "https://podcasts.apple.com/us/podcast/orsay-museum-audio-tour/id129700138?i=1000003605875",
-   "verdict": "broken",
-   "status": 404,
-   "final": "https://podcasts.apple.com/us/podcast/orsay-museum-audio-tour/id129700138?i=1000003605875"
-  },
-  {
    "id": "2b90tsTY3aX5LD9mLuyZKa",
    "city": "Paris",
    "title": "Historic Paris tour with travel writer Rick Steves",
@@ -626,6 +616,16 @@
    "final": "https://podcasts.apple.com/us/podcast/historic-paris-walk-audio-tour/id129700138?i=1000022878847"
   },
   {
+   "id": "UDqLQoYqcDJw7h3NwsrSX",
+   "city": "Paris",
+   "title": "Musée d’Orsay tour with travel writer Rick Steves",
+   "field": "mediaUrl",
+   "url": "https://overcast.fm/+LLkJf3Ic",
+   "verdict": "broken",
+   "status": 404,
+   "final": "https://overcast.fm/+LLkJf3Ic"
+  },
+  {
    "id": "56VcFruprY6LujSxh4l7Wb",
    "city": "Paris",
    "title": "Living as a woman during the Belle Époque",
@@ -634,6 +634,16 @@
    "verdict": "broken",
    "status": 404,
    "final": "https://overcast.fm/+G5unxmNn8"
+  },
+  {
+   "id": "UDqLQoYqcDJw7h3NwsrSX",
+   "city": "Paris",
+   "title": "Musée d’Orsay tour with travel writer Rick Steves",
+   "field": "secondaryUrl",
+   "url": "https://podcasts.apple.com/us/podcast/orsay-museum-audio-tour/id129700138?i=1000003605875",
+   "verdict": "broken",
+   "status": 404,
+   "final": "https://podcasts.apple.com/us/podcast/orsay-museum-audio-tour/id129700138?i=1000003605875"
   },
   {
    "id": "67i8jbaRcZczkmnmFxOMk4",
@@ -666,16 +676,6 @@
    "final": "https://voicemap.me/tour/rome/castel-st-angelo-with-context-an-audio-guide-of-hadrian-s-mausoleum"
   },
   {
-   "id": "2yA0S0IaZHfqvoYyQsje9a",
-   "city": "Athens",
-   "title": "Athens Below the Surface: A Walking Tour of the Podoniftis Stream",
-   "field": "mediaUrl",
-   "url": "https://voicemap.me/tour/athens/athens-below-the-surface-a-walking-tour-of-the-podoniftis-stream",
-   "verdict": "check",
-   "status": 403,
-   "final": "https://voicemap.me/tour/athens/athens-below-the-surface-a-walking-tour-of-the-podoniftis-stream"
-  },
-  {
    "id": "6lmPuP5vAzj7FKEFS4KovO",
    "city": "Barcelona",
    "title": "Closing streets to cars, block by block",
@@ -694,16 +694,6 @@
    "verdict": "check",
    "status": 400,
    "final": "https://podcasts.apple.com/us/search?term=99%%20Invisible%20Sagrada%20Familia"
-  },
-  {
-   "id": "4bmU2bmSmTE90bIpjZIWu6",
-   "city": "Belfast",
-   "title": "Belfast’s Maritime Mile: A Walking Tour from City Center to Titanic",
-   "field": "mediaUrl",
-   "url": "https://voicemap.me/tour/belfast/belfast-s-maritime-mile-a-walking-tour-from-city-center-to-titanic",
-   "verdict": "check",
-   "status": 403,
-   "final": "https://voicemap.me/tour/belfast/belfast-s-maritime-mile-a-walking-tour-from-city-center-to-titanic"
   },
   {
    "id": "1Db5OxmgOF8P8cihbYMV35",
@@ -726,6 +716,46 @@
    "final": "https://voicemap.me/tour/berlin/prenzlauer-berg-s-hidden-jewish-heritage-a-berlin-walking-tour"
   },
   {
+   "id": "3PelTblBGF5dMAfWgdJZA",
+   "city": "Bordeaux",
+   "title": "Bordeaux’s Wine Quarter: A Chartrons Walking Tour",
+   "field": "mediaUrl",
+   "url": "https://voicemap.me/tour/bordeaux/bordeaux-s-wine-quarter-a-chartrons-walking-tour",
+   "verdict": "check",
+   "status": 403,
+   "final": "https://voicemap.me/tour/bordeaux/bordeaux-s-wine-quarter-a-chartrons-walking-tour"
+  },
+  {
+   "id": "66i0yGgb8wJaxY2VjCDzCM",
+   "city": "Bordeaux",
+   "title": "Bordeaux by a Local: A Walk through the Centuries",
+   "field": "mediaUrl",
+   "url": "https://voicemap.me/tour/bordeaux/bordeaux-by-a-local-a-walk-through-the-centuries",
+   "verdict": "check",
+   "status": 403,
+   "final": "https://voicemap.me/tour/bordeaux/bordeaux-by-a-local-a-walk-through-the-centuries"
+  },
+  {
+   "id": "1eLZZjTMgCOqKYXj9PH5RI",
+   "city": "Bordeaux",
+   "title": "Discover Bordeaux on a walk from the Cathedral to the Garonne River",
+   "field": "mediaUrl",
+   "url": "https://voicemap.me/tour/bordeaux/discover-the-stone-city-of-bordeaux-on-a-walk-from-the-cathedral-to-the-garonne-river",
+   "verdict": "check",
+   "status": 403,
+   "final": "https://voicemap.me/tour/bordeaux/discover-the-stone-city-of-bordeaux-on-a-walk-from-the-cathedral-to-the-garonne-river"
+  },
+  {
+   "id": "7x3aOGTqFrufEH6gFiMmE",
+   "city": "Bucharest",
+   "title": "In Europe’s Shadow",
+   "field": "mediaUrl",
+   "url": "https://goodreads.com/search?q=in%20europe's%20shadow%20kaplan",
+   "verdict": "check",
+   "status": 0,
+   "note": "timeout"
+  },
+  {
    "id": "R9t1qjuLn1NWiEOcUsYDk",
    "city": "Florence",
    "title": "The History of the Jewish Ghetto in Florence: A Walking Tour with Context",
@@ -746,14 +776,24 @@
    "final": "https://voicemap.me/tour/glasgow/stroll-through-time-a-walking-tour-of-glasgow-s-west-end"
   },
   {
-   "id": "nCLJUWPsKn4izVsfc3MXQ",
-   "city": "Glasgow",
-   "title": "Ghouls and Gruesome Tales: A Glasgow Ghost tour with Where Now",
+   "id": "5eLlghDAB6bLS6EaiXG3Xj",
+   "city": "Granada",
+   "title": "Enchanting Granada: A Walking Tour of the Historical Centre and Lower Albaicín",
    "field": "mediaUrl",
-   "url": "https://voicemap.me/tour/glasgow/ghouls-and-gruesome-tales-a-glasgow-ghost-tour-with-where-now",
+   "url": "https://voicemap.me/tour/granada/enchanting-granada-a-walking-tour-of-the-historical-centre-and-lower-albaicin",
    "verdict": "check",
    "status": 403,
-   "final": "https://voicemap.me/tour/glasgow/ghouls-and-gruesome-tales-a-glasgow-ghost-tour-with-where-now"
+   "final": "https://voicemap.me/tour/granada/enchanting-granada-a-walking-tour-of-the-historical-centre-and-lower-albaicin"
+  },
+  {
+   "id": "6LIyTR5QPNg0sBNdpiQ5Fr",
+   "city": "Granada",
+   "title": "The Nasrid and Charles V Palaces: Alhambra Audio Tour with Context",
+   "field": "mediaUrl",
+   "url": "https://voicemap.me/tour/granada/the-nasrid-and-charles-v-palaces-an-alhambra-audio-tour-with-context",
+   "verdict": "check",
+   "status": 403,
+   "final": "https://voicemap.me/tour/granada/the-nasrid-and-charles-v-palaces-an-alhambra-audio-tour-with-context"
   },
   {
    "id": "7l6ZbChM7U0mhYDqJdmIcy",
@@ -776,26 +816,6 @@
    "final": "https://voicemap.me/tour/london/the-ted-lasso-way-a-richmond-walking-tour"
   },
   {
-   "id": "xoVamyukTCt59Z0iyjgVz",
-   "city": "London",
-   "title": "The Great Fire of London with Dan Snow",
-   "field": "mediaUrl",
-   "url": "https://voicemap.me/tour/london/the-great-fire-of-london-with-dan-snow",
-   "verdict": "check",
-   "status": 403,
-   "final": "https://voicemap.me/tour/london/the-great-fire-of-london-with-dan-snow"
-  },
-  {
-   "id": "2MYjfJW1LcPHJhJdARXpFW",
-   "city": "London",
-   "title": "Symbols of the City: Decoding Two Thousand Years of London",
-   "field": "mediaUrl",
-   "url": "https://voicemap.me/tour/london/symbols-of-the-city-decoding-two-thousand-years-of-london",
-   "verdict": "check",
-   "status": 403,
-   "final": "https://voicemap.me/tour/london/symbols-of-the-city-decoding-two-thousand-years-of-london"
-  },
-  {
    "id": "3DKP2ItBnjOv1t3g3V1DQ8",
    "city": "London",
    "title": "Diamonds, Bishops and a Daring Heist: Hatton Garden Walking Tour",
@@ -804,6 +824,16 @@
    "verdict": "check",
    "status": 403,
    "final": "https://voicemap.me/tour/london/diamonds-bishops-and-a-daring-heist-hatton-garden-walking-tour"
+  },
+  {
+   "id": "xoVamyukTCt59Z0iyjgVz",
+   "city": "London",
+   "title": "The Great Fire of London with Dan Snow",
+   "field": "mediaUrl",
+   "url": "https://voicemap.me/tour/london/the-great-fire-of-london-with-dan-snow",
+   "verdict": "check",
+   "status": 403,
+   "final": "https://voicemap.me/tour/london/the-great-fire-of-london-with-dan-snow"
   },
   {
    "id": "2NsInJq1gj2Zw0VzsHD8Ky",
@@ -816,6 +846,16 @@
    "final": "https://podcasts.apple.com/us/search?term=99%%20Invisible%20Matters%20of%20Time%20Manchester"
   },
   {
+   "id": "2JwRg3d1pDOwaIlzqo4Brp",
+   "city": "Marseille",
+   "title": "The Count of Monte Cristo",
+   "field": "mediaUrl",
+   "url": "https://goodreads.com/search?q=count%20of%20monte%20cristo%20dumas%20buss",
+   "verdict": "check",
+   "status": 0,
+   "note": "timeout"
+  },
+  {
    "id": "1p34gukwOa0LfiRolNVz1N",
    "city": "Munich",
    "title": "Germany locks Hitler’s book away in a library’s poison cabinet",
@@ -826,6 +866,16 @@
    "final": "https://podcasts.apple.com/us/search?term=99%%20Invisible%20The%20Giftschrank"
   },
   {
+   "id": "2yiKyu5HDplHBLu7ONMLtV",
+   "city": "Oslo",
+   "title": "Kon-Tiki",
+   "field": "mediaUrl",
+   "url": "https://goodreads.com/search?q=kon-tiki%20thor%20heyerdahl",
+   "verdict": "check",
+   "status": 0,
+   "note": "timeout"
+  },
+  {
    "id": "4HEScBB9q92rmvodMYkzMY",
    "city": "Rome",
    "title": "Rome on Film: A Self-Guided Tour of La Dolce Vita Locations",
@@ -834,6 +884,36 @@
    "verdict": "check",
    "status": 403,
    "final": "https://voicemap.me/tour/rome/rome-on-film-a-self-guided-tour-of-la-dolce-vita-locations"
+  },
+  {
+   "id": "29oJIC3ButaHJDqqXWgmPO",
+   "city": "Seville",
+   "title": "Carmen",
+   "field": "mediaUrl",
+   "url": "https://goodreads.com/search?q=carmen%20prosper%20merimee",
+   "verdict": "check",
+   "status": 0,
+   "note": "timeout"
+  },
+  {
+   "id": "7CTmATwQ2JTfeP2B7gl09e",
+   "city": "Sofia",
+   "title": "Mineral Springs, Ruins, and Communist Echoes: A Guide to Sofia’s Roots",
+   "field": "mediaUrl",
+   "url": "https://voicemap.me/tour/sofia/mineral-springs-ruins-and-communist-echoes-a-guide-to-sofia-s-roots",
+   "verdict": "check",
+   "status": 403,
+   "final": "https://voicemap.me/tour/sofia/mineral-springs-ruins-and-communist-echoes-a-guide-to-sofia-s-roots"
+  },
+  {
+   "id": "116NK9HpADqV3OtZAwhh3h",
+   "city": "Sofia",
+   "title": "Hidden Sofia: A Guide to the Ancient Capital and Its Modern Highlights",
+   "field": "mediaUrl",
+   "url": "https://voicemap.me/tour/sofia/hidden-sofia-a-guide-to-the-ancient-capital-and-its-modern-highlights",
+   "verdict": "check",
+   "status": 403,
+   "final": "https://voicemap.me/tour/sofia/hidden-sofia-a-guide-to-the-ancient-capital-and-its-modern-highlights"
   },
   {
    "id": "3GNJ0bah53hhXlvHd7EX2t",
@@ -854,6 +934,26 @@
    "verdict": "check",
    "status": 403,
    "final": "https://voicemap.me/tour/venice/zombie-tide-a-fictional-venice-walking-tour"
+  },
+  {
+   "id": "3UhYjcIXeRIZQmT3eFzgw3",
+   "city": "Venice",
+   "title": "Banking, the Telescope, and Quarantine: A Venice Walking Tour",
+   "field": "mediaUrl",
+   "url": "https://voicemap.me/tour/venice/banking-the-telescope-and-quarantine-a-venice-walking-tour",
+   "verdict": "check",
+   "status": 403,
+   "final": "https://voicemap.me/tour/venice/banking-the-telescope-and-quarantine-a-venice-walking-tour"
+  },
+  {
+   "id": "3sQHNELRdsab0ewxpSms8x",
+   "city": "Vilnius",
+   "title": "Walk the old town of Vilnius: from Cathedral Square to the Gate of Dawn",
+   "field": "mediaUrl",
+   "url": "https://voicemap.me/tour/vilnius/walk-the-old-town-of-vilnius-from-cathedral-square-to-the-gate-of-dawn",
+   "verdict": "check",
+   "status": 403,
+   "final": "https://voicemap.me/tour/vilnius/walk-the-old-town-of-vilnius-from-cathedral-square-to-the-gate-of-dawn"
   }
  ]
 }
