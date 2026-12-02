@@ -16,7 +16,7 @@ const voice = JSON.parse(fs.readFileSync(path.join(voiceDir, 'index.json'), 'utf
 const dur = k => voice.filter(v => v.scene === k).reduce((a, v) => a + v.seconds, 0)
 const CHIME_FILE = path.join(here, '..', '..', 'public', 'audio', 'chime.mp3'), CHIME = 3.03, CHIME_LEAD = 2.0
 const COUNT = 4.0 // seconds of countdown before the answer
-const HOLD = 1.6 // seconds the map holds on the pin and its label
+const HOLD = 0.5 // extra seconds the map holds on the pin and its label
 // When each narration line starts, by scene, and the scene boundaries.
 const start = { q: CHIME_LEAD }
 start.q2 = start.q + dur('q') + 0.5
@@ -53,15 +53,16 @@ body{width:1080px;height:1920px;overflow:hidden;background:#0d2661;font-family:P
 .kicker{font-weight:600;font-size:34px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.8)}
 #shadeQ{background:rgba(8,20,50,.84)}
 #q .label{position:absolute;left:228px;top:190px;font-weight:600;font-size:30px;letter-spacing:.16em;text-transform:uppercase}
-#q .kicker{position:absolute;left:80px;top:340px}
-#q h1{position:absolute;left:80px;right:80px;top:410px;font-family:DMS;font-weight:400;font-size:96px;line-height:1.05}
-#q .opts{position:absolute;left:80px;right:80px;top:820px;display:flex;flex-direction:column;gap:30px}
+#q .logo{width:200px;height:200px;top:170px}
+#q .kicker{position:absolute;left:80px;top:470px}
+#q h1{position:absolute;left:80px;right:80px;top:540px;font-family:DMS;font-weight:400;font-size:96px;line-height:1.05}
+#q .opts{position:absolute;left:80px;right:80px;top:950px;display:flex;flex-direction:column;gap:30px}
 .opt{position:relative;display:flex;align-items:center;gap:34px;padding:30px 36px;border-radius:30px;background:rgba(255,255,255,.1);border:2px solid rgba(255,255,255,.25);font-size:50px;font-weight:600;overflow:hidden}
 .opt .fill{position:absolute;inset:0;background:#fff;opacity:0}
 .opt b,.opt span{position:relative}
 .opt b{flex:none;width:76px;height:76px;border-radius:50%;background:rgba(255,255,255,.18);display:flex;align-items:center;justify-content:center;font-size:40px}
 .opt small{display:block;font-size:34px;font-weight:400;height:0;overflow:hidden;opacity:0}
-#timer{position:absolute;left:80px;right:80px;top:1380px;height:14px;border-radius:7px;background:rgba(255,255,255,.18);overflow:hidden}
+#timer{position:absolute;left:80px;right:80px;top:1500px;height:14px;border-radius:7px;background:rgba(255,255,255,.18);overflow:hidden}
 #timer i{display:block;height:100%;background:#fff;transform-origin:0 50%}
 .credit{position:absolute;left:80px;right:80px;bottom:150px;font-size:22px;color:rgba(255,255,255,.55)}
 #map img{position:absolute;inset:0;width:100%;height:100%}
@@ -83,14 +84,14 @@ body{width:1080px;height:1920px;overflow:hidden;background:#0d2661;font-family:P
 #d h2{font-family:DMS;font-weight:400;font-size:76px;line-height:1.08;margin:28px 0 30px}
 #d .meta{font-size:38px;color:#4a5a7a}
 #d .note{position:absolute;left:80px;right:80px;top:1340px;font-size:38px;line-height:1.4;color:rgba(255,255,255,.85)}
-#e{background:#153B8F;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 90px 140px}
+#e{background:linear-gradient(rgba(21,59,143,.7),rgba(21,59,143,.7)),url(file://${here}/end-bg.jpg) center/cover;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 90px 140px}
 #e img{width:260px;height:260px;margin-bottom:70px}
 #e p{font-size:46px;line-height:1.35;color:rgba(255,255,255,.88)}
 #e .url{font-family:DMS;font-size:70px;margin-top:36px;color:#fff}
 </style></head><body>
 <div class="layer" id="photo"><img src="file://${photo}"></div>
 <div class="layer" id="shadeQ"></div><div class="layer" id="shadeC"></div>
-<div class="layer" id="q"><img class="logo" src="file://${here}/logo.png"><div class="label">Layered City quiz</div><div class="kicker">${esc(R.city)}${R.year ? ' · ' + esc(R.year) : ''}</div><h1>${esc(R.question)}</h1>
+<div class="layer" id="q"><img class="logo" src="file://${here}/logo.png"><div class="kicker">${esc(R.city)}${R.year ? ' · ' + esc(R.year) : ''}</div><h1>${esc(R.question)}</h1>
 <div class="opts">${R.options.map((o, i) => `<div class="opt" id="opt${i}"><div class="fill"></div><b>${'ABC'[i]}</b><span>${esc(o)}${i === R.answer && R.answerName ? `<small>${esc(R.answerName)}</small>` : ''}</span></div>`).join('')}</div>
 <div id="timer"><i></i></div><div class="credit">${esc(R.photoCredit)}</div></div>
 <div class="layer" id="map"><img id="mapimg"><div id="pin"><div class="ring"></div><div class="dot"></div></div><div id="tag">${esc(R.place)}<small>${esc(R.city)}</small></div><div id="mapcredit">© Mapbox © OpenStreetMap</div></div>
