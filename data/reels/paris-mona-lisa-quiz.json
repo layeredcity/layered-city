@@ -1,0 +1,64 @@
+{
+  "slug": "paris-mona-lisa-quiz",
+  "format": "quiz",
+  "city": "Paris",
+  "year": "1911",
+  "title": "The theft of the Mona Lisa",
+  "place": "Louvre Museum",
+  "question": "The Mona Lisa vanishes from the Louvre. Who stole it?",
+  "options": [
+    "Pablo Picasso",
+    "An Italian handyman",
+    "An American millionaire"
+  ],
+  "answer": 1,
+  "answerName": "Vincenzo Peruggia",
+  "explanation": "On a Monday in August 1911, when the museum was closed, he walked out with the painting hidden under his smock. For two years it sat in his room in Paris, while police questioned suspects, including Picasso. He was caught in 1913, trying to sell it in Florence. By then, the theft had made the Mona Lisa the most famous painting in the world.",
+  "kind": "Podcast",
+  "show": "Witness History",
+  "publisher": "BBC World Service",
+  "episode": "The theft of the Mona Lisa",
+  "minutes": 9,
+  "photo": "paris-mona-lisa-photo.jpg",
+  "fly": "paris-mona-lisa-fly.mp4",
+  "channelImage": "paris-mona-lisa-channel.png",
+  "photoCredit": "Photo: Benh Lieu Song, CC BY-SA 3.0, via Wikimedia Commons",
+  "url": "layeredcity.com/paris",
+  "voice": [
+    {
+      "who": "m",
+      "scene": "q",
+      "text": "Paris, 1911. The Mona Lisa vanishes from the Louvre. Who stole it?"
+    },
+    {
+      "who": "m",
+      "scene": "q2",
+      "text": "Was it Pablo Picasso? An Italian handyman? Or an American millionaire?"
+    },
+    {
+      "who": "m",
+      "scene": "r",
+      "text": "The answer: an Italian handyman named Vincenzo Peruggia."
+    },
+    {
+      "who": "m",
+      "scene": "b",
+      "text": "He had worked here, at the Louvre, putting glass over the paintings."
+    },
+    {
+      "who": "f",
+      "scene": "c",
+      "text": "On a Monday in August 1911, when the museum was closed, he walked out with the painting hidden under his smock. For two years it sat in his room in Paris, while police questioned suspects, including Picasso. He was caught in 1913, trying to sell it in Florence. By then, the theft had made the Mona Lisa the most famous painting in the world."
+    },
+    {
+      "who": "m",
+      "scene": "d",
+      "text": "Hear the whole story in a nine-minute episode of Witness History, from the BBC World Service."
+    },
+    {
+      "who": "f",
+      "scene": "e",
+      "text": "Layered City is the guidebook companion for curious travelers in Europe. Find more stories from Paris at layeredcity dot com."
+    }
+  ]
+}
