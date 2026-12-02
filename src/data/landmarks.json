@@ -953,7 +953,10 @@
    "places": [
     "Heroes’ Square"
    ],
-   "description": "A wide square at the end of Andrássy Avenue, with a column and statues of Hungary’s founding chieftains and kings, between two art museums."
+   "description": "A wide square at the end of Andrássy Avenue, with a column and statues of Hungary’s founding chieftains and kings, between two art museums.",
+   "take": {
+    "text": "If you take the M1 metro to Heroes’ Square, notice how shallow its stations are compared with the city’s newer lines. The M1 is the oldest underground line in continental Europe."
+   }
   },
   {
    "id": "house-of-terror",
@@ -981,7 +984,10 @@
     "Dohány Street Synagogue",
     "Hungarian Jewish Museum (site of Herzl’s birthplace)"
    ],
-   "description": "Europe’s largest synagogue, with the Hungarian Jewish Museum next door and a Holocaust memorial garden behind."
+   "description": "Europe’s largest synagogue, with the Hungarian Jewish Museum next door and a Holocaust memorial garden behind.",
+   "take": {
+    "text": "Going inside the synagogue is pricey, but the architecture is stunning, so it’s worth seeing from the outside no matter what."
+   }
   },
   {
    "id": "great-market-hall",
@@ -1182,7 +1188,10 @@
    "places": [
     "National Museum of Ireland – Archaeology"
    ],
-   "description": "Ireland’s archaeology museum on Kildare Street, with prehistoric gold, Viking finds and bog bodies."
+   "description": "Ireland’s archaeology museum on Kildare Street, with prehistoric gold, Viking finds and bog bodies.",
+   "take": {
+    "text": "Admission is free, so it’s worth popping in even for a short visit. Don’t miss the bog bodies, some of them thousands of years old."
+   }
   },
   {
    "id": "trinity-college",
@@ -1192,7 +1201,10 @@
     "Book of Kells, Old Library, Trinity College",
     "Trinity College"
    ],
-   "description": "Ireland’s oldest university, founded in 1592. Its Old Library holds the Book of Kells, a medieval illuminated gospel book."
+   "description": "Ireland’s oldest university, founded in 1592. Its Old Library holds the Book of Kells, a medieval illuminated gospel book.",
+   "take": {
+    "text": "The college offers excellent student-led walking tours. Book in advance."
+   }
   },
   {
    "id": "spire",
@@ -1210,7 +1222,10 @@
    "places": [
     "General Post Office (GPO)"
    ],
-   "description": "Dublin’s main post office, headquarters of the rebels in the 1916 Easter Rising. A museum inside tells the story."
+   "description": "Dublin’s main post office, headquarters of the rebels in the 1916 Easter Rising. A museum inside tells the story.",
+   "take": {
+    "text": "The museum inside the GPO explains Irish history vividly, with an emphasis on the 1916 Easter Rising, which set Ireland on the road to independence."
+   }
   },
   {
    "id": "henrietta-street",
@@ -1228,7 +1243,10 @@
    "places": [
     "The Cobblestone pub, Smithfield"
    ],
-   "description": "A pub in Smithfield known for its nightly traditional Irish music sessions."
+   "description": "A pub in Smithfield known for its nightly traditional Irish music sessions.",
+   "take": {
+    "text": "It gets a bit crowded and touristy at times, but it’s a delightful pub for relaxing with a Guinness while listening to traditional Irish music."
+   }
   },
   {
    "id": "st-stephens-green",
@@ -4548,7 +4566,10 @@
     "Minčeta Tower"
    ],
    "description": "Stone walls nearly two kilometers long around the old town, entered from the west through Pile Gate and topped by the round Minčeta Tower.",
-   "wikipedia": "Walls of Dubrovnik"
+   "wikipedia": "Walls of Dubrovnik",
+   "take": {
+    "text": "Don’t rush the city walls. You could make it all the way around in less than an hour, but a much slower meander is immensely pleasant."
+   }
   },
   {
    "id": "old-port",
@@ -4580,7 +4601,10 @@
    "description": "A fort on Mount Srđ above the city, built by the French in the early 1800s. It was a key defensive point during the 1991–92 siege.",
    "wikipedia": "Tvrđava Imperial",
    "wikipediaLang": "hr",
-   "photoSearch": true
+   "photoSearch": true,
+   "take": {
+    "text": "Consider taking the cable car up and hiking back down. The trail is very exposed, though, so avoid hiking when it’s hot and sunny."
+   }
   },
   {
    "id": "fort-lovrijenac",
