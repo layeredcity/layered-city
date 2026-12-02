@@ -1,4 +1,4 @@
-// Renders a quiz-style reel: node render-quiz.mjs <reel.json> <photo> <flyFramesDir> <voiceDir> <outDir> [stills at t...]
+// Renders a quiz-style reel: node render-quiz.mjs <reel.json> <photo> <flyFramesDir> <voiceDir|-> <outDir> [stills at t...]
 // A question with three options and a countdown, the reveal, the map, the
 // explanation, the media card, and the end card. Scene lengths follow the
 // narration (scripts/reel-voice.mjs), and the Threads chime opens and closes it.
@@ -12,7 +12,12 @@ const here = path.dirname(new URL(import.meta.url).pathname)
 const FPS = 30
 const fly = fs.readdirSync(flyDir).filter(f => f.endsWith('.jpg')).sort()
 const FLY = fly.length / FPS
-const voice = JSON.parse(fs.readFileSync(path.join(voiceDir, 'index.json'), 'utf8'))
+// With no voice folder ("-"), the lines in the config set the pace at a reading
+// speed, and only the chime is heard.
+const SILENT = voiceDir === '-'
+const voice = SILENT
+  ? R.voice.map((v, n) => ({ n, scene: v.scene, seconds: v.text.split(/\s+/).length / 2.6 + 0.4 }))
+  : JSON.parse(fs.readFileSync(path.join(voiceDir, 'index.json'), 'utf8'))
 const dur = k => voice.filter(v => v.scene === k).reduce((a, v) => a + v.seconds, 0)
 const CHIME_FILE = path.join(here, '..', '..', 'public', 'audio', 'chime.mp3'), CHIME = 3.03, CHIME_LEAD = 2.0
 const COUNT = 4.0 // seconds of countdown before the answer
@@ -176,16 +181,16 @@ const silent = path.join(out, `${R.slug}-silent.mp4`)
 execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', path.join(out, 'list.txt'), '-c', 'copy', '-movflags', '+faststart', silent])
 {
   // Each line at its start time, plus the chime at the open and the close.
-  const ins = [], f = []
-  voice.forEach((v, i) => {
+  const ins = [], f = [], spoken = SILENT ? [] : voice
+  spoken.forEach((v, i) => {
     ins.push('-i', path.join(voiceDir, `${v.n}.mp3`)); const ms = Math.round(start[v.scene] * 1000)
     f.push(`[${i + 1}:a]aresample=48000,adelay=${ms}|${ms}[v${i}]`)
   })
-  const n = voice.length
+  const n = spoken.length
   ins.push('-i', CHIME_FILE, '-i', CHIME_FILE)
   f.push(`[${n + 1}:a]aresample=48000,volume=0.8[c0]`)
   const co = Math.round(CHIME_OUT * 1000); f.push(`[${n + 2}:a]aresample=48000,volume=0.8,adelay=${co}|${co}[c1]`)
-  f.push(`${voice.map((_, i) => `[v${i}]`).join('')}[c0][c1]amix=inputs=${n + 2}:normalize=0,apad,atrim=end=${S.end.toFixed(3)}[a]`)
+  f.push(`${spoken.map((_, i) => `[v${i}]`).join('')}[c0][c1]amix=inputs=${n + 2}:normalize=0,apad,atrim=end=${S.end.toFixed(3)}[a]`)
   const tmp = path.join(out, `${R.slug}.tmp.mp4`)
   execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', silent, ...ins, '-filter_complex', f.join(';'), '-map', '0:v', '-map', '[a]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '160k', '-ac', '2', '-movflags', '+faststart', tmp])
   fs.renameSync(tmp, path.join(out, `${R.slug}.mp4`))

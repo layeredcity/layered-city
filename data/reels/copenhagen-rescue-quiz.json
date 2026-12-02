@@ -1,0 +1,64 @@
+{
+  "slug": "copenhagen-rescue-quiz",
+  "format": "quiz",
+  "city": "Copenhagen",
+  "year": "1943",
+  "title": "The rescue of the Danish Jews",
+  "place": "Danish Jewish Museum",
+  "question": "In three weeks, about 7,000 Danish Jews escaped the Nazis. How?",
+  "options": [
+    "Forged Swedish passports",
+    "Small boats to Sweden",
+    "Trains to Switzerland"
+  ],
+  "answer": 1,
+  "answerName": "Across the Øresund, a few at a time",
+  "explanation": "A German official leaked the date of the planned roundup, and word spread through synagogues, hospitals, and neighbors. Ordinary Danes hid Jewish families in their homes, then fishermen took them across the Øresund, the strait to neutral Sweden, a few at a time. About 7,000 escaped, more than 95 percent of Denmark’s Jews.",
+  "kind": "Podcast",
+  "show": "Witness History",
+  "publisher": "BBC World Service",
+  "episode": "The rescue of the Danish Jews",
+  "minutes": 8,
+  "photo": "copenhagen-rescue-quiz-photo.jpg",
+  "fly": "copenhagen-rescue-quiz-fly.mp4",
+  "channelImage": "copenhagen-rescue-quiz-channel.png",
+  "photoCredit": "Painting: Johan Neumann, Summer Afternoon in Gilleleje Harbor, public domain, via Wikimedia Commons",
+  "url": "layeredcity.com/copenhagen",
+  "voice": [
+    {
+      "who": "m",
+      "scene": "q",
+      "text": "Copenhagen, 1943. In three weeks, about 7,000 Danish Jews escaped the Nazis. How?"
+    },
+    {
+      "who": "m",
+      "scene": "q2",
+      "text": "Forged Swedish passports? Small boats to Sweden? Or trains to Switzerland?"
+    },
+    {
+      "who": "m",
+      "scene": "r",
+      "text": "The answer: small boats, across the strait to neutral Sweden."
+    },
+    {
+      "who": "m",
+      "scene": "b",
+      "text": "The Danish Jewish Museum tells the story here, in Copenhagen."
+    },
+    {
+      "who": "f",
+      "scene": "c",
+      "text": "A German official leaked the date of the planned roundup, and word spread through synagogues, hospitals, and neighbors. Ordinary Danes hid Jewish families in their homes, then fishermen took them across the Øresund, the strait to neutral Sweden, a few at a time. About 7,000 escaped, more than 95 percent of Denmark’s Jews."
+    },
+    {
+      "who": "m",
+      "scene": "d",
+      "text": "Hear the whole story in an eight-minute episode of Witness History, from the BBC World Service."
+    },
+    {
+      "who": "f",
+      "scene": "e",
+      "text": "Layered City is the guidebook companion for curious travelers in Europe. Find more stories from Copenhagen at layeredcity dot com."
+    }
+  ]
+}
