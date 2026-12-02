@@ -14,6 +14,11 @@ for (const l of lines) {
     const r = await fetch(u, { headers: { 'User-Agent': 'LayeredCityReels/1.0 (https://layeredcity.com)' } })
     if (r.ok) { fs.writeFileSync(`data/reels/${slug}-photo.jpg`, Buffer.from(await r.arrayBuffer())); console.log(`::notice::${slug}-photo.jpg`) }
     else console.log(`::error::${slug} photo: ${r.status}`)
+    // Its author and license, for the on-screen credit.
+    const m = await (await fetch(`https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=extmetadata&titles=${encodeURIComponent('File:' + photo.replace(/^File:/, ''))}`, { headers: { 'User-Agent': 'LayeredCityReels/1.0 (https://layeredcity.com)' } })).json()
+    const md = Object.values(m.query?.pages || {})[0]?.imageinfo?.[0]?.extmetadata || {}
+    const strip = h => (h || '').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim()
+    fs.writeFileSync(`data/reels/${slug}-photo.json`, JSON.stringify({ file: photo, artist: strip(md.Artist?.value), license: md.LicenseShortName?.value || '' }, null, 1) + '\n')
   }
   for (const [name, zoom] of [['wide', 4.6], ['mid', 10.5], ['close', 15.2]]) {
     const url = `https://api.mapbox.com/styles/v1/${style}/static/${lon},${lat},${zoom},0/540x960@2x?access_token=${T}&logo=false&attribution=false`
