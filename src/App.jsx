@@ -164,6 +164,9 @@ function sectionLine(filter, count, city) {
   if (count === 0) return 'Coming soon'
   const unit = count === 1 ? filter.unitSingular : filter.unitPlural
   if (filter.words) return `${count} ${unit} in ${cityLanguage(city.name) || city.name}`
+  // Shorter lines for the two longest, so they fit on one line in the panel.
+  if (filter.landmarks) return `${count} notable ${count === 1 ? 'place' : 'places'} in ${city.name}`
+  if (filter.threads) return `${count} that ${count === 1 ? 'passes' : 'pass'} through ${city.name}`
   return `${count} ${unit} ${SECTION_CONNECTOR[filter.label] || 'about'} ${city.name}`
 }
 
