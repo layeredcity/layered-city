@@ -13,8 +13,24 @@ const client = {
   getEntries: async query => smartenEntries(await rawClient.getEntries(query)),
 }
 
+// Contentful's content is copied into the site (public/content/, written by
+// scripts/snapshot-content.mjs and refreshed every two hours when it changes),
+// so a visit normally makes no Contentful calls at all. Each loader reads the
+// copy first and only asks Contentful live when the copy is missing, such as in
+// local development or for a city added since the last copy.
+const copies = {}
+function fromCopy(path) {
+  if (!(path in copies)) {
+    copies[path] = fetch(`/content/${path}`)
+      .then(r => (r.ok ? r.json() : null))
+      .then(j => (j && Array.isArray(j.items) ? smartenEntries(j) : null))
+      .catch(() => null) // a missing file comes back as the app's HTML page
+  }
+  return copies[path]
+}
+
 export async function fetchCities() {
-  const res = await client.getEntries({
+  const res = (await fromCopy('cities.json')) || await client.getEntries({
     content_type: 'city',
     order: 'fields.cityName',
     limit: 200,
@@ -29,6 +45,9 @@ export async function fetchCities() {
     heroImage: item.fields.cityHeroImage?.fields?.file?.url
       ? 'https:' + item.fields.cityHeroImage.fields.file.url
       : null,
+    // Our own copies of the hero image (public/heroes/), when there are any.
+    heroLarge: item.fields._heroLarge || null,
+    heroThumb: item.fields._heroThumb || null,
     quote: item.fields.cityQuote,
     quoteAttribution: item.fields.cityQuoteAttribution,
     mapHeight: item.fields.cityMapHeight,
@@ -69,7 +88,7 @@ export async function fetchWordsForCity(cityName) {
 // dish outlives the restaurants that serve it — so these never reach the map.
 // Ordered by the curated listOrder, with any unordered dish falling to the end.
 export async function fetchFoodsForCity(cityId, cityName) {
-  const res = await client.getEntries({
+  const res = (await fromCopy(`foods/${cityId}.json`)) || await client.getEntries({
     content_type: 'food',
     'fields.relatedCity.sys.id': cityId,
     limit: 200,
@@ -102,8 +121,9 @@ export async function fetchFoodsForCity(cityId, cityName) {
 export async function fetchStoriesForCity(cityId) {
   // Paged: London is past 500 stories, the most one request can return
   // with linked entries included.
-  const items = []
-  for (let skip = 0; ; ) {
+  const copy = await fromCopy(`stories/${cityId}.json`)
+  const items = copy ? [...copy.items] : []
+  for (let skip = 0; !copy; ) {
     const res = await client.getEntries({
       content_type: 'story',
       'fields.relatedCity.sys.id': cityId,
@@ -123,9 +143,11 @@ export async function fetchStoriesForCity(cityId) {
 
 // Specific stories by ID, in the order given (for cross-city threads).
 export async function fetchStoriesByIds(ids) {
-  const items = []
-  for (let i = 0; i < ids.length; i += 100) {
-    const res = await client.getEntries({ content_type: 'story', 'sys.id[in]': ids.slice(i, i + 100).join(','), limit: 100, include: 2 })
+  const copy = await fromCopy('thread-stories.json')
+  const items = copy ? copy.items.filter(it => ids.includes(it.sys.id)) : []
+  const missing = ids.filter(id => !items.some(it => it.sys.id === id))
+  for (let i = 0; i < missing.length; i += 100) {
+    const res = await client.getEntries({ content_type: 'story', 'sys.id[in]': missing.slice(i, i + 100).join(','), limit: 100, include: 2 })
     items.push(...res.items)
   }
   const byId = Object.fromEntries(items.map(it => [it.sys.id, mapStory(it)]))

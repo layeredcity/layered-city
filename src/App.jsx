@@ -1828,7 +1828,7 @@ function HeroImg({ src, alt }) {
 }
 
 function CityHero({ city }) {
-  const targetSrc = city.heroImage ? city.heroImage + '?w=840&h=560&fit=fill' : null
+  const targetSrc = city.heroLarge || (city.heroImage ? city.heroImage + '?w=840&h=560&fit=fill' : null)
   const [layers, setLayers] = useState([{ key: city.id, src: targetSrc, name: city.name, country: city.country }])
 
   useEffect(() => {
@@ -2378,7 +2378,7 @@ export default function App() {
             >
               <div className="city-item__thumb-wrap">
                 {city.heroImage
-                  ? <img className="city-item__thumb" src={city.heroImage + '?w=128&h=128&fit=fill'} alt={city.name} />
+                  ? <img className="city-item__thumb" src={city.heroThumb || city.heroImage + '?w=128&h=128&fit=fill'} alt={city.name} />
                   : <div className="city-item__thumb city-item__thumb--placeholder">?</div>
                 }
               </div>

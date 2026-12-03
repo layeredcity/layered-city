@@ -1,0 +1,47 @@
+# Copies Contentful's content into the site every two hours, when it has
+# changed, and redeploys. See scripts/snapshot-content.mjs. The Contentful
+# settings are read from the site's environment variables on Netlify.
+# Run it by hand (with "force") right after publishing, to skip the wait.
+name: Snapshot content
+on:
+  schedule:
+    - cron: '17 */2 * * *'
+  workflow_dispatch:
+    inputs:
+      force:
+        description: Copy even if nothing seems to have changed
+        type: boolean
+        default: false
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: snapshot-content
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    env:
+      NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
+      NETLIFY_SITE_ID: ${{ secrets.NETLIFY_SITE_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Copy content
+        run: |
+          export VITE_CONTENTFUL_SPACE="$(npx -y netlify-cli env:get VITE_CONTENTFUL_SPACE --context production)"
+          export VITE_CONTENTFUL_TOKEN="$(npx -y netlify-cli env:get VITE_CONTENTFUL_TOKEN --context production)"
+          FORCE=${{ inputs.force && '1' || '' }} node scripts/snapshot-content.mjs
+      - name: Commit and redeploy
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add public/content public/heroes data/content-meta.json
+          git diff --cached --quiet && exit 0
+          git config user.name "Layered City content"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Content snapshot"
+          git pull --rebase origin main
+          git push origin HEAD:main
+          # Pushes made with this token don't start other workflows, so ask for the deploy.
+          gh workflow run deploy.yml --ref main

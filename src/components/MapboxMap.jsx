@@ -250,7 +250,7 @@ export default function MapboxMap({ city, cities, allStories, stories, omdbCache
         // Inner: we control visuals + hover transitions here
         const inner = document.createElement('div')
         inner.className = 'city-marker'
-        if (c.heroImage) inner.style.backgroundImage = `url(${c.heroImage}?w=96&h=96&fit=fill)`
+        if (c.heroImage) inner.style.backgroundImage = `url(${c.heroThumb || c.heroImage + '?w=96&h=96&fit=fill'})`
         else inner.style.backgroundColor = '#153B8F'
 
         const overlay = document.createElement('div')
