@@ -1,9 +1,9 @@
 // The About tab, as an FAQ. Each entry is a question and a one-paragraph answer.
 // `report: true` puts the Report a problem form under that answer.
 // {cities} is replaced with the live number of cities.
-// `tip: true` adds the tip button under that answer. The entry stays hidden
-// until TIP_URL is set (a Ko-fi or Buy Me a Coffee page).
+// The tip jar: a callout at the top of the About tab, linking to this page.
 export const TIP_URL = 'https://ko-fi.com/layeredcity'
+export const TIP_TEXT = 'Layered City is free, has no ads, and I plan to keep it that way. If it makes your travel life better, consider leaving a small tip, which helps cover the services that run it, like the maps and the narration.'
 
 export default [
   {
@@ -59,13 +59,6 @@ export default [
     paragraphs: [
       'No. When I first built it in 2020, I hoped it would become one. This time I’m making it for myself. It covers what I want to know when I visit a place. I travel a lot, so I suspect other travelers will find it useful too. That would be great, but wide appeal isn’t the goal.',
     ],
-  },
-  {
-    heading: 'Can I support it?',
-    paragraphs: [
-      'Yes, if you’d like to. Layered City is free, has no ads, and will stay that way. If it made a trip better, you can leave a small tip. It helps cover the services that run it, like the maps and the narration.',
-    ],
-    tip: true,
   },
   {
     heading: 'What are threads?',

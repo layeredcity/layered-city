@@ -16,7 +16,7 @@ import ThreadView from './components/ThreadView'
 import THREADS_DATA from './data/threads.json'
 import { smartQuotes } from './utils/smartQuotes'
 import THREAD_PHOTOS from './data/thread-photos.json'
-import ABOUT, { TIP_URL } from './data/about'
+import ABOUT, { TIP_URL, TIP_TEXT } from './data/about'
 import { trackPageview } from './utils/analytics'
 import { MUSIC_GLYPH_PATH, MUSIC_GLYPH_VIEWBOX } from './mediaGlyphs'
 import { sizedAsset, squareAsset } from './utils/images'
@@ -2418,12 +2418,17 @@ export default function App() {
           </>)}
           {leftTab === 'about' && (
             <div className="about">
-              {ABOUT.filter(sec => !sec.tip || TIP_URL).map((sec, i) => (
+              {TIP_URL && (
+                <div className="about__tipbox">
+                  <p>{TIP_TEXT}</p>
+                  <a className="about__tip" href={TIP_URL} target="_blank" rel="noopener noreferrer">Leave a tip</a>
+                </div>
+              )}
+              {ABOUT.map((sec, i) => (
                 <section key={i} className="about__section">
                   {sec.heading && <h2 className="about__heading">{sec.heading}</h2>}
                   {sec.paragraphs.map((p, j) => <p key={j} className="about__p">{p.replace('{cities}', cities.length || 'dozens of')}</p>)}
                   {sec.report && <ReportProblem label="Report a problem" />}
-                  {sec.tip && <a className="about__tip" href={TIP_URL} target="_blank" rel="noopener noreferrer">Leave a tip</a>}
                 </section>
               ))}
               <div className="about__photos">
