@@ -1,12 +1,12 @@
 {
  "threads": {
-  "leonardo": null,
-  "michelangelo": null,
-  "caravaggio": null,
-  "dutch-golden-age": null,
+  "leonardo": "2026-12-03",
+  "michelangelo": "2026-12-03",
+  "caravaggio": "2026-12-03",
+  "dutch-golden-age": "2026-12-03",
   "impressionists": "2026-11-20",
-  "van-gogh": null,
-  "picasso": null,
+  "van-gogh": "2026-12-03",
+  "picasso": "2026-12-03",
   "opera": null,
   "mozart": null,
   "songs-of-longing": null,
@@ -67,8 +67,8 @@
   "olympics": null
  },
  "cities": {
-  "Amsterdam": null,
-  "Athens": null,
+  "Amsterdam": "2026-12-03",
+  "Athens": "2026-12-03",
   "Barcelona": null,
   "Belfast": null,
   "Belgrade": null,
@@ -105,5 +105,20 @@
   "Warsaw": null,
   "Zurich": null
  },
- "runs": []
+ "runs": [
+  {
+   "date": "2026-12-03",
+   "report": "reports/2026-12.md",
+   "threads": 6,
+   "cities": [
+    "Amsterdam",
+    "Athens"
+   ],
+   "brokenLinks": 67,
+   "threadErrors": 5,
+   "threadEdits": 0,
+   "descriptionErrors": 10,
+   "note": "Thread edits paused until 2026-12-17 (ElevenLabs credits); fixes listed in report."
+  }
+ ]
 }
