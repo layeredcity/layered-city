@@ -1,3 +1,5 @@
 touch to re-run the shortlist workflow
-round=2
-cities=Milan,Warsaw,Belfast,Liverpool,Glasgow,Vienna
+round=1
+cities=Granada,Porto,Bordeaux,Lyon,Nice,Bruges,Salzburg,Ljubljana,Dubrovnik,Sarajevo,Sofia,Valletta,Vilnius,Riga,Tallinn
+out=shortlist-new-cities.json
+count=6

@@ -24,7 +24,8 @@ const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..')
 const ROUND = Number(process.env.ROUND || 1)
 const ONLY = (process.env.CITIES || '').split(',').map(s => s.trim()).filter(Boolean)
 const COUNT = Number(process.env.COUNT || (ROUND > 1 ? 10 : 6))
-const OUT = path.join(ROOT, 'voices', ROUND > 1 ? `shortlist-round${ROUND}.json` : 'shortlist.json')
+// OUT=name.json writes somewhere else (so a run for new cities leaves shortlist.json alone).
+const OUT = path.join(ROOT, 'voices', process.env.OUT || (ROUND > 1 ? `shortlist-round${ROUND}.json` : 'shortlist.json'))
 const PREVIOUS = ROUND > 1 ? JSON.parse(await fs.readFile(path.join(ROOT, 'voices', 'chosen.json'), 'utf8')) : {}
 
 // lang: ISO 639-1 for the library filter. locales: preferred locale(s), best
@@ -67,6 +68,22 @@ export const CITY_VOICES = {
   Belfast:    { lang: 'en', locales: ['en-GB', 'en-IE'], local: ['belfast', 'northern irish', 'northern ireland', 'ulster', 'norn iron'], avoid: ['dublin', 'southern irish'] },
   Liverpool:  { lang: 'en', locales: ['en-GB'], local: ['liverpool', 'scouse', 'scouser', 'merseyside', 'liverpudlian'] },
   Glasgow:    { lang: 'en', locales: ['en-GB'], local: ['glasgow', 'glaswegian', 'weegie', 'west of scotland', 'scottish', 'scotland'] },
+  // The fifteen cities added in November 2026.
+  Granada:    { lang: 'es', locales: ['es-ES'], local: ['granada', 'andalusian', 'andaluz', 'andalucía', 'southern spain'] },
+  Porto:      { lang: 'pt', locales: ['pt-PT'], local: ['porto', 'oporto', 'northern portugal', 'portugal'] },
+  Bordeaux:   { lang: 'fr', locales: ['fr-FR'], local: ['bordeaux', 'gironde', 'south-west', 'sud-ouest'] },
+  Lyon:       { lang: 'fr', locales: ['fr-FR'], local: ['lyon', 'lyonnais'] },
+  Nice:       { lang: 'fr', locales: ['fr-FR'], local: ['niçois', 'riviera', 'côte d', 'provence', 'southern france'] },
+  Bruges:     { lang: 'nl', locales: ['nl-BE'], local: ['flemish', 'vlaams', 'belgian', 'belgium', 'bruges', 'brugge'] },
+  Salzburg:   { lang: 'de', locales: ['de-AT'], local: ['salzburg', 'austrian', 'österreich', 'austria'] },
+  Ljubljana:  { lang: 'sl', locales: ['sl-SI'], local: ['ljubljana', 'slovenian', 'slovene', 'slovenia'] },
+  Dubrovnik:  { lang: 'hr', locales: ['hr-HR'], local: ['dubrovnik', 'dalmatian', 'dalmatia', 'croatian'] },
+  Sarajevo:   { lang: 'bs', locales: ['bs-BA'], local: ['sarajevo', 'bosnian', 'bosnia'] },
+  Sofia:      { lang: 'bg', locales: ['bg-BG'], local: ['sofia', 'bulgarian', 'bulgaria'] },
+  Valletta:   { lang: 'mt', locales: ['mt-MT'], local: ['malta', 'maltese', 'valletta'] },
+  Vilnius:    { lang: 'lt', locales: ['lt-LT'], local: ['vilnius', 'lithuanian', 'lithuania'] },
+  Riga:       { lang: 'lv', locales: ['lv-LV'], local: ['riga', 'rīga', 'latvian', 'latvia'] },
+  Tallinn:    { lang: 'et', locales: ['et-EE'], local: ['tallinn', 'estonian', 'estonia'] },
 }
 
 // Surface failures as GitHub check annotations (readable without log access).
