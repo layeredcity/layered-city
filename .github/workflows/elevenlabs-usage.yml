@@ -1,17 +1,12 @@
-# Prints the ElevenLabs plan and credit balance. Run by hand or by changing the script.
+# Prints how many ElevenLabs characters are left this billing period. Run by hand.
 name: ElevenLabs usage
-on:
-  workflow_dispatch: {}
-  push:
-    branches: [main]
-    paths: [scripts/elevenlabs-usage.mjs, .github/workflows/elevenlabs-usage.yml]
+on: workflow_dispatch
 jobs:
   usage:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with: { node-version: 22 }
-      - run: node scripts/elevenlabs-usage.mjs
+      - run: |
+          curl -s -H "xi-api-key: $KEY" https://api.elevenlabs.io/v1/user/subscription \
+            | python3 -c "import json,sys,datetime; d=json.load(sys.stdin); print('::notice::tier=%s used=%s limit=%s left=%s resets=%s' % (d.get('tier'), d.get('character_count'), d.get('character_limit'), d.get('character_limit',0)-d.get('character_count',0), datetime.datetime.utcfromtimestamp(d.get('next_character_count_reset_unix',0)).date()))"
         env:
-          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          KEY: ${{ secrets.ELEVENLABS_API_KEY }}
