@@ -54,6 +54,10 @@ const LANG = {
   Athens: 'el', Belgrade: 'sr', Prague: 'cs', 'Kraków': 'pl', Bucharest: 'ro', Budapest: 'hu', Istanbul: 'tr',
   London: 'en', Manchester: 'en', Edinburgh: 'en', Dublin: 'en',
   Milan: 'it', Warsaw: 'pl', Belfast: 'en', Liverpool: 'en', Glasgow: 'en',
+  Granada: 'es', Porto: 'pt', Bordeaux: 'fr', Lyon: 'fr', Nice: 'fr', Bruges: 'nl', Salzburg: 'de',
+  Ljubljana: 'sl', Dubrovnik: 'hr', Sarajevo: 'bs', Sofia: 'bg', Vilnius: 'lt', Riga: 'lv', Tallinn: 'et',
+  // Valletta has no entry: ElevenLabs has no Maltese language code, and the
+  // auditions sounded right without one.
 }
 
 const SPEED = Number(process.env.SPEED || 0.9)
