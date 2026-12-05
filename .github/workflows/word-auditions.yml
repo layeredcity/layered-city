@@ -1,0 +1,26 @@
+# Voice auditions for the newer cities' Words audio. See scripts/word-auditions.mjs.
+name: Word auditions
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  auditions:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: |
+          which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+          node scripts/word-auditions.mjs
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+      - run: |
+          git add voices/word-auditions voices/word-auditions.json
+          git diff --cached --quiet && exit 0
+          git config user.name "Layered City auditions"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Word auditions"
+          git pull --rebase origin main
+          git push origin HEAD:main
