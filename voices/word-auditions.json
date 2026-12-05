@@ -1,0 +1,987 @@
+{
+ "generated": "2026-12-05T17:14:33.268Z",
+ "characters": 2230,
+ "cities": {
+  "Granada": {
+   "lang": "es",
+   "phrases": [
+    "Malafollá",
+    "Buenos días",
+    "¿Habla inglés?"
+   ],
+   "candidates": [
+    {
+     "name": "Lourdes - Warm and Soothing",
+     "voice_id": "SbxCN6LQhBInYaeKjhhW",
+     "owner": "cd0ba35874d159af3689c45f3e9e0bc761d6270def6980183c3a62542d7b8a4c",
+     "gender": "female",
+     "accent": "andalusian",
+     "description": "Warm and clear female voice, with a friendly and natural tone. Ideal for narrations, empathetic characters, or approachable guides.",
+     "why": "shortlist",
+     "clips": [
+      "word-auditions/granada/1-1.mp3",
+      "word-auditions/granada/1-2.mp3",
+      "word-auditions/granada/1-3.mp3"
+     ],
+     "notes": []
+    },
+    {
+     "name": "Jacobo Montoro - Full and Gentle",
+     "voice_id": "syjZiIvIUSwKREBfMpKZ",
+     "owner": "72662d6c46d3bdad3f0f08a7e851c4869873a26d5d852113ef46f5c6674ac6b5",
+     "gender": "male",
+     "accent": "andalusian",
+     "description": "Warm middle-aged male voice with an accent from southern Spain. Perfect for narrative with a local spin. ",
+     "why": "shortlist",
+     "clips": [
+      "word-auditions/granada/2-1.mp3",
+      "word-auditions/granada/2-2.mp3",
+      "word-auditions/granada/2-3.mp3"
+     ],
+     "notes": []
+    },
+    {
+     "name": "David - Andalus Accent",
+     "voice_id": "LG5CpCuzWTE7pUsAnHo2",
+     "owner": "12ba516567d7adfc0220a912eb0009859a577a46d511f00a64400eeb1e6991c3",
+     "gender": "male",
+     "accent": "peninsular",
+     "description": "A male voice in his 30s with a clear, warm, and natural Spanish accent (Spain). Medium-low pitch, smooth and steady pacing, with a conversational and confident tone. Ideal for narration, tutorials, an",
+     "why": "library search “andaluz”",
+     "clips": [
+      "word-auditions/granada/3-1.mp3",
+      "word-auditions/granada/3-2.mp3",
+      "word-auditions/granada/3-3.mp3"
+     ],
+     "notes": []
+    }
+   ]
+  },
+  "Porto": {
+   "lang": "pt",
+   "phrases": [
+    "Tripeiro",
+    "Casa de banho",
+    "Desenrascanço"
+   ],
+   "candidates": [
+    {
+     "name": "Paulo Silva - European Portuguese ",
+     "voice_id": "FfDQWz2XO4Zsxl1uwh0e",
+     "owner": "a543067a34f9271f808a95397e7505448a3b24fe6c1e2a419b9b898b735eae70",
+     "gender": "male",
+     "accent": "european",
+     "description": "Native European Portuguese voice from Portugal. Natural, clear, and conversational delivery, suitable for narration, videos, documentaries, corporate content, e-learning, and AI assistants.",
+     "why": "shortlist",
+     "clips": [
+      "word-auditions/porto/1-1.mp3",
+      "word-auditions/porto/1-2.mp3",
+      "word-auditions/porto/1-3.mp3"
+     ],
+     "notes": []
+    },
+    {
+     "name": "Duarte - PT Portugal",
+     "voice_id": "5EWjeBc9XOoDy8z3vPcL",
+     "owner": "48ccff1f53369259f8bbe442f9f86bf110b36d8d6a31c074f752c61b9cfe9ea4",
+     "gender": "male",
+     "accent": "european",
+     "description": "A natural, conversational voice with an engaging narrative and polished commercial delivery.",
+     "why": "shortlist",
+     "clips": [
+      "word-auditions/porto/2-1.mp3",
+      "word-auditions/porto/2-2.mp3",
+      "word-auditions/porto/2-3.mp3"
+     ],
+     "notes": []
+    },
+    {
+     "name": "George Goodriver - Smooth, Deep",
+     "voice_id": "8foLU5173A87BIEcTMoJ",
+     "owner": "fb2014960240687ac0342d61835847e72b8ebc1fed7d0b874ce6dabaee97fbdb",
+     "gender": "male",
+     "accent": "european",
+     "description": "A deep, smooth male voice with calm, clear diction. It has a warm, low tone, a relaxed pace, and crisp pronunciation, with a Portuguese (from Portugal) accent. It sounds like a friendly radio host in the late afternoon or evening.\n",
+     "why": "shortlist",
+     "clips": [
+      "word-auditions/porto/3-1.mp3",
+      "word-auditions/porto/3-2.mp3",
+      "word-auditions/porto/3-3.mp3"
+     ],
+     "notes": []
+    },
+    {
+     "name": "Tiago - Warm, Natural",
+     "voice_id": "WiZaLVoDD2yE0Fxcw2Vv",
+     "owner": "0c98c574732680e63664c88d8632ae2618b7056279ec6d61a033ab5bc9c80722",
+     "gender": "male",
+     "accent": "european",
+     "description": "A natural and warm voice in European Portuguese, with an authentic accent from Portugal—not Brazil. Clear diction combined with a calm, confident pace makes it ideal for narration, audiobooks, explainer videos, advertisements, and online courses, including those aimed at a Brazilian audience. It sou",
+     "why": "shortlist",
+     "clips": [
+      "word-auditions/porto/4-1.mp3",
+      "word-auditions/porto/4-2.mp3",
+      "word-auditions/porto/4-3.mp3"
+     ],
+     "notes": []
+    }
+   ]
+  },
+  "Bordeaux": {
+   "lang": "fr",
+   "phrases": [
+    "Chocolatine",
+    "Au revoir",
+    "Parlez-vous anglais?"
+   ],
+   "candidates": [
+    {
+     "name": "Jeanne - Narrator",
+     "voice_id": "txtf1EDouKke753vN8SL",
+     "owner": "85f64c5f8e9cf621227b09e70bed0b907f8a46c588dbce53a739d8962b459656",
+     "gender": "female",
+     "accent": "parisian",
+     "description": "A young Parisian French woman's voice, perfect for your narrative, educational, and entertainment projects.",
+     "why": "shortlist",
+     "clips": [
+      "word-auditions/bordeaux/1-1.mp3",
+      "word-auditions/bordeaux/1-2.mp3",
+      "word-auditions/bordeaux/1-3.mp3"
+     ],
+     "notes": []
+    },
+    {
+     "name": "Maxime - Young and Casual",
+     "voice_id": "5Qfm4RqcAer0xoyWtoHC",
+     "owner": "355cfc2de86712c93ec39cf63479938de9cc11bb4a10635f5c2a9d75d54b5588",
+     "gender": "male",
+     "accent": "standard",
+     "description": " Young  French Male voice. Great for casual conversations.",
+     "why": "shortlist",
+     "clips": [
+      "word-auditions/bordeaux/2-1.mp3",
+      "word-auditions/bordeaux/2-2.mp3",
+      "word-auditions/bordeaux/2-3.mp3"
+     ],
+     "notes": []
+    },
+    {
+     "name": "Léo - Reassuring and Dynamic",
+     "voice_id": "AfbuxQ9DVtS4azaxN1W7",
+     "owner": "1897946a0a21780e68a5d62fac503bfc5d55ff36c865b7cad3febc06de287d2b",
+     "gender": "male",
+     "accent": "parisian",
+     "description": "Middle-aged French male voice with a light, engaging tone. Perfect for audioguides, narration, e-learning, and commercials.",
+     "why": "shortlist",
+     "clips": [
+      "word-auditions/bordeaux/3-1.mp3",
+      "word-auditions/bordeaux/3-2.mp3",
+      "word-auditions/bordeaux/3-3.mp3"
+     ],
+     "notes": []
+    }
+   ]
+  },
+  "Lyon": {
+   "lang": "fr",
+   "phrases": [
+    "Bouchon",
+    "Au revoir",
+    "Parlez-vous anglais?"
+   ],
+   "candidates": [
+    {
+     "name": "Anthony - Salesman",
+     "voice_id": "1EmYoP3UnnnwhlJKovEy",
+     "owner": "03f909ccf17eead379edff95c355a12015efd2e88022924c722fe34690329833",
+     "gender": "male",
+     "accent": "parisian",
+     "description": "Anthony is a French male voice, around 40 years old, with a frank, energetic, and engaging tone.\nOriginally from the Lyon countryside, his accent lends a touch of authenticity and closeness, perfect for establishing quick and natural contact.\nCreated by DataIPA, an expert in CRM and artificial intel",
+     "why": "shortlist",
+     "clips": [
+      "word-auditions/lyon/1-1.mp3",
+      "word-auditions/lyon/1-2.mp3",
+      "word-auditions/lyon/1-3.mp3"
+     ],
+     "notes": []
+    },
+    {
+     "name": "Muhammed - Warm French Narrator",
+     "voice_id": "XfZrgNZ4gYaZ7nOrzWtG",
+     "owner": "62f3b370f8a85de4fb7166c919c7566f4adbd93e026ec5c26a1dda20f13e8ddc",
+     "gender": "male",
+     "accent": "standard",
+     "description": "Warm, friendly, and natural French male voice from Lyon. Calm and reassuring tone, perfect for audiobooks, storytelling, narration, tutorials, podcasts, ads, and customer service messages.",
+     "why": "shortlist",
+     "clips": [
+      "word-auditions/lyon/2-1.mp3",
+      "word-auditions/lyon/2-2.mp3",
+      "word-auditions/lyon/2-3.mp3"
+     ],
+     "notes": []
+    },
+    {
+     "name": "Jeanne - Narrator",
+     "voice_id": "txtf1EDouKke753vN8SL",
+     "owner": "85f64c5f8e9cf621227b09e70bed0b907f8a46c588dbce53a739d8962b459656",
+     "gender": "female",
+     "accent": "parisian",
+     "description": "A young Parisian French woman's voice, perfect for your narrative, educational, and entertainment projects.",
+     "why": "shortlist",
+     "clips": [
+      "word-auditions/lyon/3-1.mp3",
+      "word-auditions/lyon/3-2.mp3",
+      "word-auditions/lyon/3-3.mp3"
+     ],
+     "notes": []
+    },
+    {
+     "name": "Maxime - Young and Casual",
+     "voice_id": "5Qfm4RqcAer0xoyWtoHC",
+     "owner": "355cfc2de86712c93ec39cf63479938de9cc11bb4a10635f5c2a9d75d54b5588",
+     "gender": "male",
+     "accent": "standard",
+     "description": " Young  French Male voice. Great for casual conversations.",
+     "why": "shortlist",
+     "clips": [
+      "word-auditions/lyon/4-1.mp3",
+      "word-auditions/lyon/4-2.mp3",
+      "word-auditions/lyon/4-3.mp3"
+     ],
+     "notes": []
+    }
+   ]
+  },
+  "Nice": {
+   "lang": "fr",
+   "phrases": [
+    "Nissart",
+    "La Prom’",
+    "Parlez-vous anglais?"
+   ],
+   "candidates": [
+    {
+     "name": "Jeanne - Narrator",
+     "voice_id": "txtf1EDouKke753vN8SL",
+     "owner": "85f64c5f8e9cf621227b09e70bed0b907f8a46c588dbce53a739d8962b459656",
+     "gender": "female",
+     "accent": "parisian",
+     "description": "A young Parisian French woman's voice, perfect for your narrative, educational, and entertainment projects.",
+     "why": "shortlist",
+     "clips": [
+      "word-auditions/nice/1-1.mp3",
+      "word-auditions/nice/1-2.mp3",
+      "word-auditions/nice/1-3.mp3"
+     ],
+     "notes": []
+    },
+    {
+     "name": "Maxime - Young and Casual",
+     "voice_id": "5Qfm4RqcAer0xoyWtoHC",
+     "owner": "355cfc2de86712c93ec39cf63479938de9cc11bb4a10635f5c2a9d75d54b5588",
+     "gender": "male",
+     "accent": "standard",
+     "description": " Young  French Male voice. Great for casual conversations.",
+     "why": "shortlist",
+     "clips": [
+      "word-auditions/nice/2-1.mp3",
+      "word-auditions/nice/2-2.mp3",
+      "word-auditions/nice/2-3.mp3"
+     ],
+     "notes": []
+    },
+    {
+     "name": "Léo - Reassuring and Dynamic",
+     "voice_id": "AfbuxQ9DVtS4azaxN1W7",
+     "owner": "1897946a0a21780e68a5d62fac503bfc5d55ff36c865b7cad3febc06de287d2b",
+     "gender": "male",
+     "accent": "parisian",
+     "description": "Middle-aged French male voice with a light, engaging tone. Perfect for audioguides, narration, e-learning, and commercials.",
+     "why": "shortlist",
+     "clips": [
+      "word-auditions/nice/3-1.mp3",
+      "word-auditions/nice/3-2.mp3",
+      "word-auditions/nice/3-3.mp3"
+     ],
+     "notes": []
+    }
+   ]
+  },
+  "Bruges": {
+   "lang": "nl",
+   "phrases": [
+    "Reien",
+    "Schild en vriend",
+    "Spreekt u Engels?"
+   ],
+   "candidates": [
+    {
+     "name": "Jeroen Vlaams - Warm & Friendly",
+     "voice_id": "Yv0oyZ3obP9foTH7emqG",
+     "owner": "864860a46c22868296076cfa17b0fd82d362b7dc3fa5033f9f98368461a15d44",
+     "gender": "male",
+     "accent": "flemish",
+     "description": "Warm, clear Flemish (Belgian Dutch) male voice. Native accent, standard Belgian Dutch. Well suited to e-learning, corporate narration, explainer videos and IVR.",
+     "why": "shortlist",
+     "clips": [
+      "word-auditions/bruges/1-1.mp3",
+      "word-auditions/bruges/1-2.mp3",
+      "word-auditions/bruges/1-3.mp3"
+     ],
+     "notes": []
+    },
+    {
+     "name": "Petra Vlaams - Energetic, Warm and Clear",
+     "voice_id": "ANHrhmaFeVN0QJaa0PhL",
+     "owner": "87aed88cb513cf964c48a16e804b33f69ce8abbd7f8934e5aa0bf3d8c9591242",
+     "gender": "female",
+     "accent": "flemish",
+     "description": "Professional Flemish female voice in Dutch with a focus on variation in the voice. Suitable for Narrations.",
+     "why": "shortlist",
+     "clips": [
+      "word-auditions/bruges/2-1.mp3",
+      "word-auditions/bruges/2-2.mp3",
+      "word-auditions/bruges/2-3.mp3"
+     ],
+     "notes": []
+    },
+    {
+     "name": "Gunther - Flemish Calm Narrator",
+     "voice_id": "AgeYjqDIfXtkcA3mOcsH",
+     "owner": "6b5eccc7a1488f6355fb04fe96e57f477c6ac8b3cfe876f5c938980d6605777a",
+     "gender": "male",
+     "accent": "flemish",
+     "description": "Warm and calm Belgian Dutch / Flemish male voice with a mature, trustworthy and conversational tone. Suitable for e-learning, corporate training, guided relaxation, meditation, audiobooks, museum audio guides, documentaries. Clear pronunciation, steady pacing and a natural, reassuring sound.",
+     "why": "shortlist",
+     "clips": [
+      "word-auditions/bruges/3-1.mp3",
+      "word-auditions/bruges/3-2.mp3",
+      "word-auditions/bruges/3-3.mp3"
+     ],
+     "notes": []
+    },
+    {
+     "name": "Dauphine - Soft, friendly, narrator",
+     "voice_id": "wwW0aOSbbYgXMec1zRTp",
+     "owner": "a7180411fa3bc878936b1f53d60732bad321eee978465914d8a5ad0fa439c171",
+     "gender": "female",
+     "accent": "flemish",
+     "description": "Soft, calm, professional, informative, friendly, neutral but warm, youthful, Flemish (native Belgian). Authentic Flemish. Ideal for instruction videos, corporate narration, non-fiction narration, audiobooks, podcasts, e-learning, news reading, professional explainers, meditation, customer service.So",
+     "why": "shortlist",
+     "clips": [
+      "word-auditions/bruges/4-1.mp3",
+      "word-auditions/bruges/4-2.mp3",
+      "word-auditions/bruges/4-3.mp3"
+     ],
+     "notes": []
+    }
+   ]
+  },
+  "Salzburg": {
+   "lang": "de",
+   "phrases": [
+    "Schnürlregen",
+    "Guten Morgen",
+    "Sprechen Sie Englisch?"
+   ],
+   "candidates": [
+    {
+     "name": "Peter - Calm Austrian dialect guy",
+     "voice_id": "FosrFSJcgFTol7FFvQXU",
+     "owner": "61bdf9421a2750e0eac8fefe65b7847f941ed7f09bf643c034413cdfd019445d",
+     "gender": "male",
+     "accent": "bavarian",
+     "description": "Austrian dialect, male voice from Upper Austria, Professional voice for television radio and phone support. Unique sound - made in \"Österreich\".",
+     "why": "shortlist",
+     "clips": [
+      "word-auditions/salzburg/1-1.mp3",
+      "word-auditions/salzburg/1-2.mp3",
+      "word-auditions/salzburg/1-3.mp3"
+     ],
+     "notes": []
+    },
+    {
+     "name": "Peter - Confident and Wise",
+     "voice_id": "LHOUp1qVxeUvxAUA7vdm",
+     "owner": "81e4e00fb39515c5979b6f192e4a20a823423300153a53a787f7e6272e228628",
+     "gender": "male",
+     "accent": "bavarian",
+     "description": "Support service representative voice, ideal for helpdesk or customer support roles. Spoken in Austrian German by Peter from Linz.\n\n",
+     "why": "shortlist",
+     "clips": [
+      "word-auditions/salzburg/2-1.mp3",
+      "word-auditions/salzburg/2-2.mp3",
+      "word-auditions/salzburg/2-3.mp3"
+     ],
+     "notes": []
+    },
+    {
+     "name": "SedaDa - Warm Austrian German Female",
+     "voice_id": "mekn71YL8kSYrEunOj4N",
+     "owner": "e733269255b8d188bd4c40acacebdf9df272413f5c1fff6ba085aaff24b85818",
+     "gender": "female",
+     "accent": "bavarian",
+     "description": "A warm, expressive, and naturally engaging German female voice with an Austrian touch. Especially strong in storytelling, with a dynamic vocal range that naturally shifts between higher and deeper tones depending on the mood.\n\nPerfect for storytelling, audiobooks, podcasts, commercials, social media",
+     "why": "shortlist",
+     "clips": [
+      "word-auditions/salzburg/3-1.mp3",
+      "word-auditions/salzburg/3-2.mp3",
+      "word-auditions/salzburg/3-3.mp3"
+     ],
+     "notes": []
+    },
+    {
+     "name": "Tom - Youthful  Austrian",
+     "voice_id": "r0AkgGRNBikUnbVKxtHG",
+     "owner": "c72a44e3d21f613712d24b387e9022a7fc04079fb53091364921868b163f3af5",
+     "gender": "male",
+     "accent": "bavarian",
+     "description": "Professional male German-speaking TV presenter and voice-over artist from Austria. Clear, confident and natural delivery with a subtle Austrian accent. Engaging, informative and conversational, with expressive intonation, natural pacing and occasional dry humor. Combines journalistic credibility wit",
+     "why": "shortlist",
+     "clips": [
+      "word-auditions/salzburg/4-1.mp3",
+      "word-auditions/salzburg/4-2.mp3",
+      "word-auditions/salzburg/4-3.mp3"
+     ],
+     "notes": []
+    }
+   ]
+  },
+  "Ljubljana": {
+   "lang": "sl",
+   "phrases": [
+    "Zmaj",
+    "Dobro jutro",
+    "Govorite angleško?"
+   ],
+   "candidates": [
+    {
+     "name": "Uros Novak ",
+     "voice_id": "aJsqu0q7bXgzYrPDRSFx",
+     "owner": "2cbcb2a35166148184826461f04fbf53f1e48abeb3461c66ebf6325948376c96",
+     "gender": "male",
+     "accent": "croatian",
+     "description": "Slovenian voice",
+     "why": "library search “slovenian”",
+     "clips": [
+      "word-auditions/ljubljana/1-1.mp3",
+      "word-auditions/ljubljana/1-2.mp3",
+      "word-auditions/ljubljana/1-3.mp3"
+     ],
+     "notes": []
+    },
+    {
+     "name": "Blax - Social media",
+     "voice_id": "6ETmeyp0auvyYlGqRmta",
+     "owner": "f481e45a9ae0d84470c4a05b7fb13ce920f09481a4bd00ae6b142f527669fced",
+     "gender": "male",
+     "accent": "polish",
+     "description": "Slovenian middle-aged man.",
+     "why": "library search “slovenian”",
+     "clips": [
+      "word-auditions/ljubljana/2-1.mp3",
+      "word-auditions/ljubljana/2-2.mp3",
+      "word-auditions/ljubljana/2-3.mp3"
+     ],
+     "notes": []
+    },
+    {
+     "name": "Simona - Calm, Warm Slovak Narrator",
+     "voice_id": "SAzAWOhLwXabwCCVMuBY",
+     "owner": "c0f637624607451d3f37b6d405f1682c9f47c56274eb09cd9f1a75f6a080551e",
+     "gender": "female",
+     "accent": "standard",
+     "description": "Warm, grounded native Slovak female contralto. Clean standard Slovak (spisovná slovenčina) with crisp diction and a calm, unhurried pace—built for documentaries, audiobooks, podcasts, and e-learning.",
+     "why": "library search “slovenščina”",
+     "clips": [
+      "word-auditions/ljubljana/3-1.mp3",
+      "word-auditions/ljubljana/3-2.mp3",
+      "word-auditions/ljubljana/3-3.mp3"
+     ],
+     "notes": []
+    },
+    {
+     "name": "Jovana",
+     "voice_id": "g8TYYIFt2Qo27yGQmTYq",
+     "owner": "64cbc624eb5aab4e95a968e1f41d75402277cca6e549036ed17e56ea33bbbc9e",
+     "gender": null,
+     "accent": null,
+     "description": "The voice chosen for Belgrade.",
+     "why": "fallback: Belgrade’s voice",
+     "clips": [
+      "word-auditions/ljubljana/4-1.mp3",
+      "word-auditions/ljubljana/4-2.mp3",
+      "word-auditions/ljubljana/4-3.mp3"
+     ],
+     "notes": []
+    }
+   ]
+  },
+  "Dubrovnik": {
+   "lang": "hr",
+   "phrases": [
+    "Fjaka",
+    "Dobro jutro",
+    "Govorite li engleski?"
+   ],
+   "candidates": [
+    {
+     "name": "Branimir - Professional Croatian Studio",
+     "voice_id": "WxQSzlR1UORgKEiMk1n4",
+     "owner": "d35f471ee00b946975162d1faf172bcee7f6f7d984b4e610aa553cd4e2488125",
+     "gender": "male",
+     "accent": "standard",
+     "description": "Crystal-clear, deep and articulate standard Croatian male voice. Recorded in a premium professional studio using high-end 48kHz/24-bit equipment. Perfectly suited for high-quality audiobooks, long-for",
+     "why": "library search “croatian”",
+     "clips": [
+      "word-auditions/dubrovnik/1-1.mp3",
+      "word-auditions/dubrovnik/1-2.mp3",
+      "word-auditions/dubrovnik/1-3.mp3"
+     ],
+     "notes": []
+    },
+    {
+     "name": "Ivan - Clear Croatian Narrator",
+     "voice_id": "jJ1MUnCKtrOI23TlUUHc",
+     "owner": "d710d47036837715426669ab81b50f9f67ee76ae61ba51c4285411cc26cc68d1",
+     "gender": "male",
+     "accent": "standard",
+     "description": "Male voice. Clear, friendly, and natural. Suitable for explanations, conversation, and storytelling—ranging from calm narration to energetic announcements.\n",
+     "why": "library search “croatian”",
+     "clips": [
+      "word-auditions/dubrovnik/2-1.mp3",
+      "word-auditions/dubrovnik/2-2.mp3",
+      "word-auditions/dubrovnik/2-3.mp3"
+     ],
+     "notes": []
+    },
+    {
+     "name": "Mihael - Croatian Radio TV host",
+     "voice_id": "jVBTQrP67HZEE22UqQGF",
+     "owner": "2ad1b5a93c244ab946b6d5f48b1aae8d33ef43e9010ccf3a43828448f9f8c159",
+     "gender": "male",
+     "accent": "standard",
+     "description": "Young, energetic Croatian voice over suitable for promos, radio, TV, online promotions.",
+     "why": "library search “croatian”",
+     "clips": [
+      "word-auditions/dubrovnik/3-1.mp3",
+      "word-auditions/dubrovnik/3-2.mp3",
+      "word-auditions/dubrovnik/3-3.mp3"
+     ],
+     "notes": []
+    },
+    {
+     "name": "Nikola - Balkan (Serbian, Croatian)",
+     "voice_id": "DAGnQ7r9sMtV0Q44g1Mi",
+     "owner": "b4e0ce1c9138e7332bdfe293cb586a1fe0973448dbbc87b5a2d8e018cd8df112",
+     "gender": "male",
+     "accent": null,
+     "description": "Professional Serbian male voice with a deep, authoritative, and calm tone. Perfect for Balkan languages like Serbian, Croatian, Bosnian, and Montenegrin. Designed for Finance, Psychology, Social Media",
+     "why": "library search “croatian”",
+     "clips": [
+      "word-auditions/dubrovnik/4-1.mp3",
+      "word-auditions/dubrovnik/4-2.mp3",
+      "word-auditions/dubrovnik/4-3.mp3"
+     ],
+     "notes": []
+    }
+   ]
+  },
+  "Sarajevo": {
+   "lang": "bs",
+   "phrases": [
+    "Merak",
+    "Dobro jutro",
+    "Govorite li engleski?"
+   ],
+   "candidates": [
+    {
+     "name": "Maja - Engaging, Narrative",
+     "voice_id": "0jvpZ98RZwx5FBOSZAc3",
+     "owner": "4d28a1a339a933c1414a2f976cf1eb5c1940a657a383ace6db76844947f736cf",
+     "gender": "female",
+     "accent": "standard",
+     "description": "A young female voice for engaging narrations and audiobooks. Perfect for Balkan languages like Croatian, Serbian, Bosnian and Montenegrin and English with Slavic or Eastern European accent. ",
+     "why": "library search “bosnian”",
+     "clips": [
+      "word-auditions/sarajevo/1-1.mp3",
+      "word-auditions/sarajevo/1-2.mp3",
+      "word-auditions/sarajevo/1-3.mp3"
+     ],
+     "notes": []
+    },
+    {
+     "name": "Slobodan - Persuasive, Narrative",
+     "voice_id": "adxhr4Ei7ASJ3Cz7fxwX",
+     "owner": "0b4880fdbf6492bd57a4243bbb65784b937de4b794a615cbf5b58673396e066a",
+     "gender": "male",
+     "accent": null,
+     "description": "A calm voice with Serbian accent, being steady with clarity. Ideal for narrating Croatian/Bosnian or Serbian language.",
+     "why": "library search “bosnian”",
+     "clips": [
+      "word-auditions/sarajevo/2-1.mp3",
+      "word-auditions/sarajevo/2-2.mp3",
+      "word-auditions/sarajevo/2-3.mp3"
+     ],
+     "notes": []
+    },
+    {
+     "name": "Milena - Female Balkan Premium ",
+     "voice_id": "7IVTG9LKLYndnFiFDLU2",
+     "owner": "67867c7fe1642c70856b7a8445f7926fbc5e5ae9bcfd036c314f0b58b1ac6163",
+     "gender": "female",
+     "accent": null,
+     "description": "Professional Serbian (Balkan) female voice with a clear, confident, and calm tone.\n\nIdeal for content, educational videos, and voiceovers across Serbian, Croatian, Bosnian, and Montenegrin.",
+     "why": "library search “bosnian”",
+     "clips": [
+      "word-auditions/sarajevo/3-1.mp3",
+      "word-auditions/sarajevo/3-2.mp3",
+      "word-auditions/sarajevo/3-3.mp3"
+     ],
+     "notes": []
+    },
+    {
+     "name": "Tomislav - Calm, Clear and Narrative",
+     "voice_id": "O9XgmQnaZveORWl6mTHm",
+     "owner": "2d3604d2b88a7ab4f5ff5bba9dc5f8dadc5a33f41ca5f48484a32634979da83b",
+     "gender": "male",
+     "accent": "standard",
+     "description": "A calm voice with Croatian accent. Steady and clear. Great for stories and conversations. Ideal for Balkan languages (Croatian, Serbian, Bosnian).",
+     "why": "library search “bosnian”",
+     "clips": [
+      "word-auditions/sarajevo/4-1.mp3",
+      "word-auditions/sarajevo/4-2.mp3",
+      "word-auditions/sarajevo/4-3.mp3"
+     ],
+     "notes": []
+    }
+   ]
+  },
+  "Sofia": {
+   "lang": "bg",
+   "phrases": [
+    "Мартеница",
+    "Имен ден",
+    "Говорите ли английски?"
+   ],
+   "candidates": [
+    {
+     "name": "Peter K - Warm, Round, and Smooth",
+     "voice_id": "406EiNlYvqFqcz3vsnOm",
+     "owner": "18bd7dae2ae4bf50d2b9dc7ba891393412f2a6905469810034aa31c3ecb7a31a",
+     "gender": "male",
+     "accent": "sofia",
+     "description": "Bulgarian, middle-aged man with a slight hoarseness in his thick voice. Good for Bulgarian, English, Spanish, and German voiceovers.",
+     "why": "shortlist",
+     "clips": [
+      "word-auditions/sofia/1-1.mp3",
+      "word-auditions/sofia/1-2.mp3",
+      "word-auditions/sofia/1-3.mp3"
+     ],
+     "notes": []
+    },
+    {
+     "name": "Monica - Bulgarian",
+     "voice_id": "cTXJb50tSXn699uH54p6",
+     "owner": "176689bc31db8ea2200a5efde279d4aa91de7f6234aa6ca06a8e32259ac8c786",
+     "gender": "female",
+     "accent": "sofia",
+     "description": "Calm and trustworthy female voice for healthcare and hospital communication. Clear, warm, and reassuring tone, suitable for patient guidance and long conversations.",
+     "why": "shortlist",
+     "clips": [
+      "word-auditions/sofia/2-1.mp3",
+      "word-auditions/sofia/2-2.mp3",
+      "word-auditions/sofia/2-3.mp3"
+     ],
+     "notes": []
+    },
+    {
+     "name": "Georgi - Tender, Rich, and Reassuring",
+     "voice_id": "31jwlwrRwpOA5yGuVAby",
+     "owner": "22275fec1c3263b51e52f2bcdd987438e090e640e15711a61b193b164864e8d2",
+     "gender": "male",
+     "accent": "standard",
+     "description": "Natural and studio quality Bulgarian male voice with soft breathing and realistic pacing. Perfect for narrations, podcasts, psychological storytelling, and educational content. Smooth, steady, and clear — ideal when you need a trustworthy, calm delivery.",
+     "why": "shortlist",
+     "clips": [
+      "word-auditions/sofia/3-1.mp3",
+      "word-auditions/sofia/3-2.mp3",
+      "word-auditions/sofia/3-3.mp3"
+     ],
+     "notes": []
+    }
+   ]
+  },
+  "Valletta": {
+   "lang": "mt",
+   "phrases": [
+    "Mela",
+    "Jekk jogħġbok",
+    "Titkellem bl-Ingliż?"
+   ],
+   "candidates": [
+    {
+     "name": "Malti K - Natural, Raw Conversation",
+     "voice_id": "zdaUl7eBzlyX9HKmxoO4",
+     "owner": "7398804d9eaf2f463899a907587c33a390591775784f87857b6d0e1e4e3e66f6",
+     "gender": "female",
+     "accent": "standard",
+     "description": "Relatable, Authentic, Casual — Malti K talks like a neighbour leaning over the courtyard wall: she trails off, corrects herself, laughs mid-line and forgets the onions. That unpolished, textured femal",
+     "why": "library search “malti”",
+     "clips": [
+      "word-auditions/valletta/1-1.mp3",
+      "word-auditions/valletta/1-2.mp3",
+      "word-auditions/valletta/1-3.mp3"
+     ],
+     "notes": [
+      "no language code (400)",
+      "no language code (400)",
+      "no language code (400)"
+     ]
+    },
+    {
+     "name": "Malti K - Relatable Best Friend",
+     "voice_id": "ersfAjrmSe390RN4j9pI",
+     "owner": "7398804d9eaf2f463899a907587c33a390591775784f87857b6d0e1e4e3e66f6",
+     "gender": "female",
+     "accent": "bengali",
+     "description": "Interactive, Warm, funny and supportive — Malti K sounds like the one person who answers on the first ring, in a bright, easy female tone that laughs at your worst idea, talks you out of the 2 a.m. te",
+     "why": "library search “malti”",
+     "clips": [
+      "word-auditions/valletta/2-1.mp3",
+      "word-auditions/valletta/2-2.mp3",
+      "word-auditions/valletta/2-3.mp3"
+     ],
+     "notes": [
+      "no language code (400)",
+      "no language code (400)",
+      "no language code (400)"
+     ]
+    },
+    {
+     "name": "Jimmy - Deep and Friendly",
+     "voice_id": "KncgoOfFIADwkkqNajWy",
+     "owner": "6136c62e2e6b0bb92f9c225f20dc5279121afa86833260d4a5a2a6b096f59ae3",
+     "gender": "male",
+     "accent": "american",
+     "description": "A millenial, friendly, little deep voice with a little influence of whisky. A tone that captivates: deep sound for any purpose (as rich as a double malt)",
+     "why": "library search “malti”",
+     "clips": [
+      "word-auditions/valletta/3-1.mp3",
+      "word-auditions/valletta/3-2.mp3",
+      "word-auditions/valletta/3-3.mp3"
+     ],
+     "notes": [
+      "no language code (400)",
+      "no language code (400)",
+      "no language code (400)"
+     ]
+    },
+    {
+     "name": "Nora",
+     "voice_id": "zFA34HbdHBvF8WhlSusK",
+     "owner": "c195786f8bcf2bfeb6a065ba669daea4a2b67575d054f502913a3e88d0d7050b",
+     "gender": null,
+     "accent": null,
+     "description": "The voice chosen for Rome.",
+     "why": "fallback: Rome’s voice",
+     "clips": [
+      "word-auditions/valletta/4-1.mp3",
+      "word-auditions/valletta/4-2.mp3",
+      "word-auditions/valletta/4-3.mp3"
+     ],
+     "notes": [
+      "no language code (400)",
+      "no language code (400)",
+      "no language code (400)"
+     ]
+    }
+   ]
+  },
+  "Vilnius": {
+   "lang": "lt",
+   "phrases": [
+    "Geležinis vilkas",
+    "Ar kalbate angliškai?"
+   ],
+   "candidates": [
+    {
+     "name": "Zilvinas – Lithuanian Male",
+     "voice_id": "hc7JKc1Rb4jqyNlwvRDW",
+     "owner": "4d8fc7b103b9b49fe98d3c1d226f696c383a0509b9d528b8f046066f72b851d3",
+     "gender": "male",
+     "accent": "standard",
+     "description": "Native Lithuanian male voice for natural narration, social media videos, advertisements, educational videos, e-learning, and storytelling. Ideal for creators and businesses looking for an authentic Lithuanian-speaking voice.",
+     "why": "shortlist",
+     "clips": [
+      "word-auditions/vilnius/1-1.mp3",
+      "word-auditions/vilnius/1-2.mp3"
+     ],
+     "notes": []
+    },
+    {
+     "name": "Rima - Conversational Lithuanian",
+     "voice_id": "FJ2AKho02ERpPiChMTcY",
+     "owner": "084984af45f1bb6ae5899496b883740a4d159002fd578520031dd4109365c9d9",
+     "gender": "female",
+     "accent": "standard",
+     "description": "A native Lithuanian female voice with an informal, conversational storytelling style. Suited to personal stories, lifestyle content and social media narration.",
+     "why": "shortlist",
+     "clips": [
+      "word-auditions/vilnius/2-1.mp3",
+      "word-auditions/vilnius/2-2.mp3"
+     ],
+     "notes": []
+    },
+    {
+     "name": "Paul",
+     "voice_id": "P2ePtfAcf2CHJbV9yKzZ",
+     "owner": "32df22c050a6613c0d43a41db974f458a72d0bb91f61054b71aa3fcf1a51ca43",
+     "gender": "male",
+     "accent": "german",
+     "description": "American English with a Lithuanian accent. ",
+     "why": "library search “lithuanian”",
+     "clips": [
+      "word-auditions/vilnius/3-1.mp3",
+      "word-auditions/vilnius/3-2.mp3"
+     ],
+     "notes": []
+    },
+    {
+     "name": "Pawel",
+     "voice_id": "zzBTsLBFM6AOJtkr1e9b",
+     "owner": "4a60f10172ed95fdb370ed249ba49dc50647fe0dea4f9e875f3fd75936c0f494",
+     "gender": null,
+     "accent": null,
+     "description": "The voice chosen for Warsaw.",
+     "why": "fallback: Warsaw’s voice",
+     "clips": [
+      "word-auditions/vilnius/4-1.mp3",
+      "word-auditions/vilnius/4-2.mp3"
+     ],
+     "notes": []
+    }
+   ]
+  },
+  "Riga": {
+   "lang": "lv",
+   "phrases": [
+    "Līgo",
+    "Dziesmu svētki",
+    "Vai jūs runājat angliski?"
+   ],
+   "candidates": [
+    {
+     "name": "Marta - Clear, Warm",
+     "voice_id": "OJnzRL2uKAiSCLcAg9fP",
+     "owner": "a8e75e5a101917ab5326958e1980be8e887b3b6bd661832fb918cad80ab5b64c",
+     "gender": "female",
+     "accent": "standard",
+     "description": "A clear, warm and natural Latvian female voice, ideal for educational content, learning materials, online courses and children’s educational videos. Calm, friendly and engaging delivery with clear pronunciation and a smooth, easy-to-follow speaking style. Perfect for explaining ideas, sharing knowle",
+     "why": "shortlist",
+     "clips": [
+      "word-auditions/riga/1-1.mp3",
+      "word-auditions/riga/1-2.mp3",
+      "word-auditions/riga/1-3.mp3"
+     ],
+     "notes": []
+    },
+    {
+     "name": "Seva - Soft & Casual",
+     "voice_id": "B0VWINF7mb5tGmZgjlQO",
+     "owner": "e185e33a2a44716ebdb60c02a088dfa9ee236671738abd2d8ff5eb8e70b8f855",
+     "gender": "male",
+     "accent": "russian",
+     "description": "A young Latvian Man.",
+     "why": "library search “latvian”",
+     "clips": [
+      "word-auditions/riga/2-1.mp3",
+      "word-auditions/riga/2-2.mp3",
+      "word-auditions/riga/2-3.mp3"
+     ],
+     "notes": []
+    },
+    {
+     "name": "Pawel",
+     "voice_id": "zzBTsLBFM6AOJtkr1e9b",
+     "owner": "4a60f10172ed95fdb370ed249ba49dc50647fe0dea4f9e875f3fd75936c0f494",
+     "gender": null,
+     "accent": null,
+     "description": "The voice chosen for Warsaw.",
+     "why": "fallback: Warsaw’s voice",
+     "clips": [
+      "word-auditions/riga/3-1.mp3",
+      "word-auditions/riga/3-2.mp3",
+      "word-auditions/riga/3-3.mp3"
+     ],
+     "notes": []
+    }
+   ]
+  },
+  "Tallinn": {
+   "lang": "et",
+   "phrases": [
+    "Vana Toomas",
+    "Kas te räägite inglise keelt?"
+   ],
+   "candidates": [
+    {
+     "name": "Karl - Clear & Trustworthy",
+     "voice_id": "AOXKhXmjvFCV8X1MYX0u",
+     "owner": "02380a0d7bd698180ec180d114779e8defd6fb7bf939db5cf2cdeb3c69fe5f98",
+     "gender": "male",
+     "accent": "standard",
+     "description": "Deep, warm Estonian male voice with a calm, measured pace and expressive intonation. Clear and trustworthy, with natural pauses. Ideal for narration, audiobooks, documentaries, and educational content.",
+     "why": "shortlist",
+     "clips": [
+      "word-auditions/tallinn/1-1.mp3",
+      "word-auditions/tallinn/1-2.mp3"
+     ],
+     "notes": []
+    },
+    {
+     "name": "Margo - Natural & Conversational",
+     "voice_id": "VmXnsieZiDvsdVPtLHSW",
+     "owner": "a710fa57ce4708184f8f3907bb0dd2b74f71500c9e8c00f6fa577452d6dea421",
+     "gender": "male",
+     "accent": "standard",
+     "description": "Estonian male voice, mid-to-low pitch, made from radio show. Natural, conversational broadcast delivery at a relaxed but engaged pace, with clear articulation and moderate intonation. Warm and friendly, informative storytelling tone suited to narration, podcasts and presenting. Recorded from radio b",
+     "why": "shortlist",
+     "clips": [
+      "word-auditions/tallinn/2-1.mp3",
+      "word-auditions/tallinn/2-2.mp3"
+     ],
+     "notes": []
+    },
+    {
+     "name": "Liis - Entrepreneur",
+     "voice_id": "WtzwR2kNGVNuaTGaYLfK",
+     "owner": "af7358b386facfd0bbde85f67cbf372f97472ea1114dc24a05d806acb8661ddd",
+     "gender": "female",
+     "accent": "finnish",
+     "description": "30 year old Liis speaking in english. Native language is Estonian. ",
+     "why": "library search “estonian”",
+     "clips": [
+      "word-auditions/tallinn/3-1.mp3",
+      "word-auditions/tallinn/3-2.mp3"
+     ],
+     "notes": []
+    },
+    {
+     "name": "Aisha",
+     "voice_id": "mg9npuuaf8WJphS6E0Rt",
+     "owner": "7398804d9eaf2f463899a907587c33a390591775784f87857b6d0e1e4e3e66f6",
+     "gender": null,
+     "accent": null,
+     "description": "The voice chosen for Helsinki.",
+     "why": "fallback: Helsinki’s voice",
+     "clips": [
+      "word-auditions/tallinn/4-1.mp3",
+      "word-auditions/tallinn/4-2.mp3"
+     ],
+     "notes": []
+    }
+   ]
+  }
+ }
+}
