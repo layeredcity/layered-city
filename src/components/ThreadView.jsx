@@ -60,7 +60,7 @@ function relatedThreads(thread, all, n = 3) {
     .map(x => x.t)
 }
 
-export default function ThreadView({ thread, onClose, renderStory, startChapter = null, allThreads = [], onOpenThread, mediaOpen = false }) {
+export default function ThreadView({ thread, onClose, backLabel = null, renderStory, startChapter = null, allThreads = [], onOpenThread, mediaOpen = false }) {
   const scrollRef = useRef(null)
   const mapEl = useRef(null)
   const mapRef = useRef(null)
@@ -390,6 +390,13 @@ export default function ThreadView({ thread, onClose, renderStory, startChapter 
         </button>
         <div className="thread__map" ref={mapEl} />
         <div className="thread__scroll" ref={scrollRef} onClickCapture={onLinkClick}>
+          {/* A city's short history opens from the city page; this goes back to it. */}
+          {backLabel && (
+            <button type="button" className="thread-back" onClick={onClose}>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><path d="M15 18l-6-6 6-6" /></svg>
+              {backLabel}
+            </button>
+          )}
           {/* Top block on the city page's royal blue, like a landmark: the photo
               tinted and fading into the blue, then the heading and intro in
               light type, then the photo credit. The chapters stay on white. */}

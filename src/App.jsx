@@ -1938,7 +1938,7 @@ export default function App() {
   const [leftTab, setLeftTab] = useState(() => /^\/threads(\/|$)/.test(window.location.pathname) ? 'threads' : window.location.pathname === '/about' ? 'about' : 'cities')
   const openThread = useCallback((slug, chapter = null) => {
     if (!window.location.pathname.startsWith('/threads/')) threadReturnPath.current = window.location.pathname
-    setLeftTab('threads')
+    if (!ALL_THREADS.some(t => t.slug === slug && t.kind === 'City')) setLeftTab('threads')
     setThreadStory(null); setSelectedStory(null)
     setThreadStart(chapter)
     setOpenThreadSlug(slug)
@@ -1949,7 +1949,7 @@ export default function App() {
     window.history.pushState({}, '', threadReturnPath.current || '/')
   }, [])
   useEffect(() => {
-    const onPop = () => { if (/^\/threads(\/|$)/.test(window.location.pathname)) setLeftTab('threads'); setOpenThreadSlug((window.location.pathname.match(/^\/threads\/([^/]+)/) || [])[1] || null); setThreadStory(null) }
+    const onPop = () => { const m = window.location.pathname.match(/^\/threads(?:\/([^/]+))?\/?$/); if (m && !ALL_THREADS.some(t => t.slug === m[1] && t.kind === 'City')) setLeftTab('threads'); setOpenThreadSlug((window.location.pathname.match(/^\/threads\/([^/]+)/) || [])[1] || null); setThreadStory(null) }
     window.addEventListener('popstate', onPop)
     return () => window.removeEventListener('popstate', onPop)
   }, [])
@@ -2865,6 +2865,7 @@ export default function App() {
           thread={openThreadData}
           startChapter={threadStart}
           onClose={closeThread}
+          backLabel={openThreadData.kind === 'City' ? openThreadData.home : null}
           allThreads={THREADS}
           onOpenThread={openThread}
           mediaOpen={!!mediaStory}

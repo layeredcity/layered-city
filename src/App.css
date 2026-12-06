@@ -1051,6 +1051,9 @@ html[data-vt] .panel-story { transition: none !important; }
 .thread { position: absolute; inset: 60px; border-radius: 18px; overflow: hidden; background: #FBF8F3; box-shadow: 0 20px 60px rgba(0,0,0,0.35); display: grid; grid-template-columns: minmax(400px, min(46%, 620px)) 1fr; }
 .thread__scroll { grid-column: 1; grid-row: 1; overflow-y: auto; overscroll-behavior: contain; }
 .thread__map { grid-column: 2; grid-row: 1; position: relative; min-height: 0; }
+.thread-back { position: sticky; top: 0; z-index: 4; display: flex; align-items: center; gap: 6px; width: 100%; padding: 10px 16px; border: none; border-bottom: 1px solid rgba(255,255,255,0.12); background: #153B8F; color: white; font: 500 13px var(--font-body); text-align: left; cursor: pointer; transition: background var(--transition); }
+.thread-back:hover { background: #082A74; }
+.thread-back svg { width: 16px; height: 16px; flex-shrink: 0; }
 .thread__close { position: absolute; top: 16px; right: 16px; z-index: 5; width: 40px; height: 40px; border-radius: 50%; border: none; background: var(--white); box-shadow: 0 2px 10px rgba(0,0,0,0.2); cursor: pointer; display: flex; align-items: center; justify-content: center; color: var(--ink); }
 .thread__close svg { width: 20px; height: 20px; }
 .thread-hero { margin: 0; }
@@ -1113,6 +1116,10 @@ html[data-vt] .panel-story { transition: none !important; }
   .thread__map { grid-column: 1; grid-row: 1; }
   .thread__scroll { grid-column: 1; grid-row: 2; }
   .thread__close { top: calc(10px + env(safe-area-inset-top)); right: 10px; }
+  /* Like the city page's mobile back link: over the top of the screen (here the map), on a dark fade. */
+  .thread-back { position: absolute; top: 0; left: 0; right: 0; width: auto; z-index: 4; gap: 8px; padding: 14px 64px 22px 16px; padding-top: max(14px, env(safe-area-inset-top)); font-size: 15px; border-bottom: none; background: linear-gradient(to bottom, rgba(0,0,0,0.5) 0%, transparent 100%); text-shadow: 0 1px 3px rgba(0,0,0,0.4); }
+  .thread-back:hover { background: linear-gradient(to bottom, rgba(0,0,0,0.5) 0%, transparent 100%); }
+  html.is-standalone .thread-back { padding-top: calc(env(safe-area-inset-top) + 44px); }
   .thread__head { padding: 28px 20px 24px; }
   .thread-hero__frame { height: 200px; }
   .thread-hero figcaption { padding: 6px 20px 0; }
