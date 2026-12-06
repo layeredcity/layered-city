@@ -1,30 +1,186 @@
 {
- "l1": ["Castelo de São Jorge Lisboa muralhas", "Castelo de São Jorge from Alfama"],
- "l2": ["Mosteiro dos Jerónimos fachada", "Jerónimos Monastery cloister"],
- "l3": ["Chafariz d'El-Rey Lisbon painting", "Ribeira das Naus Lisboa"],
- "l4": ["Convento do Carmo ruínas", "Carmo Convent ruins nave"],
- "l5": ["Praça do Comércio Lisboa aerial", "Rua Augusta Arch Lisbon"],
- "l6": ["Museu do Fado Lisboa", "Alfama Lisbon street fado"],
- "l7": ["Museu do Aljube Lisboa", "Rossio Lisbon 1940s"],
- "l8": ["Largo do Carmo 25 de Abril 1974", "Carnation Revolution 1974 Lisbon soldiers"],
- "lh": ["Lisbon panorama Tagus Alfama", "Lisboa vista Miradouro Senhora do Monte"],
- "v1": ["Stephansdom Wien Dach", "St. Stephen's Cathedral Vienna roof tiles"],
- "v2": ["Kahlenberg view Vienna", "Siege of Vienna 1683 painting"],
- "v3": ["Schönbrunn Palace garden facade", "Schloss Schönbrunn Gloriette"],
- "v4": ["Mozarthaus Vienna Domgasse", "Pasqualatihaus Wien"],
- "v5": ["Wiener Ringstraße Parlament Rathaus", "Ringstrasse Vienna aerial"],
- "v6": ["Secession building Vienna dome", "Wiener Secession Gebäude"],
- "v7": ["Karl-Marx-Hof Wien", "Karl-Marx-Hof Heiligenstadt arches"],
- "v8": ["Heldenplatz Wien Neue Burg", "Holocaust Memorial Judenplatz Vienna"],
- "v9": ["Wiener Riesenrad Prater", "Vienna Giant Ferris Wheel"],
- "vh": ["Vienna skyline Stephansdom panorama", "Wien Panorama Innere Stadt"],
- "s1": ["Gazi Husrev-beg Mosque Sarajevo", "Baščaršija Sebilj"],
- "s2": ["Old Jewish Synagogue Sarajevo", "Sarajevo Haggadah"],
- "s3": ["Vijećnica Sarajevo 1914", "Sarajevo Latin Bridge Museum 1878-1918"],
- "s4": ["Vraca Memorial Park Sarajevo", "Eternal flame Sarajevo Vječna vatra"],
- "s5": ["Sarajevo 1984 Olympic", "Zetra Olympic Hall Sarajevo"],
- "s6": ["Sarajevo Tunnel of Hope museum", "Vijećnica Sarajevo 1992 burning"],
- "s7": ["Sarajevo National Theatre", "Sarajevo Film Festival National Theatre"],
- "s8": ["Vijećnica Sarajevo restored", "Sarajevo City Hall 2014"],
- "sh": ["Sarajevo panorama from Yellow Fortress", "Sarajevo view from Žuta tabija"]
+ "amsth": [
+  "Amsterdam canal houses panorama",
+  "Amsterdam aerial old center"
+ ],
+ "amst0": [
+  "Oude Kerk Amsterdam",
+  "Oudekerksplein Amsterdam"
+ ],
+ "amst1": [
+  "Herengracht Golden Bend",
+  "Amsterdam canal ring aerial"
+ ],
+ "amst2": [
+  "The Night Watch Rembrandt",
+  "Rembrandt House Museum Jodenbreestraat"
+ ],
+ "amst3": [
+  "Portuguese Synagogue Amsterdam interior",
+  "Esnoga Amsterdam"
+ ],
+ "amst4": [
+  "Anne Frank House Prinsengracht",
+  "Westerkerk Prinsengracht"
+ ],
+ "amst5": [
+  "Het Lieverdje Spui",
+  "Amsterdam bicycles canal bridge"
+ ],
+ "amst6": [
+  "Bijlmermeer honeycomb flats",
+  "Amsterdam Zuidoost Bijlmer"
+ ],
+ "berlh": [
+  "Berlin skyline Spree Fernsehturm",
+  "Berlin panorama Reichstag Spree"
+ ],
+ "berl0": [
+  "Museum Island Berlin aerial",
+  "Altes Museum Lustgarten Berlin"
+ ],
+ "berl1": [
+  "Reichstag building 1894 photograph",
+  "Unter den Linden 1900 photochrom"
+ ],
+ "berl2": [
+  "Nollendorfplatz Berlin",
+  "Berlin 1920s Potsdamer Platz traffic"
+ ],
+ "berl3": [
+  "Bebelplatz book burning memorial Ullman",
+  "Bebelplatz Berlin"
+ ],
+ "berl4": [
+  "Reichstag 1945 ruins",
+  "Berlin 1945 ruins Unter den Linden"
+ ],
+ "berl5": [
+  "Berlin Wall Memorial Bernauer Strasse",
+  "Berlin Wall 1961 construction"
+ ],
+ "berl6": [
+  "Fall of the Berlin Wall 1989 Brandenburg Gate",
+  "Berlin Wall November 1989 crowd"
+ ],
+ "berl7": [
+  "Memorial to the Murdered Jews of Europe",
+  "Reichstag dome Foster interior"
+ ],
+ "londh": [
+  "London skyline Thames panorama",
+  "City of London skyline from Waterloo Bridge"
+ ],
+ "lond0": [
+  "London Wall Tower Hill Roman",
+  "Roman wall London Cooper s Row"
+ ],
+ "lond1": [
+  "White Tower Tower of London",
+  "Tower of London from the Thames"
+ ],
+ "lond2": [
+  "Shakespeare s Globe interior",
+  "Globe Theatre London Bankside"
+ ],
+ "lond3": [
+  "St Paul s Cathedral London dome",
+  "Great Fire of London painting 1666"
+ ],
+ "lond4": [
+  "West India Docks 1802 aquatint",
+  "Wapping Thames warehouses"
+ ],
+ "lond5": [
+  "Crystal Palace 1851 Great Exhibition",
+  "Victoria Embankment construction 1860s"
+ ],
+ "lond6": [
+  "St Paul s Survives 1940",
+  "London Blitz Underground shelter 1940"
+ ],
+ "lond7": [
+  "Notting Hill Carnival",
+  "Portobello Road market"
+ ],
+ "lond8": [
+  "King s Road Chelsea",
+  "Carnaby Street London"
+ ],
+ "parih": [
+  "Paris panorama Seine Île de la Cité",
+  "Paris aerial view Seine"
+ ],
+ "pari0": [
+  "Sainte-Chapelle upper chapel stained glass",
+  "Île de la Cité aerial Notre-Dame"
+ ],
+ "pari1": [
+  "Palace of Versailles Hall of Mirrors",
+  "Château de Versailles cour de marbre"
+ ],
+ "pari2": [
+  "Prise de la Bastille Houël painting",
+  "Storming of the Bastille 1789 painting"
+ ],
+ "pari3": [
+  "Dôme des Invalides Paris",
+  "Tomb of Napoleon Invalides"
+ ],
+ "pari4": [
+  "Boulevard Haussmann aerial",
+  "Avenue de l Opéra Paris"
+ ],
+ "pari5": [
+  "Moulin Rouge Paris night",
+  "Eiffel Tower 1889 Exposition Universelle"
+ ],
+ "pari6": [
+  "La Closerie des Lilas",
+  "Le Dôme café Montparnasse"
+ ],
+ "pari7": [
+  "Liberation of Paris 1944 crowd Champs-Élysées",
+  "Hôtel de Ville Paris"
+ ],
+ "pari8": [
+  "Notre-Dame de Paris December 2024",
+  "Sorbonne chapelle Paris"
+ ],
+ "romeh": [
+  "Rome skyline St Peter s dome from Pincio",
+  "Rome panorama from Gianicolo"
+ ],
+ "rome0": [
+  "Roman Forum panorama Palatine",
+  "Foro Romano view from Capitoline"
+ ],
+ "rome1": [
+  "Colosseum Rome exterior",
+  "Colosseo Roma"
+ ],
+ "rome2": [
+  "Equestrian statue of Marcus Aurelius Capitoline",
+  "Old St Peter s Basilica fresco"
+ ],
+ "rome3": [
+  "Sistine Chapel ceiling",
+  "St Peter s Square colonnade aerial"
+ ],
+ "rome4": [
+  "Spanish Steps Rome Trinità dei Monti",
+  "Keats-Shelley House Rome"
+ ],
+ "rome5": [
+  "Garibaldi monument Janiculum",
+  "Breccia di Porta Pia 1870"
+ ],
+ "rome6": [
+  "Portico d Ottavia Rome",
+  "Palazzo della Civiltà Italiana EUR"
+ ],
+ "rome7": [
+  "Trevi Fountain Rome",
+  "Fontana di Trevi"
+ ]
 }
