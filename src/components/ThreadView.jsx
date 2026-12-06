@@ -6,7 +6,7 @@
 //
 // The chapters and their story IDs live in src/data/threads.json; the
 // stories themselves are ordinary Contentful stories, fetched by ID.
-import { useEffect, useMemo, useRef, useState } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import mapboxgl from 'mapbox-gl'
 import { fetchStoriesByIds } from '../utils/contentful'
 import PHOTOS from '../data/thread-photos.json'
@@ -375,24 +375,33 @@ export default function ThreadView({ thread, onClose, backLabel = null, renderSt
     }
   }, [active, thread, bounds, playing, isCity, maxZoom, narrationZoom])
 
+  // A city's short history slides in over the city page and slides back out
+  // to it, like the drill-down into a category on the city page.
+  const [leaving, setLeaving] = useState(false)
+  const close = useCallback(() => {
+    if (!isCity || window.matchMedia('(prefers-reduced-motion: reduce)').matches) { onClose(); return }
+    setLeaving(true)
+    setTimeout(onClose, 380)
+  }, [isCity, onClose])
+
   // Esc closes.
   useEffect(() => {
-    const onKey = e => { if (e.key === 'Escape') onClose() }
+    const onKey = e => { if (e.key === 'Escape') close() }
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)
-  }, [onClose])
+  }, [close])
 
   return (
-    <div className="thread-overlay" onClick={onClose}>
+    <div className={'thread-overlay' + (isCity ? ' thread-overlay--slide' : '') + (leaving ? ' is-leaving' : '')} onClick={close}>
       <div className="thread" onClick={e => e.stopPropagation()} role="dialog" aria-label={thread.title}>
-        <button className="thread__close" onClick={onClose} aria-label="Close">
+        <button className="thread__close" onClick={close} aria-label="Close">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M18 6L6 18M6 6l12 12" strokeLinecap="round" /></svg>
         </button>
         <div className="thread__map" ref={mapEl} />
         <div className="thread__scroll" ref={scrollRef} onClickCapture={onLinkClick}>
           {/* A city's short history opens from the city page; this goes back to it. */}
           {backLabel && (
-            <button type="button" className="thread-back" onClick={onClose}>
+            <button type="button" className="thread-back" onClick={close}>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><path d="M15 18l-6-6 6-6" /></svg>
               {backLabel}
             </button>

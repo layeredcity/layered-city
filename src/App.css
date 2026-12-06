@@ -1176,6 +1176,11 @@ html[data-vt] .panel-story { transition: none !important; }
   .thread__title { font-size: 60px; }
 }
 @keyframes thread-in { from { opacity: 0; } to { opacity: 1; } }
+.thread-overlay--slide { background: none; overflow: hidden; animation: none; }
+.thread-overlay--slide .thread { animation: thread-slide-in 0.38s cubic-bezier(0.22, 1, 0.36, 1); }
+.thread-overlay--slide.is-leaving .thread { transform: translateX(100%); transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1); }
+@keyframes thread-slide-in { from { transform: translateX(100%); } to { transform: translateX(0); } }
+@media (prefers-reduced-motion: reduce) { .thread-overlay--slide .thread { animation: none; } }
 
 /* Thread photo captions: what the place is, then the credit. */
 .thread-hero figcaption, .thread-img figcaption { display: flex; align-items: baseline; gap: 12px; text-align: left; }
