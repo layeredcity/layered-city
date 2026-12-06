@@ -755,6 +755,15 @@ img.city-hero__img.is-loaded { opacity: 1; }
 .overview-group-heading { text-align: center; font-size: 10px; font-weight: 600; letter-spacing: 0.11em; text-transform: uppercase; color: rgba(255,255,255,0.5); margin: 18px 22px 0; }
 .overview-group-heading--first { margin-top: 8px; }
 .overview-group-heading + .overview-list { margin-top: 8px; }
+.city-story { flex-shrink: 0; display: flex; align-items: center; gap: 14px; margin: 0 22px 6px; padding: 12px 14px 12px 12px; border-radius: 18px; background: rgb(239 246 255); box-shadow: 0 6px 18px rgba(0,0,0,0.3); cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.city-story:hover { background: #fff; }
+.city-story__img { width: 60px; height: 60px; border-radius: 12px; object-fit: cover; flex-shrink: 0; }
+.city-story__body { flex: 1; min-width: 0; }
+.city-story__kicker { font-size: 11px; font-weight: 700; color: #153B8F; }
+.city-story__title { font-family: var(--font-body); font-weight: 700; font-size: 16.5px; color: var(--ink); line-height: 1.2; margin-top: 2px; }
+.city-story__meta { font-size: 12.5px; color: #3a352f; margin-top: 3px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.city-story__btn { flex-shrink: 0; display: inline-flex; align-items: center; gap: 6px; height: 34px; padding: 0 14px; border-radius: 999px; background: #153B8F; color: #fff; font-size: 13px; font-weight: 700; white-space: nowrap; }
+.city-story__btn svg { width: 14px; height: 14px; }
 
 /* Events secondary nav: a row of pill chips that wraps on narrow panels. */
 .event-chips { display: flex; flex-wrap: wrap; gap: 6px; padding: 12px 20px 10px; border-bottom: 1px solid var(--border); }

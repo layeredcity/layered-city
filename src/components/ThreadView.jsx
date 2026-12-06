@@ -68,6 +68,11 @@ export default function ThreadView({ thread, onClose, renderStory, startChapter 
   const sectionRefs = useRef([])
   const [active, setActive] = useState(-1) // -1 = the intro, whole route in view
   const [stories, setStories] = useState({})
+  // A city's short history moves around one city, so the map works at street
+  // scale and skips the route line, which would only zigzag across town.
+  const isCity = thread.kind === 'City'
+  const maxZoom = isCity ? 15 : MAX_ZOOM
+  const narrationZoom = isCity ? 14 : NARRATION_ZOOM
 
   // Narration (prototype). If public/audio/<slug>/index.json exists (made by
   // scripts/thread-audio.mjs), a Listen button plays the thread aloud one
@@ -254,12 +259,13 @@ export default function ThreadView({ thread, onClose, renderStory, startChapter 
       container: mapEl.current,
       style: 'mapbox://styles/mapbox/light-v11',
       bounds,
-      fitBoundsOptions: { padding: 70 },
+      fitBoundsOptions: { padding: 70, ...(isCity ? { maxZoom: 14 } : {}) },
       attributionControl: false,
     })
     map.addControl(new mapboxgl.AttributionControl({ compact: true }), 'bottom-right')
     mapRef.current = map
     map.on('load', () => {
+      if (isCity) return
       const main = thread.chapters.filter(c => !c.points?.length).map(c => [c.lon, c.lat])
       map.addSource('route', { type: 'geojson', data: { type: 'Feature', geometry: { type: 'LineString', coordinates: main } } })
       map.addLayer({ id: 'route', type: 'line', source: 'route', paint: { 'line-color': ROUTE_COLOR, 'line-width': 2.5, 'line-opacity': 0.75 }, layout: { 'line-cap': 'round', 'line-join': 'round' } })
@@ -289,7 +295,7 @@ export default function ThreadView({ thread, onClose, renderStory, startChapter 
       })
     })
     return () => map.remove()
-  }, [thread, bounds])
+  }, [thread, bounds, isCity])
 
   // While narration plays, the map follows the narrator: it starts moving to a
   // chapter as soon as its title begins, rather than waiting for the scroll.
@@ -355,19 +361,19 @@ export default function ThreadView({ thread, onClose, renderStory, startChapter 
     })
     const narrow = window.innerWidth <= 768
     const pad = narrow ? 36 : 80
-    if (active < 0) { map.fitBounds(bounds, { padding: pad, duration: 1600 }); return }
+    if (active < 0) { map.fitBounds(bounds, { padding: pad, duration: 1600, ...(isCity ? { maxZoom: 14 } : {}) }); return }
     const c = thread.chapters[active]
     if (c.points?.length) {
       const b = new mapboxgl.LngLatBounds()
       c.points.forEach(p => b.extend([p.lon, p.lat]))
-      map.fitBounds(b, { padding: pad, duration: 2200, essential: true, ...(playing ? { maxZoom: NARRATION_ZOOM } : {}) })
+      map.fitBounds(b, { padding: pad, duration: 2200, essential: true, ...(playing ? { maxZoom: narrationZoom } : {}) })
     } else {
       // While narration plays, stay zoomed out so the listener keeps a sense
       // of where each stop sits in Europe; browsing by scroll zooms in closer.
-      const z = Math.min(c.zoom - 3, playing ? NARRATION_ZOOM : MAX_ZOOM) - (narrow ? 1 : 0)
-      map.flyTo({ center: [c.lon, c.lat], zoom: Math.max(3.5, z), duration: 2200, curve: 0.8, essential: true })
+      const z = Math.min(isCity ? c.zoom : c.zoom - 3, playing ? narrationZoom : maxZoom) - (narrow ? 1 : 0)
+      map.flyTo({ center: [c.lon, c.lat], zoom: Math.max(isCity ? 11 : 3.5, z), duration: 2200, curve: isCity ? 1.2 : 0.8, essential: true })
     }
-  }, [active, thread, bounds, playing])
+  }, [active, thread, bounds, playing, isCity, maxZoom, narrationZoom])
 
   // Esc closes.
   useEffect(() => {
@@ -395,7 +401,7 @@ export default function ThreadView({ thread, onClose, renderStory, startChapter 
               </div>
             )}
           <header className={'thread__head' + (hero ? ' thread__head--over' : '')}>
-            <div className="thread__kicker">Thread</div>
+            <div className="thread__kicker">{isCity ? 'Short history' : 'Thread'}</div>
             <h1 className={"thread__title " + rd('title')} data-rk="title">{thread.title}</h1>
             <div className="thread__dates">{thread.dates}</div>
             {narration && (
@@ -476,7 +482,7 @@ export default function ThreadView({ thread, onClose, renderStory, startChapter 
                             <div className="story-item__title">{t.title}</div>
                             <div className="story-item__meta">
                               <span className="story-item__type">Thread</span>
-                              <span className="story-item__source">{t.kind}</span>
+                              <span className="story-item__source">{t.kind === 'City' ? 'Short history' : t.kind}</span>
                             </div>
                             <div className="story-item__meta story-item__facts">
                               <span className="story-modal__meta-item">{t.dates}</span>

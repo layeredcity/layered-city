@@ -34,7 +34,12 @@ const QUALITY_LABELS = ['', 'Fair', 'Decent', 'Good', 'Very good', 'Top rated']
 // Threads marked `draft` stay hidden unless the address has ?drafts, so new
 // threads can be reviewed on the live site before they're listed.
 const SHOW_DRAFTS = typeof window !== 'undefined' && new URLSearchParams(window.location.search).has('drafts')
-const THREADS = THREADS_DATA.filter(t => !t.draft || SHOW_DRAFTS).map(t => JSON.parse(JSON.stringify(t), (k, v) => (typeof v === 'string' && k !== 'slug' && k !== 'image' ? smartQuotes(v) : v)))
+const ALL_THREADS = THREADS_DATA.filter(t => !t.draft || SHOW_DRAFTS).map(t => JSON.parse(JSON.stringify(t), (k, v) => (typeof v === 'string' && k !== 'slug' && k !== 'image' ? smartQuotes(v) : v)))
+// A city's short history (kind "City", with a `home` city) is built and played
+// like a thread, but it is opened from its city's page and kept out of the
+// Threads list, the thread counts, and the thread map.
+const CITY_STORIES = Object.fromEntries(ALL_THREADS.filter(t => t.kind === 'City').map(t => [t.home, t]))
+const THREADS = ALL_THREADS.filter(t => t.kind !== 'City')
 
 // Threads for the home list, grouped under their kind in the order the
 // kinds first appear in threads.json.
@@ -952,7 +957,36 @@ function CityThreadItem({ t, chs, onOpen }) {
   )
 }
 
-function CityOverview({ landmarkCount = 0, city, stories, storiesLoading, foods, foodsLoading, words, wordsLoading, onSelectFilter }) {
+// The city's short history, at the top of its page: a photo, the title, and
+// a Listen button when it has been narrated (public/audio/<slug>/index.json).
+function CityStoryCard({ t, onOpen }) {
+  const [min, setMin] = useState(0)
+  useEffect(() => {
+    let live = true
+    fetch(`/audio/${t.slug}/index.json`).then(r => r.ok ? r.json() : null).then(d => {
+      if (live && d?.segments?.length) setMin(Math.max(1, Math.round(d.segments.reduce((s, x) => s + (x.dur || 0), 0) / 60)))
+    }).catch(() => {})
+    return () => { live = false }
+  }, [t.slug])
+  const photo = THREAD_PHOTOS[t.image]
+  return (
+    <div className="city-story" role="link" tabIndex={0} onClick={() => onOpen(t.slug)} onKeyDown={e => { if (e.key === 'Enter') onOpen(t.slug) }}>
+      {photo && <img className="city-story__img" src={photo.src} alt="" loading="lazy" />}
+      <div className="city-story__body">
+        <div className="city-story__kicker">Short history</div>
+        <div className="city-story__title">{t.title}</div>
+        <div className="city-story__meta">{t.chapters.length} chapters · {t.dates.replace('–', ' to ')}</div>
+      </div>
+      <span className="city-story__btn">
+        {min
+          ? <><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z" /></svg>{min} min</>
+          : 'Read'}
+      </span>
+    </div>
+  )
+}
+
+function CityOverview({ landmarkCount = 0, onOpenThread, city, stories, storiesLoading, foods, foodsLoading, words, wordsLoading, onSelectFilter }) {
   const loading = storiesLoading || foodsLoading || wordsLoading
   const wordCount = city.wordsPublished ? words.length : 0
   const sections = loading ? [] : FILTERS.slice(1).filter(f => !f.hidden)
@@ -961,6 +995,7 @@ function CityOverview({ landmarkCount = 0, city, stories, storiesLoading, foods,
   return (
     <div className="city-overview">
       <CityHero city={city} />
+      {CITY_STORIES[city.name] && onOpenThread && <CityStoryCard t={CITY_STORIES[city.name]} onOpen={onOpenThread} />}
       {loading ? (
         <div className="city-overview__loading">Loading…</div>
       ) : (
@@ -1920,7 +1955,7 @@ export default function App() {
     window.addEventListener('popstate', onPop)
     return () => window.removeEventListener('popstate', onPop)
   }, [])
-  const openThreadData = THREADS.find(t => t.slug === openThreadSlug) || null
+  const openThreadData = ALL_THREADS.find(t => t.slug === openThreadSlug) || null
   // Threads list: hovering a thread previews its route on the map. A short
   // delay keeps the map from flickering while the pointer sweeps down the list.
   const [hoverThread, setHoverThread] = useState(null)
@@ -2224,7 +2259,7 @@ export default function App() {
   // Tab title for the page in view, and a pageview for analytics.
   useEffect(() => {
     const base = 'Layered City'
-    const t = THREADS.find(x => x.slug === openThreadSlug)
+    const t = ALL_THREADS.find(x => x.slug === openThreadSlug)
     document.title = t ? `${t.title} | ${base}`
       : selectedCity ? `${activeFilter && activeFilter !== 'All' ? activeFilter + ' in ' : ''}${selectedCity.name} | ${base}`
       : leftTab === 'about' ? `About | ${base}`
@@ -2470,6 +2505,7 @@ export default function App() {
                   words={words}
                   wordsLoading={wordsLoading}
                   onSelectFilter={openSection}
+                  onOpenThread={openThread}
                 />
               </div>
               <div className="nav-slide-panel">
