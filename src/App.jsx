@@ -973,7 +973,6 @@ function CityStoryCard({ t, onOpen }) {
     <div className="city-story" role="link" tabIndex={0} onClick={() => onOpen(t.slug)} onKeyDown={e => { if (e.key === 'Enter') onOpen(t.slug) }}>
       {photo && <img className="city-story__img" src={photo.src} alt="" loading="lazy" />}
       <div className="city-story__body">
-        <div className="city-story__kicker">Short history</div>
         <div className="city-story__title">{t.title}</div>
       </div>
       <span className="city-story__btn">
