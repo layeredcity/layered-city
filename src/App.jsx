@@ -975,7 +975,6 @@ function CityStoryCard({ t, onOpen }) {
       <div className="city-story__body">
         <div className="city-story__kicker">Short history</div>
         <div className="city-story__title">{t.title}</div>
-        <div className="city-story__meta">{t.chapters.length} chapters · {t.dates.replace('–', ' to ')}</div>
       </div>
       <span className="city-story__btn">
         {min
