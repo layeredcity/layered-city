@@ -1,0 +1,27 @@
+# Sets a text field on any Contentful entry by id. See scripts/set-entry-field.mjs.
+name: Set entry field
+on:
+  push:
+    branches: [main]
+    paths: [data/patch/run-set-entry-field]
+permissions:
+  contents: write
+jobs:
+  set:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node scripts/set-entry-field.mjs
+        env:
+          CONTENTFUL_MANAGEMENT_TOKEN: ${{ secrets.CONTENTFUL_MANAGEMENT_TOKEN }}
+      - if: always()
+        run: |
+          git add data/patch/set-entry-field-log.json || true
+          git diff --cached --quiet && exit 0
+          git config user.name "Layered City set entry field"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Set entry field log"
+          git pull --rebase origin main
+          git push origin HEAD:main
