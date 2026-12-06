@@ -755,7 +755,7 @@ img.city-hero__img.is-loaded { opacity: 1; }
 .overview-group-heading { text-align: center; font-size: 10px; font-weight: 600; letter-spacing: 0.11em; text-transform: uppercase; color: rgba(255,255,255,0.5); margin: 18px 22px 0; }
 .overview-group-heading--first { margin-top: 8px; }
 .overview-group-heading + .overview-list { margin-top: 8px; }
-.city-story { flex-shrink: 0; display: flex; align-items: center; gap: 14px; margin: 0 22px 6px; padding: 12px 14px 12px 12px; border-radius: 18px; background: rgb(239 246 255); box-shadow: 0 6px 18px rgba(0,0,0,0.3); cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.city-story { flex-shrink: 0; display: flex; align-items: center; gap: 14px; margin: 0 22px 12px; padding: 12px 14px 12px 12px; border-radius: 18px; background: rgb(239 246 255); box-shadow: 0 6px 18px rgba(0,0,0,0.3); cursor: pointer; -webkit-tap-highlight-color: transparent; }
 .city-story:hover { background: #fff; }
 .city-story__img { width: 60px; height: 60px; border-radius: 12px; object-fit: cover; flex-shrink: 0; }
 .city-story__body { flex: 1; min-width: 0; }
