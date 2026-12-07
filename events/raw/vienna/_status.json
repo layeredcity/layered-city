@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-07T06:15:20.577Z",
+ "fetched": "2026-12-07T11:45:05.409Z",
  "status": {
   "wieninfo-now": {
    "url": "https://www.wien.info/en/now-on",
@@ -26,7 +26,7 @@
    "url": "https://www.visitingvienna.com/entertainment/november/",
    "final": "https://www.visitingvienna.com/entertainment/november/",
    "http": 200,
-   "chars": 19261,
+   "chars": 15461,
    "jsonLdEvents": 0
   },
   "staatsoper": {
@@ -40,7 +40,7 @@
    "url": "https://www.volksoper.at/spielplan/",
    "final": "https://www.volksoper.at/spielplan/",
    "http": 200,
-   "chars": 18489,
+   "chars": 18485,
    "jsonLdEvents": 0
   },
   "theater-an-der-wien": {
@@ -61,14 +61,14 @@
    "url": "https://konzerthaus.at/en/program-and-tickets",
    "final": "https://konzerthaus.at/en/program-and-tickets",
    "http": 200,
-   "chars": 5266,
+   "chars": 5270,
    "jsonLdEvents": 0
   },
   "burgtheater": {
    "url": "https://www.burgtheater.at/spielplan",
    "final": "https://www.burgtheater.at/spielplan",
    "http": 200,
-   "chars": 27376,
+   "chars": 27529,
    "jsonLdEvents": 0
   },
   "viennale": {
@@ -124,7 +124,7 @@
    "url": "https://www.leopoldmuseum.org/en/exhibitions",
    "final": "https://www.leopoldmuseum.org/en/exhibitions/current",
    "http": 200,
-   "chars": 7771,
+   "chars": 7785,
    "jsonLdEvents": 0
   },
   "mak": {
@@ -152,7 +152,7 @@
    "url": "https://www.secession.at/en/",
    "final": "https://secession.at/en/",
    "http": 200,
-   "chars": 36350,
+   "chars": 36354,
    "jsonLdEvents": 0
   },
   "kunsthauswien": {
@@ -180,14 +180,14 @@
    "url": "https://www.arena.wien/",
    "final": "https://arena.wien/",
    "http": 200,
-   "chars": 5406,
+   "chars": 5540,
    "jsonLdEvents": 0
   },
   "wuk": {
    "url": "https://www.wuk.at/en/",
    "final": "https://www.wuk.at/en/",
    "http": 200,
-   "chars": 7868,
+   "chars": 7777,
    "jsonLdEvents": 0
   },
   "tqw": {
@@ -201,7 +201,7 @@
    "url": "https://www.mak.at/en",
    "final": "https://www.mak.at/en",
    "http": 200,
-   "chars": 12898,
+   "chars": 12973,
    "jsonLdEvents": 5
   },
   "wieninfo-autumn": {
@@ -257,7 +257,7 @@
    "url": "https://konzerthaus.at/en/program-and-tickets?page=4",
    "final": "https://konzerthaus.at/en/program-and-tickets?page=4",
    "http": 200,
-   "chars": 5120,
+   "chars": 5124,
    "jsonLdEvents": 0
   },
   "konzerthaus-5": {
@@ -341,7 +341,7 @@
    "url": "https://konzerthaus.at/en/program-and-tickets?page=8",
    "final": "https://konzerthaus.at/en/program-and-tickets?page=8",
    "http": 200,
-   "chars": 5124,
+   "chars": 5128,
    "jsonLdEvents": 0
   },
   "konzerthaus-9": {
@@ -369,7 +369,7 @@
    "url": "https://www.burgtheater.at/spielplan?date=2026-12",
    "final": "https://www.burgtheater.at/spielplan?date=2026-12",
    "http": 200,
-   "chars": 27701,
+   "chars": 27854,
    "jsonLdEvents": 0
   },
   "albertina-home": {
@@ -383,7 +383,7 @@
    "url": "https://www.volksoper.at/spielplan/dezember-2026.de.html",
    "final": "https://www.volksoper.at/spielplan/dezember-2026.de.html",
    "http": 200,
-   "chars": 18489,
+   "chars": 18485,
    "jsonLdEvents": 0
   },
   "wieninfo-winter-mq": {
@@ -411,7 +411,7 @@
    "url": "https://www.burgtheater.at/spielplan?date=2027-01",
    "final": "https://www.burgtheater.at/spielplan?date=2027-01",
    "http": 200,
-   "chars": 29343,
+   "chars": 29314,
    "jsonLdEvents": 0
   },
   "staatsoper-jan": {
