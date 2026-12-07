@@ -992,22 +992,10 @@ function CityThreadsWidget({ city, onOpen }) {
   return (
     <div className="city-threads-widget">
       <div className="city-threads-widget__title">Threads through {city.name}</div>
-      <div className="city-threads-widget__sub">Stories that follow one subject across several cities</div>
-      <div className="city-threads-widget__list">
-        {items.map(({ t, chs }) => {
-          const photo = THREAD_PHOTOS[t.image]
-          const where = (chs.length === 1 ? `Chapter ${chs[0] + 1}` : `Chapters ${listAnd(chs.map(i => i + 1))}`) + ` of ${t.chapters.length}`
-          return (
-            <div key={t.slug} className="city-threads-widget__item" role="link" tabIndex={0} onClick={() => onOpen(t.slug)} onKeyDown={e => { if (e.key === 'Enter') onOpen(t.slug) }}>
-              {photo ? <img className="city-threads-widget__img" src={photo.src} alt="" loading="lazy" /> : <span className="city-threads-widget__img" />}
-              <div className="city-threads-widget__body">
-                <div className="city-threads-widget__name">{t.title}</div>
-                <div className="city-threads-widget__where">{where}</div>
-              </div>
-              <svg className="city-threads-widget__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><path d="M9 18l6-6-6-6"/></svg>
-            </div>
-          )
-        })}
+      <div className="city-threads-widget__tags">
+        {items.map(({ t }) => (
+          <button key={t.slug} type="button" className="city-threads-widget__tag" onClick={() => onOpen(t.slug)}>{t.title}</button>
+        ))}
       </div>
     </div>
   )
