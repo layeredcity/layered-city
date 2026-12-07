@@ -1,11 +1,11 @@
 {
- "fetched": "2026-12-07T05:52:11.790Z",
+ "fetched": "2026-12-07T05:55:42.483Z",
  "status": {
   "visitberlin-calendar": {
    "url": "https://www.visitberlin.de/en/event-calendar-berlin",
    "final": "https://www.visitberlin.de/en/event-calendar-berlin",
    "http": 200,
-   "chars": 24046,
+   "chars": 23997,
    "jsonLdEvents": 0
   },
   "visitberlin-christmas": {
@@ -281,11 +281,25 @@
    "chars": 19848,
    "jsonLdEvents": 0
   },
-  "schaubuehne-surtitles": {
-   "url": "https://www.schaubuehne.de/en/start/seiten/uebertitel.html",
-   "final": "https://www.schaubuehne.de/en/start/seiten/uebertitel.html",
-   "http": 404,
-   "chars": 116,
+  "staatsoper-jan": {
+   "url": "https://www.staatsoper-berlin.de/en/programme/01-01-2027/",
+   "final": "https://www.staatsoper-berlin.de/en/programme/01-01-2027/",
+   "http": 200,
+   "chars": 15015,
+   "jsonLdEvents": 0
+  },
+  "deutsche-oper-jan": {
+   "url": "https://deutscheoperberlin.de/en_EN/calendar?month=2027-01",
+   "final": "https://deutscheoperberlin.de/en_EN/calendar?month=2027-01",
+   "http": 200,
+   "chars": 4414,
+   "jsonLdEvents": 0
+  },
+  "berliner-ensemble-jan": {
+   "url": "https://www.berliner-ensemble.de/index.php/en/schedule?f%5B0%5D=month%3A2027-01",
+   "final": "https://www.berliner-ensemble.de/index.php/en/schedule?f%5B0%5D=month%3A2027-01",
+   "http": 200,
+   "chars": 19432,
    "jsonLdEvents": 0
   }
  }

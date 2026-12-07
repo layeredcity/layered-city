@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-07T05:53:42.832Z",
+ "fetched": "2026-12-07T05:56:44.678Z",
  "status": {
   "wieninfo-now": {
    "url": "https://www.wien.info/en/now-on",
@@ -398,6 +398,27 @@
    "final": "https://www.wien.info/en/now-on/events/bernini-painter-and-sculptor-1137564",
    "http": 200,
    "chars": 15826,
+   "jsonLdEvents": 0
+  },
+  "musikverein-jan": {
+   "url": "https://spielplan.musikverein.at/spielplan?month=2027-01",
+   "final": "https://spielplan.musikverein.at/spielplan?month=2027-01",
+   "http": 200,
+   "chars": 31784,
+   "jsonLdEvents": 0
+  },
+  "burgtheater-jan": {
+   "url": "https://www.burgtheater.at/spielplan?date=2027-01",
+   "final": "https://www.burgtheater.at/spielplan?date=2027-01",
+   "http": 200,
+   "chars": 29343,
+   "jsonLdEvents": 0
+  },
+  "staatsoper-jan": {
+   "url": "https://www.wiener-staatsoper.at/en/calendar/2027/january/",
+   "final": "https://www.wiener-staatsoper.at/en/calendar/2027/january/",
+   "http": 200,
+   "chars": 89589,
    "jsonLdEvents": 0
   }
  }
