@@ -1,11 +1,11 @@
 {
- "fetched": "2026-12-07T06:02:45.366Z",
+ "fetched": "2026-12-07T06:14:11.159Z",
  "status": {
   "visitberlin-calendar": {
    "url": "https://www.visitberlin.de/en/event-calendar-berlin",
    "final": "https://www.visitberlin.de/en/event-calendar-berlin",
    "http": 200,
-   "chars": 23839,
+   "chars": 23715,
    "jsonLdEvents": 0
   },
   "visitberlin-christmas": {
@@ -61,15 +61,12 @@
    "url": "https://www.berliner-ensemble.de/index.php/en/schedule",
    "final": "https://www.berliner-ensemble.de/index.php/en/schedule",
    "http": 200,
-   "chars": 18965,
+   "chars": 18945,
    "jsonLdEvents": 0
   },
   "schaubuehne": {
    "url": "https://www.schaubuehne.de/en/start/index.html",
-   "final": "https://www.schaubuehne.de/en/start/index.html",
-   "http": 200,
-   "chars": 9500,
-   "jsonLdEvents": 0
+   "error": "fetch failed"
   },
   "gorki": {
    "url": "https://www.gorki.de/en/schedule",
@@ -229,7 +226,7 @@
    "url": "https://www.berliner-ensemble.de/index.php/en/schedule?page=1",
    "final": "https://www.berliner-ensemble.de/index.php/en/schedule?page=1",
    "http": 200,
-   "chars": 19167,
+   "chars": 19197,
    "jsonLdEvents": 0
   },
   "reg-mauerpark": {
@@ -299,7 +296,7 @@
    "url": "https://www.berliner-ensemble.de/index.php/en/schedule?f%5B0%5D=month%3A2027-01",
    "final": "https://www.berliner-ensemble.de/index.php/en/schedule?f%5B0%5D=month%3A2027-01",
    "http": 200,
-   "chars": 19432,
+   "chars": 19522,
    "jsonLdEvents": 0
   },
   "visitberlin-nye": {
@@ -308,6 +305,10 @@
    "http": 200,
    "chars": 12852,
    "jsonLdEvents": 0
+  },
+  "schaubuehne-surtitles": {
+   "url": "https://www.schaubuehne.de/en/start/pages/surtitles.html",
+   "error": "fetch failed"
   }
  }
 }
