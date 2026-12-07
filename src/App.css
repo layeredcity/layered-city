@@ -427,6 +427,7 @@ img.city-hero__img.is-loaded { opacity: 1; }
 .city-threads-widget__tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
 .city-threads-widget__tag { padding: 7px 12px; border: none; border-radius: 999px; background: rgba(255,255,255,0.14); color: #fff; font: 500 13px/1.2 var(--font-body); text-align: left; cursor: pointer; transition: background var(--transition); -webkit-tap-highlight-color: transparent; }
 .city-threads-widget__tag:hover { background: rgba(255,255,255,0.26); }
+@media (min-width: 769px) { .city-threads-widget__tags { gap: 7px; } .city-threads-widget__tag { padding: 6px 11px; font-size: 11.7px; } }
 .city-threads-widget + .currency-cheatsheet { margin-top: 16px; }
 .city-threads-widget__title { font-family: var(--font-display); font-size: 16px; color: rgba(255,255,255,0.95); line-height: 1.2; }
 .currency-cheatsheet { margin: 34px 22px 20px; padding: 16px 18px 14px; background: rgba(0,0,0,0.2); border-radius: 18px; }
