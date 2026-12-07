@@ -984,10 +984,39 @@ function CityStoryCard({ t, onOpen }) {
   )
 }
 
+// The threads that pass through the city, listed in a panel above the
+// currency cheat sheet so they're visible without opening a section.
+function CityThreadsWidget({ city, onOpen }) {
+  const items = threadsInCity(city.name)
+  if (!items.length) return null
+  return (
+    <div className="city-threads-widget">
+      <div className="city-threads-widget__title">Threads through {city.name}</div>
+      <div className="city-threads-widget__sub">Stories that follow one subject across several cities</div>
+      <div className="city-threads-widget__list">
+        {items.map(({ t, chs }) => {
+          const photo = THREAD_PHOTOS[t.image]
+          const where = (chs.length === 1 ? `Chapter ${chs[0] + 1}` : `Chapters ${listAnd(chs.map(i => i + 1))}`) + ` of ${t.chapters.length}`
+          return (
+            <div key={t.slug} className="city-threads-widget__item" role="link" tabIndex={0} onClick={() => onOpen(t.slug)} onKeyDown={e => { if (e.key === 'Enter') onOpen(t.slug) }}>
+              {photo ? <img className="city-threads-widget__img" src={photo.src} alt="" loading="lazy" /> : <span className="city-threads-widget__img" />}
+              <div className="city-threads-widget__body">
+                <div className="city-threads-widget__name">{t.title}</div>
+                <div className="city-threads-widget__where">{where}</div>
+              </div>
+              <svg className="city-threads-widget__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><path d="M9 18l6-6-6-6"/></svg>
+            </div>
+          )
+        })}
+      </div>
+    </div>
+  )
+}
+
 function CityOverview({ landmarkCount = 0, onOpenThread, city, stories, storiesLoading, foods, foodsLoading, words, wordsLoading, onSelectFilter }) {
   const loading = storiesLoading || foodsLoading || wordsLoading
   const wordCount = city.wordsPublished ? words.length : 0
-  const sections = loading ? [] : FILTERS.slice(1).filter(f => !f.hidden)
+  const sections = loading ? [] : FILTERS.slice(1).filter(f => !f.hidden && !f.threads)
     .map(f => ({ filter: f, count: f.threads ? threadsInCity(city.name).length : f.landmarks ? landmarkCount : f.events ? upcomingEvents(city.name).length : f.words ? wordCount : f.food ? foods.length : stories.filter(s => f.types.includes((s.mediaType || '').toLowerCase())).length }))
     .filter(({ filter, count }) => count > 0 || filter.alwaysShow)
   return (
@@ -1021,6 +1050,7 @@ function CityOverview({ landmarkCount = 0, onOpenThread, city, stories, storiesL
         </div>
         )
       })}
+      {onOpenThread && <CityThreadsWidget city={city} onOpen={onOpenThread} />}
       <CurrencyCheatSheet city={city} />
       {city.quote && (
         <div className="city-quote">
@@ -2252,7 +2282,7 @@ export default function App() {
     return [...list, ...cityLandmarkStories.filter(l => l.landmark.members.some(m => ids.has(m.id)))]
   }
   const wordsAvailable = !!(selectedCity?.wordsPublished && words.length > 0)
-  const availableFilters = FILTERS.slice(1).filter(f => !f.hidden).filter(f => f.threads ? threadsInCity(selectedCity?.name).length > 0 : f.landmarks ? cityLandmarkStories.length > 0 : f.events ? cityEventStories.length > 0 : f.words ? wordsAvailable : f.food ? foods.length > 0 : stories.some(s => f.types.includes((s.mediaType || '').toLowerCase())))
+  const availableFilters = FILTERS.slice(1).filter(f => !f.hidden && !f.threads).filter(f => f.threads ? threadsInCity(selectedCity?.name).length > 0 : f.landmarks ? cityLandmarkStories.length > 0 : f.events ? cityEventStories.length > 0 : f.words ? wordsAvailable : f.food ? foods.length > 0 : stories.some(s => f.types.includes((s.mediaType || '').toLowerCase())))
 
   // Tab title for the page in view, and a pageview for analytics.
   useEffect(() => {
