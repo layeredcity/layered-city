@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-07T05:56:44.678Z",
+ "fetched": "2026-12-07T06:04:30.337Z",
  "status": {
   "wieninfo-now": {
    "url": "https://www.wien.info/en/now-on",
@@ -419,6 +419,27 @@
    "final": "https://www.wiener-staatsoper.at/en/calendar/2027/january/",
    "http": 200,
    "chars": 89589,
+   "jsonLdEvents": 0
+  },
+  "wieninfo-nye": {
+   "url": "https://www.wien.info/en/now-on/christmas/new-years-eve-354224",
+   "final": "https://www.wien.info/en/now-on/christmas/new-years-eve-354224",
+   "http": 200,
+   "chars": 17771,
+   "jsonLdEvents": 0
+  },
+  "visitingvienna-silvesterpfad": {
+   "url": "https://www.visitingvienna.com/entertainment/events/silvesterpfad/",
+   "final": "https://www.visitingvienna.com/entertainment/events/silvesterpfad/",
+   "http": 200,
+   "chars": 10570,
+   "jsonLdEvents": 0
+  },
+  "visitingvienna-jan": {
+   "url": "https://www.visitingvienna.com/entertainment/january/",
+   "final": "https://www.visitingvienna.com/entertainment/january/",
+   "http": 200,
+   "chars": 20472,
    "jsonLdEvents": 0
   }
  }

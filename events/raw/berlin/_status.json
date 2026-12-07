@@ -1,18 +1,18 @@
 {
- "fetched": "2026-12-07T05:55:42.483Z",
+ "fetched": "2026-12-07T06:02:45.366Z",
  "status": {
   "visitberlin-calendar": {
    "url": "https://www.visitberlin.de/en/event-calendar-berlin",
    "final": "https://www.visitberlin.de/en/event-calendar-berlin",
    "http": 200,
-   "chars": 23997,
+   "chars": 23839,
    "jsonLdEvents": 0
   },
   "visitberlin-christmas": {
    "url": "https://www.visitberlin.de/en/christmas-markets-berlin",
    "final": "https://www.visitberlin.de/en/christmas-markets-berlin",
    "http": 200,
-   "chars": 13456,
+   "chars": 13293,
    "jsonLdEvents": 0
   },
   "exberliner": {
@@ -61,7 +61,7 @@
    "url": "https://www.berliner-ensemble.de/index.php/en/schedule",
    "final": "https://www.berliner-ensemble.de/index.php/en/schedule",
    "http": 200,
-   "chars": 18725,
+   "chars": 18965,
    "jsonLdEvents": 0
   },
   "schaubuehne": {
@@ -300,6 +300,13 @@
    "final": "https://www.berliner-ensemble.de/index.php/en/schedule?f%5B0%5D=month%3A2027-01",
    "http": 200,
    "chars": 19432,
+   "jsonLdEvents": 0
+  },
+  "visitberlin-nye": {
+   "url": "https://www.visitberlin.de/en/events-new-years-eve-berlin",
+   "final": "https://www.visitberlin.de/en/events-new-years-eve-berlin",
+   "http": 200,
+   "chars": 12852,
    "jsonLdEvents": 0
   }
  }
