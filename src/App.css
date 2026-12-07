@@ -429,9 +429,9 @@ img.city-hero__img.is-loaded { opacity: 1; }
 .city-threads-widget__tag:hover { background: rgba(255,255,255,0.26); }
 @media (min-width: 769px) { .city-threads-widget__tags { gap: 7px; } .city-threads-widget__tag { padding: 6px 11px; font-size: 11.7px; } }
 .city-threads-widget + .currency-cheatsheet { margin-top: 16px; }
-.city-threads-widget__title { font-family: var(--font-display); font-size: 16px; color: rgba(255,255,255,0.95); line-height: 1.2; }
+.city-threads-widget__title { font-family: var(--font-body); font-weight: 600; font-size: 16px; color: rgba(255,255,255,0.95); line-height: 1.2; }
 .currency-cheatsheet { margin: 34px 22px 20px; padding: 16px 18px 14px; background: rgba(0,0,0,0.2); border-radius: 18px; }
-.currency-cheatsheet__title { font-family: var(--font-display); font-size: 18px; color: rgba(255,255,255,0.95); line-height: 1.2; }
+.currency-cheatsheet__title { font-family: var(--font-body); font-weight: 600; font-size: 16px; color: rgba(255,255,255,0.95); line-height: 1.2; }
 .currency-cheatsheet__sub { font-size: 12px; color: rgba(255,255,255,0.7); line-height: 1.35; margin-top: 3px; }
 .currency-cheatsheet__head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
 .currency-cheatsheet__base { position: relative; display: inline-flex; align-items: center; flex-shrink: 0; }
