@@ -55,12 +55,6 @@ export default [
     ],
   },
   {
-    heading: 'Is Layered City a business?',
-    paragraphs: [
-      'No. When I first built it in 2020, I hoped it would become one. This time I’m making it for myself. It covers what I want to know when I visit a place. I travel a lot, so I suspect other travelers will find it useful too. That would be great, but wide appeal isn’t the goal.',
-    ],
-  },
-  {
     heading: 'What are threads?',
     paragraphs: [
       'A thread follows one subject, like a painter, a kind of music, or a pivotal year, across several cities. Each one is narrated, so you can read it or listen to it.',
