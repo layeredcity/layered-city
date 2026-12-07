@@ -2,33 +2,8 @@
  {
   "@context": "https://schema.org",
   "@type": "Event",
-  "name": "short and sweet: VALLY WIESELTHIER",
-  "startDate": "2026-12-01T18:15",
-  "endDate": "2026-12-01T18:45",
-  "location": {
-   "@type": "Place",
-   "name": "MAK – Museum of Applied Arts",
-   "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "",
-    "addressLocality": "",
-    "postalCode": "",
-    "addressRegion": "",
-    "addressCountry": ""
-   }
-  },
-  "organizer": {
-   "@type": "Organization",
-   "name": "Museum für Angewandte Kunst Wien"
-  },
-  "description": "",
-  "image": "https://mak.at/jart/prj3/mak-resp/images/cache/9719c96f1a224a0a178b4c39f18c8c1f/0x0A1490B8FC97CE5CC0F6D48309ABF543.jpeg"
- },
- {
-  "@context": "https://schema.org",
-  "@type": "Event",
-  "name": "Opening 100 BEST POSTERS 25: Germany Austria Switzerland",
-  "startDate": "2026-12-01T19:00",
+  "name": "short and sweet: ARCHITECTURAL CONSTRUCTION KITS 1890–1990",
+  "startDate": "2026-12-08T18:15",
   "endDate": "T",
   "location": {
    "@type": "Place",
@@ -47,13 +22,38 @@
    "name": "Museum für Angewandte Kunst Wien"
   },
   "description": "",
-  "image": "https://mak.at/jart/prj3/mak-resp/images/cache/b3c3c90b5d7ae7fe0d32d0f082cad6b2/0x501E17631E130FD1B9E355F71E6D70AF.jpeg"
+  "image": "https://mak.at/jart/prj3/mak-resp/images/cache/e069d43418a33e071c59d420fcea8a1f/0x969CD6E1D7F441F354ADBB1ED83B2B28.jpeg"
  },
  {
   "@context": "https://schema.org",
   "@type": "Event",
-  "name": "MAKtuell: All Current Exhibitions at a Glance",
-  "startDate": "2026-12-03T16:30",
+  "name": "X-MAK Winter Market 2026",
+  "startDate": "2026-12-11T13:00",
+  "endDate": "2026-12-11T20:00",
+  "location": {
+   "@type": "Place",
+   "name": "MAK – Museum of Applied Arts",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "",
+    "addressLocality": "",
+    "postalCode": "",
+    "addressRegion": "",
+    "addressCountry": ""
+   }
+  },
+  "organizer": {
+   "@type": "Organization",
+   "name": "Museum für Angewandte Kunst Wien"
+  },
+  "description": "",
+  "image": "https://mak.at/jart/prj3/mak-resp/images/cache/3e031c316b422344d8638fe246027949/0x9B60A086883617EAFF216799CC26AAA9.jpeg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "Curator Guided Tour VIENNA 1900—Everyday. A Total Work of Art",
+  "startDate": "2026-12-11T16:30",
   "endDate": "T",
   "location": {
    "@type": "Place",
@@ -72,14 +72,14 @@
    "name": "Museum für Angewandte Kunst Wien"
   },
   "description": "",
-  "image": "https://mak.at/jart/prj3/mak-resp/images/cache/83b1df81d37878d309abe217815117ef/0x2E7655930520FA0C4DC58F781B7FC2FC.jpeg"
+  "image": "https://mak.at/jart/prj3/mak-resp/images/cache/85d4cff5f3014807e6090eb6d73937e8/0x6F2BA41BE0AC86B2E38BB0B884182DBF.jpeg"
  },
  {
   "@context": "https://schema.org",
   "@type": "Event",
-  "name": "Curator Guided Tour: 100 BEST POSTERS",
-  "startDate": "2026-12-04T16:30",
-  "endDate": "T",
+  "name": "X-MAK Winter Market 2026",
+  "startDate": "2026-12-12T13:00",
+  "endDate": "2026-12-12T20:00",
   "location": {
    "@type": "Place",
    "name": "MAK – Museum of Applied Arts",
@@ -97,14 +97,14 @@
    "name": "Museum für Angewandte Kunst Wien"
   },
   "description": "",
-  "image": "https://mak.at/jart/prj3/mak-resp/images/cache/b3c3c90b5d7ae7fe0d32d0f082cad6b2/0x501E17631E130FD1B9E355F71E6D70AF.jpeg"
+  "image": "https://mak.at/jart/prj3/mak-resp/images/cache/3e031c316b422344d8638fe246027949/0x9B60A086883617EAFF216799CC26AAA9.jpeg"
  },
  {
   "@context": "https://schema.org",
   "@type": "Event",
-  "name": "Mini MAK Adventures: Krampus Construction Zone",
-  "startDate": "2026-12-05T14:00",
-  "endDate": "2026-12-05T17:00",
+  "name": "Mini MAK Adventures: Construction Zone",
+  "startDate": "2026-12-12T14:00",
+  "endDate": "2026-12-12T17:00",
   "location": {
    "@type": "Place",
    "name": "MAK – Museum of Applied Arts",
@@ -122,6 +122,6 @@
    "name": "Museum für Angewandte Kunst Wien"
   },
   "description": "",
-  "image": "https://mak.at/jart/prj3/mak-resp/images/cache/dde8f33728dbe5bbd1a7b5007ddd52b4/0x7945D2D479E80C68F6281BCBFEB06753.jpeg"
+  "image": "https://mak.at/jart/prj3/mak-resp/images/cache/da2b1c31cad66a951c7b5e29805c890d/0x6AF1325812085D62003B80DF46509E8B.jpeg"
  }
 ]
