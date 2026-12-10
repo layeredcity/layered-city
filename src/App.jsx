@@ -625,72 +625,44 @@ function ThreadLinks({ ids, onDark, heading }) {
 // The painting or sculpture a story is about, so you can see it while you
 // decide whether to listen or watch. Mapped by story id in
 // src/data/story-artworks.json; the images are copied from Commons into the
-// thread photo store (scripts/fetch-thread-photos.mjs). Tap to see it full
-// screen, with any close-up details.
+// thread photo store (scripts/fetch-thread-photos.mjs). It closes the story,
+// running edge to edge to the bottom of the frame; tap for full screen.
 const photoCredit = p => p.author.replace(/^(.+?)\1$/, '$1') + (p.license ? ` · ${p.license}` : '')
 function StoryArtwork({ storyId }) {
-  const [open, setOpen] = useState(null)
+  const [open, setOpen] = useState(false)
   const key = STORY_ARTWORKS.stories[storyId]
   const a = key && STORY_ARTWORKS.artworks[key]
-  if (!a) return null
-  const views = [{ image: a.image, label: null }, ...(a.details || [])]
-    .map(v => ({ ...v, photo: THREAD_PHOTOS[v.image] })).filter(v => v.photo)
-  if (!views.length) return null
-  const main = views[0], details = views.slice(1)
+  const photo = a && THREAD_PHOTOS[a.image]
+  if (!photo) return null
   return (
     <figure className="artwork">
-      <button type="button" className="artwork__main" onClick={() => setOpen(0)} aria-label={`See ${a.title} full screen`}>
-        <img src={main.photo.src} alt={`${a.title} by ${a.artist}`} width={main.photo.w} height={main.photo.h} loading="lazy" />
-      </button>
-      {details.length > 0 && (
-        <div className="artwork__details">
-          {details.map((d, i) => (
-            <button type="button" key={d.image} className="artwork__detail" onClick={() => setOpen(i + 1)}>
-              <img src={d.photo.src} alt="" loading="lazy" />
-              <span>{d.label}</span>
-            </button>
-          ))}
-        </div>
-      )}
       <figcaption className="artwork__cap">
         <span className="artwork__title">{a.title}</span>
-        <span className="artwork__line">{a.artist}, {a.date}</span>
-        <span className="artwork__line artwork__line--light">{[a.medium, a.where].filter(Boolean).join(' · ')}</span>
+        <span className="artwork__line">{a.artist}, {a.date} · {a.where}</span>
       </figcaption>
-      {open !== null && <ArtworkViewer artwork={a} views={views} index={open} onIndex={setOpen} onClose={() => setOpen(null)} />}
+      <button type="button" className="artwork__main" onClick={() => setOpen(true)} aria-label={`See ${a.title} full screen`}>
+        <img src={photo.src} alt={`${a.title} by ${a.artist}`} width={photo.w} height={photo.h} loading="lazy" />
+      </button>
+      {open && <ArtworkViewer artwork={a} photo={photo} onClose={() => setOpen(false)} />}
     </figure>
   )
 }
 
-function ArtworkViewer({ artwork, views, index, onIndex, onClose }) {
-  const v = views[index]
+function ArtworkViewer({ artwork, photo, onClose }) {
   useEffect(() => {
-    const onKey = e => {
-      if (e.key === 'Escape') onClose()
-      else if (e.key === 'ArrowRight' && index < views.length - 1) onIndex(index + 1)
-      else if (e.key === 'ArrowLeft' && index > 0) onIndex(index - 1)
-    }
+    const onKey = e => { if (e.key === 'Escape') onClose() }
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)
-  }, [index, views.length, onClose, onIndex])
+  }, [onClose])
   return createPortal(
     <div className="artwork-viewer" role="dialog" aria-label={artwork.title} onClick={onClose}>
-      <img className="artwork-viewer__img" src={v.photo.src} alt={v.label || artwork.title} />
+      <img className="artwork-viewer__img" src={photo.src} alt={artwork.title} />
       <div className="artwork-viewer__bar" onClick={e => e.stopPropagation()}>
-        <div className="artwork-viewer__text">
-          <div className="artwork-viewer__title">{v.label || artwork.title}</div>
-          <div className="artwork-viewer__sub">{artwork.artist}, {artwork.date}{v.label ? ` · ${artwork.title}` : ''}</div>
-          {v.photo.page
-            ? <a className="artwork-viewer__credit" href={v.photo.page} target="_blank" rel="noreferrer">{photoCredit(v.photo)}</a>
-            : <span className="artwork-viewer__credit">{photoCredit(v.photo)}</span>}
-        </div>
-        {views.length > 1 && (
-          <div className="artwork-viewer__nav">
-            <button type="button" disabled={index === 0} onClick={() => onIndex(index - 1)} aria-label="Previous">‹</button>
-            <span>{index + 1} / {views.length}</span>
-            <button type="button" disabled={index === views.length - 1} onClick={() => onIndex(index + 1)} aria-label="Next">›</button>
-          </div>
-        )}
+        <div className="artwork-viewer__title">{artwork.title}</div>
+        <div className="artwork-viewer__sub">{artwork.artist}, {artwork.date} · {[artwork.medium, artwork.where].filter(Boolean).join(' · ')}</div>
+        {photo.page
+          ? <a className="artwork-viewer__credit" href={photo.page} target="_blank" rel="noreferrer">{photoCredit(photo)}</a>
+          : <span className="artwork-viewer__credit">{photoCredit(photo)}</span>}
       </div>
       <button type="button" className="artwork-viewer__close" onClick={onClose} aria-label="Close">×</button>
     </div>,
@@ -1726,7 +1698,6 @@ function StoryDetails({ story, omdbData, onOpenMedia }) {
   const btnLabel = (t === 'movie' || t === 'tv') ? movieBtnLabel(url) : t === 'audiotour' ? 'Listen to the audio tour' : t === 'podcast' ? 'Listen to the episode' : 'Watch the video'
   return (
     <>
-        <StoryArtwork storyId={story.id} />
         {story.description && (
           <>
             <div className="story-modal__why">
@@ -1858,6 +1829,7 @@ function StoryDetails({ story, omdbData, onOpenMedia }) {
           )
         )}
       <ReportProblem story={story} />
+      <StoryArtwork storyId={story.id} />
     </>
   )
 }
@@ -2857,7 +2829,6 @@ export default function App() {
                     </div>
                   </div>
                   <h2 className="story-modal__title">{s.title}</h2>
-                  <StoryArtwork storyId={s.id} />
                   {s.description && (
                     <>
                       <div className="story-modal__why">{whyLabel}</div>
@@ -2950,6 +2921,7 @@ export default function App() {
                     </a>
                   )}
                 </div>
+                <StoryArtwork storyId={s.id} />
                 <MiniMap story={s} omdbData={omdbData} bookData={bookData} onOpen={openMapFromStory} />
               </div>
             </>
