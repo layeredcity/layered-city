@@ -4,7 +4,7 @@ on:
   workflow_dispatch: {}
   push:
     branches: [main]
-    paths: [src/data/threads.json]
+    paths: [src/data/threads.json, src/data/story-artworks.json]
 permissions:
   contents: write
 jobs:

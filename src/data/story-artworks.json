@@ -1,0 +1,53 @@
+{
+ "artworks": {
+  "bruges-madonna": {
+   "title": "Madonna and Child",
+   "artist": "Michelangelo",
+   "date": "about 1504",
+   "medium": "Marble",
+   "where": "Church of Our Lady, Bruges",
+   "image": "Madonna Michelangelo Bruges - JPG1.jpg"
+  },
+  "van-der-paele": {
+   "title": "The Madonna with Canon Joris van der Paele",
+   "artist": "Jan van Eyck",
+   "date": "1436",
+   "medium": "Oil on panel",
+   "where": "Groeninge Museum, Bruges",
+   "image": "Eyck, Jan van - Madonna with Canon van der Paele.jpeg",
+   "details": [
+    { "image": "Madonna del canonico van der Paele dettaglio2.jpg", "label": "The canon, holding his glasses" }
+   ]
+  },
+  "ursula-shrine": {
+   "title": "Shrine of St. Ursula",
+   "artist": "Hans Memling",
+   "date": "1489",
+   "medium": "Oil on gilded oak",
+   "where": "St. John’s Hospital, Bruges",
+   "image": "Saint-ursula-shrine-2037.jpg",
+   "details": [
+    { "image": "Martyrdom of Saint Ursula, by Hans Memling.jpg", "label": "The martyrdom of St. Ursula" }
+   ]
+  },
+  "st-john-altarpiece": {
+   "title": "St. John Altarpiece",
+   "artist": "Hans Memling",
+   "date": "1479",
+   "medium": "Oil on panel",
+   "where": "St. John’s Hospital, Bruges",
+   "image": "Memling, polittico di san giovanni 01.jpg",
+   "details": [
+    { "image": "Sint-Janshospitaal-Memling-Saint John triptych DSC0019.jpg", "label": "Left wing: the beheading of John the Baptist" },
+    { "image": "Sint-Janshospitaal-Memling-Saint John triptych DSC0016.jpg", "label": "Right wing: John’s vision on Patmos" }
+   ]
+  }
+ },
+ "stories": {
+  "2UFadvr8ckncZV6uamDvmF": "bruges-madonna",
+  "7hZntNpeCWyP51KzYinkb7": "bruges-madonna",
+  "7bhPETX92nokcSBigOosLC": "van-der-paele",
+  "1Atl1FInJfMEnuBjxoKaTS": "ursula-shrine",
+  "1xg7gaICOmdaSGt5HQqNdv": "st-john-altarpiece"
+ }
+}

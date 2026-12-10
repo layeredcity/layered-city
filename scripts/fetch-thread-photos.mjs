@@ -1,5 +1,6 @@
 // Copies the Wikimedia Commons images named in src/data/threads.json
-// (thread.image and chapter.image, as Commons file names) into
+// (thread.image and chapter.image, as Commons file names) and in
+// src/data/story-artworks.json into
 // public/threads/, with author and licence for the credit line, and writes
 // src/data/thread-photos.json (file name → { src, author, license, page }).
 // Images already copied are skipped. Runs in .github/workflows/thread-photos.yml.
@@ -18,6 +19,10 @@ const mapPath = 'src/data/thread-photos.json'
 const photos = JSON.parse(await fs.readFile(mapPath, 'utf8').catch(() => '{}'))
 const files = new Set()
 for (const t of threads) { if (t.image) files.add(t.image); for (const c of t.chapters) if (c.image) files.add(c.image) }
+// Artworks shown on stories about a particular painting or sculpture
+// (src/data/story-artworks.json) share the same image store.
+const art = JSON.parse(await fs.readFile('src/data/story-artworks.json', 'utf8').catch(() => '{"artworks":{}}'))
+for (const a of Object.values(art.artworks)) { if (a.image) files.add(a.image); for (const d of a.details || []) if (d.image) files.add(d.image) }
 await fs.mkdir('public/threads', { recursive: true })
 for (const file of files) {
   if (photos[file]) continue
