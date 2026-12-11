@@ -1432,3 +1432,8 @@ img { transition: opacity 0.25s ease; }
 .artwork-viewer__credit { display: block; margin-top: 6px; font-size: 11px; color: rgba(247,244,239,0.45); text-decoration: none; }
 a.artwork-viewer__credit:hover { text-decoration: underline; }
 .artwork-viewer__close { position: absolute; top: calc(env(safe-area-inset-top, 0px) + 8px); right: max(8px, env(safe-area-inset-right, 0px)); width: 40px; height: 40px; border: 0; background: none; color: #F7F4EF; font-size: 30px; line-height: 1; cursor: pointer; }
+/* On the phone panel the artwork sits above the mini map: round its bottom
+   corners and slide the map up underneath, so the corners show map, not white. */
+.panel-story__scroll > .artwork { position: relative; z-index: 1; }
+.panel-story__scroll > .artwork .artwork__main { border-radius: 0 0 16px 16px; overflow: hidden; }
+.panel-story__scroll > .artwork + .mini-map { margin-top: -16px; height: 256px; }
