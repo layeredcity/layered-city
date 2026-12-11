@@ -1417,10 +1417,6 @@ img { transition: opacity 0.25s ease; }
 .thread-story__box .story-modal .artwork { margin-bottom: calc(-28px - env(safe-area-inset-bottom)); }
 .thread-story-row__detail .artwork { margin: 20px -18px -20px; }
 .panel-story__scroll > .artwork { margin: 4px 0 0; }
-.artwork__cap { display: flex; flex-direction: column; gap: 2px; padding: 0 28px 12px; font-size: 13px; line-height: 1.4; color: var(--ink-light); }
-.thread-story-row__detail .artwork__cap { padding: 0 18px 10px; }
-.panel-story__scroll > .artwork .artwork__cap { padding: 0 20px 12px; }
-.artwork__title { font-family: var(--font-display); font-size: 17px; line-height: 1.25; color: var(--ink); }
 .artwork__main { display: block; width: 100%; padding: 0; border: 0; background: #EAE5DE; cursor: zoom-in; }
 .artwork__main img { display: block; width: 100%; height: auto; }
 

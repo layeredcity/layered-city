@@ -626,7 +626,8 @@ function ThreadLinks({ ids, onDark, heading }) {
 // decide whether to listen or watch. Mapped by story id in
 // src/data/story-artworks.json; the images are copied from Commons into the
 // thread photo store (scripts/fetch-thread-photos.mjs). It closes the story,
-// running edge to edge to the bottom of the frame; tap for full screen.
+// running edge to edge to the bottom of the frame; tap for full screen,
+// where its title, artist, and location appear.
 const photoCredit = p => p.author.replace(/^(.+?)\1$/, '$1') + (p.license ? ` · ${p.license}` : '')
 function StoryArtwork({ storyId }) {
   const [open, setOpen] = useState(false)
@@ -636,10 +637,6 @@ function StoryArtwork({ storyId }) {
   if (!photo) return null
   return (
     <figure className="artwork">
-      <figcaption className="artwork__cap">
-        <span className="artwork__title">{a.title}</span>
-        <span className="artwork__line">{a.artist}, {a.date} · {a.where}</span>
-      </figcaption>
       <button type="button" className="artwork__main" onClick={() => setOpen(true)} aria-label={`See ${a.title} full screen`}>
         <img src={photo.src} alt={`${a.title} by ${a.artist}`} width={photo.w} height={photo.h} loading="lazy" />
       </button>
