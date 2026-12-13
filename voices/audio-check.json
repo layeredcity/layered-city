@@ -143,5 +143,63 @@
    "text": "Gents",
    "endDb": -25.2
   }
+ ],
+ "Porto": [
+  {
+   "kind": "words",
+   "id": "porto-bathroom",
+   "text": "Casa de banho",
+   "endDb": -23.5
+  },
+  {
+   "kind": "words",
+   "id": "porto-greeting-afternoon",
+   "text": "Boa tarde",
+   "endDb": -23.9
+  }
+ ],
+ "Bruges": [
+  {
+   "kind": "words",
+   "id": "bruges-greeting-morning",
+   "text": "Goeiemorgen",
+   "endDb": -24.8
+  },
+  {
+   "kind": "words",
+   "id": "bruges-leaving",
+   "text": "Tot ziens",
+   "endDb": -24.4
+  }
+ ],
+ "Sarajevo": [
+  {
+   "kind": "words",
+   "id": "sarajevo-excuse-passing",
+   "text": "Samo malo",
+   "endDb": -22.8
+  },
+  {
+   "kind": "words",
+   "id": "sarajevo-check",
+   "text": "Račun, molim",
+   "endDb": -25.2
+  }
+ ],
+ "Riga": [
+  {
+   "kind": "words",
+   "id": "riga-door-men",
+   "text": "Vīrieši",
+   "endDb": -25.5
+  }
+ ],
+ "Tallinn": [
+  {
+   "kind": "words",
+   "id": "tallinn-menu",
+   "text": "Menüü, palun",
+   "endDb": -25.6
+  }
  ]
 }
