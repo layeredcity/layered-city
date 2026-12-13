@@ -1014,7 +1014,11 @@ function CityStoryCard({ t, onOpen }) {
     <div className="city-story" role="link" tabIndex={0} onClick={() => onOpen(t.slug)} onKeyDown={e => { if (e.key === 'Enter') onOpen(t.slug) }}>
       {photo && <img className="city-story__img" src={photo.src} alt="" style={t.imagePos ? { objectPosition: t.imagePos } : undefined} />}
       <div className="city-story__body">
-        <div className="city-story__title">{t.title}</div>
+        <div className="city-story__title">
+          {/^A short history of /.test(t.title)
+            ? <>A short history<br />{t.title.slice('A short history '.length)}</>
+            : t.title}
+        </div>
       </div>
       <span className="city-story__btn">
         {min
