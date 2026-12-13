@@ -2,6 +2,7 @@ import { createClient } from 'contentful'
 import { smartenEntries, smartQuotes } from './smartQuotes'
 import { slugify } from './slugify'
 import { repoImage, repoFoodImage, repoWordAudio, repoFoodAudio } from './covers'
+import THREADS from '../data/threads.json'
 
 const rawClient = createClient({
   space: import.meta.env.VITE_CONTENTFUL_SPACE,
@@ -135,10 +136,21 @@ export async function fetchStoriesForCity(cityId) {
     skip += res.items.length
     if (!res.items.length || skip >= res.total) break
   }
-  return items.map(mapStory)
+  return items.filter(item => !isLowRated(item)).map(mapStory)
   // TV is switched off for now (Ryan, Nov 2026): shows stay in Contentful
   // but don't appear anywhere in the app. Remove 'tv' here to bring them back.
     .filter(s => !HIDDEN_TYPES.includes((s.mediaType || '').toLowerCase()))
+}
+
+// Podcasts and videos Ryan rated below 3 stars in Contentful are hidden from
+// the city lists and map (Ryan, Dec 2026). Stories a thread uses stay visible
+// until he decides what to do with them.
+const THREAD_STORY_IDS = new Set(THREADS.flatMap(t => t.chapters.flatMap(c => c.stories)))
+function isLowRated(item) {
+  const f = item.fields
+  const type = (f.mediaType || f.channel?.fields?.mediaType || '').toLowerCase()
+  return UNRATED_TYPES.includes(type) && typeof f.qualityRating === 'number' && f.qualityRating < 3
+    && !THREAD_STORY_IDS.has(item.sys.id)
 }
 
 // Specific stories by ID, in the order given (for cross-city threads).
