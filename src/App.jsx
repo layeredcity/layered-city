@@ -17,6 +17,7 @@ import THREADS_DATA from './data/threads.json'
 import { smartQuotes } from './utils/smartQuotes'
 import THREAD_PHOTOS from './data/thread-photos.json'
 import STORY_ARTWORKS from './data/story-artworks.json'
+import AUDIO_MINUTES from 'virtual:audio-minutes'
 import ABOUT, { TIP_URL, TIP_TEXT } from './data/about'
 import { trackPageview } from './utils/analytics'
 import { MUSIC_GLYPH_PATH, MUSIC_GLYPH_VIEWBOX } from './mediaGlyphs'
@@ -1004,20 +1005,14 @@ function CityThreadItem({ t, chs, onOpen }) {
 }
 
 // The city's short history, at the top of its page: a photo, the title, and
-// a Listen button when it has been narrated (public/audio/<slug>/index.json).
+// a Listen button when it has been narrated. The minutes are worked out at build
+// time (vite.config.js), so the button is right from the first frame.
 function CityStoryCard({ t, onOpen }) {
-  const [min, setMin] = useState(0)
-  useEffect(() => {
-    let live = true
-    fetch(`/audio/${t.slug}/index.json`).then(r => r.ok ? r.json() : null).then(d => {
-      if (live && d?.segments?.length) setMin(Math.max(1, Math.round(d.segments.reduce((s, x) => s + (x.dur || 0), 0) / 60)))
-    }).catch(() => {})
-    return () => { live = false }
-  }, [t.slug])
+  const min = AUDIO_MINUTES[t.slug] || 0
   const photo = THREAD_PHOTOS[t.image]
   return (
     <div className="city-story" role="link" tabIndex={0} onClick={() => onOpen(t.slug)} onKeyDown={e => { if (e.key === 'Enter') onOpen(t.slug) }}>
-      {photo && <img className="city-story__img" src={photo.src} alt="" loading="lazy" style={t.imagePos ? { objectPosition: t.imagePos } : undefined} />}
+      {photo && <img className="city-story__img" src={photo.src} alt="" style={t.imagePos ? { objectPosition: t.imagePos } : undefined} />}
       <div className="city-story__body">
         <div className="city-story__title">{t.title}</div>
       </div>
@@ -1978,6 +1973,7 @@ export default function App() {
   const [selectedCity, setSelectedCity] = useState(null)
   const [stories, setStories] = useState([])
   const [storiesLoading, setStoriesLoading] = useState(false)
+  const cityReqRef = useRef(0)
   const [foods, setFoods] = useState([])
   const [foodsLoading, setFoodsLoading] = useState(false)
   const [words, setWords] = useState([])
@@ -2101,6 +2097,12 @@ export default function App() {
     setActiveFilter('All')
     setDetailView('overview')
     setMobileView('detail')
+    // Each open gets a number. A slow load from a city opened earlier (tapped,
+    // then left for another) is dropped instead of overwriting this one or
+    // switching its spinner off.
+    const req = ++cityReqRef.current
+    const current = () => req === cityReqRef.current
+    setStories([])
     setStoriesLoading(true)
     if (pushUrl) window.history.pushState({}, '', '/' + slugify(city.name))
     // Food loads alongside the stories rather than inside their try/catch, so a
@@ -2108,18 +2110,19 @@ export default function App() {
     setFoods([])
     setFoodsLoading(true)
     fetchFoodsForCity(city.id, city.name)
-      .then(setFoods)
-      .catch(err => { console.error('Failed to fetch food:', err); setFoods([]) })
-      .finally(() => setFoodsLoading(false))
+      .then(d => { if (current()) setFoods(d) })
+      .catch(err => { console.error('Failed to fetch food:', err); if (current()) setFoods([]) })
+      .finally(() => { if (current()) setFoodsLoading(false) })
     // Words (the phrasebook) load alongside food, same pattern.
     setWords([])
     setWordsLoading(true)
     fetchWordsForCity(city.name)
-      .then(setWords)
-      .catch(err => { console.error('Failed to fetch words:', err); setWords([]) })
-      .finally(() => setWordsLoading(false))
+      .then(d => { if (current()) setWords(d) })
+      .catch(err => { console.error('Failed to fetch words:', err); if (current()) setWords([]) })
+      .finally(() => { if (current()) setWordsLoading(false) })
     try {
       const data = await fetchStoriesForCity(city.id)
+      if (!current()) return
       setStories(data)
       data.filter(s => s.imdbId && !omdbSnapshot[s.imdbId]).forEach(s => {
         fetchOmdbData(s.imdbId).then(omdb => {
@@ -2135,13 +2138,14 @@ export default function App() {
       })
     } catch (err) {
       console.error('Failed to fetch stories:', err)
-      setStories([])
+      if (current()) setStories([])
     } finally {
-      setStoriesLoading(false)
+      if (current()) setStoriesLoading(false)
     }
   }, [closeStoryWithFade])
 
   const goHome = useCallback(() => {
+    cityReqRef.current++
     closeStoryWithFade()
     setOpenThreadSlug(null); setThreadStory(null)
     setSelectedCity(null)
