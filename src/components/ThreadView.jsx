@@ -412,7 +412,7 @@ export default function ThreadView({ thread, onClose, backLabel = null, renderSt
           <div className="thread-top">
             {hero && (
               <div className="thread-top__hero">
-                <img src={hero.src} alt="" width={hero.w} height={hero.h} />
+                <img src={hero.src} alt="" width={hero.w} height={hero.h} style={thread.imagePos ? { objectPosition: thread.imagePos } : undefined} />
                 <div className="thread-top__overlay" />
               </div>
             )}
@@ -491,7 +491,7 @@ export default function ThreadView({ thread, onClose, backLabel = null, renderSt
                         <div key={t.slug} className="story-item" role="link" tabIndex={0} onClick={() => onOpenThread(t.slug)} onKeyDown={e => { if (e.key === 'Enter') onOpenThread(t.slug) }}>
                           <span className="story-item__icon-viz">
                             {PHOTOS[t.image]
-                              ? <img className="story-item__icon-podcast thread-end__thumb" src={PHOTOS[t.image].src} alt="" loading="lazy" />
+                              ? <img className="story-item__icon-podcast thread-end__thumb" src={PHOTOS[t.image].src} alt="" loading="lazy" style={t.imagePos ? { objectPosition: t.imagePos } : undefined} />
                               : <span className="story-item__icon-podcast thread-end__thumb" />}
                           </span>
                           <div className="story-item__body">
