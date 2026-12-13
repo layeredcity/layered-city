@@ -43,7 +43,6 @@ const typeRank = s => { const i = TYPE_ORDER.indexOf((s.mediaType || '').toLower
 // surroundings rather than a few streets.
 const MAX_ZOOM = 7.5
 const NARRATION_ZOOM = 5 // map zoom while narration plays: the region, not the street
-const CHIME_LEAD = 2.4 // seconds of chime before the title starts (about 0.5 s overlap with its fade, which ends at 2.9 s)
 
 // Related threads for the end card: shared cities count most, then the same
 // kind (Artists, Music, …). Ties keep the list order.
@@ -131,34 +130,34 @@ export default function ThreadView({ thread, onClose, backLabel = null, renderSt
       return
     }
     setAtEnd(false)
-    // Opening chime: it plays on its own element while the narration starts
-    // CHIME_LEAD seconds in, so the title overlaps the chime's fade. The
-    // narration element is started muted and paused right away, inside the tap,
-    // so phones still let it play when the timer fires.
+    // Opening chime. It plays on the same audio element as the narration, and
+    // the title starts when it ends. (An earlier version started the narration
+    // on a second, muted element under the chime's fade; on some phones the
+    // intro ran on silently and the listener heard chapter 1 first.) The intro
+    // file is fetched while the chime plays, so it starts without a gap.
     const opening = chime && !chimedRef.current
-    if (opening) chimedRef.current = true
-    a.volume = 1
     const sg = narration.segments[n]
-    a.src = `/audio/${audioDir}/${sg.file}`
-    a.ontimeupdate = () => {
-      let k = sg.marks[0]?.key
-      for (const m of sg.marks) { if (m.t <= a.currentTime + 0.05) k = m.key; else break }
-      setReadingKey(k)
-    }
-    a.onended = () => playSegment(n + 1)
-    if (opening) {
-      let started = false
-      a.muted = true
-      a.play().then(() => { if (!started) { a.pause(); a.currentTime = 0 } a.muted = false }).catch(() => { a.muted = false })
-      const c = new Audio('/audio/chime.mp3')
-      c.volume = 0.7
-      const go = () => { clearTimeout(leadRef.current); leadRef.current = setTimeout(() => { leadRef.current = null; started = true; a.muted = false; a.play().catch(() => {}) }, CHIME_LEAD * 1000) }
-      c.addEventListener('playing', go, { once: true })
-      c.play().catch(() => { clearTimeout(leadRef.current); leadRef.current = null; started = true; a.muted = false; a.play().catch(() => {}) })
-      setSeg(n); setPaused(false); setReadingKey(null)
-    } else {
+    const src = `/audio/${audioDir}/${sg.file}`
+    const start = () => {
+      a.volume = 1
+      a.src = src
+      a.ontimeupdate = () => {
+        let k = sg.marks[0]?.key
+        for (const m of sg.marks) { if (m.t <= a.currentTime + 0.05) k = m.key; else break }
+        setReadingKey(k)
+      }
+      a.onended = () => playSegment(n + 1)
       a.play().catch(() => {})
-      setSeg(n); setPaused(false); setReadingKey(sg.marks[0]?.key || null)
+      setReadingKey(sg.marks[0]?.key || null)
+    }
+    setSeg(n); setPaused(false)
+    if (opening) {
+      chimedRef.current = true
+      try { fetch(src).catch(() => {}) } catch { /* only a warm-up */ }
+      setReadingKey(null)
+      playChime(a, start)
+    } else {
+      start()
     }
     if ('mediaSession' in navigator) {
       try {
@@ -317,11 +316,26 @@ export default function ThreadView({ thread, onClose, backLabel = null, renderSt
 
   // At the start of each chapter, bring its top to the top of the column, so
   // the reading starts high with the photo in view below the heading.
+  // The intro gets the same treatment: if any of it would sit behind the
+  // player bar (or it has been scrolled away), bring the title near the top,
+  // with the bottom of the photo still showing behind it.
   useEffect(() => {
     const root = scrollRef.current
-    const el = seg >= 1 && sectionRefs.current[seg - 1]
-    if (!root || !el) return
-    const top = root.scrollTop + el.getBoundingClientRect().top - root.getBoundingClientRect().top
+    if (!root || seg < 0) return
+    const box = root.getBoundingClientRect()
+    if (seg === 0) {
+      const head = root.querySelector('.thread__head')
+      const intro = root.querySelector('.thread__intro') || root.querySelector('.thread__dek')
+      if (!head || !intro) return
+      const headTop = head.getBoundingClientRect().top - box.top
+      const introBottom = intro.getBoundingClientRect().bottom - box.top
+      if (headTop >= 0 && introBottom <= root.clientHeight - 110) return
+      root.scrollTo({ top: Math.max(0, root.scrollTop + headTop - 64), behavior: 'smooth' })
+      return
+    }
+    const el = sectionRefs.current[seg - 1]
+    if (!el) return
+    const top = root.scrollTop + el.getBoundingClientRect().top - box.top
     root.scrollTo({ top, behavior: 'smooth' })
   }, [seg])
 
