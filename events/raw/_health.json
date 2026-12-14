@@ -1,0 +1,100 @@
+{
+ "generated": "2026-12-14T06:19:48.375Z",
+ "cities": {
+  "berlin": {
+   "fetched": "2026-12-14T06:19:33.140Z",
+   "sources": 45,
+   "ok": 38,
+   "criticalFailing": [],
+   "repeatedFailing": [],
+   "failing": [
+    {
+     "source": "exberliner",
+     "url": "https://www.the-berliner.com/events/whats-on-this-week-daily-tips-berlin/",
+     "failStreak": 1,
+     "critical": false,
+     "why": "HTTP 200, 14338 chars, 2 dates"
+    },
+    {
+     "source": "hau",
+     "url": "https://www.hebbel-am-ufer.de/en/programme/schedule-tickets/",
+     "failStreak": 1,
+     "critical": false,
+     "why": "HTTP 200, 42013 chars, 0 dates"
+    },
+    {
+     "source": "radialsystem",
+     "url": "https://www.radialsystem.de/en/",
+     "failStreak": 1,
+     "critical": false,
+     "why": "HTTP 200, 8725 chars, 0 dates"
+    },
+    {
+     "source": "humboldt-forum",
+     "url": "https://www.humboldtforum.org/en/programme-2/",
+     "failStreak": 1,
+     "critical": false,
+     "why": "HTTP 200, 17278 chars, 1 dates"
+    },
+    {
+     "source": "wall-memorial",
+     "url": "https://www.stiftung-berliner-mauer.de/en/visit/program",
+     "failStreak": 1,
+     "critical": false,
+     "why": "HTTP 200, 17688 chars, 2 dates"
+    },
+    {
+     "source": "hau-dec",
+     "url": "https://www.hebbel-am-ufer.de/en/programme/schedule-tickets/prodMonth/12-2026/?cHash=dbc2d543d677d183640de7b2f34bbefe",
+     "failStreak": 1,
+     "critical": false,
+     "why": "HTTP 200, 42241 chars, 0 dates"
+    },
+    {
+     "source": "schaubuehne-surtitles",
+     "url": "https://www.schaubuehne.de/en/start/seiten/uebertitel.html",
+     "failStreak": 1,
+     "critical": false,
+     "why": "HTTP 404, 116 chars, 0 dates"
+    }
+   ]
+  },
+  "vienna": {
+   "fetched": "2026-12-14T06:19:48.346Z",
+   "sources": 63,
+   "ok": 59,
+   "criticalFailing": [],
+   "repeatedFailing": [],
+   "failing": [
+    {
+     "source": "visitingvienna-dec",
+     "url": "https://www.visitingvienna.com/entertainment/december/",
+     "failStreak": 1,
+     "critical": false,
+     "why": "fetch failed; browser: page.goto: net::ERR_CONNECTION_REFUSED at https://www.visitingvienna.com/entertainment/december/\nCall log:\n  - navigating to \"https://www.visitingvienna.com/entertainment/december/\", waiting until \"domcontentloaded\"\n"
+    },
+    {
+     "source": "visitingvienna-nov",
+     "url": "https://www.visitingvienna.com/entertainment/november/",
+     "failStreak": 1,
+     "critical": false,
+     "why": "fetch failed; browser: page.goto: net::ERR_CONNECTION_REFUSED at https://www.visitingvienna.com/entertainment/november/\nCall log:\n  - navigating to \"https://www.visitingvienna.com/entertainment/november/\", waiting until \"domcontentloaded\"\n"
+    },
+    {
+     "source": "visitingvienna-silvesterpfad",
+     "url": "https://www.visitingvienna.com/entertainment/events/silvesterpfad/",
+     "failStreak": 1,
+     "critical": false,
+     "why": "fetch failed; browser: page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.visitingvienna.com/entertainment/events/silvesterpfad/\", waiting until \"domcontentloaded\"\n"
+    },
+    {
+     "source": "visitingvienna-jan",
+     "url": "https://www.visitingvienna.com/entertainment/january/",
+     "failStreak": 1,
+     "critical": false,
+     "why": "fetch failed; browser: page.goto: net::ERR_CONNECTION_REFUSED at https://www.visitingvienna.com/entertainment/january/\nCall log:\n  - navigating to \"https://www.visitingvienna.com/entertainment/january/\", waiting until \"domcontentloaded\"\n"
+    }
+   ]
+  }
+ }
+}
