@@ -1,0 +1,47 @@
+[
+ {
+  "@type": "Event",
+  "@id": "https://www.pinaultcollection.com/fr/boursedecommerce#nocturne-gratuite",
+  "name": "Free late opening",
+  "description": "On the first Saturday of every month, the Bourse de Commerce is open free of charge from 5 p.m. to 9 p.m.",
+  "url": "https://www.pinaultcollection.com/en/boursedecommerce/practical-info",
+  "startDate": "2027-01-02T17:00:00+01:00",
+  "endDate": "2027-01-02T21:00:00+01:00",
+  "isAccessibleForFree": true,
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "inLanguage": "en",
+  "eventSchedule": {
+   "@type": "Schedule",
+   "byDay": "https://schema.org/Saturday",
+   "byMonthWeek": 1,
+   "repeatFrequency": "P1M",
+   "startTime": "17:00",
+   "endTime": "21:00",
+   "scheduleTimezone": "Europe/Paris"
+  },
+  "location": {
+   "@type": [
+    "Museum",
+    "TouristAttraction",
+    "LocalBusiness"
+   ],
+   "@id": "https://www.pinaultcollection.com/fr/boursedecommerce#museum",
+   "name": "Bourse de Commerce — Pinault Collection",
+   "url": "https://www.pinaultcollection.com/en/boursedecommerce",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "2 rue de Viarmes",
+    "postalCode": "75001",
+    "addressLocality": "Paris",
+    "addressRegion": "Île-de-France",
+    "addressCountry": "FR"
+   }
+  },
+  "organizer": {
+   "@type": "Organization",
+   "@id": "https://www.pinaultcollection.com/#organization",
+   "name": "Pinault Collection"
+  }
+ }
+]

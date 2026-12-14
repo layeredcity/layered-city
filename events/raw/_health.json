@@ -1,100 +1,344 @@
 {
- "generated": "2026-12-14T06:19:48.375Z",
+ "generated": "2026-12-14T06:24:58.040Z",
  "cities": {
   "berlin": {
-   "fetched": "2026-12-14T06:19:33.140Z",
-   "sources": 45,
-   "ok": 38,
+   "fetched": "2026-12-14T06:23:29.547Z",
+   "sources": 41,
+   "ok": 41,
    "criticalFailing": [],
+   "repeatedFailing": [],
+   "failing": []
+  },
+  "london": {
+   "fetched": "2026-12-14T06:24:57.996Z",
+   "sources": 43,
+   "ok": 22,
+   "criticalFailing": [
+    "southbank",
+    "british-museum"
+   ],
    "repeatedFailing": [],
    "failing": [
     {
-     "source": "exberliner",
-     "url": "https://www.the-berliner.com/events/whats-on-this-week-daily-tips-berlin/",
+     "source": "southbank",
+     "url": "https://www.southbankcentre.co.uk/whats-on",
      "failStreak": 1,
-     "critical": false,
-     "why": "HTTP 200, 14338 chars, 2 dates"
+     "critical": true,
+     "why": "HTTP 403, 472 chars, 0 dates"
     },
     {
-     "source": "hau",
-     "url": "https://www.hebbel-am-ufer.de/en/programme/schedule-tickets/",
+     "source": "british-museum",
+     "url": "https://www.britishmuseum.org/exhibitions-events",
      "failStreak": 1,
-     "critical": false,
-     "why": "HTTP 200, 42013 chars, 0 dates"
+     "critical": true,
+     "why": "HTTP 403, 464 chars, 0 dates"
     },
     {
-     "source": "radialsystem",
-     "url": "https://www.radialsystem.de/en/",
+     "source": "visitlondon-whatson",
+     "url": "https://www.visitlondon.com/things-to-do/whats-on",
      "failStreak": 1,
      "critical": false,
-     "why": "HTTP 200, 8725 chars, 0 dates"
+     "why": "HTTP 403, 460 chars, 0 dates"
     },
     {
-     "source": "humboldt-forum",
-     "url": "https://www.humboldtforum.org/en/programme-2/",
+     "source": "visitlondon-christmas",
+     "url": "https://www.visitlondon.com/things-to-do/whats-on/christmas",
      "failStreak": 1,
      "critical": false,
-     "why": "HTTP 200, 17278 chars, 1 dates"
+     "why": "HTTP 403, 460 chars, 0 dates"
     },
     {
-     "source": "wall-memorial",
-     "url": "https://www.stiftung-berliner-mauer.de/en/visit/program",
+     "source": "visitlondon-nye",
+     "url": "https://www.visitlondon.com/things-to-do/whats-on/new-year",
      "failStreak": 1,
      "critical": false,
-     "why": "HTTP 200, 17688 chars, 2 dates"
+     "why": "HTTP 403, 460 chars, 0 dates"
     },
     {
-     "source": "hau-dec",
-     "url": "https://www.hebbel-am-ufer.de/en/programme/schedule-tickets/prodMonth/12-2026/?cHash=dbc2d543d677d183640de7b2f34bbefe",
+     "source": "visitlondon-exhibitions",
+     "url": "https://www.visitlondon.com/things-to-do/whats-on/art-and-exhibitions",
      "failStreak": 1,
      "critical": false,
-     "why": "HTTP 200, 42241 chars, 0 dates"
+     "why": "HTTP 403, 460 chars, 0 dates"
     },
     {
-     "source": "schaubuehne-surtitles",
-     "url": "https://www.schaubuehne.de/en/start/seiten/uebertitel.html",
+     "source": "timeout-weekend",
+     "url": "https://www.timeout.com/london/things-to-do/things-to-do-in-london-this-weekend",
      "failStreak": 1,
      "critical": false,
-     "why": "HTTP 404, 116 chars, 0 dates"
+     "why": "HTTP 404, 26808 chars, 33 dates"
+    },
+    {
+     "source": "royal-albert-hall",
+     "url": "https://www.royalalberthall.com/tickets/",
+     "failStreak": 1,
+     "critical": false,
+     "why": "HTTP 403, 0 chars, 0 dates"
+    },
+    {
+     "source": "kings-place",
+     "url": "https://www.kingsplace.co.uk/whats-on/",
+     "failStreak": 1,
+     "critical": false,
+     "why": "HTTP 403, 462 chars, 0 dates"
+    },
+    {
+     "source": "old-vic",
+     "url": "https://www.oldvictheatre.com/whats-on",
+     "failStreak": 1,
+     "critical": false,
+     "why": "HTTP 404, 22659 chars, 2 dates"
+    },
+    {
+     "source": "donmar",
+     "url": "https://www.donmarwarehouse.com/whats-on",
+     "failStreak": 1,
+     "critical": false,
+     "why": "HTTP 403, 162 chars, 0 dates"
+    },
+    {
+     "source": "bfi",
+     "url": "https://whatson.bfi.org.uk/Online/default.asp",
+     "failStreak": 1,
+     "critical": false,
+     "why": "HTTP 403, 458 chars, 0 dates"
+    },
+    {
+     "source": "ronnie-scotts",
+     "url": "https://www.ronniescotts.co.uk/performances",
+     "failStreak": 1,
+     "critical": false,
+     "why": "HTTP 403, 466 chars, 0 dates"
+    },
+    {
+     "source": "royal-academy",
+     "url": "https://www.royalacademy.org.uk/exhibitions-and-events",
+     "failStreak": 1,
+     "critical": false,
+     "why": "HTTP 403, 468 chars, 0 dates"
+    },
+    {
+     "source": "npg",
+     "url": "https://www.npg.org.uk/whatson",
+     "failStreak": 1,
+     "critical": false,
+     "why": "HTTP 403, 450 chars, 0 dates"
+    },
+    {
+     "source": "serpentine",
+     "url": "https://www.serpentinegalleries.org/whats-on/",
+     "failStreak": 1,
+     "critical": false,
+     "why": "HTTP 403, 476 chars, 0 dates"
+    },
+    {
+     "source": "kew-christmas",
+     "url": "https://www.kew.org/kew-gardens/whats-on/christmas-at-kew",
+     "failStreak": 1,
+     "critical": false,
+     "why": "HTTP 403, 444 chars, 0 dates"
+    },
+    {
+     "source": "nye-fireworks",
+     "url": "https://www.london.gov.uk/events/new-years-eve-fireworks",
+     "failStreak": 1,
+     "critical": false,
+     "why": "HTTP 404, 47453 chars, 3 dates"
+    },
+    {
+     "source": "new-years-parade",
+     "url": "https://lnydp.com/",
+     "failStreak": 1,
+     "critical": false,
+     "why": "HTTP 403, 440 chars, 0 dates"
+    },
+    {
+     "source": "reg-westminster-abbey-evensong",
+     "url": "https://www.westminster-abbey.org/worship/daily-services",
+     "failStreak": 1,
+     "critical": false,
+     "why": "HTTP 404, 89415 chars, 96 dates"
+    },
+    {
+     "source": "reg-st-pauls-services",
+     "url": "https://www.stpauls.co.uk/worship-music/service-times",
+     "failStreak": 1,
+     "critical": false,
+     "why": "HTTP 404, 15487 chars, 1 dates"
+    }
+   ]
+  },
+  "paris": {
+   "fetched": "2026-12-14T06:24:12.085Z",
+   "sources": 32,
+   "ok": 21,
+   "criticalFailing": [
+    "philharmonie",
+    "comedie-francaise",
+    "orsay"
+   ],
+   "repeatedFailing": [],
+   "failing": [
+    {
+     "source": "philharmonie",
+     "url": "https://philharmoniedeparis.fr/en/agenda",
+     "failStreak": 1,
+     "critical": true,
+     "why": "HTTP 404, 11692 chars, 6 dates"
+    },
+    {
+     "source": "comedie-francaise",
+     "url": "https://www.comedie-francaise.fr/en",
+     "failStreak": 1,
+     "critical": true,
+     "why": "HTTP 200, 9419 chars, 0 dates"
+    },
+    {
+     "source": "orsay",
+     "url": "https://www.musee-orsay.fr/en/whats-on/exhibitions",
+     "failStreak": 1,
+     "critical": true,
+     "why": "HTTP 403, 814 chars, 0 dates"
+    },
+    {
+     "source": "parisjetaime-whatson",
+     "url": "https://parisjetaime.com/eng/whats-on",
+     "failStreak": 1,
+     "critical": false,
+     "why": "HTTP 403, 816 chars, 0 dates"
+    },
+    {
+     "source": "timeout-weekend",
+     "url": "https://www.timeout.com/paris/en/things-to-do/things-to-do-in-paris-this-weekend",
+     "failStreak": 1,
+     "critical": false,
+     "why": "HTTP 404, 21836 chars, 0 dates"
+    },
+    {
+     "source": "timeout-christmas",
+     "url": "https://www.timeout.com/paris/en/things-to-do/christmas-in-paris",
+     "failStreak": 1,
+     "critical": false,
+     "why": "HTTP 200, 11758 chars, 0 dates"
+    },
+    {
+     "source": "tce",
+     "url": "https://www.theatrechampselysees.fr/en",
+     "failStreak": 1,
+     "critical": false,
+     "why": "HTTP 404, 36698 chars, 2 dates"
+    },
+    {
+     "source": "orangerie",
+     "url": "https://www.musee-orangerie.fr/en/whats-on",
+     "failStreak": 1,
+     "critical": false,
+     "why": "HTTP 403, 818 chars, 0 dates"
+    },
+    {
+     "source": "fondation-lv",
+     "url": "https://www.fondationlouisvuitton.fr/en",
+     "failStreak": 1,
+     "critical": false,
+     "why": "HTTP 403, 210 chars, 0 dates"
+    },
+    {
+     "source": "petit-palais",
+     "url": "https://www.petitpalais.paris.fr/en/expositions",
+     "failStreak": 1,
+     "critical": false,
+     "why": "HTTP 404, 3886 chars, 0 dates"
+    },
+    {
+     "source": "reg-notre-dame",
+     "url": "https://www.notredamedeparis.fr/en/",
+     "failStreak": 1,
+     "critical": false,
+     "why": "HTTP 403, 504 chars, 0 dates"
+    }
+   ]
+  },
+  "rome": {
+   "fetched": "2026-12-14T06:23:35.830Z",
+   "sources": 23,
+   "ok": 14,
+   "criticalFailing": [
+    "musei-in-comune"
+   ],
+   "repeatedFailing": [],
+   "failing": [
+    {
+     "source": "musei-in-comune",
+     "url": "https://www.museiincomuneroma.it/en/mostre_ed_eventi",
+     "failStreak": 1,
+     "critical": true,
+     "why": "HTTP 404, 22821 chars, 33 dates"
+    },
+    {
+     "source": "turismoroma-events",
+     "url": "https://www.turismoroma.it/en/events",
+     "failStreak": 1,
+     "critical": false,
+     "why": "HTTP 404, 3214 chars, 0 dates"
+    },
+    {
+     "source": "wantedinrome",
+     "url": "https://www.wantedinrome.com/events",
+     "failStreak": 1,
+     "critical": false,
+     "why": "HTTP 403, 491 chars, 0 dates"
+    },
+    {
+     "source": "romeing",
+     "url": "https://www.romeing.it/events-in-rome/",
+     "failStreak": 1,
+     "critical": false,
+     "why": "HTTP 404, 92757 chars, 26 dates"
+    },
+    {
+     "source": "chiostro-bramante",
+     "url": "https://www.chiostrodelbramante.it/",
+     "failStreak": 1,
+     "critical": false,
+     "why": "HTTP 200, 16378 chars, 2 dates"
+    },
+    {
+     "source": "galleria-borghese",
+     "url": "https://galleriaborghese.beniculturali.it/en/",
+     "failStreak": 1,
+     "critical": false,
+     "why": "fetch failed; browser: page.goto: net::ERR_NAME_NOT_RESOLVED at https://galleriaborghese.beniculturali.it/en/\nCall log:\n  - navigating to \"https://galleriaborghese.beniculturali.it/en/\", waiting until \"domcontentloaded\"\n"
+    },
+    {
+     "source": "vatican-museums",
+     "url": "https://www.museivaticani.va/content/museivaticani/en.html",
+     "failStreak": 1,
+     "critical": false,
+     "why": "HTTP 200, 11039 chars, 1 dates"
+    },
+    {
+     "source": "reg-papal-audience",
+     "url": "https://www.vatican.va/various/prefettura/en/udienze.html",
+     "failStreak": 1,
+     "critical": false,
+     "why": "HTTP 404, 141 chars, 0 dates"
+    },
+    {
+     "source": "reg-papal-liturgies",
+     "url": "https://www.vatican.va/news_services/liturgy/calendar/ns_lit_doc_calendar_en.html",
+     "failStreak": 1,
+     "critical": false,
+     "why": "HTTP 404, 165 chars, 0 dates"
     }
    ]
   },
   "vienna": {
-   "fetched": "2026-12-14T06:19:48.346Z",
-   "sources": 63,
+   "fetched": "2026-12-14T06:23:43.997Z",
+   "sources": 59,
    "ok": 59,
    "criticalFailing": [],
    "repeatedFailing": [],
-   "failing": [
-    {
-     "source": "visitingvienna-dec",
-     "url": "https://www.visitingvienna.com/entertainment/december/",
-     "failStreak": 1,
-     "critical": false,
-     "why": "fetch failed; browser: page.goto: net::ERR_CONNECTION_REFUSED at https://www.visitingvienna.com/entertainment/december/\nCall log:\n  - navigating to \"https://www.visitingvienna.com/entertainment/december/\", waiting until \"domcontentloaded\"\n"
-    },
-    {
-     "source": "visitingvienna-nov",
-     "url": "https://www.visitingvienna.com/entertainment/november/",
-     "failStreak": 1,
-     "critical": false,
-     "why": "fetch failed; browser: page.goto: net::ERR_CONNECTION_REFUSED at https://www.visitingvienna.com/entertainment/november/\nCall log:\n  - navigating to \"https://www.visitingvienna.com/entertainment/november/\", waiting until \"domcontentloaded\"\n"
-    },
-    {
-     "source": "visitingvienna-silvesterpfad",
-     "url": "https://www.visitingvienna.com/entertainment/events/silvesterpfad/",
-     "failStreak": 1,
-     "critical": false,
-     "why": "fetch failed; browser: page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.visitingvienna.com/entertainment/events/silvesterpfad/\", waiting until \"domcontentloaded\"\n"
-    },
-    {
-     "source": "visitingvienna-jan",
-     "url": "https://www.visitingvienna.com/entertainment/january/",
-     "failStreak": 1,
-     "critical": false,
-     "why": "fetch failed; browser: page.goto: net::ERR_CONNECTION_REFUSED at https://www.visitingvienna.com/entertainment/january/\nCall log:\n  - navigating to \"https://www.visitingvienna.com/entertainment/january/\", waiting until \"domcontentloaded\"\n"
-    }
-   ]
+   "failing": []
   }
  }
 }

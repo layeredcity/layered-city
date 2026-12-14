@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-14T06:19:33.140Z",
+ "fetched": "2026-12-14T06:23:29.547Z",
  "status": {
   "visitberlin-calendar": {
    "url": "https://www.visitberlin.de/en/event-calendar-berlin",
@@ -9,8 +9,8 @@
    "critical": true,
    "final": "https://www.visitberlin.de/en/event-calendar-berlin",
    "http": 200,
-   "chars": 24433,
-   "dates": 16,
+   "chars": 24418,
+   "dates": 21,
    "structuredEvents": 0
   },
   "visitberlin-christmas": {
@@ -26,12 +26,12 @@
   },
   "exberliner": {
    "url": "https://www.the-berliner.com/events/whats-on-this-week-daily-tips-berlin/",
-   "via": "browser",
-   "ok": false,
-   "failStreak": 1,
+   "via": "fetch",
+   "ok": true,
+   "failStreak": 0,
    "final": "https://www.the-berliner.com/events/whats-on-this-week-daily-tips-berlin/",
    "http": 200,
-   "chars": 14338,
+   "chars": 9882,
    "dates": 2,
    "structuredEvents": 0
   },
@@ -149,28 +149,6 @@
    "dates": 240,
    "structuredEvents": 0
   },
-  "hau": {
-   "url": "https://www.hebbel-am-ufer.de/en/programme/schedule-tickets/",
-   "via": "browser",
-   "ok": false,
-   "failStreak": 1,
-   "final": "https://www.hebbel-am-ufer.de/en/programme/schedule-tickets/",
-   "http": 200,
-   "chars": 42013,
-   "dates": 0,
-   "structuredEvents": 0
-  },
-  "radialsystem": {
-   "url": "https://www.radialsystem.de/en/",
-   "via": "browser",
-   "ok": false,
-   "failStreak": 1,
-   "final": "https://www.radialsystem.de/en/",
-   "http": 200,
-   "chars": 8725,
-   "dates": 0,
-   "structuredEvents": 0
-  },
   "festspiele": {
    "url": "https://www.berlinerfestspiele.de/en/",
    "via": "fetch",
@@ -263,8 +241,8 @@
   "humboldt-forum": {
    "url": "https://www.humboldtforum.org/en/programme-2/",
    "via": "fetch",
-   "ok": false,
-   "failStreak": 1,
+   "ok": true,
+   "failStreak": 0,
    "final": "https://www.humboldtforum.org/en/programme-2/",
    "http": 200,
    "chars": 17278,
@@ -295,12 +273,12 @@
   },
   "wall-memorial": {
    "url": "https://www.stiftung-berliner-mauer.de/en/visit/program",
-   "via": "browser",
-   "ok": false,
-   "failStreak": 1,
+   "via": "fetch",
+   "ok": true,
+   "failStreak": 0,
    "final": "https://www.stiftung-berliner-mauer.de/en/visit/program",
    "http": 200,
-   "chars": 17688,
+   "chars": 17500,
    "dates": 2,
    "structuredEvents": 0
   },
@@ -393,17 +371,6 @@
    "dates": 6,
    "structuredEvents": 0
   },
-  "hau-dec": {
-   "url": "https://www.hebbel-am-ufer.de/en/programme/schedule-tickets/prodMonth/12-2026/?cHash=dbc2d543d677d183640de7b2f34bbefe",
-   "via": "browser",
-   "ok": false,
-   "failStreak": 1,
-   "final": "https://www.hebbel-am-ufer.de/en/programme/schedule-tickets/prodMonth/12-2026/?cHash=dbc2d543d677d183640de7b2f34bbefe",
-   "http": 200,
-   "chars": 42241,
-   "dates": 0,
-   "structuredEvents": 0
-  },
   "hkw-home": {
    "url": "https://www.hkw.de/en",
    "via": "browser",
@@ -423,7 +390,7 @@
    "critical": true,
    "final": "https://www.staatsoper-berlin.de/en/programme/16-12-2026/",
    "http": 200,
-   "chars": 21298,
+   "chars": 21300,
    "dates": 43,
    "structuredEvents": 0
   },
@@ -491,19 +458,8 @@
    "failStreak": 0,
    "final": "https://www.visitberlin.de/en/events-new-years-eve-berlin",
    "http": 200,
-   "chars": 12778,
+   "chars": 12705,
    "dates": 15,
-   "structuredEvents": 0
-  },
-  "schaubuehne-surtitles": {
-   "url": "https://www.schaubuehne.de/en/start/seiten/uebertitel.html",
-   "via": "fetch",
-   "ok": false,
-   "failStreak": 1,
-   "final": "https://www.schaubuehne.de/en/start/seiten/uebertitel.html",
-   "http": 404,
-   "chars": 116,
-   "dates": 0,
    "structuredEvents": 0
   }
  }

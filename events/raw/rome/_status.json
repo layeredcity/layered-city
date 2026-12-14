@@ -1,0 +1,258 @@
+{
+ "fetched": "2026-12-14T06:23:35.830Z",
+ "status": {
+  "turismoroma-events": {
+   "url": "https://www.turismoroma.it/en/events",
+   "via": "browser",
+   "ok": false,
+   "failStreak": 1,
+   "final": "https://www.turismoroma.it/en/events",
+   "http": 404,
+   "chars": 3214,
+   "dates": 0,
+   "structuredEvents": 0
+  },
+  "wantedinrome": {
+   "url": "https://www.wantedinrome.com/events",
+   "via": "browser",
+   "ok": false,
+   "failStreak": 1,
+   "final": "https://www.wantedinrome.com/events",
+   "http": 403,
+   "chars": 491,
+   "dates": 0,
+   "structuredEvents": 0
+  },
+  "romeing": {
+   "url": "https://www.romeing.it/events-in-rome/",
+   "via": "browser",
+   "ok": false,
+   "failStreak": 1,
+   "final": "https://www.romeing.it/events-in-rome/",
+   "http": 404,
+   "chars": 92757,
+   "dates": 26,
+   "structuredEvents": 0
+  },
+  "culture-roma": {
+   "url": "https://culture.roma.it/",
+   "via": "fetch",
+   "ok": true,
+   "failStreak": 0,
+   "final": "https://culture.roma.it/",
+   "http": 200,
+   "chars": 6653,
+   "dates": 13,
+   "structuredEvents": 0
+  },
+  "opera-roma": {
+   "url": "https://www.operaroma.it/en/",
+   "via": "fetch",
+   "ok": true,
+   "failStreak": 0,
+   "critical": true,
+   "final": "https://www.operaroma.it/en/",
+   "http": 200,
+   "chars": 42859,
+   "dates": 17,
+   "structuredEvents": 0
+  },
+  "santa-cecilia": {
+   "url": "https://www.santacecilia.it/en/",
+   "via": "fetch",
+   "ok": true,
+   "failStreak": 0,
+   "critical": true,
+   "final": "https://santacecilia.it/en/",
+   "http": 200,
+   "chars": 29415,
+   "dates": 5,
+   "structuredEvents": 0
+  },
+  "auditorium": {
+   "url": "https://www.auditorium.com/en/",
+   "via": "fetch",
+   "ok": true,
+   "failStreak": 0,
+   "critical": true,
+   "final": "https://www.auditorium.com/en/",
+   "http": 200,
+   "chars": 9870,
+   "dates": 25,
+   "structuredEvents": 0
+  },
+  "teatro-di-roma": {
+   "url": "https://www.teatrodiroma.net/",
+   "via": "fetch",
+   "ok": true,
+   "failStreak": 0,
+   "final": "https://www.teatrodiroma.net/",
+   "http": 200,
+   "chars": 13699,
+   "dates": 37,
+   "structuredEvents": 0
+  },
+  "filarmonica-romana": {
+   "url": "https://www.filarmonicaromana.org/",
+   "via": "fetch",
+   "ok": true,
+   "failStreak": 0,
+   "final": "https://www.filarmonicaromana.org/",
+   "http": 200,
+   "chars": 4503,
+   "dates": 9,
+   "structuredEvents": 0
+  },
+  "alexanderplatz": {
+   "url": "https://www.alexanderplatzjazz.com/",
+   "via": "fetch",
+   "ok": true,
+   "failStreak": 0,
+   "final": "https://www.alexanderplatzjazz.com/",
+   "http": 200,
+   "chars": 6353,
+   "dates": 21,
+   "structuredEvents": 0
+  },
+  "casa-del-jazz": {
+   "url": "https://www.casadeljazz.com/",
+   "via": "fetch",
+   "ok": true,
+   "failStreak": 0,
+   "final": "https://www.casadeljazz.com/",
+   "http": 200,
+   "chars": 7796,
+   "dates": 15,
+   "structuredEvents": 0
+  },
+  "musei-in-comune": {
+   "url": "https://www.museiincomuneroma.it/en/mostre_ed_eventi",
+   "via": "browser",
+   "ok": false,
+   "failStreak": 1,
+   "critical": true,
+   "final": "https://www.museiincomuneroma.it/en/mostre_ed_eventi",
+   "http": 404,
+   "chars": 22821,
+   "dates": 33,
+   "structuredEvents": 0
+  },
+  "scuderie": {
+   "url": "https://www.scuderiequirinale.it/en",
+   "via": "fetch",
+   "ok": true,
+   "failStreak": 0,
+   "final": "https://scuderiequirinale.it/en/",
+   "http": 200,
+   "chars": 9591,
+   "dates": 10,
+   "structuredEvents": 0
+  },
+  "palazzo-bonaparte": {
+   "url": "https://www.mostrepalazzobonaparte.it/",
+   "via": "fetch",
+   "ok": true,
+   "failStreak": 0,
+   "final": "https://www.mostrepalazzobonaparte.it/",
+   "http": 200,
+   "chars": 5304,
+   "dates": 6,
+   "structuredEvents": 0
+  },
+  "maxxi": {
+   "url": "https://www.maxxi.art/en/",
+   "via": "fetch",
+   "ok": true,
+   "failStreak": 0,
+   "final": "https://www.maxxi.art/en/",
+   "http": 200,
+   "chars": 33170,
+   "dates": 143,
+   "structuredEvents": 0
+  },
+  "palazzo-esposizioni": {
+   "url": "https://www.palazzoesposizioni.it/",
+   "via": "fetch",
+   "ok": true,
+   "failStreak": 0,
+   "final": "https://www.palazzoesposizioniroma.it/",
+   "http": 200,
+   "chars": 22530,
+   "dates": 35,
+   "structuredEvents": 0
+  },
+  "chiostro-bramante": {
+   "url": "https://www.chiostrodelbramante.it/",
+   "via": "browser",
+   "ok": false,
+   "failStreak": 1,
+   "final": "https://www.chiostrodelbramante.it/",
+   "http": 200,
+   "chars": 16378,
+   "dates": 2,
+   "structuredEvents": 0
+  },
+  "barberini-corsini": {
+   "url": "https://www.barberinicorsini.org/en/",
+   "via": "fetch",
+   "ok": true,
+   "failStreak": 0,
+   "final": "https://barberinicorsini.org/en/",
+   "http": 200,
+   "chars": 7094,
+   "dates": 5,
+   "structuredEvents": 0
+  },
+  "galleria-borghese": {
+   "url": "https://galleriaborghese.beniculturali.it/en/",
+   "via": "fetch",
+   "ok": null,
+   "failStreak": 1,
+   "error": "fetch failed; browser: page.goto: net::ERR_NAME_NOT_RESOLVED at https://galleriaborghese.beniculturali.it/en/\nCall log:\n  - navigating to \"https://galleriaborghese.beniculturali.it/en/\", waiting until \"domcontentloaded\"\n"
+  },
+  "vatican-museums": {
+   "url": "https://www.museivaticani.va/content/museivaticani/en.html",
+   "via": "browser",
+   "ok": false,
+   "failStreak": 1,
+   "final": "https://www.museivaticani.va/content/museivaticani/en.html",
+   "http": 200,
+   "chars": 11039,
+   "dates": 1,
+   "structuredEvents": 0
+  },
+  "reg-papal-audience": {
+   "url": "https://www.vatican.va/various/prefettura/en/udienze.html",
+   "via": "fetch",
+   "ok": false,
+   "failStreak": 1,
+   "final": "https://www.vatican.va/various/prefettura/en/udienze.html",
+   "http": 404,
+   "chars": 141,
+   "dates": 0,
+   "structuredEvents": 0
+  },
+  "reg-papal-liturgies": {
+   "url": "https://www.vatican.va/news_services/liturgy/calendar/ns_lit_doc_calendar_en.html",
+   "via": "fetch",
+   "ok": false,
+   "failStreak": 1,
+   "final": "https://www.vatican.va/news_services/liturgy/calendar/ns_lit_doc_calendar_en.html",
+   "http": 404,
+   "chars": 165,
+   "dates": 0,
+   "structuredEvents": 0
+  },
+  "reg-porta-portese": {
+   "url": "https://www.turismoroma.it/en/places/porta-portese-market",
+   "via": "fetch",
+   "ok": true,
+   "failStreak": 0,
+   "final": "https://www.turismoroma.it/en/places/porta-portese-market",
+   "http": 200,
+   "chars": 17393,
+   "dates": 0,
+   "structuredEvents": 0
+  }
+ }
+}

@@ -1,0 +1,3162 @@
+[
+ {
+  "@context": "http://schema.org/",
+  "@type": "EventVenue",
+  "address": {
+   "@type": "PostalAddress",
+   "streetAddress": "7-9, Rue des Petites Ecuries",
+   "postalCode": "75010",
+   "addressCountry": "France",
+   "addressLocality": "Paris"
+  },
+  "name": "New Morning",
+  "url": "https://www.newmorning.com",
+  "description": "Le New Morning est une des salles de concert les plus chaleureuses de Paris. Les plus grands jazzmen, Chet Baker, Stan Getz, Art Blakey, McCoy Tyner, Dexter Gordon, ou encore Dizzie Gillespie sont venus improviser sur la scène du New Morning, faisant ainsi de ce lieu le temple du jazz. Du funk au reggae en passant par la soul, le rock, la musique cubaine ou les musiques du monde, tous les plus grands musiciens s'y produisent chaque année.",
+  "geo": {
+   "@type": "GeoCoordinates",
+   "latitude": 48.87306825765204,
+   "longitude": 2.3533229065468597
+  },
+  "logo": "https://www.newmorning.com/images/logo_fb.png",
+  "sameAs": [
+   "https://www.facebook.com/newmorningparis",
+   "https://www.instagram.com/newmorningparis/",
+   "https://twitter.com/newmorning"
+  ]
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "Digable Planets",
+  "startDate": "2026-12-16T19:30:00+01:00",
+  "endDate": "2026-12-16T23:30:00+01:00",
+  "doorTime": "2026-12-16T18:30:00+01:00",
+  "url": "https://www.newmorning.com/20261216-7813-digable-planets.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20261216-7813-digable-planets.html",
+   "category": "primary",
+   "availability": "https://schema.org/SoldOut"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "Digable Planets"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "Digable Planets : Le trio mythique des 90s au New Morning avec un live band troue littéralement le plafond du hip-hop américain. Jamais auparavant avait-on entendu ce parfait équilibre entre un son jazzy et un flow précis, calme et groovy : même le meilleur des productions d'un Prince Paul ou d'un DJ Premier évoluait toujours dans un univers plus funk, teinté d'une désinvolture joyeuse ou grave, certes géniale mais toujours empreinte d'une course à la virilité qui semblait inhérente au genre.",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8521.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "The Puppini Sisters",
+  "startDate": "2026-12-17T20:30:00+01:00",
+  "endDate": "2026-12-17T23:30:00+01:00",
+  "doorTime": "2026-12-17T19:30:00+01:00",
+  "url": "https://www.newmorning.com/20261217-7709-the-puppini-sisters.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20261217-7709-the-puppini-sisters.html",
+   "category": "primary",
+   "price": "0.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-14T00:00:05+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "The Puppini Sisters"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "The Puppini Sisters : Harmonies serrées, corsets, robes fabuleuses et reprises astucieuses sont une poignée de mots pour définir les Puppini Sisters !",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8414.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "MUSIC IS OUR SANCTUARY : TRIBUTE TO MIZELL BROTHERS by ALDORANDE & Friends",
+  "startDate": "2026-12-18T20:30:00+01:00",
+  "endDate": "2026-12-18T23:30:00+01:00",
+  "doorTime": "2026-12-18T19:30:00+01:00",
+  "url": "https://www.newmorning.com/20261218-7810-music-is-our-sanctuary-tribute-to-mizell-brothers-by-aldorande-friends.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20261218-7810-music-is-our-sanctuary-tribute-to-mizell-brothers-by-aldorande-friends.html",
+   "category": "primary",
+   "price": "21.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-14T00:00:05+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "MUSIC IS OUR SANCTUARY : TRIBUTE TO MIZELL BROTHERS by ALDORANDE & Friends"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "MUSIC IS OUR SANCTUARY : TRIBUTE TO MIZELL BROTHERS by ALDORANDE & Friends : La soirée « Music is Our Sanctuary » célèbre l'héritage des Mizell Brothers, producteurs visionnaires qui ont révolutionné le jazz-funk des années 70 (de Motown à Blue Note) et inspiré le hip-hop moderne. Ce groove spatial et cinématique est ravivé aujourd'hui par Aldorande (mené par Virgile Raffaëlli et Florian Pellissier), référence du jazz-funk français signée chez Favorite Recordings. En plus de revisiter cet ADN cosmique, le groupe présentera en exclusivité son tout nouveau maxi directement inspiré par le génie des frères Mizell. Rendez-vous sous les lumières rouges...",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8518.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "Echoes Of x Jéroboam",
+  "startDate": "2026-12-19T20:30:00+01:00",
+  "endDate": "2026-12-19T23:30:00+01:00",
+  "doorTime": "2026-12-19T19:30:00+01:00",
+  "url": "https://www.newmorning.com/20261219-8015-echoes-of-x-jeroboam.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20261219-8015-echoes-of-x-jeroboam.html",
+   "category": "primary",
+   "price": "18.20",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-14T00:00:05+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "Echoes Of x Jéroboam"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "Echoes Of x Jéroboam : Retrouvez la plus grosse machine funk parisienne, ECHOES OF, pour célébrer les 11 ans de leur fameuse résidence \"Funk & The City\" au New Morning ! Après avoir développé de nouvelles collaborations internationales sur scène comme en studio avec Kyoto Jazz Massive, ECHOES OF invite JÉROBOAM, le nouveau projet original dans lequel le groupe se mue depuis 4 ans. L'occasion de se redécouvrir en live leur incroyable 1er album sorti en juin 2026 chez Favorite Recordings. Préparez-vous autant à replonger dans la frénésie des villes du Funk qu'à les suivre dans de nouvelles aventures !",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8725.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "No Mess ! The James Brown Tribute",
+  "startDate": "2026-12-26T20:30:00+01:00",
+  "endDate": "2026-12-26T23:30:00+01:00",
+  "doorTime": "2026-12-26T19:30:00+01:00",
+  "url": "https://www.newmorning.com/20261226-7812-no-mess-the-james-brown-tribute.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20261226-7812-no-mess-the-james-brown-tribute.html",
+   "category": "primary",
+   "price": "21.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-14T00:00:05+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "No Mess ! The James Brown Tribute"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "No Mess ! The James Brown Tribute : À l'occasion du 20ème anniversaire de la disparition de JAMES BROWN, parti le 25 décembre 2006, le New Morning prend les couleurs de l'Apollo Theater d'Harlem avec un tribute explosif à Mr Dynamite par Driss Farrio & the Soulbrothaz ! Un hommage qui célébrera toute la musique du Godfather of Soul, ou s'enchaîneront aussi à une cadence infernale les hits des JB's et de ses Funky People (Fred Wesley, Maceo Parker, Pee Wee Ellis, Lyn Collins, Marva Whitney, Martha High).",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8520.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "Le Grand Réveillon du Nouvel An",
+  "startDate": "2026-12-31T21:00:00+01:00",
+  "endDate": "2026-12-31T23:30:00+01:00",
+  "doorTime": "2026-12-31T21:00:00+01:00",
+  "url": "https://www.newmorning.com/20261231-8026-le-grand-reveillon-du-nouvel-an.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20261231-8026-le-grand-reveillon-du-nouvel-an.html",
+   "category": "primary",
+   "price": "0.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-14T00:00:05+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "Le Grand Réveillon du Nouvel An"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "Le Grand Réveillon du Nouvel An : Le New Morning, salle de concert mythique située dans le centre de Paris, se met sur son 31 pour vous proposer une soirée de réveillon exceptionnelle.",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8736.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "Brandee Younger Trio",
+  "startDate": "2027-01-08T20:30:00+01:00",
+  "endDate": "2027-01-08T23:30:00+01:00",
+  "doorTime": "2027-01-08T19:30:00+01:00",
+  "url": "https://www.newmorning.com/20270108-8027-brandee-younger-trio.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270108-8027-brandee-younger-trio.html",
+   "category": "primary",
+   "price": "27.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-14T00:00:05+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "Brandee Younger Trio"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "Brandee Younger Trio : Talent intrépide et polyvalent, la harpiste Brandee Younger défie les genres et les étiquettes en tant que musicienne de formation classique jouant dans la tradition avant-gardiste de ses prédécesseurs Dorothy Ashby et Alice Coltrane.",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8737.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "Autumn!",
+  "startDate": "2027-01-13T20:30:00+01:00",
+  "endDate": "2027-01-13T23:30:00+01:00",
+  "doorTime": "2027-01-13T19:30:00+01:00",
+  "url": "https://www.newmorning.com/20270113-8037-autumn-.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270113-8037-autumn-.html",
+   "category": "primary",
+   "price": "0.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-14T00:00:05+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "Autumn!"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "Autumn! : Le tout premier concert d'Autumn à Paris!",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8747.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "Ziggy Zeitgeist Trio + SHIBUUYA!",
+  "startDate": "2027-01-14T20:30:00+01:00",
+  "endDate": "2027-01-14T23:30:00+01:00",
+  "doorTime": "2027-01-14T19:30:00+01:00",
+  "url": "https://www.newmorning.com/20270114-8039-ziggy-zeitgeist-trio-shibuuya-.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270114-8039-ziggy-zeitgeist-trio-shibuuya-.html",
+   "category": "primary",
+   "price": "20.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-14T00:00:05+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "Ziggy Zeitgeist Trio"
+   },
+   {
+    "@type": "MusicGroup",
+    "name": "SHIBUUYA!"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "Ziggy Zeitgeist Trio : Ziggy Zeitgeist est au croisement de l'improvisation et de la musique électronique dédiée au dancefloor. À la tête du projet, le batteur Ziggy Zeitgeist est une figure incontournable de la scène musicale australienne. Il s'est notamment illustré en tournée et en studio aux côtés de 30/70, collectif de Melbourne à la croisée de la nu-soul et du future jazz. + SHIBUUYA! : Trio à l'énergie explosive, ancré dans son époque et en quête d'un son nouveau, SHIBUUYA! s'inspire de la scène jazz/hip-hop actuelle où collaborent et se confondent beatmakers et musiciens : Moses Yoofee Trio, Kiefer, Yussef Dayes... Résultat, des grooves furieux qu'on a envie de faire tourner jusqu'à ce que le vinyle casse, renforcés par une musicalité et un interplay entre des musiciens forgés au jazz au plus profond d'eux, tout ça sur fond de samples d'animes japonais.",
+  "image": "https://www.newmorning.com/photos/evenements/hd/8039.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "The Hypnotiks",
+  "startDate": "2027-01-16T20:30:00+01:00",
+  "endDate": "2027-01-16T23:30:00+01:00",
+  "doorTime": "2027-01-16T19:30:00+01:00",
+  "url": "https://www.newmorning.com/20270116-8055-the-hypnotiks.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270116-8055-the-hypnotiks.html",
+   "category": "primary",
+   "price": "21.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-14T00:00:05+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "The Hypnotiks"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "The Hypnotiks : Considérée comme l'une les formations les plus respectées de la scène soul-funk old-school parisienne, The Hypnotiks font enfin leur grand retour sur la scène mythique du New Morning pour une soirée placée sous le signe du groove, du rhythm and blues et de la rencontre entre les générations.",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8766.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "Big Funk Brass",
+  "startDate": "2027-01-19T20:30:00+01:00",
+  "endDate": "2027-01-19T23:30:00+01:00",
+  "doorTime": "2027-01-19T19:30:00+01:00",
+  "url": "https://www.newmorning.com/20270119-8029-big-funk-brass.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270119-8029-big-funk-brass.html",
+   "category": "primary",
+   "price": "0.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-14T00:00:05+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "Big Funk Brass"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "Big Funk Brass : Après 15 ans d'expérience, plus de 200 concerts à travers l'Europe et 4 albums lives et studios, les 8 musiciens de Big Funk Brass reviennent avec leur 5e opus: « Time to Dance ».",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8739.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "Jean-Jacques Milteau",
+  "startDate": "2027-01-20T20:30:00+01:00",
+  "endDate": "2027-01-20T23:30:00+01:00",
+  "doorTime": "2027-01-20T19:30:00+01:00",
+  "url": "https://www.newmorning.com/20270120-7742-jean-jacques-milteau.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270120-7742-jean-jacques-milteau.html",
+   "category": "primary",
+   "price": "0.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-14T00:00:05+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "Jean-Jacques Milteau"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "Jean-Jacques Milteau : J.J.Milteau décline son blues au féminin. Une longue carrière d'harmoniciste a conduit JJ Milteau aux quatre coins du monde. Après avoir servi la fine fleur de la chanson, d'Eddy Mitchell à JJ Goldman, il s'en est retourné vers ses amours de jeunesse : le blues et les musiques du Sud des États Unis, associant son harmonica aux voix de Gil Scott Heron, Mighty Sam McClain, Little Milton, ou Terry Callier ...",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8448.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "Shalosh",
+  "startDate": "2027-01-21T20:30:00+01:00",
+  "endDate": "2027-01-21T23:30:00+01:00",
+  "doorTime": "2027-01-21T19:30:00+01:00",
+  "url": "https://www.newmorning.com/20270121-7792-shalosh.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270121-7792-shalosh.html",
+   "category": "primary",
+   "price": "0.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-14T00:00:05+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "Shalosh"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "Shalosh : Après une première soirée à succès en avril 2026, le trio revient avec leur sixième album, « What We Are Made Of ».",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8500.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "Akata Kolo Orchestra",
+  "startDate": "2027-01-22T20:30:00+01:00",
+  "endDate": "2027-01-22T23:30:00+01:00",
+  "doorTime": "2027-01-22T19:30:00+01:00",
+  "url": "https://www.newmorning.com/20270122-8040-akata-kolo-orchestra.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270122-8040-akata-kolo-orchestra.html",
+   "category": "primary",
+   "price": "20.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-14T00:00:05+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "Akata Kolo Orchestra"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "Akata Kolo Orchestra : Un an après la disparition d'Ebo Taylor, figure incontournable du highlife ghanéen et pionnier de l'Afro funk, Akata Kolo Orchestra s'entoure de guests pour un concert tribute donné en son honneur.",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8750.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "Sophie Alour",
+  "startDate": "2027-01-26T20:30:00+01:00",
+  "endDate": "2027-01-26T23:30:00+01:00",
+  "doorTime": "2027-01-26T19:30:00+01:00",
+  "url": "https://www.newmorning.com/20270126-7846-sophie-alour.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270126-7846-sophie-alour.html",
+   "category": "primary",
+   "price": "0.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-14T00:00:05+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "Sophie Alour"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "Sophie Alour : Dans le prolongement de son dernier projet « Le Temps Virtuose » salué par la critique, la saxophoniste et compositrice revient en 2026 avec un nouvel album, toujours aussi bien entourée.",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8554.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "Jerron Paxton",
+  "startDate": "2027-01-27T20:30:00+01:00",
+  "endDate": "2027-01-27T23:30:00+01:00",
+  "doorTime": "2027-01-27T19:30:00+01:00",
+  "url": "https://www.newmorning.com/20270127-7780-jerron-paxton.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270127-7780-jerron-paxton.html",
+   "category": "primary",
+   "price": "24.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-14T00:00:05+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "Jerron Paxton"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "Jerron Paxton : Multi-instrumentiste prodige tout entier dévoué à la cause des musiques traditionnelles afro-américaines, Jerron Paxton creuse le sillon d'un blues hors d'âge, accueillant aussi la musique cajun ou le ragtime. Publié à l'automne 2024, « Things Done Changed » est la démonstration éblouissante du talent brut d'un conteur hors-pair maniant le banjo avec maestria mais aussi le violon, la guitare ou l'harmonica. Avec ses chansons, ce sont la lettre et l'esprit d'une tradition musicale vieille d'un siècle qui s'invitent sur scène.",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8488.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "Nils Petter Molvaer",
+  "startDate": "2027-01-28T20:30:00+01:00",
+  "endDate": "2027-01-28T23:30:00+01:00",
+  "doorTime": "2027-01-28T19:30:00+01:00",
+  "url": "https://www.newmorning.com/20270128-7787-nils-petter-molvaer.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270128-7787-nils-petter-molvaer.html",
+   "category": "primary",
+   "price": "0.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-14T00:00:05+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "Nils Petter Molvaer"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "Nils Petter Molvaer : Nils Petter Molvaer est l'un des artistes les plus éminents d'un hybride musical entre jazz et musique électronique, à la fois improvisé et composé, qui est devenu un genre à part entière.",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8495.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "Tribute To La Sonora Ponceña",
+  "startDate": "2027-01-29T20:30:00+01:00",
+  "endDate": "2027-01-29T23:30:00+01:00",
+  "doorTime": "2027-01-29T19:30:00+01:00",
+  "url": "https://www.newmorning.com/20270129-8053-tribute-to-la-sonora-poncena.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270129-8053-tribute-to-la-sonora-poncena.html",
+   "category": "primary",
+   "price": "20.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-14T00:00:05+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "Tribute To La Sonora Ponceña"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "Tribute To La Sonora Ponceña : Une soirée exceptionnelle en l'honneur d'un monument toujours vivant de la musique latine originaire de Porto Rico : La Sonora Ponceña, formation hors norme aux 70 ans d'histoire et à la discographie légendaire.",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8763.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "La La Brooks (of the Crystals)",
+  "startDate": "2027-01-30T20:30:00+01:00",
+  "endDate": "2027-01-30T23:30:00+01:00",
+  "doorTime": "2027-01-30T19:30:00+01:00",
+  "url": "https://www.newmorning.com/20270130-7756-la-la-brooks-of-the-crystals-.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270130-7756-la-la-brooks-of-the-crystals-.html",
+   "category": "primary",
+   "price": "27.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-14T00:00:05+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "La La Brooks (of the Crystals)"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "La La Brooks (of the Crystals) : Légende du rock 'n' roll, Dolores « La La » Brooks, membre de The Crystals, propose une interprétation scénique exceptionnelle de l'ère des groupes vocaux féminins (« girl groups »).",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8464.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "Haila y su orquesta",
+  "startDate": "2027-02-05T20:30:00+01:00",
+  "endDate": "2027-02-05T23:30:00+01:00",
+  "doorTime": "2027-02-05T19:30:00+01:00",
+  "url": "https://www.newmorning.com/20270205-8024-haila-y-su-orquesta.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270205-8024-haila-y-su-orquesta.html",
+   "category": "primary",
+   "price": "30.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-14T00:00:05+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "Haila y su orquesta"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "Haila y su orquesta : Elle est l'une des représentantes les plus importantes de la nouvelle ère de la musique cubaine. Baptisée par tous ses disciples « La Cubanísima » ou «?la diva de Cuba?»",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8734.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "Tigrane Kazazian",
+  "startDate": "2027-02-07T20:30:00+01:00",
+  "endDate": "2027-02-07T23:30:00+01:00",
+  "doorTime": "2027-02-07T19:30:00+01:00",
+  "url": "https://www.newmorning.com/20270207-8032-tigrane-kazazian.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270207-8032-tigrane-kazazian.html",
+   "category": "primary",
+   "price": "26.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-14T00:00:05+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "Tigrane Kazazian"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "Tigrane Kazazian : Tigrane Kazazian nous offre un programme inédit. A la magie de son oud aux notes bouleversantes, de la mélancolie à la joie, s'ajoutent plusieurs instruments dans une étonnante harmonie, pour ce nouveau concert au New Morning.",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8742.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "Bohemian Orchestra",
+  "startDate": "2027-02-11T20:30:00+01:00",
+  "endDate": "2027-02-11T23:30:00+01:00",
+  "doorTime": "2027-02-11T19:30:00+01:00",
+  "url": "https://www.newmorning.com/20270211-8048-bohemian-orchestra.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270211-8048-bohemian-orchestra.html",
+   "category": "primary",
+   "price": "23.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-14T00:00:05+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "Bohemian Orchestra"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "Bohemian Orchestra : Ils avaient lancé leur tournée intergalactique au Cirque Électrique... Un an après, les voilà de retour sur Terre, prêts à redécoller depuis la scène du NEW !",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8758.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "Lowland Brothers",
+  "startDate": "2027-02-12T20:30:00+01:00",
+  "endDate": "2027-02-12T23:30:00+01:00",
+  "doorTime": "2027-02-12T19:30:00+01:00",
+  "url": "https://www.newmorning.com/20270212-8030-lowland-brothers.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270212-8030-lowland-brothers.html",
+   "category": "primary",
+   "price": "27.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-14T00:00:05+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "Lowland Brothers"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "Lowland Brothers : Soul électrique et visions cinétiques. Avec « Over The Fence », les Lowland Brothers ont poursuivi leur odyssée musicale en puisant dans la soul des années 70, les grooves cinématographiques de la Blaxploitation et les sonorités rugueuses d'un rock viscéral.",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8740.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "Oded Tzur Quartet",
+  "startDate": "2027-02-16T20:30:00+01:00",
+  "endDate": "2027-02-16T23:30:00+01:00",
+  "doorTime": "2027-02-16T19:30:00+01:00",
+  "url": "https://www.newmorning.com/20270216-8023-oded-tzur-quartet.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270216-8023-oded-tzur-quartet.html",
+   "category": "primary",
+   "price": "27.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-14T00:00:05+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "Oded Tzur Quartet"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "Oded Tzur Quartet : Ce septième disque installe Oded Tzur encore un peu plus au-dessus de la mêlée, et place sa musique sur orbite. Tant d'années de pratique nourries d'influences multiples et à ce point maîtrisées font désormais de ce grand musicien une influence à son tour, d'un nouveau genre, ce qui doit être à peu près aussi rare que l'apparition d'une étoile hypervéloce dans le nôtre, d'univers.",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8733.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "Thee Marloes",
+  "startDate": "2027-02-18T20:30:00+01:00",
+  "endDate": "2027-02-18T23:30:00+01:00",
+  "doorTime": "2027-02-18T19:30:00+01:00",
+  "url": "https://www.newmorning.com/20270218-8018-thee-marloes.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270218-8018-thee-marloes.html",
+   "category": "primary",
+   "price": "24.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-14T00:00:05+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "Thee Marloes"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "Thee Marloes : Thee Marloes s'imposent comme une révélation sur la scène musicale indonésienne. Originaires de Surabaya, ce secret musical bien gardé mêle soul, jazz et pop, avec une touche indonésienne singulière.",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8728.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "Kourou Fia",
+  "startDate": "2027-02-25T20:30:00+01:00",
+  "endDate": "2027-02-25T23:30:00+01:00",
+  "doorTime": "2027-02-25T19:30:00+01:00",
+  "url": "https://www.newmorning.com/20270225-8028-kourou-fia.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270225-8028-kourou-fia.html",
+   "category": "primary",
+   "price": "0.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-14T00:00:05+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "Kourou Fia"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "Kourou Fia : Avec « Cokora », Kourou Fia livre un second album profondément personnel, où la kora devient une parole fluide, affranchie des limites du langage. Porté par une fusion subtile entre musiques africaines, flamenco et jazz, cet opus raconte la transmission, la résilience et le passage d'un héritage ancien vers une expression contemporaine et universelle.",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8738.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "Max Beesley ft. Omar & Christian Sands",
+  "startDate": "2027-02-26T20:30:00+01:00",
+  "endDate": "2027-02-26T23:30:00+01:00",
+  "doorTime": "2027-02-26T19:30:00+01:00",
+  "url": "https://www.newmorning.com/20270226-8056-max-beesley-ft-omar-christian-sands.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270226-8056-max-beesley-ft-omar-christian-sands.html",
+   "category": "primary",
+   "price": "30.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-14T00:00:05+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "Max Beesley ft. Omar & Christian Sands"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "Max Beesley ft. Omar & Christian Sands : A l'occasion de la sortie de son second album \"Groove Spectrum\", Max propose un concert exclusif et un line up exceptionnel qui convie Omar et Christian Sands.",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8767.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "Stefan Filey",
+  "startDate": "2027-03-02T20:30:00+01:00",
+  "endDate": "2027-03-02T23:30:00+01:00",
+  "doorTime": "2027-03-02T19:30:00+01:00",
+  "url": "https://www.newmorning.com/20270302-8057-stefan-filey.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270302-8057-stefan-filey.html",
+   "category": "primary",
+   "price": "0.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-14T00:00:05+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "Stefan Filey"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "Stefan Filey : Pianiste, compositeur et auteur, il crée une musique authentique, venue de l'âme.",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8768.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "Chris Potter Trio",
+  "startDate": "2027-03-03T20:30:00+01:00",
+  "endDate": "2027-03-03T23:30:00+01:00",
+  "doorTime": "2027-03-03T19:30:00+01:00",
+  "url": "https://www.newmorning.com/20270303-8020-chris-potter-trio.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270303-8020-chris-potter-trio.html",
+   "category": "primary",
+   "price": "29.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-14T00:00:05+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "Chris Potter Trio"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "Chris Potter Trio : Chris Potter a déjà tout d'une légende : ce prodige s'est distingué en trente ans de carrière comme une référence absolue au saxophone ténor, oeuvrant aux côtés de Steely Dan, Paul Motian, Pat Metheny ou encore Dave Holland, tout en signant une impressionnante discographie personnelle. Plus encore qu'un virtuose à la technique ébouriffante, Chris Potter est un improvisateur né à l'imagination inextinguible, dont le talent hors norme ne se révèle jamais mieux que dans le feu du live.",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8730.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "Seun Kuti & Egypt 80",
+  "startDate": "2027-03-05T20:30:00+01:00",
+  "endDate": "2027-03-05T23:30:00+01:00",
+  "doorTime": "2027-03-05T19:30:00+01:00",
+  "url": "https://www.newmorning.com/20270305-8036-seun-kuti-egypt-80.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270305-8036-seun-kuti-egypt-80.html",
+   "category": "primary",
+   "price": "30.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-14T00:00:05+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "Seun Kuti & Egypt 80"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "Seun Kuti & Egypt 80 : Entre les cuivres ravageurs, le groove incomparable des percussions, les envoûtantes voix d'Afrique et le charisme de cet inimitable maître de cérémonie, préparez-vous à un voyage fiévreux dans le Lagos mythique de la famille Kuti !",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8746.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "K.Maro",
+  "startDate": "2027-03-06T20:30:00+01:00",
+  "endDate": "2027-03-06T23:30:00+01:00",
+  "doorTime": "2027-03-06T19:30:00+01:00",
+  "url": "https://www.newmorning.com/20270306-7803-k-maro.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270306-7803-k-maro.html",
+   "category": "primary",
+   "price": "0.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-14T00:00:05+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "K.Maro"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "K.Maro",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8511.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "Nao Yoshioka + Tc.Kylie",
+  "startDate": "2027-03-08T20:30:00+01:00",
+  "endDate": "2027-03-08T23:30:00+01:00",
+  "doorTime": "2027-03-08T19:30:00+01:00",
+  "url": "https://www.newmorning.com/20270308-8054-nao-yoshioka-tc-kylie.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270308-8054-nao-yoshioka-tc-kylie.html",
+   "category": "primary",
+   "price": "21.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-14T00:00:05+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "Nao Yoshioka"
+   },
+   {
+    "@type": "MusicGroup",
+    "name": "Tc.Kylie"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "Nao Yoshioka : Nao Yoshioka est l'une de ces voix rares qui font toute la différence dans la musique : une véritable chanteuse de soul. + Tc.Kylie : TC.KYLIE mélange jazz, musique de jeux vidéo et influences culturelles de Hong Kong, du Japon et du Royaume-Uni. Kylie captive avec des performances électrisantes, maîtrisant le clavier et le synthétiseur keytar - emblématique du jazz rock japonais.",
+  "image": "https://www.newmorning.com/photos/evenements/hd/8054.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "Siân Pottok",
+  "startDate": "2027-03-09T20:30:00+01:00",
+  "endDate": "2027-03-09T23:30:00+01:00",
+  "doorTime": "2027-03-09T19:30:00+01:00",
+  "url": "https://www.newmorning.com/20270309-8047-sian-pottok.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270309-8047-sian-pottok.html",
+   "category": "primary",
+   "price": "0.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-14T00:00:05+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "Siân Pottok"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "Siân Pottok : Artiste-monde, voyageuse entre les continents, les langues et les mémoires, Siân signe avec « Animal » son oeuvre la plus personnelle et la plus universelle : un album qui nous rappelle que nos fragilités, nos racines et nos différences sont sans aucun doute notre plus grande force.",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8757.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "Butcher Brown",
+  "startDate": "2027-03-10T20:30:00+01:00",
+  "endDate": "2027-03-10T23:30:00+01:00",
+  "doorTime": "2027-03-10T19:30:00+01:00",
+  "url": "https://www.newmorning.com/20270310-8042-butcher-brown.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270310-8042-butcher-brown.html",
+   "category": "primary",
+   "price": "27.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-14T00:00:05+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "Butcher Brown"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "Butcher Brown : Butcher Brown, quintet virginien à son apogée, vient propager sous nos climats l'éclat de sa solar music, jazz-hop funky au groove stellaire.",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8752.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "The Next Movement",
+  "startDate": "2027-03-11T20:30:00+01:00",
+  "endDate": "2027-03-11T23:30:00+01:00",
+  "doorTime": "2027-03-11T19:30:00+01:00",
+  "url": "https://www.newmorning.com/20270311-8017-the-next-movement.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270311-8017-the-next-movement.html",
+   "category": "primary",
+   "price": "21.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-14T00:00:05+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "The Next Movement"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "The Next Movement : Préparez-vous à groover, transpirer et vibrer pour leur première date française : The Next Movement passe à la vitesse supérieure en 2026 avec sa tournée la plus ambitieuse à ce jour, accompagnée d'un nouvel album « Karma Dojo » ! Grâce à son mélange imparable de groove profond, de virtuosité musicale et d'énergie irrésistiblement positive, ce trio suisse phénoménal enflamme toutes les scènes.",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8727.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "Jeanne Added",
+  "startDate": "2027-03-12T20:30:00+01:00",
+  "endDate": "2027-03-12T23:30:00+01:00",
+  "doorTime": "2027-03-12T19:30:00+01:00",
+  "url": "https://www.newmorning.com/20270312-7911-jeanne-added.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270312-7911-jeanne-added.html",
+   "category": "primary",
+   "availability": "https://schema.org/SoldOut"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "Jeanne Added"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "Jeanne Added : Jeanne Added ouvre un nouveau chapitre, toujours porté par la même intensité et une irrésistible envie de se réinventer. 100% des bénéfices des concerts parisiens seront reversés à SOS Méditerranée.",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8619.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "Jeanne Added",
+  "startDate": "2027-03-13T20:30:00+01:00",
+  "endDate": "2027-03-13T23:30:00+01:00",
+  "doorTime": "2027-03-13T19:30:00+01:00",
+  "url": "https://www.newmorning.com/20270313-7912-jeanne-added.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270313-7912-jeanne-added.html",
+   "category": "primary",
+   "availability": "https://schema.org/SoldOut"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "Jeanne Added"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "Jeanne Added : Jeanne Added ouvre un nouveau chapitre, toujours porté par la même intensité et une irrésistible envie de se réinventer. 100% des bénéfices des concerts parisiens seront reversés à SOS Méditerranée.",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8620.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "Jazzbois",
+  "startDate": "2027-03-15T20:30:00+01:00",
+  "endDate": "2027-03-15T23:30:00+01:00",
+  "doorTime": "2027-03-15T19:30:00+01:00",
+  "url": "https://www.newmorning.com/20270315-8019-jazzbois.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270315-8019-jazzbois.html",
+   "category": "primary",
+   "price": "22.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-14T00:00:05+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "Jazzbois"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "Jazzbois : JAZZBOIS (prononcer Jazz Boys, à l'anglaise). Le trio vient de Budapest et se situe vraiment dans une veine assez proche de BadBadNotGood, Emile Londonien, Gogo Penguin. Il commence à faire parler de lui un peu partout en Europe, pour ses concerts mémorables (Jazz à Vienne, Montreux, Jazz Café à Londres, Jazz X à Timisoara, Dooinit Festival à Rennes, etc.).",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8729.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "Pokey Lafarge",
+  "startDate": "2027-03-16T19:30:00+01:00",
+  "endDate": "2027-03-16T23:30:00+01:00",
+  "doorTime": "2027-03-16T18:30:00+01:00",
+  "url": "https://www.newmorning.com/20270316-7768-pokey-lafarge.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270316-7768-pokey-lafarge.html",
+   "category": "primary",
+   "price": "28.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-14T00:00:05+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "Pokey Lafarge"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "Pokey Lafarge : Depuis vingt ans, Pokey LaFarge trace sa propre route avec une aisance désarmante, en véritable troubadour iconoclaste : franc, sincère et toujours prêt à se livrer sans détour. Avec « Rent Money », il franchit une nouvelle étape et signe ce qui peut sans doute être considéré comme son meilleur album à ce jour, à la fois témoignage profondément personnel et regard lucide sur notre société.",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8476.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "Eli Paperboy Reed",
+  "startDate": "2027-03-17T20:30:00+01:00",
+  "endDate": "2027-03-17T23:30:00+01:00",
+  "doorTime": "2027-03-17T19:30:00+01:00",
+  "url": "https://www.newmorning.com/20270317-8041-eli-paperboy-reed.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270317-8041-eli-paperboy-reed.html",
+   "category": "primary",
+   "price": "28.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-14T00:00:05+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "Eli Paperboy Reed"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "Eli Paperboy Reed : Eli Paperboy Reed s'est imposé comme l'une des figures majeures du renouveau de la soul contemporaine. Il a acquis une solide reconnaissance grâce à sa voix passionnée, à son esthétique sonore vintage et à son profond respect des traditions de la soul sudiste, du gospel, du rhythm and blues et du blues.",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8751.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "David Krakauer's Klezmer NY",
+  "startDate": "2027-03-18T20:30:00+01:00",
+  "endDate": "2027-03-18T23:30:00+01:00",
+  "doorTime": "2027-03-18T19:30:00+01:00",
+  "url": "https://www.newmorning.com/20270318-8025-david-krakauer-s-klezmer-ny.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270318-8025-david-krakauer-s-klezmer-ny.html",
+   "category": "primary",
+   "price": "27.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-14T00:00:05+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "David Krakauer's Klezmer NY"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "David Krakauer's Klezmer NY : Les concerts de David Krakauer sont toujours des événements exceptionnels, des temps de fêtes et de transes collectives en hommage à la vitalité des musiques Klezmer !",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8735.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "Elliott Murphy & Band",
+  "startDate": "2027-03-19T20:30:00+01:00",
+  "endDate": "2027-03-19T23:30:00+01:00",
+  "doorTime": "2027-03-19T19:30:00+01:00",
+  "url": "https://www.newmorning.com/20270319-7847-elliott-murphy-band.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270319-7847-elliott-murphy-band.html",
+   "category": "primary",
+   "price": "33.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-14T00:00:05+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "Elliott Murphy & Band"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "Elliott Murphy & Band : 1977 est une année particulièrement importante pour les innombrables fans d'Elliott Murphy qui, depuis plus de trente ans, se retrouvent chaque mois de mars au New Morning pour ses légendaires « Birthday Shows ». 2027 marquera le 50ème anniversaire de « Just A Story From America », sans doute l'album le plus emblématique de sa carrière.",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8555.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "Elliott Murphy & Band",
+  "startDate": "2027-03-20T20:30:00+01:00",
+  "endDate": "2027-03-20T23:30:00+01:00",
+  "doorTime": "2027-03-20T19:30:00+01:00",
+  "url": "https://www.newmorning.com/20270320-7848-elliott-murphy-band.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270320-7848-elliott-murphy-band.html",
+   "category": "primary",
+   "price": "33.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-14T00:00:05+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "Elliott Murphy & Band"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "Elliott Murphy & Band : 1977 est une année particulièrement importante pour les innombrables fans d'Elliott Murphy qui, depuis plus de trente ans, se retrouvent chaque mois de mars au New Morning pour ses légendaires « Birthday Shows ». 2027 marquera le 50ème anniversaire de « Just A Story From America », sans doute l'album le plus emblématique de sa carrière.",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8556.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "Vincen García",
+  "startDate": "2027-03-21T20:30:00+01:00",
+  "endDate": "2027-03-21T23:30:00+01:00",
+  "doorTime": "2027-03-21T19:30:00+01:00",
+  "url": "https://www.newmorning.com/20270321-8060-vincen-garcia.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270321-8060-vincen-garcia.html",
+   "category": "primary",
+   "price": "0.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-14T00:00:05+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "Vincen García"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "Vincen García : Vincen García s'impose comme l'un des bassistes les plus prometteurs de la scène instrumentale espagnole. À la croisée du funk, du jazz, de la fusion et du rock, il développe un son puissant et singulier, porté par une virtuosité exceptionnelle et une énergie communicative.",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8771.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "Emmet Cohen Trio",
+  "startDate": "2027-03-25T20:30:00+01:00",
+  "endDate": "2027-03-25T23:30:00+01:00",
+  "doorTime": "2027-03-25T19:30:00+01:00",
+  "url": "https://www.newmorning.com/20270325-8021-emmet-cohen-trio.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270325-8021-emmet-cohen-trio.html",
+   "category": "primary",
+   "price": "29.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-14T00:00:05+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "Emmet Cohen Trio"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "Emmet Cohen Trio : Le pianiste et compositeur Emmet Cohen sort \"Universal Truth\", son 4e album chez Mack Avenue. Enregistré pour célébrer le centenaire de Miles Davis et John Coltrane, il rend hommage à ses prédécesseurs en perpétuant leur esprit de quête personnelle et spirituelle à travers son style unique.",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8731.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "Brooklyn Funk Essentials",
+  "startDate": "2027-03-26T20:30:00+01:00",
+  "endDate": "2027-03-26T23:30:00+01:00",
+  "doorTime": "2027-03-26T19:30:00+01:00",
+  "url": "https://www.newmorning.com/20270326-8016-brooklyn-funk-essentials.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270326-8016-brooklyn-funk-essentials.html",
+   "category": "primary",
+   "price": "30.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-14T00:00:05+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "Brooklyn Funk Essentials"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "Brooklyn Funk Essentials : La référence incontournable du groove mondial ! Depuis 30 ans, ce collectif culte fusionne funk, soul, hip-hop, jazz et spoken word avec une énergie folle. Après des feats avec Crystal Waters, des dates avec James Brown ou Erykah Badu, et des tubes comme « Take the L Train » ou « I Got Cash ». Sur scène, c'est un cocktail électrique et ultra groovy. Prêt·e à faire chauffer le dancefloor !",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8726.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "Raul Midón",
+  "startDate": "2027-03-27T20:30:00+01:00",
+  "endDate": "2027-03-27T23:30:00+01:00",
+  "doorTime": "2027-03-27T19:30:00+01:00",
+  "url": "https://www.newmorning.com/20270327-8022-raul-midon.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270327-8022-raul-midon.html",
+   "category": "primary",
+   "price": "29.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-14T00:00:05+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "Raul Midón"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "Raul Midón : Un homme, une voix, une guitare, et c'est comme si un orchestre entier investissait la scène. Guitariste classique et flamenco virtuose capable de muter son instrument en kora ou en bongo, le New-Yorkais se permet tout, chantant l'amour d'un timbre à briser les coeurs ou imitant le son d'une trompette lors d'improvisations vocales magistrales. De Herbie Hancock à Snoop Dogg, tous s'arrachent ce maestro dont l'art synthétise subtilement les principales musiques populaires américaines (blues et soul, jazz et R&B, etc.).",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8732.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "Saul Williams",
+  "startDate": "2027-03-30T20:30:00+02:00",
+  "endDate": "2027-03-30T23:30:00+02:00",
+  "doorTime": "2027-03-30T19:30:00+02:00",
+  "url": "https://www.newmorning.com/20270330-8046-saul-williams.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270330-8046-saul-williams.html",
+   "category": "primary",
+   "price": "23.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-14T00:00:05+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "Saul Williams"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "Saul Williams : Le musicien, poète, réalisateur et acteur de renom Saul Williams part en tournée pour présenter son nouvel album, « Leap Life », son premier album solo au format long depuis sept ans.",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8756.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "Eddie 9V",
+  "startDate": "2027-03-31T20:30:00+02:00",
+  "endDate": "2027-03-31T23:30:00+02:00",
+  "doorTime": "2027-03-31T19:30:00+02:00",
+  "url": "https://www.newmorning.com/20270331-7815-eddie-9v.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270331-7815-eddie-9v.html",
+   "category": "primary",
+   "price": "24.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-14T00:00:05+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "Eddie 9V"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "Eddie 9V : Des bars d'Atlanta aux scènes de festivals du monde entier, Eddie 9V s'est forgé une réputation comme l'une des voix les plus électrisantes du rock sudiste, du blues et de la soul modernes. Son jeu de guitare brut, sa voix puissante et ses compositions intemporelles puisent leur inspiration auprès de légendes telles que Howlin' Wolf, Al Green, Freddie King et The Allman Brothers, tout en façonnant un son qui lui est résolument propre.",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8523.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "Omar",
+  "startDate": "2027-04-02T20:30:00+02:00",
+  "endDate": "2027-04-02T23:30:00+02:00",
+  "doorTime": "2027-04-02T19:30:00+02:00",
+  "url": "https://www.newmorning.com/20270402-8034-omar.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270402-8034-omar.html",
+   "category": "primary",
+   "price": "29.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-14T00:00:05+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "Omar"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "Omar : Le jazzman britannique Omar, machine à soul. Issu d'une famille d'artistes, biberonné entre la soul et le raggae, le pionnier britannique de l'acid jazz aux huit albums secoue la scène indé depuis bientôt quarante ans... (Jacques Denis, Libération)",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8744.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "Omar",
+  "startDate": "2027-04-03T20:30:00+02:00",
+  "endDate": "2027-04-03T23:30:00+02:00",
+  "doorTime": "2027-04-03T19:30:00+02:00",
+  "url": "https://www.newmorning.com/20270403-8035-omar.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270403-8035-omar.html",
+   "category": "primary",
+   "price": "29.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-14T00:00:05+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "Omar"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "Omar : Le jazzman britannique Omar, machine à soul. Issu d'une famille d'artistes, biberonné entre la soul et le raggae, le pionnier britannique de l'acid jazz aux huit albums secoue la scène indé depuis bientôt quarante ans... (Jacques Denis, Libération)",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8745.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "Aaron Parks",
+  "startDate": "2027-04-07T19:30:00+02:00",
+  "endDate": "2027-04-07T23:30:00+02:00",
+  "doorTime": "2027-04-07T18:30:00+02:00",
+  "url": "https://www.newmorning.com/20270407-7786-aaron-parks.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270407-7786-aaron-parks.html",
+   "category": "primary",
+   "price": "0.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-14T00:00:05+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "Aaron Parks"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "Aaron Parks : Après une soirée avec un énorme succès en mai 2026, Aaron Parks et son trio reviennent pour une soirée à ne pas louper !",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8494.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "Sullivan Fortner Trio",
+  "startDate": "2027-04-14T20:30:00+02:00",
+  "endDate": "2027-04-14T23:30:00+02:00",
+  "doorTime": "2027-04-14T19:30:00+02:00",
+  "url": "https://www.newmorning.com/20270414-8043-sullivan-fortner-trio.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270414-8043-sullivan-fortner-trio.html",
+   "category": "primary",
+   "price": "27.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-14T00:00:05+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "Sullivan Fortner Trio"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "Sullivan Fortner Trio : Lauréat du GRAMMY Award du Meilleur album de jazz instrumental en 2025, compagnon de route de Cécile McLorin Salvant et de Roy Hargrove, Sullivan Fortner est celui que Brad Mehldau considère comme le meilleur pianiste de sa génération. Le natif de La Nouvelle-Orléans a aussi joué avec Wynton Marsalis, John Scofield, Dianne Reeves ou encore Paul Simon.",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8753.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "Danielle Ponder",
+  "startDate": "2027-04-17T20:30:00+02:00",
+  "endDate": "2027-04-17T23:30:00+02:00",
+  "doorTime": "2027-04-17T19:30:00+02:00",
+  "url": "https://www.newmorning.com/20270417-8031-danielle-ponder.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270417-8031-danielle-ponder.html",
+   "category": "primary",
+   "price": "27.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-14T00:00:05+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "Danielle Ponder"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "Danielle Ponder : Danielle Ponder s'affirme pleinement et prend toute la mesure de son talent. Née à Rochester et désormais ancrée à Atlanta, l'auteure-compositrice-interprète déploie un mélange puissant et magistral de soul, de R&B, de blues et de gospel, porté par un remarquable talent de conteuse.",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8741.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "Arp Frique & The Perpetual Singers",
+  "startDate": "2027-04-21T20:30:00+02:00",
+  "endDate": "2027-04-21T23:30:00+02:00",
+  "doorTime": "2027-04-21T19:30:00+02:00",
+  "url": "https://www.newmorning.com/20270421-8052-arp-frique-the-perpetual-singers.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270421-8052-arp-frique-the-perpetual-singers.html",
+   "category": "primary",
+   "price": "26.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-14T00:00:05+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "Arp Frique & The Perpetual Singers"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "Arp Frique & The Perpetual Singers : Multi-instrumentiste, compositeur et producteur basé à Amsterdam, Arp Frique (de son vrai nom Niels Nieuborg) mélange P-funk, gospel et disco avec une générosité communicative. Entouré de voix puissantes sur scène, il crée un univers de gospel funk organique, fait de synthés obscurs, de lignes de basse vibrantes et de guitares tourbillonnantes. Soutenu par Gilles Peterson, Louie Vega et Moodymann, le collectif Arp Frique & The Perpetual Singers est une famille musicale cosmique à voir absolument en live.",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8762.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "Elba Ramalho",
+  "startDate": "2027-04-24T19:30:00+02:00",
+  "endDate": "2027-04-24T23:30:00+02:00",
+  "doorTime": "2027-04-24T18:30:00+02:00",
+  "url": "https://www.newmorning.com/20270424-7774-elba-ramalho.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270424-7774-elba-ramalho.html",
+   "category": "primary",
+   "price": "32.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-14T00:00:05+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "Elba Ramalho"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "Elba Ramalho : Lauréate de deux Latin Grammy Awards et récompensée à seize reprises par le Brazilian Music Award, Elba Ramalho s'est imposée, avec une constance remarquable, comme l'une des plus grandes chanteuses du Brésil depuis plus de quarante ans.",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8482.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "Cigarillos En El Shtruddle",
+  "startDate": "2027-04-25T19:00:00+02:00",
+  "endDate": "2027-04-25T23:30:00+02:00",
+  "doorTime": "2027-04-25T19:00:00+02:00",
+  "url": "https://www.newmorning.com/20270425-8061-cigarillos-en-el-shtruddle.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270425-8061-cigarillos-en-el-shtruddle.html",
+   "category": "primary",
+   "price": "0.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-14T00:00:05+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "Cigarillos En El Shtruddle"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "Cigarillos En El Shtruddle : A l'occasion de leur 21ème et 22ème concerts au New Morning, les Cigarillos en el Shtruddle reviennent pour pour non pas 1 mais 2 soirées JewSalsa déjantées, ou le Klezmer, la Salsa, le Gospel et la Rumba repenseront follement les traditions de Pessa'h !",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8772.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "Cigarillos En El Shtruddle",
+  "startDate": "2027-04-26T20:00:00+02:00",
+  "endDate": "2027-04-26T23:30:00+02:00",
+  "doorTime": "2027-04-26T20:00:00+02:00",
+  "url": "https://www.newmorning.com/20270426-8062-cigarillos-en-el-shtruddle.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270426-8062-cigarillos-en-el-shtruddle.html",
+   "category": "primary",
+   "price": "0.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-14T00:00:05+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "Cigarillos En El Shtruddle"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "Cigarillos En El Shtruddle : A l'occasion de leur 21ème et 22ème concerts au New Morning, les Cigarillos en el Shtruddle reviennent pour pour non pas 1 mais 2 soirées JewSalsa déjantées, ou le Klezmer, la Salsa, le Gospel et la Rumba repenseront follement les traditions de Pessa'h !",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8773.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "Lizz Wright",
+  "startDate": "2027-04-30T20:30:00+02:00",
+  "endDate": "2027-04-30T23:30:00+02:00",
+  "doorTime": "2027-04-30T19:30:00+02:00",
+  "url": "https://www.newmorning.com/20270430-8044-lizz-wright.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270430-8044-lizz-wright.html",
+   "category": "primary",
+   "price": "31.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-14T00:00:05+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "Lizz Wright"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "Lizz Wright : Reconnue pour son charisme et sa voix exceptionnelle, Lizz Wright s'impose depuis vingt ans comme une ambassadrice de premier plan de la musique noire américaine",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8754.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "Victor Wooten & The Wooten Brothers",
+  "startDate": "2027-05-04T19:30:00+02:00",
+  "endDate": "2027-05-04T23:30:00+02:00",
+  "doorTime": "2027-05-04T18:30:00+02:00",
+  "url": "https://www.newmorning.com/20270504-8038-victor-wooten-the-wooten-brothers.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270504-8038-victor-wooten-the-wooten-brothers.html",
+   "category": "primary",
+   "price": "34.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-14T00:00:05+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "Victor Wooten & The Wooten Brothers"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "Victor Wooten & The Wooten Brothers : Une famille légendaire menée par le virtuose de la basse Victor Wooten.",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8748.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "Shems Bendali",
+  "startDate": "2027-05-20T20:30:00+02:00",
+  "endDate": "2027-05-20T23:30:00+02:00",
+  "doorTime": "2027-05-20T19:30:00+02:00",
+  "url": "https://www.newmorning.com/20270520-8059-shems-bendali.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270520-8059-shems-bendali.html",
+   "category": "primary",
+   "price": "0.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-14T00:00:05+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "Shems Bendali"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "Shems Bendali : Trompettiste franco-algérien installé en Suisse, Shems Bendali développe une musique narrative et sensible, entre jazz et traditions musicales algériennes.",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8770.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "Mansur Brown",
+  "startDate": "2027-05-21T20:30:00+02:00",
+  "endDate": "2027-05-21T23:30:00+02:00",
+  "doorTime": "2027-05-21T19:30:00+02:00",
+  "url": "https://www.newmorning.com/20270521-8045-mansur-brown.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270521-8045-mansur-brown.html",
+   "category": "primary",
+   "price": "24.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-14T00:00:05+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "Mansur Brown"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "Mansur Brown : Mansur Brown est la définition même du prodige : un guitariste de formation classique, un conservateur et un artiste pluridisciplinaire dont la musique équilibre la précision virtuose et l'expression habile de l'émotion.",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8755.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "The Black Seeds",
+  "startDate": "2027-05-27T20:30:00+02:00",
+  "endDate": "2027-05-27T23:30:00+02:00",
+  "doorTime": "2027-05-27T19:30:00+02:00",
+  "url": "https://www.newmorning.com/20270527-8051-the-black-seeds.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270527-8051-the-black-seeds.html",
+   "category": "primary",
+   "price": "26.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-14T00:00:05+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "The Black Seeds"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "The Black Seeds : Décrits en 2011 par le magazine Rolling Stone comme « le meilleur groupe de reggae au monde actuellement », The Black Seeds insufflent une énergie brute et des ondes positives à chacune de leurs performances live, où qu'ils se produisent. Leur musique et leurs concerts électrisants leur ont permis de décrocher plusieurs disques de platine et de séduire un public toujours plus nombreux à travers le monde.",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8761.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "AMG",
+  "startDate": "2027-06-24T20:30:00+02:00",
+  "endDate": "2027-06-24T23:30:00+02:00",
+  "doorTime": "2027-06-24T19:30:00+02:00",
+  "url": "https://www.newmorning.com/20270624-8063-amg.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270624-8063-amg.html",
+   "category": "primary",
+   "price": "24.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-14T00:00:05+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "AMG"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "AMG : Un jazz contemporain, énergique et expérimental, nourri de spiritual jazz, de hip-hop et de musiques électroniques. Porté par quatre jeunes musiciens issus de la scène jazz parisienne, le groupe revendique un jazz ancré dans son époque, où l'héritage du jazz moderne rencontre les nouvelles esthétiques urbaines et électroniques.",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8775.jpg"
+ }
+]

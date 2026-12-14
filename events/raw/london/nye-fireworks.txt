@@ -1,0 +1,681 @@
+SOURCE https://www.london.gov.uk/events/new-years-eve-fireworks
+FETCHED 2026-12-14T06:24:37.389Z
+HTTP 404
+VIA browser
+
+Sorry - page not found | London City Hall
+Your choice regarding cookies on this site
+We use some essential cookies to make this website work.
+We’d like to set additional cookies to understand how you use london.gov.uk, remember your settings and improve government services.
+We also use cookies set by other sites to help us deliver content from their services.
+I Accept I Reject View cookies
+Skip to main content
+Home ⟨https://www.london.gov.uk/⟩
+Search
+Close
+Search
+Popular terms:
+Cost of living ⟨https://www.london.gov.uk/search?query=Cost%20of%20living⟩
+London living rent ⟨https://www.london.gov.uk/search?query=London%20living%20rent⟩
+Grant funding ⟨https://www.london.gov.uk/search?query=Grant%20funding⟩
+Menu
+Close
+Open navigation
+Close navigation
+Who We Are ⟨https://www.london.gov.uk/who-we-are⟩
+{
+setTimeout(() => {
+let submenu = $refs['container--1'];
+if (submenu) {
+let firstLink = submenu.querySelector('a, button');
+if (firstLink) {
+requestAnimationFrame(() => {
+firstLink.focus({ preventScroll: true });
+});
+}
+}, 100);
+});" :inert="!isMostExpandedLevel('0')" :aria-expanded="currentSubLevel === '1'" class="u-bg-pink hocus:u-bg-pink-dark u-flex u-rounded-full u-text-white u-p-2 u-w-8 u-h-8" aria-expanded="false">
+Who We Are
+What the Mayor does ⟨https://www.london.gov.uk/who-we-are/what-mayor-does⟩
+{
+setTimeout(() => {
+let submenu = $refs['container--233'];
+if (submenu) {
+let firstLink = submenu.querySelector('a, button');
+if (firstLink) {
+requestAnimationFrame(() => {
+firstLink.focus({ preventScroll: true });
+});
+}
+}, 100);
+});" :inert="!isMostExpandedLevel('1')" :aria-expanded="currentSubLevel === '233'" class="u-bg-pink hocus:u-bg-pink-dark u-flex u-rounded-full u-text-white u-p-2 u-w-8 u-h-8" inert="inert" aria-expanded="false">
+What the Mayor does
+The Mayor and his team ⟨https://www.london.gov.uk/who-we-are/what-mayor-does/mayor-and-his-team⟩
+The role of the Mayor of London ⟨https://www.london.gov.uk/who-we-are/what-mayor-does/role-mayor-london⟩
+Mayor of London Strategies and Plans ⟨https://www.london.gov.uk/who-we-are/what-mayor-does/mayor-london-strategies-and-plans⟩
+Contact City Hall or the Mayor ⟨https://www.london.gov.uk/contact-or-visit-city-hall/contact-city-hall-or-mayor⟩
+What the London Assembly does ⟨https://www.london.gov.uk/who-we-are/what-london-assembly-does⟩
+{
+setTimeout(() => {
+let submenu = $refs['container--241'];
+if (submenu) {
+let firstLink = submenu.querySelector('a, button');
+if (firstLink) {
+requestAnimationFrame(() => {
+firstLink.focus({ preventScroll: true });
+});
+}
+}, 100);
+});" :inert="!isMostExpandedLevel('1')" :aria-expanded="currentSubLevel === '241'" class="u-bg-pink hocus:u-bg-pink-dark u-flex u-rounded-full u-text-white u-p-2 u-w-8 u-h-8" inert="inert" aria-expanded="false">
+What the London Assembly does
+About the London Assembly ⟨https://www.london.gov.uk/who-we-are/what-london-assembly-does/about-london-assembly⟩
+London Assembly Members ⟨https://www.london.gov.uk/who-we-are/what-london-assembly-does/london-assembly-members⟩
+London Assembly work ⟨https://www.london.gov.uk/who-we-are/what-london-assembly-does/london-assembly-work⟩
+Contact the London Assembly ⟨https://www.london.gov.uk/contact-or-visit-city-hall/contact-london-assembly⟩
+London Youth Achievement Awards Shortlist 2026 ⟨https://www.london.gov.uk/who-we-are/what-london-assembly-does/london-youth-achievement-awards-shortlist-2026⟩
+Governance and spending ⟨https://www.london.gov.uk/who-we-are/governance-and-spending⟩
+{
+setTimeout(() => {
+let submenu = $refs['container--749'];
+if (submenu) {
+let firstLink = submenu.querySelector('a, button');
+if (firstLink) {
+requestAnimationFrame(() => {
+firstLink.focus({ preventScroll: true });
+});
+}
+}, 100);
+});" :inert="!isMostExpandedLevel('1')" :aria-expanded="currentSubLevel === '749'" class="u-bg-pink hocus:u-bg-pink-dark u-flex u-rounded-full u-text-white u-p-2 u-w-8 u-h-8" inert="inert" aria-expanded="false">
+Governance and spending
+London's Missions ⟨https://www.london.gov.uk/who-we-are/london-partnership-board/londons-missions⟩
+City Hall's partners ⟨https://www.london.gov.uk/who-we-are/city-halls-partners⟩
+{
+setTimeout(() => {
+let submenu = $refs['container--718'];
+if (submenu) {
+let firstLink = submenu.querySelector('a, button');
+if (firstLink) {
+requestAnimationFrame(() => {
+firstLink.focus({ preventScroll: true });
+});
+}
+}, 100);
+});" :inert="!isMostExpandedLevel('1')" :aria-expanded="currentSubLevel === '718'" class="u-bg-pink hocus:u-bg-pink-dark u-flex u-rounded-full u-text-white u-p-2 u-w-8 u-h-8" inert="inert" aria-expanded="false">
+City Hall's partners
+London Climate and Sustainability Commission (LCSC) ⟨https://www.london.gov.uk/who-we-are/city-halls-partners/london-climate-and-sustainability-commission-lcsc⟩
+City Hall blog ⟨https://www.london.gov.uk/who-we-are/city-hall-blog⟩
+{
+setTimeout(() => {
+let submenu = $refs['container--714'];
+if (submenu) {
+let firstLink = submenu.querySelector('a, button');
+if (firstLink) {
+requestAnimationFrame(() => {
+firstLink.focus({ preventScroll: true });
+});
+}
+}, 100);
+});" :inert="!isMostExpandedLevel('1')" :aria-expanded="currentSubLevel === '714'" class="u-bg-pink hocus:u-bg-pink-dark u-flex u-rounded-full u-text-white u-p-2 u-w-8 u-h-8" inert="inert" aria-expanded="false">
+City Hall blog
+A Night at the Movies: How London cinemas are offering an alternative night out ⟨https://www.london.gov.uk/who-we-are/city-hall-blog/night-movies-how-london-cinemas-are-offering-unique-night-out⟩
+Balham Library- A Dementia Friendly Space ⟨https://www.london.gov.uk/who-we-are/city-hall-blog/balham-library-dementia-friendly-space⟩
+Designing with Disabled Londoners ⟨https://www.london.gov.uk/who-we-are/city-hall-blog/designing-disabled-londoners-launch-event⟩
+Great Things to Do During the February Half Term ⟨https://www.london.gov.uk/who-we-are/city-hall-blog/great-things-do-during-february-half-term⟩
+Great Things to do this Easter ⟨https://www.london.gov.uk/who-we-are/city-hall-blog/great-things-do-easter⟩
+Great things to do in London this festive period ⟨https://www.london.gov.uk/who-we-are/city-hall-blog/great-things-do-london-festive-period⟩
+Great things to do this summer ⟨https://www.london.gov.uk/who-we-are/city-hall-blog/great-things-do-summer⟩
+Happy birthday, GLA ⟨https://www.london.gov.uk/who-we-are/city-hall-blog/happy-birthday-gla⟩
+Homes for Londoners Conference 2019 ⟨https://www.london.gov.uk/who-we-are/city-hall-blog/homes-londoners-conference-2019⟩
+International Older People’s Day 2025 ⟨https://www.london.gov.uk/who-we-are/city-hall-blog/international-day-older-people-2025⟩
+London is, and always will be, a place where everyone is welcome, loved and wanted ⟨https://www.london.gov.uk/who-we-are/city-hall-blog/london-and-always-will-be-place-where-everyone-welcome-loved-and-wanted⟩
+City Hall's buildings and squares ⟨https://www.london.gov.uk/who-we-are/city-halls-buildings-and-squares⟩
+{
+setTimeout(() => {
+let submenu = $refs['container--552'];
+if (submenu) {
+let firstLink = submenu.querySelector('a, button');
+if (firstLink) {
+requestAnimationFrame(() => {
+firstLink.focus({ preventScroll: true });
+});
+}
+}, 100);
+});" :inert="!isMostExpandedLevel('1')" :aria-expanded="currentSubLevel === '552'" class="u-bg-pink hocus:u-bg-pink-dark u-flex u-rounded-full u-text-white u-p-2 u-w-8 u-h-8" inert="inert" aria-expanded="false">
+City Hall's buildings and squares
+Accessibility at City Hall ⟨https://www.london.gov.uk/who-we-are/city-halls-buildings-and-squares/accessibility-city-hall⟩
+Press and public affairs ⟨https://www.london.gov.uk/who-we-are/press-and-public-affairs⟩
+Priorities for London ⟨https://www.london.gov.uk/priorities-london⟩
+Programmes and Strategies ⟨https://www.london.gov.uk/programmes-strategies⟩
+{
+setTimeout(() => {
+let submenu = $refs['container--698'];
+if (submenu) {
+let firstLink = submenu.querySelector('a, button');
+if (firstLink) {
+requestAnimationFrame(() => {
+firstLink.focus({ preventScroll: true });
+});
+}
+}, 100);
+});" :inert="!isMostExpandedLevel('0')" :aria-expanded="currentSubLevel === '698'" class="u-bg-pink hocus:u-bg-pink-dark u-flex u-rounded-full u-text-white u-p-2 u-w-8 u-h-8" aria-expanded="false">
+Programmes and Strategies
+Arts and Culture ⟨https://www.london.gov.uk/programmes-strategies/arts-and-culture⟩
+{
+setTimeout(() => {
+let submenu = $refs['container--773'];
+if (submenu) {
+let firstLink = submenu.querySelector('a, button');
+if (firstLink) {
+requestAnimationFrame(() => {
+firstLink.focus({ preventScroll: true });
+});
+}
+}, 100);
+});" :inert="!isMostExpandedLevel('698')" :aria-expanded="currentSubLevel === '773'" class="u-bg-pink hocus:u-bg-pink-dark u-flex u-rounded-full u-text-white u-p-2 u-w-8 u-h-8" inert="inert" aria-expanded="false">
+Arts and Culture
+Creative health and wellbeing ⟨https://www.london.gov.uk/programmes-strategies/arts-and-culture/creative-health-and-wellbeing⟩
+Current culture projects ⟨https://www.london.gov.uk/programmes-strategies/arts-and-culture/current-culture-projects⟩
+Diversity in the Public Realm ⟨https://www.london.gov.uk/programmes-strategies/arts-and-culture/diversity-public-realm⟩
+Let's Do London ⟨https://www.london.gov.uk/programmes-strategies/arts-and-culture/lets-do-london⟩
+Liberty Festival ⟨https://www.london.gov.uk/programmes-strategies/arts-and-culture/liberty-festival⟩
+London Strategic Licensing ⟨https://www.london.gov.uk/programmes-strategies/arts-and-culture/london-strategic-licensing⟩
+Make a date with London ⟨https://www.london.gov.uk/programmes-strategies/arts-and-culture/make-a-date⟩
+Space for Culture ⟨https://www.london.gov.uk/programmes-strategies/arts-and-culture/space-culture⟩
+Supporting London at night ⟨https://www.london.gov.uk/programmes-strategies/arts-and-culture/supporting-london-night⟩
+The Mayor's cultural vision ⟨https://www.london.gov.uk/programmes-strategies/arts-and-culture/mayors-cultural-vision⟩
+Better Infrastructure ⟨https://www.london.gov.uk/programmes-strategies/better-infrastructure⟩
+{
+setTimeout(() => {
+let submenu = $refs['container--1837'];
+if (submenu) {
+let firstLink = submenu.querySelector('a, button');
+if (firstLink) {
+requestAnimationFrame(() => {
+firstLink.focus({ preventScroll: true });
+});
+}
+}, 100);
+});" :inert="!isMostExpandedLevel('698')" :aria-expanded="currentSubLevel === '1837'" class="u-bg-pink hocus:u-bg-pink-dark u-flex u-rounded-full u-text-white u-p-2 u-w-8 u-h-8" inert="inert" aria-expanded="false">
+Better Infrastructure
+Data and innovation tools ⟨https://www.london.gov.uk/programmes-strategies/better-infrastructure/data-and-innovation-tools⟩
+Diversity and inclusion ⟨https://www.london.gov.uk/programmes-strategies/better-infrastructure/diversity-and-inclusion⟩
+Infrastructure coordination ⟨https://www.london.gov.uk/programmes-strategies/better-infrastructure/infrastructure-coordination⟩
+Infrastructure policy ⟨https://www.london.gov.uk/programmes-strategies/better-infrastructure/infrastructure-policy⟩
+Panels and groups ⟨https://www.london.gov.uk/programmes-strategies/better-infrastructure/panels-and-groups⟩
+Reports, toolkits and best practice guides ⟨https://www.london.gov.uk/programmes-strategies/better-infrastructure/reports-toolkits-and-best-practice-guides⟩
+Business and Economy ⟨https://www.london.gov.uk/programmes-strategies/business-and-economy⟩
+{
+setTimeout(() => {
+let submenu = $refs['container--954'];
+if (submenu) {
+let firstLink = submenu.querySelector('a, button');
+if (firstLink) {
+requestAnimationFrame(() => {
+firstLink.focus({ preventScroll: true });
+});
+}
+}, 100);
+});" :inert="!isMostExpandedLevel('698')" :aria-expanded="currentSubLevel === '954'" class="u-bg-pink hocus:u-bg-pink-dark u-flex u-rounded-full u-text-white u-p-2 u-w-8 u-h-8" inert="inert" aria-expanded="false">
+Business and Economy
+Support for your business ⟨https://www.london.gov.uk/programmes-strategies/business-and-economy/support-your-business⟩
+The Mayor's priorities for London's economy and business ⟨https://www.london.gov.uk/programmes-strategies/business-and-economy/mayors-priorities-londons-economy-and-business⟩
+Business and economy publications ⟨https://www.london.gov.uk/programmes-strategies/business-and-economy/business-and-economy-publications⟩
+Strategic economic development reports ⟨https://www.london.gov.uk/programmes-strategies/business-and-economy/strategic-economic-development-reports⟩
+Communities and Social Justice ⟨https://www.london.gov.uk/programmes-strategies/communities-and-social-justice⟩
+{
+setTimeout(() => {
+let submenu = $refs['container--55'];
+if (submenu) {
+let firstLink = submenu.querySelector('a, button');
+if (firstLink) {
+requestAnimationFrame(() => {
+firstLink.focus({ preventScroll: true });
+});
+}
+}, 100);
+});" :inert="!isMostExpandedLevel('698')" :aria-expanded="currentSubLevel === '55'" class="u-bg-pink hocus:u-bg-pink-dark u-flex u-rounded-full u-text-white u-p-2 u-w-8 u-h-8" inert="inert" aria-expanded="false">
+Communities and Social Justice
+Civil Society ⟨https://www.london.gov.uk/programmes-strategies/communities-and-social-justice/civil-society⟩
+Employment Rights Hub ⟨https://www.london.gov.uk/programmes-strategies/communities-and-social-justice/employment-rights-hub⟩
+Help with the cost of living ⟨https://www.london.gov.uk/programmes-strategies/communities-and-social-justice/help-cost-living⟩
+London's Violence Reduction Unit (VRU) ⟨https://www.london.gov.uk/programmes-strategies/communities-and-social-justice/londons-violence-reduction-unit-vru⟩
+Migrants and refugees ⟨https://www.london.gov.uk/programmes-strategies/communities-and-social-justice/supporting-migrants-and-refugees⟩
+Older people ⟨https://www.london.gov.uk/programmes-strategies/communities-and-social-justice/older-people⟩
+The London Family Fund ⟨https://www.london.gov.uk/programmes-strategies/communities-and-social-justice/london-family-fund⟩
+The Mayor’s strategy for equality, diversity and inclusion ⟨https://www.london.gov.uk/programmes-strategies/communities-and-social-justice/mayors-strategy-equality-diversity-and-inclusion⟩
+Education and Youth ⟨https://www.london.gov.uk/programmes-strategies/education-and-youth⟩
+{
+setTimeout(() => {
+let submenu = $refs['container--702'];
+if (submenu) {
+let firstLink = submenu.querySelector('a, button');
+if (firstLink) {
+requestAnimationFrame(() => {
+firstLink.focus({ preventScroll: true });
+});
+}
+}, 100);
+});" :inert="!isMostExpandedLevel('698')" :aria-expanded="currentSubLevel === '702'" class="u-bg-pink hocus:u-bg-pink-dark u-flex u-rounded-full u-text-white u-p-2 u-w-8 u-h-8" inert="inert" aria-expanded="false">
+Education and Youth
+The Mayor's investment in youth clubs ⟨https://www.london.gov.uk/programmes-strategies/education-and-youth/mayors-investment-youth-clubs⟩
+Support for families and early years ⟨https://www.london.gov.uk/programmes-strategies/education-and-youth/support-families-and-early-years⟩
+Improving standards in schools and teaching ⟨https://www.london.gov.uk/programmes-strategies/education-and-youth/improving-standards-schools-and-teaching⟩
+Healthy Early Years London and Healthy Schools London ⟨https://www.london.gov.uk/programmes-strategies/education-and-youth/healthy-early-years-london-and-healthy-schools-london⟩
+Young Londoners ⟨https://www.london.gov.uk/programmes-strategies/education-and-youth/young-londoners⟩
+London Careers and preparing for the workplace ⟨https://www.london.gov.uk/programmes-strategies/education-and-youth/london-careers-and-preparing-workplace⟩
+London Schools Atlas ⟨https://apps.london.gov.uk/schools/⟩
+Environment and Climate Change ⟨https://www.london.gov.uk/programmes-strategies/environment-and-climate-change⟩
+{
+setTimeout(() => {
+let submenu = $refs['container--955'];
+if (submenu) {
+let firstLink = submenu.querySelector('a, button');
+if (firstLink) {
+requestAnimationFrame(() => {
+firstLink.focus({ preventScroll: true });
+});
+}
+}, 100);
+});" :inert="!isMostExpandedLevel('698')" :aria-expanded="currentSubLevel === '955'" class="u-bg-pink hocus:u-bg-pink-dark u-flex u-rounded-full u-text-white u-p-2 u-w-8 u-h-8" inert="inert" aria-expanded="false">
+Environment and Climate Change
+2024 Energy Monitoring Report ⟨https://www.london.gov.uk/programmes-strategies/environment-and-climate-change/2024-energy-monitoring-report⟩
+2025 Energy Monitoring Report ⟨https://www.london.gov.uk/programmes-strategies/environment-and-climate-change/2025-energy-monitoring-report⟩
+Climate change ⟨https://www.london.gov.uk/programmes-strategies/environment-and-climate-change/climate-change⟩
+Energy ⟨https://www.london.gov.uk/programmes-strategies/environment-and-climate-change/net-zero-energy⟩
+Parks, green spaces and biodiversity ⟨https://www.london.gov.uk/programmes-strategies/environment-and-climate-change/parks-green-spaces-and-biodiversity⟩
+Pollution and air quality ⟨https://www.london.gov.uk/programmes-strategies/environment-and-climate-change/air-quality⟩
+Waste and recycling ⟨https://www.london.gov.uk/programmes-strategies/environment-and-climate-change/waste-and-recycling⟩
+Publications ⟨https://www.london.gov.uk/programmes-strategies/environment-and-climate-change/publications⟩
+London Schools’ Climate Kick-Start ⟨https://www.london.gov.uk/programmes-strategies/environment-and-climate-change/london-schools-climate-kick-start⟩
+Find a grant ⟨https://www.london.gov.uk/find-grant⟩
+Fire and City Resilience ⟨https://www.london.gov.uk/programmes-strategies/fire-and-city-resilience⟩
+{
+setTimeout(() => {
+let submenu = $refs['container--956'];
+if (submenu) {
+let firstLink = submenu.querySelector('a, button');
+if (firstLink) {
+requestAnimationFrame(() => {
+firstLink.focus({ preventScroll: true });
+});
+}
+}, 100);
+});" :inert="!isMostExpandedLevel('698')" :aria-expanded="currentSubLevel === '956'" class="u-bg-pink hocus:u-bg-pink-dark u-flex u-rounded-full u-text-white u-p-2 u-w-8 u-h-8" inert="inert" aria-expanded="false">
+Fire and City Resilience
+Civil Contingencies Act paper ⟨https://www.london.gov.uk/node/1291995⟩
+London Risk Register ⟨https://www.london.gov.uk/programmes-strategies/fire-and-resilience/london-resilience-partnership/london-risk-register⟩
+London Resilience Partnership ⟨https://www.london.gov.uk/programmes-strategies/fire-and-city-resilience/london-resilience-partnership⟩
+London Resilience Forum ⟨https://www.london.gov.uk/programmes-strategies/fire-and-city-resilience/london-resilience-forum⟩
+Counter Terrorism Preparedness Network (CTPN) ⟨https://www.london.gov.uk/programmes-strategies/fire-and-city-resilience/counter-terrorism-preparedness-network⟩
+London Fire Brigade ⟨https://www.london-fire.gov.uk/⟩
+Health and Wellbeing ⟨https://www.london.gov.uk/programmes-strategies/health-and-wellbeing⟩
+{
+setTimeout(() => {
+let submenu = $refs['container--952'];
+if (submenu) {
+let firstLink = submenu.querySelector('a, button');
+if (firstLink) {
+requestAnimationFrame(() => {
+firstLink.focus({ preventScroll: true });
+});
+}
+}, 100);
+});" :inert="!isMostExpandedLevel('698')" :aria-expanded="currentSubLevel === '952'" class="u-bg-pink hocus:u-bg-pink-dark u-flex u-rounded-full u-text-white u-p-2 u-w-8 u-h-8" inert="inert" aria-expanded="false">
+Health and Wellbeing
+GLA Group Public Health Shared Service ⟨https://www.london.gov.uk/programmes-strategies/health-and-wellbeing/gla-group-public-health-shared-service⟩
+Health Inequalities in London ⟨https://www.london.gov.uk/programmes-strategies/health-and-wellbeing/health-inequalities⟩
+Working with London's health and care partners ⟨https://www.london.gov.uk/programmes-strategies/health-and-wellbeing/working-londons-health-and-care-partners⟩
+Housing and Land ⟨https://www.london.gov.uk/programmes-strategies/housing-and-land⟩
+{
+setTimeout(() => {
+let submenu = $refs['container--961'];
+if (submenu) {
+let firstLink = submenu.querySelector('a, button');
+if (firstLink) {
+requestAnimationFrame(() => {
+firstLink.focus({ preventScroll: true });
+});
+}
+}, 100);
+});" :inert="!isMostExpandedLevel('698')" :aria-expanded="currentSubLevel === '961'" class="u-bg-pink hocus:u-bg-pink-dark u-flex u-rounded-full u-text-white u-p-2 u-w-8 u-h-8" inert="inert" aria-expanded="false">
+Housing and Land
+Buying and owning a home ⟨https://www.london.gov.uk/programmes-strategies/housing-and-land/buying-and-owning-home⟩
+Council and social housing ⟨https://www.london.gov.uk/programmes-strategies/housing-and-land/council-and-social-housing⟩
+Funding programmes ⟨https://www.london.gov.uk/programmes-strategies/housing-and-land/funding-programmes⟩
+Housing and Land funding guidance and resources ⟨https://www.london.gov.uk/programmes-strategies/housing-and-land/housing-and-land-funding-guidance-and-resources⟩
+Kickstarting Housebuilding ⟨https://www.london.gov.uk/programmes-strategies/housing-and-land/kickstarting-housebuilding⟩
+Land and development ⟨https://www.london.gov.uk/programmes-strategies/housing-and-land/land-and-development⟩
+Renting a home ⟨https://www.london.gov.uk/programmes-strategies/housing-and-land/renting-home⟩
+Southall CPO ⟨https://www.london.gov.uk/programmes-strategies/housing-and-land/southall-cpo⟩
+The Mayor's priorities for London's housing and land ⟨https://www.london.gov.uk/programmes-strategies/housing-and-land/mayors-priorities-londons-housing-and-land⟩
+Jobs and Skills ⟨https://www.london.gov.uk/programmes-strategies/jobs-and-skills⟩
+{
+setTimeout(() => {
+let submenu = $refs['container--130'];
+if (submenu) {
+let firstLink = submenu.querySelector('a, button');
+if (firstLink) {
+requestAnimationFrame(() => {
+firstLink.focus({ preventScroll: true });
+});
+}
+}, 100);
+});" :inert="!isMostExpandedLevel('698')" :aria-expanded="currentSubLevel === '130'" class="u-bg-pink hocus:u-bg-pink-dark u-flex u-rounded-full u-text-white u-p-2 u-w-8 u-h-8" inert="inert" aria-expanded="false">
+Jobs and Skills
+AIM Webinar series ⟨https://www.london.gov.uk/programmes-strategies/jobs-and-skills/aim-webinar-series⟩
+Connect to Work Programme ⟨https://www.london.gov.uk/programmes-strategies/jobs-and-skills/connect-work-programme⟩
+For Londoners seeking employability skills ⟨https://www.london.gov.uk/programmes-strategies/jobs-and-skills/londoners-seeking-employability-skills⟩
+Get Britain Working Trailblazers ⟨https://www.london.gov.uk/programmes-strategies/jobs-and-skills/get-britain-working-trailblazers-london⟩
+London Careers Hubs: Guidance for employers and training providers ⟨https://www.london.gov.uk/programmes-strategies/jobs-and-skills/london-careers-hubs-information-employers-and-education-providers⟩
+Next Steps in London ⟨https://www.london.gov.uk/programmes-strategies/jobs-and-skills/next-steps-london⟩
+Skills Bootcamps for Londoners ⟨https://www.london.gov.uk/programmes-strategies/jobs-and-skills/skills-bootcamps-londoners⟩
+Governance and partners ⟨https://www.london.gov.uk/programmes-strategies/jobs-and-skills/jobs-and-skills-governance-and-partners⟩
+Research and strategy ⟨https://www.london.gov.uk/programmes-strategies/jobs-and-skills/research-and-strategy⟩
+Learner stories ⟨https://www.london.gov.uk/programmes-strategies/jobs-and-skills/learner-stories⟩
+Mayor's Office for Policing and Crime (MOPAC) ⟨https://www.london.gov.uk/programmes-strategies/mayors-office-policing-and-crime-mopac⟩
+{
+setTimeout(() => {
+let submenu = $refs['container--142'];
+if (submenu) {
+let firstLink = submenu.querySelector('a, button');
+if (firstLink) {
+requestAnimationFrame(() => {
+firstLink.focus({ preventScroll: true });
+});
+}
+}, 100);
+});" :inert="!isMostExpandedLevel('698')" :aria-expanded="currentSubLevel === '142'" class="u-bg-pink hocus:u-bg-pink-dark u-flex u-rounded-full u-text-white u-p-2 u-w-8 u-h-8" inert="inert" aria-expanded="false">
+Mayor's Office for Policing and Crime (MOPAC)
+About MOPAC ⟨https://www.london.gov.uk/programmes-strategies/mayors-office-policing-and-crime-mopac/about-mopac⟩
+Tough on crime for a safer city ⟨https://www.london.gov.uk/programmes-strategies/mayors-office-policing-and-crime-mopac/tough-crime-safer-city⟩
+Contact MOPAC ⟨https://www.london.gov.uk/programmes-strategies/mayors-office-policing-and-crime/about-mayors-office-policing-and-crime-mopac/contact-mopac⟩
+MOPAC data and statistics ⟨https://www.london.gov.uk/programmes-strategies/mayors-office-policing-and-crime-mopac/mopac-evidence-insight⟩
+MOPAC governance and decision making ⟨https://www.london.gov.uk/programmes-strategies/mayors-office-policing-and-crime-mopac/mopac-governance-and-decision-making⟩
+MOPAC guidance and resources ⟨https://www.london.gov.uk/programmes-strategies/mayors-office-policing-and-crime-mopac/mopac-guidance-and-resources⟩
+MOPAC-funded services ⟨https://www.london.gov.uk/programmes-strategies/mayors-office-policing-and-crime-mopac/mopac-funded-services⟩
+My area ⟨https://www.london.gov.uk/programmes-strategies/mayors-office-policing-and-crime-mopac/my-area⟩
+MOPAC news and publications ⟨https://www.london.gov.uk/programmes-strategies/mayors-office-policing-and-crime-mopac/mopac-news-and-publications⟩
+Planning ⟨https://www.london.gov.uk/programmes-strategies/planning⟩
+{
+setTimeout(() => {
+let submenu = $refs['container--959'];
+if (submenu) {
+let firstLink = submenu.querySelector('a, button');
+if (firstLink) {
+requestAnimationFrame(() => {
+firstLink.focus({ preventScroll: true });
+});
+}
+}, 100);
+});" :inert="!isMostExpandedLevel('698')" :aria-expanded="currentSubLevel === '959'" class="u-bg-pink hocus:u-bg-pink-dark u-flex u-rounded-full u-text-white u-p-2 u-w-8 u-h-8" inert="inert" aria-expanded="false">
+Planning
+ATLAS LDN – A new service ⟨https://www.london.gov.uk/programmes-strategies/planning/atlas-ldn-new-service⟩
+Digital Planning ⟨https://www.london.gov.uk/programmes-strategies/planning/digital-planning⟩
+Implementing the London Plan ⟨https://www.london.gov.uk/programmes-strategies/planning/implementing-london-plan⟩
+Planning applications and decisions ⟨https://www.london.gov.uk/programmes-strategies/planning/planning-applications-and-decisions⟩
+Statutory Notification of Planning Policy Consultation ⟨https://www.london.gov.uk/programmes-strategies/planning/statutory-notification-planning-policy-consultation⟩
+The London Plan ⟨https://www.london.gov.uk/programmes-strategies/planning/london-plan⟩
+Who we work with ⟨https://www.london.gov.uk/programmes-strategies/planning/who-we-work⟩
+Planning for London Programme ⟨https://www.london.gov.uk/programmes-strategies/planning/planning-london-programme⟩
+Research and Analysis ⟨https://www.london.gov.uk/programmes-strategies/research-and-analysis⟩
+{
+setTimeout(() => {
+let submenu = $refs['container--957'];
+if (submenu) {
+let firstLink = submenu.querySelector('a, button');
+if (firstLink) {
+requestAnimationFrame(() => {
+firstLink.focus({ preventScroll: true });
+});
+}
+}, 100);
+});" :inert="!isMostExpandedLevel('698')" :aria-expanded="currentSubLevel === '957'" class="u-bg-pink hocus:u-bg-pink-dark u-flex u-rounded-full u-text-white u-p-2 u-w-8 u-h-8" inert="inert" aria-expanded="false">
+Research and Analysis
+Economy ⟨https://www.london.gov.uk/programmes-strategies/research-and-analysis/economy⟩
+People and communities ⟨https://www.london.gov.uk/programmes-strategies/research-and-analysis/people-and-communities⟩
+Webmaps and data services ⟨https://www.london.gov.uk/programmes-strategies/research-and-analysis/webmaps-and-data-services⟩
+Shaping Local Spaces ⟨https://www.london.gov.uk/programmes-strategies/shaping-local-spaces⟩
+{
+setTimeout(() => {
+let submenu = $refs['container--958'];
+if (submenu) {
+let firstLink = submenu.querySelector('a, button');
+if (firstLink) {
+requestAnimationFrame(() => {
+firstLink.focus({ preventScroll: true });
+});
+}
+}, 100);
+});" :inert="!isMostExpandedLevel('698')" :aria-expanded="currentSubLevel === '958'" class="u-bg-pink hocus:u-bg-pink-dark u-flex u-rounded-full u-text-white u-p-2 u-w-8 u-h-8" inert="inert" aria-expanded="false">
+Shaping Local Spaces
+About the team ⟨https://www.london.gov.uk/programmes-strategies/shaping-local-places/about-team⟩
+Advice and guidance ⟨https://www.london.gov.uk/programmes-strategies/shaping-local-spaces/advice-and-guidance⟩
+High streets ⟨https://www.london.gov.uk/programmes-strategies/shaping-local-spaces/high-streets⟩
+Places of work ⟨https://www.london.gov.uk/programmes-strategies/shaping-local-places/places-work⟩
+Regeneration funding opportunities ⟨https://www.london.gov.uk/programmes-strategies/shaping-local-spaces/regeneration-funding-opportunities⟩
+Regeneration projects ⟨https://www.london.gov.uk/programmes-strategies/shaping-local-spaces/regeneration-projects⟩
+What we've funded so far ⟨https://www.london.gov.uk/programmes-strategies/shaping-local-spaces/what-weve-funded-so-far⟩
+Sport ⟨https://www.london.gov.uk/programmes-strategies/sport⟩
+{
+setTimeout(() => {
+let submenu = $refs['container--42'];
+if (submenu) {
+let firstLink = submenu.querySelector('a, button');
+if (firstLink) {
+requestAnimationFrame(() => {
+firstLink.focus({ preventScroll: true });
+});
+}
+}, 100);
+});" :inert="!isMostExpandedLevel('698')" :aria-expanded="currentSubLevel === '42'" class="u-bg-pink hocus:u-bg-pink-dark u-flex u-rounded-full u-text-white u-p-2 u-w-8 u-h-8" inert="inert" aria-expanded="false">
+Sport
+'Sport for All of Us' Strategy ⟨https://www.london.gov.uk/programmes-strategies/sport/sport-all-us-strategy⟩
+The Mayor’s London Basketball Taskforce ⟨https://www.london.gov.uk/programmes-strategies/sport/mayors-london-basketball-taskforce⟩
+Sport Unites programme ⟨https://www.london.gov.uk/programmes-strategies/sport/sport-unites-programme⟩
+Major sports events ⟨https://www.london.gov.uk/programmes-strategies/sport/major-sports-events-london⟩
+Transport ⟨https://www.london.gov.uk/programmes-strategies/transport⟩
+{
+setTimeout(() => {
+let submenu = $refs['container--960'];
+if (submenu) {
+let firstLink = submenu.querySelector('a, button');
+if (firstLink) {
+requestAnimationFrame(() => {
+firstLink.focus({ preventScroll: true });
+});
+}
+}, 100);
+});" :inert="!isMostExpandedLevel('698')" :aria-expanded="currentSubLevel === '960'" class="u-bg-pink hocus:u-bg-pink-dark u-flex u-rounded-full u-text-white u-p-2 u-w-8 u-h-8" inert="inert" aria-expanded="false">
+Transport
+Cycling and walking ⟨https://www.london.gov.uk/programmes-strategies/transport/cycling-and-walking⟩
+Healthy Streets ⟨https://www.london.gov.uk/programmes-strategies/transport/healthy-streets⟩
+Improving London's roads ⟨https://www.london.gov.uk/programmes-strategies/transport/improving-londons-roads⟩
+Rail and Underground ⟨https://www.london.gov.uk/programmes-strategies/transport/rail-and-underground⟩
+Volunteering ⟨https://www.london.gov.uk/programmes-strategies/volunteering⟩
+{
+setTimeout(() => {
+let submenu = $refs['container--81'];
+if (submenu) {
+let firstLink = submenu.querySelector('a, button');
+if (firstLink) {
+requestAnimationFrame(() => {
+firstLink.focus({ preventScroll: true });
+});
+}
+}, 100);
+});" :inert="!isMostExpandedLevel('698')" :aria-expanded="currentSubLevel === '81'" class="u-bg-pink hocus:u-bg-pink-dark u-flex u-rounded-full u-text-white u-p-2 u-w-8 u-h-8" inert="inert" aria-expanded="false">
+Volunteering
+Volunteer at the ITTF World Team Table Tennis Championships London 2026 ⟨https://www.london.gov.uk/programmes-strategies/volunteering/volunteer-ittf-world-team-table-tennis-championships-london-2026⟩
+Get inspired ⟨https://www.london.gov.uk/programmes-strategies/volunteering/get-inspired-volunteer⟩
+Get involved ⟨https://www.london.gov.uk/programmes-strategies/volunteering/get-involved-volunteering⟩
+What is Team London ⟨https://www.london.gov.uk/programmes-strategies/volunteering/what-team-london⟩
+Resources for organisations, social enterprises and charities ⟨https://www.london.gov.uk/programmes-strategies/volunteering/resources-organisations-social-enterprises-and-charities⟩
+Contact Team London ⟨https://www.london.gov.uk/programmes-strategies/volunteering/contact-team-london⟩
+Take Part ⟨https://www.london.gov.uk/take-part⟩
+{
+setTimeout(() => {
+let submenu = $refs['container--5'];
+if (submenu) {
+let firstLink = submenu.querySelector('a, button');
+if (firstLink) {
+requestAnimationFrame(() => {
+firstLink.focus({ preventScroll: true });
+});
+}
+}, 100);
+});" :inert="!isMostExpandedLevel('0')" :aria-expanded="currentSubLevel === '5'" class="u-bg-pink hocus:u-bg-pink-dark u-flex u-rounded-full u-text-white u-p-2 u-w-8 u-h-8" aria-expanded="false">
+Take Part
+Join Talk London ⟨https://www.london.gov.uk/talk-london/⟩
+Events ⟨https://www.london.gov.uk/events⟩
+{
+setTimeout(() => {
+let submenu = $refs['container--127'];
+if (submenu) {
+let firstLink = submenu.querySelector('a, button');
+if (firstLink) {
+requestAnimationFrame(() => {
+firstLink.focus({ preventScroll: true });
+});
+}
+}, 100);
+});" :inert="!isMostExpandedLevel('5')" :aria-expanded="currentSubLevel === '127'" class="u-bg-pink hocus:u-bg-pink-dark u-flex u-rounded-full u-text-white u-p-2 u-w-8 u-h-8" inert="inert" aria-expanded="false">
+Events
+State of London Debate 2022 ⟨https://www.london.gov.uk/events/state-london-debate-2022⟩
+7/7 Memorial Service 2026 ⟨https://www.london.gov.uk/events/77-memorial-service-2026⟩
+7/7 Memorial Service 2027 ⟨https://www.london.gov.uk/events/77-memorial-service-2027⟩
+BMW Classics 2026 ⟨https://www.london.gov.uk/events/bmw-classics-2026⟩
+Black On The Square 2027 ⟨https://www.london.gov.uk/events/black-square-2027⟩
+Chanukah on the Square 2025 ⟨https://www.london.gov.uk/events/chanukah-square-2025⟩
+Chanukah on the Square 2026 ⟨https://www.london.gov.uk/events/chanukah-square-2026⟩
+City Hall Open House 2026 ⟨https://www.london.gov.uk/events/city-hall-open-house-2026⟩
+Diwali on the Square 2025 ⟨https://www.london.gov.uk/events/diwali-square-2025⟩
+Diwali on the Square 2026 ⟨https://www.london.gov.uk/events/cancelled-diwali-square-2026⟩
+Draft London Plan consultation (accessible online event, 22 July 2026) ⟨https://www.london.gov.uk/events/draft-london-plan-consultation-accessible-online-event-22-july-2026⟩
+Draft London Plan consultation (accessible online event, September 2026) ⟨https://www.london.gov.uk/events/draft-london-plan-consultation-accessible-online-event-24-september-2026⟩
+Draft London Plan consultation (in-person event, September 2026) ⟨https://www.london.gov.uk/events/draft-london-plan-consultation-person-event-22-september-2026⟩
+Eid on the Square 2027 ⟨https://www.london.gov.uk/events/eid⟩
+Holocaust Memorial Day 2027 ceremony ⟨https://www.london.gov.uk/events/holocaust-memorial-day-2027-ceremony⟩
+Holocaust Memorial Day Ceremony 2025 ⟨https://www.london.gov.uk/events/holocaust-memorial-day-ceremony-2025⟩
+Holocaust Memorial Day Ceremony 2026 ⟨https://www.london.gov.uk/events/holocaust-memorial-day-2026-ceremony⟩
+London Data Week 2026 ⟨https://www.london.gov.uk/events/london-data-week-2026⟩
+London's New Year's Eve 2026 ⟨https://www.london.gov.uk/events/londons-new-years-eve-2026⟩
+People's Question Time 2026 - Greenwich ⟨https://www.london.gov.uk/events/peoples-question-time-2026-greenwich⟩
+People's Question Time 2026 - Islington ⟨https://www.london.gov.uk/events/peoples-question-time-2026-islington⟩
+Pride Parade 2026 ⟨https://www.london.gov.uk/events/pride-parade-2026⟩
+Remembrance Day Service 2025 ⟨https://www.london.gov.uk/events/remembrance-service-2025⟩
+Remembrance Service 2026 ⟨https://www.london.gov.uk/events/remembrance-service-2026⟩
+St Patrick’s Festival 2027 ⟨https://www.london.gov.uk/events/st-patricks-day⟩
+State of London Debate 2026 ⟨https://www.london.gov.uk/events/state-london-debate-2026⟩
+The Mayor's Christmas Carol Service 2025 ⟨https://www.london.gov.uk/events/mayors-christmas-carol-service-2025⟩
+The Mayor's Christmas Carol Service 2026 ⟨https://www.london.gov.uk/events/mayors-christmas-carol-service-2026⟩
+UNESCO Day for Remembering the Transatlantic Slave Trade and its Abolition 2026 ⟨https://www.london.gov.uk/events/unesco-day-remembering-transatlantic-slave-trade-and-its-abolition-2026⟩
+UNESCO Day for Remembering the Transatlantic Slave Trade and its Abolition 2027 ⟨https://www.london.gov.uk/events/unesco-day-remembering-transatlantic-slave-trade-and-its-abolition-2027⟩
+Mayor's media team contacts ⟨https://www.london.gov.uk/media-centre/mayors-media-team-contacts⟩
+Past events ⟨https://www.london.gov.uk/take-part/past-events⟩
+{
+setTimeout(() => {
+let submenu = $refs['container--1072'];
+if (submenu) {
+let firstLink = submenu.querySelector('a, button');
+if (firstLink) {
+requestAnimationFrame(() => {
+firstLink.focus({ preventScroll: true });
+});
+}
+}, 100);
+});" :inert="!isMostExpandedLevel('5')" :aria-expanded="currentSubLevel === '1072'" class="u-bg-pink hocus:u-bg-pink-dark u-flex u-rounded-full u-text-white u-p-2 u-w-8 u-h-8" inert="inert" aria-expanded="false">
+Past events
+Antelope unveiled on the Fourth Plinth in Trafalgar Square ⟨https://www.london.gov.uk/media-centre/mayors-press-releases/antelope-unveiled-fourth-plinth-trafalgar-square⟩
+As London Climate Action Week continues, Mayor launches new £500m fund to support net zero by 2030 ⟨https://www.london.gov.uk/media-centre/mayors-press-releases/london-climate-action-week-continues-mayor-launches-new-ps500m-fund-support-net-zero-2030⟩
+Just Stop Oil protest - Injunction Order 18 ⟨https://www.london.gov.uk/media-centre/mayors-press-releases/just-stop-oil-protest-injunction-order-18⟩
+London’s New Year’s Eve celebrations return to the banks of the Thames ⟨https://www.london.gov.uk/media-centre/mayors-press-releases/londons-new-years-eve-celebrations-return-banks-thames⟩
+Mayor announces capital’s Diwali on the Square celebrations ⟨https://www.london.gov.uk/media-centre/mayors-press-releases/mayor-announces-capitals-diwali-square-celebrations⟩
+Mayor announces first-ever fund, consisting of £15.6m, to work with women and girls to improve safety in public spaces ⟨https://www.london.gov.uk/media-centre/mayors-press-releases/mayor-announces-first-ever-fund-consisting-ps156m-work-women-and-girls-improve-safety-public-spaces⟩
+Mayor announces new funding for youth workers embedded in hospitals ⟨https://www.london.gov.uk/media-centre/mayors-press-releases/mayor-announces-new-funding-youth-workers-embedded-hospitals⟩
+Mayor announces new investment and taskforce to help London hit 2030 net zero goal ⟨https://www.london.gov.uk/media-centre/mayors-press-releases/mayor-announces-new-investment-and-taskforce-help-london-hit-2030-net-zero-goal⟩
+Mayor announces record new funding to help Londoners stand up to hate and extremism following rise in antisemitic and anti Muslim hate ⟨https://www.london.gov.uk/media-centre/mayors-press-releases/mayor-announces-record-new-funding-help-londoners-stand-hate-and-extremism-following-rise⟩
+Mayor announces return of Summer Streets fund with £400,000 boost for the capital’s hospitality sector ⟨https://www.london.gov.uk/media-centre/mayors-press-releases/mayor-announces-return-summer-streets-fund-ps400000-boost-capitals-hospitality-sector⟩
+Mayor announces second round of funding for Rewild London ⟨https://www.london.gov.uk/media-centre/mayors-press-releases/mayor-announces-second-round-funding-rewild-london⟩
+Mayor appoints industry experts to ensure London markets flourish ⟨https://www.london.gov.uk/media-centre/mayors-press-releases/mayor-appoints-industry-experts-ensure-london-markets-flourish⟩
+Mayor celebrates first Adult Learning Awards winners ⟨https://www.london.gov.uk/media-centre/mayors-press-releases/mayor-celebrates-first-adult-learning-awards-winners⟩
+Mayor helps London’s renters use their new rights and stand up to rogue landlords ⟨https://www.london.gov.uk/media-centre/mayors-press-releases/mayor-helps-londons-renters-use-their-new-rights-and-stand-rogue-landlords⟩
+Mayor invites community organisations to apply as he opens latest £6million round of grassroots funding to support victims and survivors of violence against women and girls ⟨https://www.london.gov.uk/media-centre/mayors-press-releases/mayor-invites-community-organisations-apply-he-opens-latest-ps6million-round-grassroots-funding⟩
+Mayor of London response to Chancellor of the Exchequer’s statement ⟨https://www.london.gov.uk/media-centre/mayors-press-releases/mayor-london-response-chancellor-exchequers-statement⟩
+Mayor of London statement following disorder at protest ⟨https://www.london.gov.uk/media-centre/mayors-press-releases/mayor-london-statement-following-disorder-protest⟩
+Mayor of London warns of rough sleeping ‘crisis’ as cost of living pressures bite ⟨https://www.london.gov.uk/media-centre/mayors-press-releases/mayor-london-warns-rough-sleeping-crisis-cost-living-pressures-bite⟩
+Mayor reveals economic impact of July’s heatwave ⟨https://www.london.gov.uk/media-centre/mayors-press-releases/mayor-reveals-economic-impact-julys-heatwave⟩
+Mayor statement on interim report by Baroness Louise Casey ⟨https://www.london.gov.uk/media-centre/mayors-press-releases/mayor-statement-interim-report-baroness-louise-casey⟩
+Mayor urges Londoners to take-up their COVID and flu vaccines ⟨https://www.london.gov.uk/media-centre/mayors-press-releases/mayor-urges-londoners-take-their-covid-and-flu-vaccines⟩
+Nearly twice as many Londoners support expansion of the ULEZ ⟨https://www.london.gov.uk/media-centre/mayors-press-releases/nearly-twice-many-londoners-support-expansion-ulez⟩
+Pioneering London leads the way as Mayor invests new £810,000 to boost mental health support in schools ⟨https://www.london.gov.uk/media-centre/mayors-press-releases/pioneering-london-leads-way-mayor-invests-new-ps810000-boost-mental-health-support-schools⟩
+Pride in London awarded funding to deliver London’s Pride celebrations ⟨https://www.london.gov.uk/media-centre/mayors-press-releases/pride-london-awarded-funding-deliver-londons-pride-celebrations⟩
+nurtureuk and Tender to deliver new inclusive education programme ⟨https://www.london.gov.uk/media-centre/mayors-press-releases/nurtureuk-and-tender-deliver-new-inclusive-education-programme⟩
+Working at City Hall ⟨https://www.london.gov.uk/take-part/working-city-hall⟩
+{
+setTimeout(() => {
+let submenu = $refs['container--31'];
+if (submenu) {
+let firstLink = submenu.querySelector('a, button');
+if (firstLink) {
+requestAnimationFrame(() => {
+firstLink.focus({ preventScroll: true });
+});
+}
+}, 100);
+});" :inert="!isMostExpandedLevel('5')" :aria-expanded="currentSubLevel === '31'" class="u-bg-pink hocus:u-bg-pink-dark u-flex u-rounded-full u-text-white u-p-2 u-w-8 u-h-8" inert="inert" aria-expanded="false">
+Working at City Hall
+Guaranteed interview scheme ⟨https://www.london.gov.uk/take-part/working-city-hall/guaranteed-interview-scheme⟩
+Contact or visit City Hall ⟨https://www.london.gov.uk/contact-or-visit-city-hall⟩
+{
+setTimeout(() => {
+let submenu = $refs['container--701'];
+if (submenu) {
+let firstLink = submenu.querySelector('a, button');
+if (firstLink) {
+requestAnimationFrame(() => {
+firstLink.focus({ preventScroll: true });
+});
+}
+}, 100);
+});" :inert="!isMostExpandedLevel('0')" :aria-expanded="currentSubLevel === '701'" class="u-bg-pink hocus:u-bg-pink-dark u-flex u-rounded-full u-text-white u-p-2 u-w-8 u-h-8" aria-expanded="false">
+Contact or visit City Hall
+Applications Open for the A+U Framework 4 ⟨https://www.london.gov.uk/programmes-strategies/shaping-local-places/advice-and-guidance/procurement-architecture-urbanism-framework/applications-open-au-framework-4⟩
+Contact City Hall or the Mayor ⟨https://www.london.gov.uk/contact-or-visit-city-hall/contact-city-hall-or-mayor⟩
+Contact the London Assembly ⟨https://www.london.gov.uk/contact-or-visit-city-hall/contact-london-assembly⟩
+What can you visit at City Hall? ⟨https://www.london.gov.uk/who-we-are/city-halls-buildings-and-squares/what-you-can-visit-city-hall⟩
+City Hall education sessions ⟨https://www.london.gov.uk/take-part/city-hall-education-sessions⟩
+Visiting Trafalgar Square ⟨https://www.london.gov.uk/contact-or-visit-city-hall/visiting-trafalgar-square⟩
+Visiting Parliament Square Garden ⟨https://www.london.gov.uk/who-we-are/city-halls-buildings-and-squares/parliament-square-garden/visiting-parliament-square-garden⟩
+Help with living costs
+Information about help you can get with the rising cost of living.
+Find out how ⟨https://www.london.gov.uk/programmes-strategies/communities-and-social-justice/get-help-cost-living⟩
+Sorry - page not found
+In this section
+If you entered a web address please check it was correct.
+You may have followed a broken or outdated link, or there may be an error on our site.
+You can search London.gov.uk ⟨https://www.london.gov.uk/search/⟩ or browse from the homepage ⟨https://www.london.gov.uk/⟩ to find the information you need.
+Useful links
+Who we are ⟨https://www.london.gov.uk/who-we-are⟩
+Jobs ⟨https://www.london.gov.uk/find-job-city-hall⟩
+Venue hire ⟨https://www.london.gov.uk/who-we-are/city-halls-buildings-and-squares/venue-hire⟩
+Contact us ⟨https://www.london.gov.uk/contact-or-visit-city-hall⟩
+Talk London ⟨https://www.london.gov.uk/talk-london/?utm_source=london.gov.uk&utm_medium=referral&utm_content=usefullinks&utm_campaign=joinTL⟩
+Find a grant ⟨https://www.london.gov.uk/find-grant⟩
+Suppliers and contractors ⟨https://www.london.gov.uk/suppliers-and-contractors⟩
+City Hall blog ⟨https://www.london.gov.uk/city-hall-blog⟩
+Keep up to date ⟨https://www.london.gov.uk/take-part/our-social-media-and-newsletters⟩
+Media centre ⟨https://www.london.gov.uk/media-centre⟩
+Accessibility ⟨https://www.london.gov.uk/programmes-strategies/accessibility⟩
+Privacy policies ⟨https://www.london.gov.uk/privacy-policies⟩
+Terms and conditions ⟨https://www.london.gov.uk/terms-and-conditions⟩
+Freedom of Information ⟨https://www.london.gov.uk/freedom-information-0⟩
+RSS feeds ⟨https://www.london.gov.uk/rss-feeds⟩
+Translate
+Select Language English العربية Български 简体中文 繁體中文 Hrvatski Čeština‎ Dansk Nederlands Suomi Français Deutsch Ελληνικά हिन्दी Italiano 日本語 한국어 Norsk bokmål Polski Português Română Русский Español Svenska Català Filipino עִבְרִית Bahasa Indonesia Latviešu valoda Lietuvių kalba Српски језик Slovenčina Slovenščina Українська Tiếng Việt Shqip Eesti Galego Magyar Maltese ไทย Türkçe فارسی Afrikaans Bahasa Melayu Kiswahili Gaeilge Cymraeg Беларуская мова Íslenska Македонски јазик יידיש Հայերեն Azərbaycan dili Euskara ქართული Kreyol ayisyen اردو বাংলা Bosanski Cebuano Esperanto ગુજરાતી Harshen Hausa Hmong Igbo Basa Jawa ಕನ್ನಡ ភាសាខ្មែរ ພາສາລາວ Latin Te Reo Māori मराठी Монгол नेपाली ਪੰਜਾਬੀ Afsoomaali தமிழ் తెలుగు Yorùbá Zulu ဗမာစာ Chichewa Қазақ тілі Malagasy മലയാളം සිංහල Sesotho Basa Sunda Тоҷикӣ O‘zbekcha አማርኛ Corsu Ōlelo Hawaiʻi كوردی‎ Кыргызча Lëtzebuergesch پښتو Samoan Gàidhlig Shona سنڌي Frysk isiXhosa Select Language English العربية Български 简体中文 繁體中文 Hrvatski Čeština‎ Dansk Nederlands Suomi Français Deutsch Ελληνικά हिन्दी Italiano 日本語 한국어 Norsk bokmål Polski Português Română Русский Español Svenska Català Filipino עִבְרִית Bahasa Indonesia Latviešu valoda Lietuvių kalba Српски језик Slovenčina Slovenščina Українська Tiếng Việt Shqip Eesti Galego Magyar Maltese ไทย Türkçe فارسی Afrikaans Bahasa Melayu Kiswahili Gaeilge Cymraeg Беларуская мова Íslenska Македонски јазик יידיש Հայերեն Azərbaycan dili Euskara ქართული Kreyol ayisyen اردو বাংলা Bosanski Cebuano Esperanto ગુજરાતી Harshen Hausa Hmong Igbo Basa Jawa ಕನ್ನಡ ភាសាខ្មែរ ພາສາລາວ Latin Te Reo Māori मराठी Монгол नेपाली ਪੰਜਾਬੀ Afsoomaali தமிழ் తెలుగు Yorùbá Zulu ဗမာစာ Chichewa Қазақ тілі Malagasy മലയാളം සිංහල Sesotho Basa Sunda Тоҷикӣ O‘zbekcha አማርኛ Corsu Ōlelo Hawaiʻi كوردی‎ Кыргызча Lëtzebuergesch پښتو Samoan Gàidhlig Shona سنڌي Frysk isiXhosa
+Translate
+Translation disclaimer ⟨https://www.london.gov.uk/google-translate-disclaimer⟩
+Connect with us
+We use cookies to ensure that we give you the best experience on our website.
+View cookie settings.
+© Copyright Greater London Authority 2026
+https://www.london.gov.uk

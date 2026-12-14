@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-14T06:19:48.346Z",
+ "fetched": "2026-12-14T06:23:43.997Z",
  "status": {
   "wieninfo-now": {
    "url": "https://www.wien.info/en/now-on",
@@ -22,20 +22,6 @@
    "chars": 11088,
    "dates": 4,
    "structuredEvents": 0
-  },
-  "visitingvienna-dec": {
-   "url": "https://www.visitingvienna.com/entertainment/december/",
-   "via": "fetch",
-   "ok": null,
-   "failStreak": 1,
-   "error": "fetch failed; browser: page.goto: net::ERR_CONNECTION_REFUSED at https://www.visitingvienna.com/entertainment/december/\nCall log:\n  - navigating to \"https://www.visitingvienna.com/entertainment/december/\", waiting until \"domcontentloaded\"\n"
-  },
-  "visitingvienna-nov": {
-   "url": "https://www.visitingvienna.com/entertainment/november/",
-   "via": "fetch",
-   "ok": null,
-   "failStreak": 1,
-   "error": "fetch failed; browser: page.goto: net::ERR_CONNECTION_REFUSED at https://www.visitingvienna.com/entertainment/november/\nCall log:\n  - navigating to \"https://www.visitingvienna.com/entertainment/november/\", waiting until \"domcontentloaded\"\n"
   },
   "staatsoper": {
    "url": "https://www.wiener-staatsoper.at/en/calendar/",
@@ -672,20 +658,6 @@
    "chars": 17748,
    "dates": 9,
    "structuredEvents": 0
-  },
-  "visitingvienna-silvesterpfad": {
-   "url": "https://www.visitingvienna.com/entertainment/events/silvesterpfad/",
-   "via": "fetch",
-   "ok": null,
-   "failStreak": 1,
-   "error": "fetch failed; browser: page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.visitingvienna.com/entertainment/events/silvesterpfad/\", waiting until \"domcontentloaded\"\n"
-  },
-  "visitingvienna-jan": {
-   "url": "https://www.visitingvienna.com/entertainment/january/",
-   "via": "fetch",
-   "ok": null,
-   "failStreak": 1,
-   "error": "fetch failed; browser: page.goto: net::ERR_CONNECTION_REFUSED at https://www.visitingvienna.com/entertainment/january/\nCall log:\n  - navigating to \"https://www.visitingvienna.com/entertainment/january/\", waiting until \"domcontentloaded\"\n"
   }
  }
 }
