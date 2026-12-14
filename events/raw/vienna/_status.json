@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-14T06:31:59.832Z",
+ "fetched": "2026-12-14T06:42:00.439Z",
  "status": {
   "wieninfo-now": {
    "url": "https://www.wien.info/en/now-on",
@@ -164,7 +164,7 @@
    "failStreak": 0,
    "final": "https://www.khm.at/en/exhibitions",
    "http": 200,
-   "chars": 18903,
+   "chars": 17411,
    "dates": 11,
    "structuredEvents": 0
   },
@@ -418,7 +418,7 @@
    "failStreak": 0,
    "final": "https://www.khm.at/en/exhibitions/upcoming",
    "http": 200,
-   "chars": 9850,
+   "chars": 8358,
    "dates": 13,
    "structuredEvents": 0
   },

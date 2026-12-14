@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-14T06:32:09.295Z",
+ "fetched": "2026-12-14T06:41:43.092Z",
  "status": {
   "visitberlin-calendar": {
    "url": "https://www.visitberlin.de/en/event-calendar-berlin",
@@ -9,8 +9,8 @@
    "critical": true,
    "final": "https://www.visitberlin.de/en/event-calendar-berlin",
    "http": 200,
-   "chars": 23869,
-   "dates": 16,
+   "chars": 24335,
+   "dates": 15,
    "structuredEvents": 0
   },
   "visitberlin-christmas": {
@@ -20,7 +20,7 @@
    "failStreak": 0,
    "final": "https://www.visitberlin.de/en/christmas-markets-berlin",
    "http": 200,
-   "chars": 13495,
+   "chars": 13208,
    "dates": 16,
    "structuredEvents": 0
   },
@@ -344,7 +344,7 @@
    "failStreak": 0,
    "final": "https://www.berliner-ensemble.de/index.php/en/schedule?page=1",
    "http": 200,
-   "chars": 20006,
+   "chars": 19706,
    "dates": 26,
    "structuredEvents": 0
   },
@@ -447,7 +447,7 @@
    "failStreak": 0,
    "final": "https://www.berliner-ensemble.de/index.php/en/schedule?f%5B0%5D=month%3A2027-01",
    "http": 200,
-   "chars": 20006,
+   "chars": 19816,
    "dates": 27,
    "structuredEvents": 0
   },
@@ -458,7 +458,7 @@
    "failStreak": 0,
    "final": "https://www.visitberlin.de/en/events-new-years-eve-berlin",
    "http": 200,
-   "chars": 12705,
+   "chars": 12696,
    "dates": 15,
    "structuredEvents": 0
   }

@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-14T06:31:59.364Z",
+ "fetched": "2026-12-14T06:41:47.742Z",
  "status": {
   "quefaire": {
    "url": "https://quefaire.paris.fr/",
@@ -16,7 +16,7 @@
    "url": "https://www.timeout.com/paris/en/things-to-do/christmas-in-paris",
    "via": "fetch",
    "ok": false,
-   "failStreak": 3,
+   "failStreak": 4,
    "final": "https://www.timeout.com/paris/en/christmas-in-paris",
    "http": 200,
    "chars": 11758,
@@ -106,8 +106,7 @@
    "url": "https://www.comedie-francaise.fr/en/node/11840?type%5B596%5D=596&sort_bef_combine=field_date_range_ASC",
    "via": "browser",
    "ok": false,
-   "failStreak": 3,
-   "critical": true,
+   "failStreak": 4,
    "final": "https://prod.comfran-vt-prod-www-lamp01.dcsrv.eu/en",
    "http": 200,
    "chars": 10927,
@@ -163,7 +162,7 @@
    "url": "https://www.petitpalais.paris.fr/en/discover-programme/expositions",
    "via": "browser",
    "ok": false,
-   "failStreak": 3,
+   "failStreak": 4,
    "final": "https://www.petitpalais.paris.fr/en/discover-programme/expositions",
    "http": 200,
    "chars": 5088,
@@ -254,7 +253,7 @@
    "failStreak": 0,
    "final": "https://ducdeslombards.com/",
    "http": 200,
-   "chars": 5926,
+   "chars": 5917,
    "dates": 21,
    "structuredEvents": 0
   },
@@ -287,8 +286,8 @@
    "failStreak": 0,
    "final": "https://www.paris.fr/pages/les-marches-parisiens-2428",
    "http": 200,
-   "chars": 39616,
-   "dates": 16,
+   "chars": 39673,
+   "dates": 17,
    "structuredEvents": 0
   },
   "sortiraparis-weekend": {
@@ -329,8 +328,7 @@
    "url": "https://www.comedie-francaise.fr/calendrier-2026-2027",
    "via": "browser",
    "ok": false,
-   "failStreak": 2,
-   "critical": true,
+   "failStreak": 3,
    "final": "https://www.comedie-francaise.fr/calendrier-2026-2027",
    "http": 200,
    "chars": 31807,

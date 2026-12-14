@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-14T06:32:09.336Z",
+ "generated": "2026-12-14T06:42:00.475Z",
  "cities": {
   "berlin": {
-   "fetched": "2026-12-14T06:32:09.295Z",
+   "fetched": "2026-12-14T06:41:43.092Z",
    "sources": 41,
    "ok": 41,
    "criticalFailing": [],
@@ -10,68 +10,67 @@
    "failing": []
   },
   "london": {
-   "fetched": "2026-12-14T06:31:47.083Z",
+   "fetched": "2026-12-14T06:41:28.002Z",
    "sources": 31,
    "ok": 30,
    "criticalFailing": [],
-   "repeatedFailing": [],
+   "repeatedFailing": [
+    "timeout-art"
+   ],
    "failing": [
     {
      "source": "timeout-art",
      "url": "https://www.timeout.com/london/art",
-     "failStreak": 1,
+     "failStreak": 2,
      "critical": false,
      "why": "HTTP 200, 17619 chars, 0 dates"
     }
    ]
   },
   "paris": {
-   "fetched": "2026-12-14T06:31:59.364Z",
+   "fetched": "2026-12-14T06:41:47.742Z",
    "sources": 30,
    "ok": 26,
-   "criticalFailing": [
-    "comedie-francaise",
-    "comedie-francaise-calendar"
-   ],
+   "criticalFailing": [],
    "repeatedFailing": [
-    "comedie-francaise",
-    "comedie-francaise-calendar",
     "timeout-christmas",
-    "petit-palais"
+    "comedie-francaise",
+    "petit-palais",
+    "comedie-francaise-calendar"
    ],
    "failing": [
     {
-     "source": "comedie-francaise",
-     "url": "https://www.comedie-francaise.fr/en/node/11840?type%5B596%5D=596&sort_bef_combine=field_date_range_ASC",
-     "failStreak": 3,
-     "critical": true,
-     "why": "HTTP 200, 10927 chars, 0 dates"
-    },
-    {
-     "source": "comedie-francaise-calendar",
-     "url": "https://www.comedie-francaise.fr/calendrier-2026-2027",
-     "failStreak": 2,
-     "critical": true,
-     "why": "HTTP 200, 31807 chars, 0 dates"
-    },
-    {
      "source": "timeout-christmas",
      "url": "https://www.timeout.com/paris/en/things-to-do/christmas-in-paris",
-     "failStreak": 3,
+     "failStreak": 4,
      "critical": false,
      "why": "HTTP 200, 11758 chars, 0 dates"
     },
     {
+     "source": "comedie-francaise",
+     "url": "https://www.comedie-francaise.fr/en/node/11840?type%5B596%5D=596&sort_bef_combine=field_date_range_ASC",
+     "failStreak": 4,
+     "critical": false,
+     "why": "HTTP 200, 10927 chars, 0 dates"
+    },
+    {
      "source": "petit-palais",
      "url": "https://www.petitpalais.paris.fr/en/discover-programme/expositions",
-     "failStreak": 3,
+     "failStreak": 4,
      "critical": false,
      "why": "HTTP 200, 5088 chars, 0 dates"
+    },
+    {
+     "source": "comedie-francaise-calendar",
+     "url": "https://www.comedie-francaise.fr/calendrier-2026-2027",
+     "failStreak": 3,
+     "critical": false,
+     "why": "HTTP 200, 31807 chars, 0 dates"
     }
    ]
   },
   "rome": {
-   "fetched": "2026-12-14T06:31:42.053Z",
+   "fetched": "2026-12-14T06:41:22.116Z",
    "sources": 25,
    "ok": 24,
    "criticalFailing": [],
@@ -82,14 +81,14 @@
     {
      "source": "galleria-borghese",
      "url": "https://galleriaborghese.cultura.gov.it/en/",
-     "failStreak": 3,
+     "failStreak": 4,
      "critical": false,
      "why": "HTTP 200, 17891 chars, 2 dates"
     }
    ]
   },
   "vienna": {
-   "fetched": "2026-12-14T06:31:59.832Z",
+   "fetched": "2026-12-14T06:42:00.439Z",
    "sources": 59,
    "ok": 59,
    "criticalFailing": [],

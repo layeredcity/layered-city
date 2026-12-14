@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-14T06:31:47.083Z",
+ "fetched": "2026-12-14T06:41:28.002Z",
  "status": {
   "timeout-weekend": {
    "url": "https://www.timeout.com/london/things-to-do-in-london-this-weekend",
@@ -341,7 +341,7 @@
    "url": "https://www.timeout.com/london/art",
    "via": "browser",
    "ok": false,
-   "failStreak": 1,
+   "failStreak": 2,
    "final": "https://www.timeout.com/london/art",
    "http": 200,
    "chars": 17619,
