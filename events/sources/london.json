@@ -3,11 +3,10 @@
   "acceptLanguage": "en-GB,en;q=0.9",
   "notes": "Pages the weekly Events refresh reads for London. The GitHub job fetches each one and saves the text (with links) and any structured event data to events/raw/london/. A source can be a URL or {\"url\", \"render\", \"critical\", \"minDates\"}: see scripts/fetch-event-sources.mjs. Failures and streaks are in events/raw/london/_status.json and events/raw/_health.json.",
   "urls": {
-    "visitlondon-whatson": "https://www.visitlondon.com/things-to-do/whats-on",
-    "visitlondon-christmas": "https://www.visitlondon.com/things-to-do/whats-on/christmas",
-    "visitlondon-nye": "https://www.visitlondon.com/things-to-do/whats-on/new-year",
-    "visitlondon-exhibitions": "https://www.visitlondon.com/things-to-do/whats-on/art-and-exhibitions",
-    "timeout-weekend": "https://www.timeout.com/london/things-to-do/things-to-do-in-london-this-weekend",
+    "timeout-weekend": {
+      "url": "https://www.timeout.com/london/things-to-do-in-london-this-weekend",
+      "critical": true
+    },
     "timeout-christmas": "https://www.timeout.com/london/christmas",
     "rbo": {
       "url": "https://www.rbo.org.uk/tickets-and-events",
@@ -18,26 +17,17 @@
       "url": "https://www.barbican.org.uk/whats-on",
       "critical": true
     },
-    "southbank": {
-      "url": "https://www.southbankcentre.co.uk/whats-on",
-      "critical": true
-    },
     "wigmore": "https://www.wigmore-hall.org.uk/whats-on",
-    "royal-albert-hall": "https://www.royalalberthall.com/tickets/",
     "st-martins": "https://www.stmartin-in-the-fields.org/whats-on/",
-    "kings-place": "https://www.kingsplace.co.uk/whats-on/",
     "national-theatre": {
       "url": "https://www.nationaltheatre.org.uk/whats-on/",
       "critical": true
     },
     "globe": "https://www.shakespearesglobe.com/whats-on/",
-    "old-vic": "https://www.oldvictheatre.com/whats-on",
+    "old-vic": "https://www.oldvictheatre.com/",
     "almeida": "https://almeida.co.uk/whats-on/",
     "royal-court": "https://royalcourttheatre.com/whats-on/",
-    "donmar": "https://www.donmarwarehouse.com/whats-on",
     "sadlers-wells": "https://www.sadlerswells.com/whats-on/",
-    "bfi": "https://whatson.bfi.org.uk/Online/default.asp",
-    "ronnie-scotts": "https://www.ronniescotts.co.uk/performances",
     "pizza-express-jazz": "https://www.pizzaexpresslive.com/whats-on",
     "tate": {
       "url": "https://www.tate.org.uk/whats-on",
@@ -47,21 +37,11 @@
       "url": "https://www.nationalgallery.org.uk/exhibitions",
       "critical": true
     },
-    "british-museum": {
-      "url": "https://www.britishmuseum.org/exhibitions-events",
-      "critical": true
-    },
     "va": "https://www.vam.ac.uk/whatson",
-    "royal-academy": "https://www.royalacademy.org.uk/exhibitions-and-events",
-    "npg": "https://www.npg.org.uk/whatson",
     "design-museum": "https://designmuseum.org/exhibitions",
-    "serpentine": "https://www.serpentinegalleries.org/whats-on/",
     "british-library": "https://www.bl.uk/events",
     "royal-institution": "https://www.rigb.org/whats-on",
     "winter-wonderland": "https://hydeparkwinterwonderland.com/",
-    "kew-christmas": "https://www.kew.org/kew-gardens/whats-on/christmas-at-kew",
-    "nye-fireworks": "https://www.london.gov.uk/events/new-years-eve-fireworks",
-    "new-years-parade": "https://lnydp.com/",
     "reg-columbia-road": {
       "url": "https://www.columbiaroad.info/",
       "minDates": 0
@@ -75,12 +55,25 @@
       "minDates": 0
     },
     "reg-westminster-abbey-evensong": {
-      "url": "https://www.westminster-abbey.org/worship/daily-services",
+      "url": "https://www.westminster-abbey.org/worship-and-music/services-and-times/choral-services/",
       "minDates": 0
     },
     "reg-st-pauls-services": {
-      "url": "https://www.stpauls.co.uk/worship-music/service-times",
+      "url": "https://www.stpauls.co.uk/worship-with-us",
       "minDates": 0
-    }
+    },
+    "timeout-christmas-markets": "https://www.timeout.com/london/shopping/christmas-markets-and-fairs-in-london",
+    "timeout-carols": "https://www.timeout.com/london/opera-classical/christmas-carol-concerts-in-london-choral",
+    "timeout-new-year": "https://www.timeout.com/london/new-year",
+    "timeout-exhibitions": {
+      "url": "https://www.timeout.com/london/art/top-ten-exhibitions-in-london",
+      "critical": true
+    },
+    "westminster-abbey-christmas": {
+      "url": "https://www.westminster-abbey.org/worship-and-music/services-and-times/advent-and-christmas/",
+      "minDates": 1
+    },
+    "ianvisits-exhibitions": "https://www.ianvisits.co.uk/exhibitions/",
+    "ianvisits-events": "https://www.ianvisits.co.uk/events/"
   }
 }

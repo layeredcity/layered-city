@@ -3,9 +3,11 @@
   "acceptLanguage": "it-IT,it;q=0.9,en;q=0.7",
   "notes": "Pages the weekly Events refresh reads for Rome. The GitHub job fetches each one and saves the text (with links) and any structured event data to events/raw/rome/. A source can be a URL or {\"url\", \"render\", \"critical\", \"minDates\"}: see scripts/fetch-event-sources.mjs. Failures and streaks are in events/raw/rome/_status.json and events/raw/_health.json.",
   "urls": {
-    "turismoroma-events": "https://www.turismoroma.it/en/events",
-    "wantedinrome": "https://www.wantedinrome.com/events",
-    "romeing": "https://www.romeing.it/events-in-rome/",
+    "turismoroma-events": {
+      "url": "https://www.turismoroma.it/en/romalive",
+      "critical": true
+    },
+    "romeing": "https://www.romeing.it/category/events-in-rome/",
     "culture-roma": "https://culture.roma.it/",
     "opera-roma": {
       "url": "https://www.operaroma.it/en/",
@@ -24,27 +26,33 @@
     "alexanderplatz": "https://www.alexanderplatzjazz.com/",
     "casa-del-jazz": "https://www.casadeljazz.com/",
     "musei-in-comune": {
-      "url": "https://www.museiincomuneroma.it/en/mostre_ed_eventi",
+      "url": "https://www.museiincomuneroma.it/en/mostre_ed_eventi/mostre",
       "critical": true
     },
     "scuderie": "https://www.scuderiequirinale.it/en",
     "palazzo-bonaparte": "https://www.mostrepalazzobonaparte.it/",
     "maxxi": "https://www.maxxi.art/en/",
     "palazzo-esposizioni": "https://www.palazzoesposizioni.it/",
-    "chiostro-bramante": "https://www.chiostrodelbramante.it/",
-    "barberini-corsini": "https://www.barberinicorsini.org/en/",
-    "galleria-borghese": "https://galleriaborghese.beniculturali.it/en/",
-    "vatican-museums": "https://www.museivaticani.va/content/museivaticani/en.html",
-    "reg-papal-audience": {
-      "url": "https://www.vatican.va/various/prefettura/en/udienze.html",
-      "minDates": 0
+    "chiostro-bramante": {
+      "url": "https://www.chiostrodelbramante.it/",
+      "minDates": 1
     },
-    "reg-papal-liturgies": {
-      "url": "https://www.vatican.va/news_services/liturgy/calendar/ns_lit_doc_calendar_en.html",
-      "minDates": 0
+    "barberini-corsini": "https://www.barberinicorsini.org/en/",
+    "galleria-borghese": "https://galleriaborghese.cultura.gov.it/en/",
+    "vatican-museums": {
+      "url": "https://www.museivaticani.va/content/museivaticani/en.html",
+      "minDates": 1
     },
     "reg-porta-portese": {
       "url": "https://www.turismoroma.it/en/places/porta-portese-market",
+      "minDates": 0
+    },
+    "musei-in-comune-events": "https://www.museiincomuneroma.it/en/mostre_ed_eventi/eventi",
+    "romeing-month": "https://www.romeing.it/best-events-in-december-rome/",
+    "romeing-exhibitions": "https://www.romeing.it/exhibitions-in-rome/",
+    "auditorium-christmas": "https://www.auditorium.com/it/festival/natale-auditorium-2026-2027/",
+    "vatican-home": {
+      "url": "https://www.vatican.va/content/vatican/en.html",
       "minDates": 0
     }
   }
