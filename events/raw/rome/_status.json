@@ -1,37 +1,27 @@
 {
- "fetched": "2026-12-14T06:23:35.830Z",
+ "fetched": "2026-12-14T06:28:29.124Z",
  "status": {
   "turismoroma-events": {
-   "url": "https://www.turismoroma.it/en/events",
-   "via": "browser",
-   "ok": false,
-   "failStreak": 1,
-   "final": "https://www.turismoroma.it/en/events",
-   "http": 404,
-   "chars": 3214,
-   "dates": 0,
-   "structuredEvents": 0
-  },
-  "wantedinrome": {
-   "url": "https://www.wantedinrome.com/events",
-   "via": "browser",
-   "ok": false,
-   "failStreak": 1,
-   "final": "https://www.wantedinrome.com/events",
-   "http": 403,
-   "chars": 491,
-   "dates": 0,
+   "url": "https://www.turismoroma.it/en/romalive",
+   "via": "fetch",
+   "ok": true,
+   "failStreak": 0,
+   "critical": true,
+   "final": "https://www.turismoroma.it/en/romalive",
+   "http": 200,
+   "chars": 26031,
+   "dates": 19,
    "structuredEvents": 0
   },
   "romeing": {
-   "url": "https://www.romeing.it/events-in-rome/",
-   "via": "browser",
-   "ok": false,
-   "failStreak": 1,
-   "final": "https://www.romeing.it/events-in-rome/",
-   "http": 404,
-   "chars": 92757,
-   "dates": 26,
+   "url": "https://www.romeing.it/category/events-in-rome/",
+   "via": "fetch",
+   "ok": true,
+   "failStreak": 0,
+   "final": "https://www.romeing.it/category/events-in-rome/",
+   "http": 200,
+   "chars": 44675,
+   "dates": 33,
    "structuredEvents": 0
   },
   "culture-roma": {
@@ -110,7 +100,7 @@
    "failStreak": 0,
    "final": "https://www.alexanderplatzjazz.com/",
    "http": 200,
-   "chars": 6353,
+   "chars": 6368,
    "dates": 21,
    "structuredEvents": 0
   },
@@ -126,15 +116,15 @@
    "structuredEvents": 0
   },
   "musei-in-comune": {
-   "url": "https://www.museiincomuneroma.it/en/mostre_ed_eventi",
-   "via": "browser",
-   "ok": false,
-   "failStreak": 1,
+   "url": "https://www.museiincomuneroma.it/en/mostre_ed_eventi/mostre",
+   "via": "fetch",
+   "ok": true,
+   "failStreak": 0,
    "critical": true,
-   "final": "https://www.museiincomuneroma.it/en/mostre_ed_eventi",
-   "http": 404,
-   "chars": 22821,
-   "dates": 33,
+   "final": "https://www.museiincomuneroma.it/en/mostre_ed_eventi/mostre",
+   "http": 200,
+   "chars": 36374,
+   "dates": 120,
    "structuredEvents": 0
   },
   "scuderie": {
@@ -183,12 +173,12 @@
   },
   "chiostro-bramante": {
    "url": "https://www.chiostrodelbramante.it/",
-   "via": "browser",
-   "ok": false,
-   "failStreak": 1,
+   "via": "fetch",
+   "ok": true,
+   "failStreak": 0,
    "final": "https://www.chiostrodelbramante.it/",
    "http": 200,
-   "chars": 16378,
+   "chars": 11115,
    "dates": 2,
    "structuredEvents": 0
   },
@@ -204,43 +194,25 @@
    "structuredEvents": 0
   },
   "galleria-borghese": {
-   "url": "https://galleriaborghese.beniculturali.it/en/",
-   "via": "fetch",
-   "ok": null,
-   "failStreak": 1,
-   "error": "fetch failed; browser: page.goto: net::ERR_NAME_NOT_RESOLVED at https://galleriaborghese.beniculturali.it/en/\nCall log:\n  - navigating to \"https://galleriaborghese.beniculturali.it/en/\", waiting until \"domcontentloaded\"\n"
+   "url": "https://galleriaborghese.cultura.gov.it/en/",
+   "via": "browser",
+   "ok": false,
+   "failStreak": 2,
+   "final": "https://galleriaborghese.cultura.gov.it/en/",
+   "http": 200,
+   "chars": 17891,
+   "dates": 2,
+   "structuredEvents": 0
   },
   "vatican-museums": {
    "url": "https://www.museivaticani.va/content/museivaticani/en.html",
-   "via": "browser",
-   "ok": false,
-   "failStreak": 1,
+   "via": "fetch",
+   "ok": true,
+   "failStreak": 0,
    "final": "https://www.museivaticani.va/content/museivaticani/en.html",
    "http": 200,
-   "chars": 11039,
+   "chars": 10959,
    "dates": 1,
-   "structuredEvents": 0
-  },
-  "reg-papal-audience": {
-   "url": "https://www.vatican.va/various/prefettura/en/udienze.html",
-   "via": "fetch",
-   "ok": false,
-   "failStreak": 1,
-   "final": "https://www.vatican.va/various/prefettura/en/udienze.html",
-   "http": 404,
-   "chars": 141,
-   "dates": 0,
-   "structuredEvents": 0
-  },
-  "reg-papal-liturgies": {
-   "url": "https://www.vatican.va/news_services/liturgy/calendar/ns_lit_doc_calendar_en.html",
-   "via": "fetch",
-   "ok": false,
-   "failStreak": 1,
-   "final": "https://www.vatican.va/news_services/liturgy/calendar/ns_lit_doc_calendar_en.html",
-   "http": 404,
-   "chars": 165,
-   "dates": 0,
    "structuredEvents": 0
   },
   "reg-porta-portese": {
@@ -252,6 +224,61 @@
    "http": 200,
    "chars": 17393,
    "dates": 0,
+   "structuredEvents": 0
+  },
+  "musei-in-comune-events": {
+   "url": "https://www.museiincomuneroma.it/en/mostre_ed_eventi/eventi",
+   "via": "fetch",
+   "ok": true,
+   "failStreak": 0,
+   "final": "https://www.museiincomuneroma.it/en/mostre_ed_eventi/eventi",
+   "http": 200,
+   "chars": 25234,
+   "dates": 59,
+   "structuredEvents": 0
+  },
+  "romeing-month": {
+   "url": "https://www.romeing.it/best-events-in-december-rome/",
+   "via": "fetch",
+   "ok": true,
+   "failStreak": 0,
+   "final": "https://www.romeing.it/best-events-in-december-rome/",
+   "http": 200,
+   "chars": 57745,
+   "dates": 67,
+   "structuredEvents": 1
+  },
+  "romeing-exhibitions": {
+   "url": "https://www.romeing.it/exhibitions-in-rome/",
+   "via": "fetch",
+   "ok": true,
+   "failStreak": 0,
+   "final": "https://www.romeing.it/exhibitions-in-rome/",
+   "http": 200,
+   "chars": 45437,
+   "dates": 48,
+   "structuredEvents": 0
+  },
+  "auditorium-christmas": {
+   "url": "https://www.auditorium.com/it/festival/natale-auditorium-2026-2027/",
+   "via": "fetch",
+   "ok": true,
+   "failStreak": 0,
+   "final": "https://www.auditorium.com/it/festival/natale-auditorium-2026-2027/",
+   "http": 200,
+   "chars": 4272,
+   "dates": 4,
+   "structuredEvents": 0
+  },
+  "vatican-home": {
+   "url": "https://www.vatican.va/content/vatican/en.html",
+   "via": "fetch",
+   "ok": true,
+   "failStreak": 0,
+   "final": "https://www.vatican.va/content/vatican/en.html",
+   "http": 200,
+   "chars": 33504,
+   "dates": 3,
    "structuredEvents": 0
   }
  }

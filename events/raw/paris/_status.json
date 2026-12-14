@@ -1,17 +1,6 @@
 {
- "fetched": "2026-12-14T06:24:12.085Z",
+ "fetched": "2026-12-14T06:28:35.016Z",
  "status": {
-  "parisjetaime-whatson": {
-   "url": "https://parisjetaime.com/eng/whats-on",
-   "via": "fetch",
-   "ok": false,
-   "failStreak": 1,
-   "final": "https://parisjetaime.com/eng/whats-on",
-   "http": 403,
-   "chars": 816,
-   "dates": 0,
-   "structuredEvents": 0
-  },
   "quefaire": {
    "url": "https://quefaire.paris.fr/",
    "via": "fetch",
@@ -23,22 +12,11 @@
    "dates": 5,
    "structuredEvents": 0
   },
-  "timeout-weekend": {
-   "url": "https://www.timeout.com/paris/en/things-to-do/things-to-do-in-paris-this-weekend",
-   "via": "fetch",
-   "ok": false,
-   "failStreak": 1,
-   "final": "https://www.timeout.com/paris/en/things-to-do/things-to-do-in-paris-this-weekend",
-   "http": 404,
-   "chars": 21836,
-   "dates": 0,
-   "structuredEvents": 0
-  },
   "timeout-christmas": {
    "url": "https://www.timeout.com/paris/en/things-to-do/christmas-in-paris",
    "via": "fetch",
    "ok": false,
-   "failStreak": 1,
+   "failStreak": 2,
    "final": "https://www.timeout.com/paris/en/christmas-in-paris",
    "http": 200,
    "chars": 11758,
@@ -69,26 +47,26 @@
    "structuredEvents": 0
   },
   "philharmonie": {
-   "url": "https://philharmoniedeparis.fr/en/agenda",
-   "via": "browser",
-   "ok": false,
-   "failStreak": 1,
+   "url": "https://philharmoniedeparis.fr/en/calendar",
+   "via": "fetch",
+   "ok": true,
+   "failStreak": 0,
    "critical": true,
-   "final": "https://philharmoniedeparis.fr/en/agenda",
-   "http": 404,
-   "chars": 11692,
+   "final": "https://philharmoniedeparis.fr/en/calendar",
+   "http": 200,
+   "chars": 12933,
    "dates": 6,
    "structuredEvents": 0
   },
   "tce": {
-   "url": "https://www.theatrechampselysees.fr/en",
-   "via": "browser",
-   "ok": false,
-   "failStreak": 1,
-   "final": "https://www.theatrechampselysees.fr/en",
-   "http": 404,
-   "chars": 36698,
-   "dates": 2,
+   "url": "https://www.theatrechampselysees.fr/calendrier",
+   "via": "fetch",
+   "ok": true,
+   "failStreak": 0,
+   "final": "https://www.theatrechampselysees.fr/calendrier",
+   "http": 200,
+   "chars": 10155,
+   "dates": 31,
    "structuredEvents": 0
   },
   "opera-comique": {
@@ -125,14 +103,14 @@
    "structuredEvents": 0
   },
   "comedie-francaise": {
-   "url": "https://www.comedie-francaise.fr/en",
+   "url": "https://www.comedie-francaise.fr/en/node/11840?type%5B596%5D=596&sort_bef_combine=field_date_range_ASC",
    "via": "browser",
    "ok": false,
-   "failStreak": 1,
+   "failStreak": 2,
    "critical": true,
-   "final": "https://www.comedie-francaise.fr/en",
+   "final": "https://prod.comfran-vt-prod-www-lamp01.dcsrv.eu/en",
    "http": 200,
-   "chars": 9419,
+   "chars": 10927,
    "dates": 0,
    "structuredEvents": 0
   },
@@ -170,29 +148,6 @@
    "dates": 21,
    "structuredEvents": 0
   },
-  "orsay": {
-   "url": "https://www.musee-orsay.fr/en/whats-on/exhibitions",
-   "via": "fetch",
-   "ok": false,
-   "failStreak": 1,
-   "critical": true,
-   "final": "https://www.musee-orsay.fr/en/whats-on/exhibitions",
-   "http": 403,
-   "chars": 814,
-   "dates": 0,
-   "structuredEvents": 0
-  },
-  "orangerie": {
-   "url": "https://www.musee-orangerie.fr/en/whats-on",
-   "via": "fetch",
-   "ok": false,
-   "failStreak": 1,
-   "final": "https://www.musee-orangerie.fr/en/whats-on",
-   "http": 403,
-   "chars": 818,
-   "dates": 0,
-   "structuredEvents": 0
-  },
   "grand-palais": {
    "url": "https://www.grandpalais.fr/en",
    "via": "fetch",
@@ -204,25 +159,14 @@
    "dates": 31,
    "structuredEvents": 0
   },
-  "fondation-lv": {
-   "url": "https://www.fondationlouisvuitton.fr/en",
-   "via": "fetch",
-   "ok": false,
-   "failStreak": 1,
-   "final": "https://www.fondationlouisvuitton.fr/en",
-   "http": 403,
-   "chars": 210,
-   "dates": 0,
-   "structuredEvents": 0
-  },
   "petit-palais": {
-   "url": "https://www.petitpalais.paris.fr/en/expositions",
+   "url": "https://www.petitpalais.paris.fr/en/discover-programme/expositions",
    "via": "browser",
    "ok": false,
-   "failStreak": 1,
-   "final": "https://www.petitpalais.paris.fr/en/expositions",
-   "http": 404,
-   "chars": 3886,
+   "failStreak": 2,
+   "final": "https://www.petitpalais.paris.fr/en/discover-programme/expositions",
+   "http": 200,
+   "chars": 5088,
    "dates": 0,
    "structuredEvents": 0
   },
@@ -347,14 +291,48 @@
    "dates": 16,
    "structuredEvents": 0
   },
-  "reg-notre-dame": {
-   "url": "https://www.notredamedeparis.fr/en/",
+  "sortiraparis-weekend": {
+   "url": "https://www.sortiraparis.com/en/news/in-paris/guides/47103-weekend-of-december-11-13-in-paris-events-you-won-t-want-to-miss",
+   "via": "fetch",
+   "ok": true,
+   "failStreak": 0,
+   "final": "https://www.sortiraparis.com/en/news/in-paris/guides/47103-weekend-of-december-11-13-in-paris-events-you-won-t-want-to-miss",
+   "http": 200,
+   "chars": 196776,
+   "dates": 337,
+   "structuredEvents": 0
+  },
+  "sortiraparis-christmas": {
+   "url": "https://www.sortiraparis.com/en/news/christmas-and-holidays",
+   "via": "fetch",
+   "ok": true,
+   "failStreak": 0,
+   "final": "https://www.sortiraparis.com/en/news/christmas-and-holidays",
+   "http": 200,
+   "chars": 140986,
+   "dates": 260,
+   "structuredEvents": 0
+  },
+  "sortiraparis-exhibitions": {
+   "url": "https://www.sortiraparis.com/en/what-to-visit-in-paris/exhibit-museum",
+   "via": "fetch",
+   "ok": true,
+   "failStreak": 0,
+   "critical": true,
+   "final": "https://www.sortiraparis.com/en/what-to-visit-in-paris/exhibit-museum",
+   "http": 200,
+   "chars": 157909,
+   "dates": 322,
+   "structuredEvents": 0
+  },
+  "comedie-francaise-calendar": {
+   "url": "https://www.comedie-francaise.fr/calendrier-2026-2027",
    "via": "browser",
    "ok": false,
    "failStreak": 1,
-   "final": "https://www.notredamedeparis.fr/en/",
-   "http": 403,
-   "chars": 504,
+   "final": "https://www.comedie-francaise.fr/calendrier-2026-2027",
+   "http": 200,
+   "chars": 31807,
    "dates": 0,
    "structuredEvents": 0
   }

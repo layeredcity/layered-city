@@ -1,0 +1,45 @@
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "A Guide To The Best Events In December 2026 In Rome",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "image": {
+   "@type": "ImageObject",
+   "url": "https://romeing.b-cdn.net/wp-content/uploads/2026/12/st-peters-square-christmas-tree-nativity-scene-rome.jpg",
+   "width": 1600,
+   "height": 1084
+  },
+  "description": "Discover the best things to do in Rome this December, with the main events, festivals, and exhibitions.",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": null,
+    "addressLocality": null,
+    "postalCode": null,
+    "addressRegion": "Lazio",
+    "addressCountry": {
+     "@type": "Country",
+     "name": "IT"
+    }
+   }
+  },
+  "startDate": "2026-12-01T00:00:00+0000",
+  "endDate": "2026-12-31",
+  "previousStartDate": null,
+  "offers": {
+   "@type": "Offer",
+   "price": null,
+   "availability": null,
+   "priceCurrency": "EUR",
+   "validFrom": null
+  },
+  "organizer": {
+   "@type": "Organization",
+   "name": null,
+   "url": null
+  }
+ }
+]
