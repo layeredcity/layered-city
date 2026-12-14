@@ -1,11 +1,11 @@
 {
- "fetched": "2026-12-07T11:45:05.409Z",
+ "fetched": "2026-12-14T05:53:41.386Z",
  "status": {
   "wieninfo-now": {
    "url": "https://www.wien.info/en/now-on",
    "final": "https://www.wien.info/en/now-on",
    "http": 200,
-   "chars": 14726,
+   "chars": 15078,
    "jsonLdEvents": 0
   },
   "wieninfo-events": {
@@ -17,65 +17,59 @@
   },
   "visitingvienna-dec": {
    "url": "https://www.visitingvienna.com/entertainment/december/",
-   "final": "https://www.visitingvienna.com/entertainment/december/",
-   "http": 200,
-   "chars": 19076,
-   "jsonLdEvents": 0
+   "error": "fetch failed"
   },
   "visitingvienna-nov": {
    "url": "https://www.visitingvienna.com/entertainment/november/",
-   "final": "https://www.visitingvienna.com/entertainment/november/",
-   "http": 200,
-   "chars": 15461,
-   "jsonLdEvents": 0
+   "error": "fetch failed"
   },
   "staatsoper": {
    "url": "https://www.wiener-staatsoper.at/en/calendar/",
    "final": "https://www.wiener-staatsoper.at/en/calendar/2026/december/",
    "http": 200,
-   "chars": 88136,
+   "chars": 89095,
    "jsonLdEvents": 0
   },
   "volksoper": {
    "url": "https://www.volksoper.at/spielplan/",
    "final": "https://www.volksoper.at/spielplan/",
    "http": 200,
-   "chars": 18485,
+   "chars": 13879,
    "jsonLdEvents": 0
   },
   "theater-an-der-wien": {
    "url": "https://www.theater-wien.at/en/calendar",
    "final": "https://www.theater-wien.at/en/calendar",
    "http": 200,
-   "chars": 34337,
+   "chars": 33933,
    "jsonLdEvents": 0
   },
   "musikverein": {
    "url": "https://spielplan.musikverein.at/spielplan?month=2026-12",
    "final": "https://spielplan.musikverein.at/spielplan?month=2026-12",
    "http": 200,
-   "chars": 41533,
+   "chars": 24403,
    "jsonLdEvents": 0
   },
   "konzerthaus": {
    "url": "https://konzerthaus.at/en/program-and-tickets",
    "final": "https://konzerthaus.at/en/program-and-tickets",
    "http": 200,
-   "chars": 5270,
+   "chars": 4700,
    "jsonLdEvents": 0
   },
   "burgtheater": {
    "url": "https://www.burgtheater.at/spielplan",
    "final": "https://www.burgtheater.at/spielplan",
    "http": 200,
-   "chars": 27529,
+   "chars": 21456,
    "jsonLdEvents": 0
   },
   "viennale": {
    "url": "https://www.viennale.at/en",
    "final": "https://www.viennale.at/en",
    "http": 200,
-   "chars": 13657,
+   "chars": 7943,
    "jsonLdEvents": 0
   },
   "wien-modern": {
@@ -96,14 +90,14 @@
    "url": "https://www.filmmuseum.at/en",
    "final": "https://www.filmmuseum.at/en",
    "http": 200,
-   "chars": 34128,
+   "chars": 28693,
    "jsonLdEvents": 0
   },
   "albertina": {
    "url": "https://www.albertina.at/en/exhibitions/",
    "final": "https://www.albertina.at/en/exhibitions/",
    "http": 200,
-   "chars": 4413,
+   "chars": 4391,
    "jsonLdEvents": 0
   },
   "belvedere": {
@@ -124,7 +118,7 @@
    "url": "https://www.leopoldmuseum.org/en/exhibitions",
    "final": "https://www.leopoldmuseum.org/en/exhibitions/current",
    "http": 200,
-   "chars": 7785,
+   "chars": 7778,
    "jsonLdEvents": 0
   },
   "mak": {
@@ -145,63 +139,63 @@
    "url": "https://kunsthallewien.at/en/",
    "final": "https://kunsthallewien.at/en/",
    "http": 200,
-   "chars": 7240,
+   "chars": 6317,
    "jsonLdEvents": 0
   },
   "secession": {
    "url": "https://www.secession.at/en/",
    "final": "https://secession.at/en/",
    "http": 200,
-   "chars": 36354,
+   "chars": 36783,
    "jsonLdEvents": 0
   },
   "kunsthauswien": {
    "url": "https://www.kunsthauswien.com/en/",
    "final": "https://www.kunsthauswien.com/en/",
    "http": 200,
-   "chars": 8049,
+   "chars": 8046,
    "jsonLdEvents": 0
   },
   "mq": {
    "url": "https://www.mqw.at/en/program",
    "final": "https://www.mqw.at/en/program/events/",
    "http": 200,
-   "chars": 23575,
+   "chars": 22991,
    "jsonLdEvents": 0
   },
   "porgy": {
    "url": "https://www.porgy.at/events/upcoming",
    "final": "https://www.porgy.at/events/upcoming",
    "http": 200,
-   "chars": 37379,
+   "chars": 36933,
    "jsonLdEvents": 0
   },
   "arena": {
    "url": "https://www.arena.wien/",
    "final": "https://arena.wien/",
    "http": 200,
-   "chars": 5540,
+   "chars": 5432,
    "jsonLdEvents": 0
   },
   "wuk": {
    "url": "https://www.wuk.at/en/",
    "final": "https://www.wuk.at/en/",
    "http": 200,
-   "chars": 7777,
+   "chars": 6460,
    "jsonLdEvents": 0
   },
   "tqw": {
    "url": "https://tqw.at/en/",
    "final": "https://www.tqw.at/en/",
    "http": 200,
-   "chars": 10677,
+   "chars": 10751,
    "jsonLdEvents": 0
   },
   "mak-events": {
    "url": "https://www.mak.at/en",
    "final": "https://www.mak.at/en",
    "http": 200,
-   "chars": 12973,
+   "chars": 12532,
    "jsonLdEvents": 5
   },
   "wieninfo-autumn": {
@@ -222,7 +216,7 @@
    "url": "https://www.wien.info/en/art-culture/museums-exhibitions/art-on-display-in-vienna-339648",
    "final": "https://www.wien.info/en/art-culture/museums-exhibitions/art-on-display-in-vienna-339648",
    "http": 200,
-   "chars": 25078,
+   "chars": 27307,
    "jsonLdEvents": 0
   },
   "wieninfo-christmas": {
@@ -243,35 +237,35 @@
    "url": "https://konzerthaus.at/en/program-and-tickets?page=2",
    "final": "https://konzerthaus.at/en/program-and-tickets?page=2",
    "http": 200,
-   "chars": 5105,
+   "chars": 5136,
    "jsonLdEvents": 0
   },
   "konzerthaus-3": {
    "url": "https://konzerthaus.at/en/program-and-tickets?page=3",
    "final": "https://konzerthaus.at/en/program-and-tickets?page=3",
    "http": 200,
-   "chars": 4621,
+   "chars": 5038,
    "jsonLdEvents": 0
   },
   "konzerthaus-4": {
    "url": "https://konzerthaus.at/en/program-and-tickets?page=4",
    "final": "https://konzerthaus.at/en/program-and-tickets?page=4",
    "http": 200,
-   "chars": 5124,
+   "chars": 5572,
    "jsonLdEvents": 0
   },
   "konzerthaus-5": {
    "url": "https://konzerthaus.at/en/program-and-tickets?page=5",
    "final": "https://konzerthaus.at/en/program-and-tickets?page=5",
    "http": 200,
-   "chars": 5120,
+   "chars": 5345,
    "jsonLdEvents": 0
   },
   "konzerthaus-6": {
    "url": "https://konzerthaus.at/en/program-and-tickets?page=6",
    "final": "https://konzerthaus.at/en/program-and-tickets?page=6",
    "http": 200,
-   "chars": 5145,
+   "chars": 4804,
    "jsonLdEvents": 0
   },
   "khm-upcoming": {
@@ -306,14 +300,14 @@
    "url": "https://www.hofmusikkapelle.gv.at/en/program/masses",
    "final": "https://www.hofmusikkapelle.gv.at/en/program/masses",
    "http": 200,
-   "chars": 15135,
+   "chars": 14796,
    "jsonLdEvents": 0
   },
   "reg-saengerknaben": {
    "url": "https://www.wsk.at/konzerte-events/konzerte/",
    "final": "https://www.wsk.at/konzerte-events/konzerte/",
    "http": 200,
-   "chars": 10910,
+   "chars": 10995,
    "jsonLdEvents": 0
   },
   "reg-naschmarkt": {
@@ -334,42 +328,42 @@
    "url": "https://konzerthaus.at/en/program-and-tickets?page=7",
    "final": "https://konzerthaus.at/en/program-and-tickets?page=7",
    "http": 200,
-   "chars": 5579,
+   "chars": 5025,
    "jsonLdEvents": 0
   },
   "konzerthaus-8": {
    "url": "https://konzerthaus.at/en/program-and-tickets?page=8",
    "final": "https://konzerthaus.at/en/program-and-tickets?page=8",
    "http": 200,
-   "chars": 5128,
+   "chars": 5207,
    "jsonLdEvents": 0
   },
   "konzerthaus-9": {
    "url": "https://konzerthaus.at/en/program-and-tickets?page=9",
    "final": "https://konzerthaus.at/en/program-and-tickets?page=9",
    "http": 200,
-   "chars": 4518,
+   "chars": 5312,
    "jsonLdEvents": 0
   },
   "konzerthaus-10": {
    "url": "https://konzerthaus.at/en/program-and-tickets?page=10",
    "final": "https://konzerthaus.at/en/program-and-tickets?page=10",
    "http": 200,
-   "chars": 5207,
+   "chars": 5134,
    "jsonLdEvents": 0
   },
   "staatsoper-dec": {
    "url": "https://www.wiener-staatsoper.at/en/calendar/2026/december/",
    "final": "https://www.wiener-staatsoper.at/en/calendar/2026/december/",
    "http": 200,
-   "chars": 88136,
+   "chars": 89095,
    "jsonLdEvents": 0
   },
   "burgtheater-dec": {
    "url": "https://www.burgtheater.at/spielplan?date=2026-12",
    "final": "https://www.burgtheater.at/spielplan?date=2026-12",
    "http": 200,
-   "chars": 27854,
+   "chars": 21742,
    "jsonLdEvents": 0
   },
   "albertina-home": {
@@ -383,7 +377,7 @@
    "url": "https://www.volksoper.at/spielplan/dezember-2026.de.html",
    "final": "https://www.volksoper.at/spielplan/dezember-2026.de.html",
    "http": 200,
-   "chars": 18485,
+   "chars": 13879,
    "jsonLdEvents": 0
   },
   "wieninfo-winter-mq": {
@@ -397,50 +391,44 @@
    "url": "https://www.wien.info/en/now-on/events/bernini-painter-and-sculptor-1137564",
    "final": "https://www.wien.info/en/now-on/events/bernini-painter-and-sculptor-1137564",
    "http": 200,
-   "chars": 15826,
+   "chars": 15616,
    "jsonLdEvents": 0
   },
   "musikverein-jan": {
    "url": "https://spielplan.musikverein.at/spielplan?month=2027-01",
    "final": "https://spielplan.musikverein.at/spielplan?month=2027-01",
    "http": 200,
-   "chars": 31784,
+   "chars": 31937,
    "jsonLdEvents": 0
   },
   "burgtheater-jan": {
    "url": "https://www.burgtheater.at/spielplan?date=2027-01",
    "final": "https://www.burgtheater.at/spielplan?date=2027-01",
    "http": 200,
-   "chars": 29314,
+   "chars": 35217,
    "jsonLdEvents": 0
   },
   "staatsoper-jan": {
    "url": "https://www.wiener-staatsoper.at/en/calendar/2027/january/",
    "final": "https://www.wiener-staatsoper.at/en/calendar/2027/january/",
    "http": 200,
-   "chars": 89589,
+   "chars": 89669,
    "jsonLdEvents": 0
   },
   "wieninfo-nye": {
    "url": "https://www.wien.info/en/now-on/christmas/new-years-eve-354224",
    "final": "https://www.wien.info/en/now-on/christmas/new-years-eve-354224",
    "http": 200,
-   "chars": 17771,
+   "chars": 17748,
    "jsonLdEvents": 0
   },
   "visitingvienna-silvesterpfad": {
    "url": "https://www.visitingvienna.com/entertainment/events/silvesterpfad/",
-   "final": "https://www.visitingvienna.com/entertainment/events/silvesterpfad/",
-   "http": 200,
-   "chars": 10570,
-   "jsonLdEvents": 0
+   "error": "fetch failed"
   },
   "visitingvienna-jan": {
    "url": "https://www.visitingvienna.com/entertainment/january/",
-   "final": "https://www.visitingvienna.com/entertainment/january/",
-   "http": 200,
-   "chars": 20472,
-   "jsonLdEvents": 0
+   "error": "fetch failed"
   }
  }
 }

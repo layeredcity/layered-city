@@ -1,32 +1,32 @@
 {
- "fetched": "2026-12-07T11:43:44.627Z",
+ "fetched": "2026-12-14T05:52:18.578Z",
  "status": {
   "visitberlin-calendar": {
    "url": "https://www.visitberlin.de/en/event-calendar-berlin",
    "final": "https://www.visitberlin.de/en/event-calendar-berlin",
    "http": 200,
-   "chars": 24235,
+   "chars": 23843,
    "jsonLdEvents": 0
   },
   "visitberlin-christmas": {
    "url": "https://www.visitberlin.de/en/christmas-markets-berlin",
    "final": "https://www.visitberlin.de/en/christmas-markets-berlin",
    "http": 200,
-   "chars": 13252,
+   "chars": 13561,
    "jsonLdEvents": 0
   },
   "exberliner": {
    "url": "https://www.the-berliner.com/events/whats-on-this-week-daily-tips-berlin/",
    "final": "https://www.the-berliner.com/events/whats-on-this-week-daily-tips-berlin/",
    "http": 200,
-   "chars": 9702,
+   "chars": 9882,
    "jsonLdEvents": 0
   },
   "staatsoper": {
    "url": "https://www.staatsoper-berlin.de/en/spielplan/",
    "final": "https://www.staatsoper-berlin.de/en/programme/",
    "http": 200,
-   "chars": 19382,
+   "chars": 10100,
    "jsonLdEvents": 0
   },
   "deutsche-oper": {
@@ -40,7 +40,7 @@
    "url": "https://www.komische-oper-berlin.de/en/what/schedule/",
    "final": "https://www.komische-oper-berlin.de/en/what/schedule/",
    "http": 200,
-   "chars": 42151,
+   "chars": 39248,
    "jsonLdEvents": 0
   },
   "philharmonie": {
@@ -52,65 +52,65 @@
   },
   "konzerthaus": {
    "url": "https://www.konzerthaus.de/en/programm",
-   "final": "https://www.konzerthaus.de/en/programm/07-12-2026",
+   "final": "https://www.konzerthaus.de/en/programm/14-12-2026",
    "http": 200,
-   "chars": 26311,
+   "chars": 25245,
    "jsonLdEvents": 0
   },
   "berliner-ensemble": {
    "url": "https://www.berliner-ensemble.de/index.php/en/schedule",
    "final": "https://www.berliner-ensemble.de/index.php/en/schedule",
    "http": 200,
-   "chars": 18604,
+   "chars": 18890,
    "jsonLdEvents": 0
   },
   "schaubuehne": {
    "url": "https://www.schaubuehne.de/en/start/index.html",
    "final": "https://www.schaubuehne.de/en/start/index.html",
    "http": 200,
-   "chars": 9500,
+   "chars": 9210,
    "jsonLdEvents": 0
   },
   "gorki": {
    "url": "https://www.gorki.de/en/schedule",
    "final": "https://www.gorki.de/en/schedule",
    "http": 200,
-   "chars": 36381,
+   "chars": 31080,
    "jsonLdEvents": 60
   },
   "deutsches-theater": {
    "url": "https://www.deutschestheater.de/en/programme/",
    "final": "https://www.deutschestheater.de/en/program/events",
    "http": 200,
-   "chars": 58431,
+   "chars": 51137,
    "jsonLdEvents": 0
   },
   "volksbuehne": {
    "url": "https://www.volksbuehne.berlin/en",
    "final": "https://www.volksbuehne-berlin.de/en/",
    "http": 200,
-   "chars": 46650,
+   "chars": 42276,
    "jsonLdEvents": 0
   },
   "hau": {
    "url": "https://www.hebbel-am-ufer.de/en/programme/schedule-tickets/",
    "final": "https://www.hebbel-am-ufer.de/en/programme/schedule-tickets/",
    "http": 200,
-   "chars": 36890,
+   "chars": 36923,
    "jsonLdEvents": 0
   },
   "radialsystem": {
    "url": "https://www.radialsystem.de/en/",
    "final": "https://www.radialsystem.de/en/",
    "http": 200,
-   "chars": 8563,
+   "chars": 8679,
    "jsonLdEvents": 0
   },
   "festspiele": {
    "url": "https://www.berlinerfestspiele.de/en/",
    "final": "https://www.berlinerfestspiele.de/en",
    "http": 200,
-   "chars": 16719,
+   "chars": 16616,
    "jsonLdEvents": 0
   },
   "jazzfest": {
@@ -129,23 +129,20 @@
   },
   "smb-exhibitions": {
    "url": "https://www.smb.museum/en/exhibitions/",
-   "final": "https://www.smb.museum/en/exhibitions/current/",
-   "http": 200,
-   "chars": 33365,
-   "jsonLdEvents": 0
+   "error": "fetch failed"
   },
   "berlinische-galerie": {
    "url": "https://berlinischegalerie.de/en/exhibitions/",
    "final": "https://berlinischegalerie.de/en/exhibitions/",
    "http": 200,
-   "chars": 40166,
+   "chars": 40143,
    "jsonLdEvents": 0
   },
   "kw": {
    "url": "https://www.kw-berlin.de/en/",
    "final": "https://www.kw-berlin.de/en/",
    "http": 200,
-   "chars": 7016,
+   "chars": 7066,
    "jsonLdEvents": 0
   },
   "co-berlin": {
@@ -159,14 +156,14 @@
    "url": "https://www.jmberlin.de/en/exhibitions",
    "final": "https://www.jmberlin.de/en/current-exhibitions",
    "http": 200,
-   "chars": 8309,
+   "chars": 8330,
    "jsonLdEvents": 0
   },
   "humboldt-forum": {
    "url": "https://www.humboldtforum.org/en/programme-2/",
    "final": "https://www.humboldtforum.org/en/programme-2/",
    "http": 200,
-   "chars": 17069,
+   "chars": 17278,
    "jsonLdEvents": 0
   },
   "hkw": {
@@ -180,7 +177,7 @@
    "url": "https://www.arsenal-berlin.de/en/",
    "final": "https://www.arsenal-berlin.de/en/",
    "http": 200,
-   "chars": 12183,
+   "chars": 11835,
    "jsonLdEvents": 0
   },
   "wall-memorial": {
@@ -194,28 +191,28 @@
    "url": "https://markthalleneun.de/en/",
    "final": "https://markthalleneun.de/en/",
    "http": 200,
-   "chars": 10083,
+   "chars": 9951,
    "jsonLdEvents": 0
   },
   "reg-philharmonie-lunch": {
    "url": "https://www.berliner-philharmoniker.de/en/concerts/lunch-concerts/",
    "final": "https://www.berliner-philharmoniker.de/en/concerts/lunch-concerts/",
    "http": 200,
-   "chars": 12924,
+   "chars": 13616,
    "jsonLdEvents": 0
   },
   "visitberlin-events": {
    "url": "https://www.visitberlin.de/en/events-berlin",
    "final": "https://www.visitberlin.de/en/events-berlin",
    "http": 200,
-   "chars": 20726,
+   "chars": 20757,
    "jsonLdEvents": 0
   },
   "visitberlin-classical": {
    "url": "https://www.visitberlin.de/en/events-classic-music",
    "final": "https://www.visitberlin.de/en/events-classic-music-berlin",
    "http": 200,
-   "chars": 17310,
+   "chars": 18334,
    "jsonLdEvents": 0
   },
   "visitberlin-markets": {
@@ -229,7 +226,7 @@
    "url": "https://www.berliner-ensemble.de/index.php/en/schedule?page=1",
    "final": "https://www.berliner-ensemble.de/index.php/en/schedule?page=1",
    "http": 200,
-   "chars": 19116,
+   "chars": 19566,
    "jsonLdEvents": 0
   },
   "reg-mauerpark": {
@@ -243,49 +240,49 @@
    "url": "https://www.staatsoper-berlin.de/en/programme/01-12-2026/",
    "final": "https://www.staatsoper-berlin.de/en/programme/01-12-2026/",
    "http": 200,
-   "chars": 19527,
+   "chars": 10245,
    "jsonLdEvents": 0
   },
   "hau-dec": {
    "url": "https://www.hebbel-am-ufer.de/en/programme/schedule-tickets/prodMonth/12-2026/?cHash=dbc2d543d677d183640de7b2f34bbefe",
    "final": "https://www.hebbel-am-ufer.de/en/programme/schedule-tickets/prodMonth/12-2026/?cHash=dbc2d543d677d183640de7b2f34bbefe",
    "http": 200,
-   "chars": 37118,
+   "chars": 37151,
    "jsonLdEvents": 0
   },
   "hkw-home": {
    "url": "https://www.hkw.de/en",
    "final": "https://www.hkw.de/en",
    "http": 200,
-   "chars": 3856,
+   "chars": 2902,
    "jsonLdEvents": 0
   },
   "staatsoper-mid-dec": {
    "url": "https://www.staatsoper-berlin.de/en/programme/16-12-2026/",
    "final": "https://www.staatsoper-berlin.de/en/programme/16-12-2026/",
    "http": 200,
-   "chars": 21069,
+   "chars": 21298,
    "jsonLdEvents": 0
   },
   "staatsoper-dec-2": {
    "url": "https://www.staatsoper-berlin.de/en/programme/08-12-2026/",
    "final": "https://www.staatsoper-berlin.de/en/programme/08-12-2026/",
    "http": 200,
-   "chars": 18987,
+   "chars": 10245,
    "jsonLdEvents": 0
   },
   "staatsoper-late-dec": {
    "url": "https://www.staatsoper-berlin.de/en/programme/23-12-2026/",
    "final": "https://www.staatsoper-berlin.de/en/programme/23-12-2026/",
    "http": 200,
-   "chars": 19848,
+   "chars": 19141,
    "jsonLdEvents": 0
   },
   "staatsoper-jan": {
    "url": "https://www.staatsoper-berlin.de/en/programme/01-01-2027/",
    "final": "https://www.staatsoper-berlin.de/en/programme/01-01-2027/",
    "http": 200,
-   "chars": 15015,
+   "chars": 15006,
    "jsonLdEvents": 0
   },
   "deutsche-oper-jan": {
@@ -299,14 +296,14 @@
    "url": "https://www.berliner-ensemble.de/index.php/en/schedule?f%5B0%5D=month%3A2027-01",
    "final": "https://www.berliner-ensemble.de/index.php/en/schedule?f%5B0%5D=month%3A2027-01",
    "http": 200,
-   "chars": 19512,
+   "chars": 19676,
    "jsonLdEvents": 0
   },
   "visitberlin-nye": {
    "url": "https://www.visitberlin.de/en/events-new-years-eve-berlin",
    "final": "https://www.visitberlin.de/en/events-new-years-eve-berlin",
    "http": 200,
-   "chars": 12988,
+   "chars": 12678,
    "jsonLdEvents": 0
   },
   "schaubuehne-surtitles": {
