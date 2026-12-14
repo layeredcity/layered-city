@@ -1,18 +1,18 @@
 {
- "fetched": "2026-12-14T05:55:53.256Z",
+ "fetched": "2026-12-14T06:08:45.605Z",
  "status": {
   "visitberlin-calendar": {
    "url": "https://www.visitberlin.de/en/event-calendar-berlin",
    "final": "https://www.visitberlin.de/en/event-calendar-berlin",
    "http": 200,
-   "chars": 23788,
+   "chars": 24824,
    "jsonLdEvents": 0
   },
   "visitberlin-christmas": {
    "url": "https://www.visitberlin.de/en/christmas-markets-berlin",
    "final": "https://www.visitberlin.de/en/christmas-markets-berlin",
    "http": 200,
-   "chars": 13561,
+   "chars": 13229,
    "jsonLdEvents": 0
   },
   "exberliner": {
@@ -226,7 +226,7 @@
    "url": "https://www.berliner-ensemble.de/index.php/en/schedule?page=1",
    "final": "https://www.berliner-ensemble.de/index.php/en/schedule?page=1",
    "http": 200,
-   "chars": 19706,
+   "chars": 19946,
    "jsonLdEvents": 0
   },
   "reg-mauerpark": {
@@ -296,19 +296,19 @@
    "url": "https://www.berliner-ensemble.de/index.php/en/schedule?f%5B0%5D=month%3A2027-01",
    "final": "https://www.berliner-ensemble.de/index.php/en/schedule?f%5B0%5D=month%3A2027-01",
    "http": 200,
-   "chars": 19816,
+   "chars": 19956,
    "jsonLdEvents": 0
   },
   "visitberlin-nye": {
    "url": "https://www.visitberlin.de/en/events-new-years-eve-berlin",
    "final": "https://www.visitberlin.de/en/events-new-years-eve-berlin",
    "http": 200,
-   "chars": 12678,
+   "chars": 12778,
    "jsonLdEvents": 0
   },
   "schaubuehne-surtitles": {
-   "url": "https://www.schaubuehne.de/en/start/pages/surtitles.html",
-   "final": "https://www.schaubuehne.de/en/start/pages/surtitles.html",
+   "url": "https://www.schaubuehne.de/en/start/seiten/uebertitel.html",
+   "final": "https://www.schaubuehne.de/en/start/seiten/uebertitel.html",
    "http": 404,
    "chars": 116,
    "jsonLdEvents": 0
