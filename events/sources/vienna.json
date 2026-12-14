@@ -1,6 +1,6 @@
 {
   "city": "Vienna",
-  "notes": "Pages the weekly Events refresh reads. The GitHub job fetches each one, saves the text (with links) and any schema.org Event data to events/raw/vienna/. Add or remove URLs freely; failures are listed in events/raw/vienna/_status.json.",
+  "notes": "Pages the weekly Events refresh reads. The GitHub job fetches each one, saves the text (with links) and any schema.org Event data to events/raw/vienna/. Add or remove URLs freely; failures are listed in events/raw/vienna/_status.json. A source can be a URL or {\"url\", \"render\", \"critical\", \"minDates\"}: see scripts/fetch-event-sources.mjs.",
   "urls": {
     "wieninfo-now": "https://www.wien.info/en/now-on",
     "wieninfo-events": "https://www.wien.info/en/now-on/event-search",
@@ -9,8 +9,14 @@
     "staatsoper": "https://www.wiener-staatsoper.at/en/calendar/",
     "volksoper": "https://www.volksoper.at/spielplan/",
     "theater-an-der-wien": "https://www.theater-wien.at/en/calendar",
-    "musikverein": "https://spielplan.musikverein.at/spielplan?month=2026-12",
-    "konzerthaus": "https://konzerthaus.at/en/program-and-tickets",
+    "musikverein": {
+      "url": "https://spielplan.musikverein.at/spielplan?month=2026-12",
+      "critical": true
+    },
+    "konzerthaus": {
+      "url": "https://konzerthaus.at/en/program-and-tickets",
+      "critical": true
+    },
     "burgtheater": "https://www.burgtheater.at/spielplan",
     "viennale": "https://www.viennale.at/en",
     "wien-modern": "https://www.wienmodern.at/2026-calendar-en",
@@ -34,7 +40,10 @@
     "wieninfo-autumn": "https://www.wien.info/en/now-on/autumn-in-vienna",
     "wieninfo-fall-culture": "https://www.wien.info/en/art-culture/museums-exhibitions/culture-in-vienna-in-fall-343868",
     "wieninfo-art-on-display": "https://www.wien.info/en/art-culture/museums-exhibitions/art-on-display-in-vienna-339648",
-    "wieninfo-christmas": "https://www.wien.info/en/now-on/christmas/christmas-markets-342664",
+    "wieninfo-christmas": {
+      "url": "https://www.wien.info/en/now-on/christmas/christmas-markets-342664",
+      "critical": true
+    },
     "wieninfo-design-fairs": "https://www.wien.info/en/now-on/autumn-in-vienna/design-fairs-autumn-344296",
     "konzerthaus-2": "https://konzerthaus.at/en/program-and-tickets?page=2",
     "konzerthaus-3": "https://konzerthaus.at/en/program-and-tickets?page=3",
@@ -42,26 +51,65 @@
     "konzerthaus-5": "https://konzerthaus.at/en/program-and-tickets?page=5",
     "konzerthaus-6": "https://konzerthaus.at/en/program-and-tickets?page=6",
     "khm-upcoming": "https://www.khm.at/en/exhibitions/upcoming",
-    "reg-flohmarkt": "https://www.wien.gv.at/freizeit/flohmarkt-naschmarkt",
-    "reg-freyung": "https://www.wien.gv.at/freizeit/biomarkt-freyung-1010",
-    "reg-karmeliter": "https://www.wien.gv.at/freizeit/einkaufen/maerkte/lebensmittel/karmelitermarkt.html",
-    "reg-hofburgkapelle": "https://www.hofmusikkapelle.gv.at/en/program/masses",
-    "reg-saengerknaben": "https://www.wsk.at/konzerte-events/konzerte/",
-    "reg-naschmarkt": "https://www.wien.gv.at/freizeit/naschmarkt",
-    "reg-muth-friday": "https://muth.at/programm/friday-afternoon-2026-11-13/",
+    "reg-flohmarkt": {
+      "url": "https://www.wien.gv.at/freizeit/flohmarkt-naschmarkt",
+      "minDates": 0
+    },
+    "reg-freyung": {
+      "url": "https://www.wien.gv.at/freizeit/biomarkt-freyung-1010",
+      "minDates": 0
+    },
+    "reg-karmeliter": {
+      "url": "https://www.wien.gv.at/freizeit/einkaufen/maerkte/lebensmittel/karmelitermarkt.html",
+      "minDates": 0
+    },
+    "reg-hofburgkapelle": {
+      "url": "https://www.hofmusikkapelle.gv.at/en/program/masses",
+      "minDates": 0
+    },
+    "reg-saengerknaben": {
+      "url": "https://www.wsk.at/konzerte-events/konzerte/",
+      "minDates": 0
+    },
+    "reg-naschmarkt": {
+      "url": "https://www.wien.gv.at/freizeit/naschmarkt",
+      "minDates": 0
+    },
+    "reg-muth-friday": {
+      "url": "https://muth.at/programm/friday-afternoon-2026-11-13/",
+      "minDates": 0
+    },
     "konzerthaus-7": "https://konzerthaus.at/en/program-and-tickets?page=7",
     "konzerthaus-8": "https://konzerthaus.at/en/program-and-tickets?page=8",
     "konzerthaus-9": "https://konzerthaus.at/en/program-and-tickets?page=9",
     "konzerthaus-10": "https://konzerthaus.at/en/program-and-tickets?page=10",
-    "staatsoper-dec": "https://www.wiener-staatsoper.at/en/calendar/2026/december/",
-    "burgtheater-dec": "https://www.burgtheater.at/spielplan?date=2026-12",
+    "staatsoper-dec": {
+      "url": "https://www.wiener-staatsoper.at/en/calendar/2026/december/",
+      "critical": true
+    },
+    "burgtheater-dec": {
+      "url": "https://www.burgtheater.at/spielplan?date=2026-12",
+      "critical": true
+    },
     "albertina-home": "https://www.albertina.at/en/",
-    "volksoper-dec": "https://www.volksoper.at/spielplan/dezember-2026.de.html",
+    "volksoper-dec": {
+      "url": "https://www.volksoper.at/spielplan/dezember-2026.de.html",
+      "critical": true
+    },
     "wieninfo-winter-mq": "https://www.wien.info/en/now-on/christmas/winter-im-mq-366126",
     "wieninfo-bernini": "https://www.wien.info/en/now-on/events/bernini-painter-and-sculptor-1137564",
-    "musikverein-jan": "https://spielplan.musikverein.at/spielplan?month=2027-01",
-    "burgtheater-jan": "https://www.burgtheater.at/spielplan?date=2027-01",
-    "staatsoper-jan": "https://www.wiener-staatsoper.at/en/calendar/2027/january/",
+    "musikverein-jan": {
+      "url": "https://spielplan.musikverein.at/spielplan?month=2027-01",
+      "critical": true
+    },
+    "burgtheater-jan": {
+      "url": "https://www.burgtheater.at/spielplan?date=2027-01",
+      "critical": true
+    },
+    "staatsoper-jan": {
+      "url": "https://www.wiener-staatsoper.at/en/calendar/2027/january/",
+      "critical": true
+    },
     "wieninfo-nye": "https://www.wien.info/en/now-on/christmas/new-years-eve-354224",
     "visitingvienna-silvesterpfad": "https://www.visitingvienna.com/entertainment/events/silvesterpfad/",
     "visitingvienna-jan": "https://www.visitingvienna.com/entertainment/january/"

@@ -1,49 +1,110 @@
 {
   "city": "Berlin",
-  "notes": "Pages the weekly Events refresh reads for Berlin. The GitHub job saves their text to events/raw/berlin/. Failures are listed in events/raw/berlin/_status.json.",
+  "notes": "Pages the weekly Events refresh reads for Berlin. The GitHub job saves their text to events/raw/berlin/. Failures are listed in events/raw/berlin/_status.json. A source can be a URL or {\"url\", \"render\", \"critical\", \"minDates\"}: see scripts/fetch-event-sources.mjs.",
   "urls": {
-    "visitberlin-calendar": "https://www.visitberlin.de/en/event-calendar-berlin",
+    "visitberlin-calendar": {
+      "url": "https://www.visitberlin.de/en/event-calendar-berlin",
+      "critical": true
+    },
     "visitberlin-christmas": "https://www.visitberlin.de/en/christmas-markets-berlin",
     "exberliner": "https://www.the-berliner.com/events/whats-on-this-week-daily-tips-berlin/",
     "staatsoper": "https://www.staatsoper-berlin.de/en/spielplan/",
-    "deutsche-oper": "https://deutscheoperberlin.de/en_EN/calendar?month=2026-12",
-    "komische-oper": "https://www.komische-oper-berlin.de/en/what/schedule/",
-    "philharmonie": "https://www.berliner-philharmoniker.de/en/concerts/calendar/",
-    "konzerthaus": "https://www.konzerthaus.de/en/programm",
-    "berliner-ensemble": "https://www.berliner-ensemble.de/index.php/en/schedule",
+    "deutsche-oper": {
+      "url": "https://deutscheoperberlin.de/en_EN/calendar?month=2026-12",
+      "render": true
+    },
+    "komische-oper": {
+      "url": "https://www.komische-oper-berlin.de/en/what/schedule/",
+      "critical": true
+    },
+    "philharmonie": {
+      "url": "https://www.berliner-philharmoniker.de/en/concerts/calendar/",
+      "critical": true,
+      "render": true
+    },
+    "konzerthaus": {
+      "url": "https://www.konzerthaus.de/en/programm",
+      "critical": true
+    },
+    "berliner-ensemble": {
+      "url": "https://www.berliner-ensemble.de/index.php/en/schedule",
+      "critical": true
+    },
     "schaubuehne": "https://www.schaubuehne.de/en/start/index.html",
     "gorki": "https://www.gorki.de/en/schedule",
     "deutsches-theater": "https://www.deutschestheater.de/en/programme/",
     "volksbuehne": "https://www.volksbuehne.berlin/en",
-    "hau": "https://www.hebbel-am-ufer.de/en/programme/schedule-tickets/",
-    "radialsystem": "https://www.radialsystem.de/en/",
+    "hau": {
+      "url": "https://www.hebbel-am-ufer.de/en/programme/schedule-tickets/",
+      "render": true
+    },
+    "radialsystem": {
+      "url": "https://www.radialsystem.de/en/",
+      "render": true
+    },
     "festspiele": "https://www.berlinerfestspiele.de/en/",
     "jazzfest": "https://www.berlinerfestspiele.de/en/jazzfest-berlin",
     "gropius-bau": "https://www.berlinerfestspiele.de/en/gropius-bau",
-    "smb-exhibitions": "https://www.smb.museum/en/exhibitions/",
+    "smb-exhibitions": {
+      "url": "https://www.smb.museum/en/exhibitions/",
+      "critical": true
+    },
     "berlinische-galerie": "https://berlinischegalerie.de/en/exhibitions/",
     "kw": "https://www.kw-berlin.de/en/",
     "co-berlin": "https://co-berlin.org/en/program/exhibitions",
     "jewish-museum": "https://www.jmberlin.de/en/exhibitions",
     "humboldt-forum": "https://www.humboldtforum.org/en/programme-2/",
-    "hkw": "https://www.hkw.de/en/calendar",
+    "hkw": {
+      "url": "https://www.hkw.de/en/calendar",
+      "render": true
+    },
     "arsenal": "https://www.arsenal-berlin.de/en/",
     "wall-memorial": "https://www.stiftung-berliner-mauer.de/en/visit/program",
-    "reg-markthalle-neun": "https://markthalleneun.de/en/",
-    "reg-philharmonie-lunch": "https://www.berliner-philharmoniker.de/en/concerts/lunch-concerts/",
+    "reg-markthalle-neun": {
+      "url": "https://markthalleneun.de/en/",
+      "minDates": 0
+    },
+    "reg-philharmonie-lunch": {
+      "url": "https://www.berliner-philharmoniker.de/en/concerts/lunch-concerts/",
+      "minDates": 0
+    },
     "visitberlin-events": "https://www.visitberlin.de/en/events-berlin",
     "visitberlin-classical": "https://www.visitberlin.de/en/events-classic-music",
     "visitberlin-markets": "https://www.visitberlin.de/en/flea-markets",
     "berliner-ensemble-2": "https://www.berliner-ensemble.de/index.php/en/schedule?page=1",
-    "reg-mauerpark": "https://www.visitberlin.de/en/flea-market-mauerpark",
-    "staatsoper-dec": "https://www.staatsoper-berlin.de/en/programme/01-12-2026/",
-    "hau-dec": "https://www.hebbel-am-ufer.de/en/programme/schedule-tickets/prodMonth/12-2026/?cHash=dbc2d543d677d183640de7b2f34bbefe",
-    "hkw-home": "https://www.hkw.de/en",
-    "staatsoper-mid-dec": "https://www.staatsoper-berlin.de/en/programme/16-12-2026/",
+    "reg-mauerpark": {
+      "url": "https://www.visitberlin.de/en/flea-market-mauerpark",
+      "minDates": 0
+    },
+    "staatsoper-dec": {
+      "url": "https://www.staatsoper-berlin.de/en/programme/01-12-2026/",
+      "critical": true
+    },
+    "hau-dec": {
+      "url": "https://www.hebbel-am-ufer.de/en/programme/schedule-tickets/prodMonth/12-2026/?cHash=dbc2d543d677d183640de7b2f34bbefe",
+      "render": true
+    },
+    "hkw-home": {
+      "url": "https://www.hkw.de/en",
+      "render": true
+    },
+    "staatsoper-mid-dec": {
+      "url": "https://www.staatsoper-berlin.de/en/programme/16-12-2026/",
+      "critical": true
+    },
     "staatsoper-dec-2": "https://www.staatsoper-berlin.de/en/programme/08-12-2026/",
-    "staatsoper-late-dec": "https://www.staatsoper-berlin.de/en/programme/23-12-2026/",
-    "staatsoper-jan": "https://www.staatsoper-berlin.de/en/programme/01-01-2027/",
-    "deutsche-oper-jan": "https://deutscheoperberlin.de/en_EN/calendar?month=2027-01",
+    "staatsoper-late-dec": {
+      "url": "https://www.staatsoper-berlin.de/en/programme/23-12-2026/",
+      "critical": true
+    },
+    "staatsoper-jan": {
+      "url": "https://www.staatsoper-berlin.de/en/programme/01-01-2027/",
+      "critical": true
+    },
+    "deutsche-oper-jan": {
+      "url": "https://deutscheoperberlin.de/en_EN/calendar?month=2027-01",
+      "render": true
+    },
     "berliner-ensemble-jan": "https://www.berliner-ensemble.de/index.php/en/schedule?f%5B0%5D=month%3A2027-01",
     "visitberlin-nye": "https://www.visitberlin.de/en/events-new-years-eve-berlin",
     "schaubuehne-surtitles": "https://www.schaubuehne.de/en/start/seiten/uebertitel.html"
