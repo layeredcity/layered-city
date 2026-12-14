@@ -132,7 +132,7 @@ const FILTERS = [
   // location, and reads as a flat list rather than opening a detail modal. The
   // empty `types` keeps it out of every story filter. Like Tours it has no
   // alwaysShow, so a city with no dishes doesn't advertise the section at all.
-  // Events is a pilot (Vienna only): a weekly-refreshed list of what's on,
+  // Events is a pilot (Vienna, Berlin, London, Paris, Rome): a weekly-refreshed list of what's on,
   // read from src/data/events.json rather than Contentful. Hidden for cities
   // with nothing upcoming; past events drop off on their own.
   { label: 'Events',           group: 'deeper', types: [], events: true, emptyLabel: 'events',           icon: 'events',  unitSingular: 'event',   unitPlural: 'events',  blurb: 'What’s on in {city}' },

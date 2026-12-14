@@ -23,7 +23,6 @@
     "radio-france": "https://www.maisondelaradioetdelamusique.fr/agenda",
     "comedie-francaise": {
       "url": "https://www.comedie-francaise.fr/en/node/11840?type%5B596%5D=596&sort_bef_combine=field_date_range_ASC",
-      "critical": true,
       "render": true
     },
     "theatre-de-la-ville": "https://www.theatredelaville-paris.com/en",
@@ -62,8 +61,7 @@
     },
     "comedie-francaise-calendar": {
       "url": "https://www.comedie-francaise.fr/calendrier-2026-2027",
-      "render": true,
-      "critical": true
+      "render": true
     }
   }
 }
