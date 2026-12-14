@@ -7,7 +7,10 @@
       "critical": true
     },
     "visitberlin-christmas": "https://www.visitberlin.de/en/christmas-markets-berlin",
-    "exberliner": "https://www.the-berliner.com/events/whats-on-this-week-daily-tips-berlin/",
+    "exberliner": {
+      "url": "https://www.the-berliner.com/events/whats-on-this-week-daily-tips-berlin/",
+      "minDates": 1
+    },
     "staatsoper": "https://www.staatsoper-berlin.de/en/spielplan/",
     "deutsche-oper": {
       "url": "https://deutscheoperberlin.de/en_EN/calendar?month=2026-12",
@@ -34,14 +37,6 @@
     "gorki": "https://www.gorki.de/en/schedule",
     "deutsches-theater": "https://www.deutschestheater.de/en/programme/",
     "volksbuehne": "https://www.volksbuehne.berlin/en",
-    "hau": {
-      "url": "https://www.hebbel-am-ufer.de/en/programme/schedule-tickets/",
-      "render": true
-    },
-    "radialsystem": {
-      "url": "https://www.radialsystem.de/en/",
-      "render": true
-    },
     "festspiele": "https://www.berlinerfestspiele.de/en/",
     "jazzfest": "https://www.berlinerfestspiele.de/en/jazzfest-berlin",
     "gropius-bau": "https://www.berlinerfestspiele.de/en/gropius-bau",
@@ -53,13 +48,19 @@
     "kw": "https://www.kw-berlin.de/en/",
     "co-berlin": "https://co-berlin.org/en/program/exhibitions",
     "jewish-museum": "https://www.jmberlin.de/en/exhibitions",
-    "humboldt-forum": "https://www.humboldtforum.org/en/programme-2/",
+    "humboldt-forum": {
+      "url": "https://www.humboldtforum.org/en/programme-2/",
+      "minDates": 1
+    },
     "hkw": {
       "url": "https://www.hkw.de/en/calendar",
       "render": true
     },
     "arsenal": "https://www.arsenal-berlin.de/en/",
-    "wall-memorial": "https://www.stiftung-berliner-mauer.de/en/visit/program",
+    "wall-memorial": {
+      "url": "https://www.stiftung-berliner-mauer.de/en/visit/program",
+      "minDates": 1
+    },
     "reg-markthalle-neun": {
       "url": "https://markthalleneun.de/en/",
       "minDates": 0
@@ -79,10 +80,6 @@
     "staatsoper-dec": {
       "url": "https://www.staatsoper-berlin.de/en/programme/01-12-2026/",
       "critical": true
-    },
-    "hau-dec": {
-      "url": "https://www.hebbel-am-ufer.de/en/programme/schedule-tickets/prodMonth/12-2026/?cHash=dbc2d543d677d183640de7b2f34bbefe",
-      "render": true
     },
     "hkw-home": {
       "url": "https://www.hkw.de/en",
@@ -106,7 +103,6 @@
       "render": true
     },
     "berliner-ensemble-jan": "https://www.berliner-ensemble.de/index.php/en/schedule?f%5B0%5D=month%3A2027-01",
-    "visitberlin-nye": "https://www.visitberlin.de/en/events-new-years-eve-berlin",
-    "schaubuehne-surtitles": "https://www.schaubuehne.de/en/start/seiten/uebertitel.html"
+    "visitberlin-nye": "https://www.visitberlin.de/en/events-new-years-eve-berlin"
   }
 }

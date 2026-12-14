@@ -1,0 +1,63 @@
+{
+  "city": "Paris",
+  "acceptLanguage": "fr-FR,fr;q=0.9,en;q=0.7",
+  "notes": "Pages the weekly Events refresh reads for Paris. The GitHub job fetches each one and saves the text (with links) and any structured event data to events/raw/paris/. A source can be a URL or {\"url\", \"render\", \"critical\", \"minDates\"}: see scripts/fetch-event-sources.mjs. Failures and streaks are in events/raw/paris/_status.json and events/raw/_health.json.",
+  "urls": {
+    "parisjetaime-whatson": "https://parisjetaime.com/eng/whats-on",
+    "quefaire": "https://quefaire.paris.fr/",
+    "timeout-weekend": "https://www.timeout.com/paris/en/things-to-do/things-to-do-in-paris-this-weekend",
+    "timeout-christmas": "https://www.timeout.com/paris/en/things-to-do/christmas-in-paris",
+    "sortiraparis": "https://www.sortiraparis.com/en/",
+    "opera-de-paris": {
+      "url": "https://www.operadeparis.fr/en",
+      "critical": true
+    },
+    "philharmonie": {
+      "url": "https://philharmoniedeparis.fr/en/agenda",
+      "critical": true
+    },
+    "tce": "https://www.theatrechampselysees.fr/en",
+    "opera-comique": "https://www.opera-comique.com/en",
+    "chatelet": "https://www.chatelet.com/en/",
+    "radio-france": "https://www.maisondelaradioetdelamusique.fr/agenda",
+    "comedie-francaise": {
+      "url": "https://www.comedie-francaise.fr/en",
+      "critical": true
+    },
+    "theatre-de-la-ville": "https://www.theatredelaville-paris.com/en",
+    "cinematheque": "https://www.cinematheque.fr/calendrier.html",
+    "louvre": {
+      "url": "https://www.louvre.fr/en/what-s-on",
+      "critical": true
+    },
+    "orsay": {
+      "url": "https://www.musee-orsay.fr/en/whats-on/exhibitions",
+      "critical": true
+    },
+    "orangerie": "https://www.musee-orangerie.fr/en/whats-on",
+    "grand-palais": "https://www.grandpalais.fr/en",
+    "fondation-lv": "https://www.fondationlouisvuitton.fr/en",
+    "petit-palais": "https://www.petitpalais.paris.fr/en/expositions",
+    "carnavalet": "https://www.carnavalet.paris.fr/en/expositions",
+    "bourse-de-commerce": "https://www.pinaultcollection.com/en/boursedecommerce",
+    "palais-de-tokyo": "https://palaisdetokyo.com/en/",
+    "jeu-de-paume": "https://jeudepaume.org/en/",
+    "mad": "https://madparis.fr/en/",
+    "quai-branly": "https://www.quaibranly.fr/en/",
+    "new-morning": "https://www.newmorning.com/",
+    "duc-des-lombards": "https://www.ducdeslombards.com/",
+    "sunset-sunside": "https://www.sunset-sunside.com/",
+    "reg-puces-saint-ouen": {
+      "url": "https://www.pucesdeparissaintouen.com/en",
+      "minDates": 0
+    },
+    "reg-marches-paris": {
+      "url": "https://www.paris.fr/pages/les-marches-parisiens-2428",
+      "minDates": 0
+    },
+    "reg-notre-dame": {
+      "url": "https://www.notredamedeparis.fr/en/",
+      "minDates": 0
+    }
+  }
+}

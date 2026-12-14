@@ -1,0 +1,51 @@
+{
+  "city": "Rome",
+  "acceptLanguage": "it-IT,it;q=0.9,en;q=0.7",
+  "notes": "Pages the weekly Events refresh reads for Rome. The GitHub job fetches each one and saves the text (with links) and any structured event data to events/raw/rome/. A source can be a URL or {\"url\", \"render\", \"critical\", \"minDates\"}: see scripts/fetch-event-sources.mjs. Failures and streaks are in events/raw/rome/_status.json and events/raw/_health.json.",
+  "urls": {
+    "turismoroma-events": "https://www.turismoroma.it/en/events",
+    "wantedinrome": "https://www.wantedinrome.com/events",
+    "romeing": "https://www.romeing.it/events-in-rome/",
+    "culture-roma": "https://culture.roma.it/",
+    "opera-roma": {
+      "url": "https://www.operaroma.it/en/",
+      "critical": true
+    },
+    "santa-cecilia": {
+      "url": "https://www.santacecilia.it/en/",
+      "critical": true
+    },
+    "auditorium": {
+      "url": "https://www.auditorium.com/en/",
+      "critical": true
+    },
+    "teatro-di-roma": "https://www.teatrodiroma.net/",
+    "filarmonica-romana": "https://www.filarmonicaromana.org/",
+    "alexanderplatz": "https://www.alexanderplatzjazz.com/",
+    "casa-del-jazz": "https://www.casadeljazz.com/",
+    "musei-in-comune": {
+      "url": "https://www.museiincomuneroma.it/en/mostre_ed_eventi",
+      "critical": true
+    },
+    "scuderie": "https://www.scuderiequirinale.it/en",
+    "palazzo-bonaparte": "https://www.mostrepalazzobonaparte.it/",
+    "maxxi": "https://www.maxxi.art/en/",
+    "palazzo-esposizioni": "https://www.palazzoesposizioni.it/",
+    "chiostro-bramante": "https://www.chiostrodelbramante.it/",
+    "barberini-corsini": "https://www.barberinicorsini.org/en/",
+    "galleria-borghese": "https://galleriaborghese.beniculturali.it/en/",
+    "vatican-museums": "https://www.museivaticani.va/content/museivaticani/en.html",
+    "reg-papal-audience": {
+      "url": "https://www.vatican.va/various/prefettura/en/udienze.html",
+      "minDates": 0
+    },
+    "reg-papal-liturgies": {
+      "url": "https://www.vatican.va/news_services/liturgy/calendar/ns_lit_doc_calendar_en.html",
+      "minDates": 0
+    },
+    "reg-porta-portese": {
+      "url": "https://www.turismoroma.it/en/places/porta-portese-market",
+      "minDates": 0
+    }
+  }
+}

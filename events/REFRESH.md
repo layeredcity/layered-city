@@ -1,33 +1,70 @@
 # Events refresh (weekly)
 
-The Events section is a pilot for **Vienna and Berlin**. Once a week, a scheduled session rewrites
-`src/data/events.json` with what's on in the city over the next four weeks. The app
-drops past events by itself, so nothing breaks between refreshes.
+The Events section is a pilot for **Vienna, Berlin, London, Paris and Rome**. Once a
+week, a scheduled session rewrites `src/data/events.json` with what's on in each city
+over the next four weeks. The app drops past events by itself, so nothing breaks
+between refreshes.
 
 Run every step for each city in turn: `vienna` → key `"Vienna"`, `berlin` → key
-`"Berlin"` in `src/data/events.json`. `<city>` below is the lower-case folder
-name. A city's key must match its name in the app exactly. To add a city,
-create `events/sources/<city>.json` and `events/venues/<city>.json` and add it
-to the list above.
+`"Berlin"`, `london` → key `"London"`, `paris` → key `"Paris"`, `rome` → key `"Rome"`
+in `src/data/events.json`. `<city>` below is the lower-case folder name. A city's key
+must match its name in the app exactly. To add a city, create
+`events/sources/<city>.json` and `events/venues/<city>.json` and add it to the list
+above.
+
+## 0. Full or light refresh
+
+Each city's key has a `fullRefresh` date (YYYY-MM-DD).
+
+- **Full refresh** when `fullRefresh` is missing or 28 or more days before today:
+  re-check every entry, as described below, and set `fullRefresh` to today.
+- **Light refresh** otherwise. Rebuild the dated stage and music entries (Opera,
+  Ballet, Classical, Jazz, Concert, Theatre, Dance, Film, Talk) from this week's
+  files as usual. Carry over exhibitions, markets, festivals, traditions and
+  weekly regulars unchanged unless they have ended, this week's files show a
+  change, or one closes within the new window (add "Last chance!"). Add new
+  slow-changing entries only when you come across them. Leave `fullRefresh` as it is.
 
 ## 1. Get fresh source pages
 
 Don't open web pages yourself: WebFetch asks the owner for approval on every URL.
 A GitHub job does the fetching instead and commits the page text to
-`events/raw/<city>/`.
+`events/raw/<city>/`. It runs early on Sunday, but GitHub often delays scheduled
+runs by hours, so always check the dates.
 
 1. `git pull --rebase origin main`
-2. Look at `FETCHED` near the top of any file in `events/raw/<city>/`. If it is
-   more than 2 days old, trigger a fetch:
+2. Look at `fetched` in `events/raw/<city>/_status.json`. If it is more than 2 days
+   old, trigger a fetch (this fetches every city at once):
    - `date -u > events/run-fetch`, then commit and push.
    - Poll `https://api.github.com/repos/layeredcity/layered-city/actions/runs?per_page=1&event=push`
      with curl until `status` is `completed`, then pull.
-3. `events/raw/<city>/_status.json` lists each source with its HTTP status and
-   size. `*.txt` holds the page text, with links shown as `⟨url⟩`.
-   `*.events.json` holds any schema.org Event data found on the page.
-4. If a source is consistently 404, failing or nearly empty, fix or replace its
-   URL in `events/sources/<city>.json`. The homepage's links (in the `.txt`)
-   usually show the right listing page.
+3. `events/raw/<city>/_status.json` lists each source with `ok`, its HTTP status,
+   size, how many date-like strings it has (`dates`), how it was fetched (`via`:
+   a plain fetch, or headless Chromium when the plain fetch failed or came back
+   thin) and `failStreak`, the number of runs in a row it has failed.
+   `events/raw/_health.json` summarises failing sources for every city, with
+   `criticalFailing` and `repeatedFailing` (2+ runs). `*.txt` holds the page text,
+   with links shown as `⟨url⟩`. `*.events.json` holds structured event data:
+   schema.org Events from the page, or the events in an iCal feed.
+4. Fix failing sources in `events/sources/<city>.json`, starting with critical ones
+   and anything failing 2+ runs:
+   - A page that loads but has no listings (a JavaScript shell): set `"render": true`.
+   - A moved page or a 404: replace the URL. The homepage's links (in the `.txt`)
+     usually show the right listing page.
+   - A page that is genuinely not a dated listing (a market's opening hours): set
+     `"minDates": 0` so it isn't counted as failing.
+   - A site that refuses automated fetches every week, even in the browser: replace
+     it with another source for the same venue or events (the tourist board, a
+     listings site), and drop it.
+   - Prefer structured sources when a venue offers them: an iCal (`.ics`) feed, or
+     pages with schema.org Event data (`structuredEvents` > 0). They are more
+     reliable and cheaper to read than page text.
+   - Mark a source `"critical": true` if the city's list can't do without it (the
+     main opera house, concert hall, theater and museums, and the tourist board).
+   Pushing a change to `events/sources/` refetches every city automatically.
+5. If a critical source still fails after one fix-and-refetch, carry over that
+   venue's entries from last week only where an earlier fetch of the same source
+   (in git history) confirms the dates, and say so in the summary.
 
 You can use WebSearch to find candidates or a source the job doesn't cover yet.
 Search results show only titles and URLs, so every date, time and venue must
@@ -85,6 +122,7 @@ event instead.
 {
   "Vienna": {
     "updated": "YYYY-MM-DD",
+    "fullRefresh": "YYYY-MM-DD",
     "events": [
       {
         "id": "viennale-2026",
@@ -143,7 +181,8 @@ event instead.
   case, such as "main hall" or "festival centre in the old radio building".
 - **`price`:** what it costs, as the source gives it, such as "€32–125", "Free",
   "€6–74 · standing places from €5" or "Free on Sun Oct 25". Leave it empty if
-  the source doesn't say. Never guess a price.
+  the source doesn't say. Never guess a price. Use the local currency as the
+  source gives it ("£15–95" in London).
 - **No other metadata.** Every extra detail belongs in a field above (date info in
   `dateNote`, cost in `price`, hall in `venueNote`, hours in `hours`), in the
   description or why, or nowhere. Leave out anything already said elsewhere,
@@ -235,10 +274,11 @@ time, price or event.** If the sources don't confirm it, leave it out.
   - every entry overlaps the window;
   - description and why are within their length limits;
   - no ids are duplicated.
-- Set `updated` to today. Sort the events by `start`.
+- Set `updated` to today (and `fullRefresh` on a full refresh). Sort the events by `start`.
 - Commit only `src/data/events.json` and any `events/sources/` or `events/venues/` changes, with the
   message "Refresh events" and the attribution lines. Then run
   `git pull --rebase origin main && git push origin HEAD:main`. Netlify deploys on
   push.
-- Finish with a short summary of what's new this week: 5–8 highlights in one
-  line each, plus any source that failed.
+- Finish with a short summary per city: full or light refresh, 5–8 new highlights
+  in one line each, and any source that failed (critical ones and repeat failures
+  first, with what you changed).
