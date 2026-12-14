@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-14T06:28:45.306Z",
+ "fetched": "2026-12-14T06:32:09.295Z",
  "status": {
   "visitberlin-calendar": {
    "url": "https://www.visitberlin.de/en/event-calendar-berlin",
@@ -101,7 +101,7 @@
    "critical": true,
    "final": "https://www.berliner-ensemble.de/index.php/en/schedule",
    "http": 200,
-   "chars": 18890,
+   "chars": 19330,
    "dates": 22,
    "structuredEvents": 0
   },
@@ -344,7 +344,7 @@
    "failStreak": 0,
    "final": "https://www.berliner-ensemble.de/index.php/en/schedule?page=1",
    "http": 200,
-   "chars": 19866,
+   "chars": 20006,
    "dates": 26,
    "structuredEvents": 0
   },
@@ -447,7 +447,7 @@
    "failStreak": 0,
    "final": "https://www.berliner-ensemble.de/index.php/en/schedule?f%5B0%5D=month%3A2027-01",
    "http": 200,
-   "chars": 19866,
+   "chars": 20006,
    "dates": 27,
    "structuredEvents": 0
   },

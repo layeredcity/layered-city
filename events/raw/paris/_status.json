@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-14T06:28:35.016Z",
+ "fetched": "2026-12-14T06:31:59.364Z",
  "status": {
   "quefaire": {
    "url": "https://quefaire.paris.fr/",
@@ -16,7 +16,7 @@
    "url": "https://www.timeout.com/paris/en/things-to-do/christmas-in-paris",
    "via": "fetch",
    "ok": false,
-   "failStreak": 2,
+   "failStreak": 3,
    "final": "https://www.timeout.com/paris/en/christmas-in-paris",
    "http": 200,
    "chars": 11758,
@@ -106,7 +106,7 @@
    "url": "https://www.comedie-francaise.fr/en/node/11840?type%5B596%5D=596&sort_bef_combine=field_date_range_ASC",
    "via": "browser",
    "ok": false,
-   "failStreak": 2,
+   "failStreak": 3,
    "critical": true,
    "final": "https://prod.comfran-vt-prod-www-lamp01.dcsrv.eu/en",
    "http": 200,
@@ -163,7 +163,7 @@
    "url": "https://www.petitpalais.paris.fr/en/discover-programme/expositions",
    "via": "browser",
    "ok": false,
-   "failStreak": 2,
+   "failStreak": 3,
    "final": "https://www.petitpalais.paris.fr/en/discover-programme/expositions",
    "http": 200,
    "chars": 5088,
@@ -329,7 +329,8 @@
    "url": "https://www.comedie-francaise.fr/calendrier-2026-2027",
    "via": "browser",
    "ok": false,
-   "failStreak": 1,
+   "failStreak": 2,
+   "critical": true,
    "final": "https://www.comedie-francaise.fr/calendrier-2026-2027",
    "http": 200,
    "chars": 31807,

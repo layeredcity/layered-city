@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-14T06:28:28.876Z",
+ "fetched": "2026-12-14T06:31:47.083Z",
  "status": {
   "timeout-weekend": {
    "url": "https://www.timeout.com/london/things-to-do-in-london-this-weekend",
@@ -167,7 +167,7 @@
    "critical": true,
    "final": "https://www.tate.org.uk/whats-on",
    "http": 200,
-   "chars": 10438,
+   "chars": 10765,
    "dates": 25,
    "structuredEvents": 0
   },
@@ -326,18 +326,6 @@
    "dates": 3,
    "structuredEvents": 0
   },
-  "timeout-exhibitions": {
-   "url": "https://www.timeout.com/london/art/top-ten-exhibitions-in-london",
-   "via": "fetch",
-   "ok": false,
-   "failStreak": 1,
-   "critical": true,
-   "final": "https://www.timeout.com/london/art/top-ten-exhibitions-in-london",
-   "http": 404,
-   "chars": 26808,
-   "dates": 33,
-   "structuredEvents": 0
-  },
   "westminster-abbey-christmas": {
    "url": "https://www.westminster-abbey.org/worship-and-music/services-and-times/advent-and-christmas/",
    "via": "fetch",
@@ -349,25 +337,14 @@
    "dates": 9,
    "structuredEvents": 0
   },
-  "ianvisits-exhibitions": {
-   "url": "https://www.ianvisits.co.uk/exhibitions/",
+  "timeout-art": {
+   "url": "https://www.timeout.com/london/art",
    "via": "browser",
    "ok": false,
    "failStreak": 1,
-   "final": "https://www.ianvisits.co.uk/articles/-53327/",
-   "http": 404,
-   "chars": 7348,
-   "dates": 0,
-   "structuredEvents": 0
-  },
-  "ianvisits-events": {
-   "url": "https://www.ianvisits.co.uk/events/",
-   "via": "browser",
-   "ok": false,
-   "failStreak": 1,
-   "final": "https://www.ianvisits.co.uk/articles/-53327/",
-   "http": 404,
-   "chars": 7348,
+   "final": "https://www.timeout.com/london/art",
+   "http": 200,
+   "chars": 17619,
    "dates": 0,
    "structuredEvents": 0
   }

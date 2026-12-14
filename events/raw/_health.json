@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-14T06:28:45.351Z",
+ "generated": "2026-12-14T06:32:09.336Z",
  "cities": {
   "berlin": {
-   "fetched": "2026-12-14T06:28:45.306Z",
+   "fetched": "2026-12-14T06:32:09.295Z",
    "sources": 41,
    "ok": 41,
    "criticalFailing": [],
@@ -10,46 +10,32 @@
    "failing": []
   },
   "london": {
-   "fetched": "2026-12-14T06:28:28.876Z",
-   "sources": 33,
+   "fetched": "2026-12-14T06:31:47.083Z",
+   "sources": 31,
    "ok": 30,
-   "criticalFailing": [
-    "timeout-exhibitions"
-   ],
+   "criticalFailing": [],
    "repeatedFailing": [],
    "failing": [
     {
-     "source": "timeout-exhibitions",
-     "url": "https://www.timeout.com/london/art/top-ten-exhibitions-in-london",
-     "failStreak": 1,
-     "critical": true,
-     "why": "HTTP 404, 26808 chars, 33 dates"
-    },
-    {
-     "source": "ianvisits-exhibitions",
-     "url": "https://www.ianvisits.co.uk/exhibitions/",
+     "source": "timeout-art",
+     "url": "https://www.timeout.com/london/art",
      "failStreak": 1,
      "critical": false,
-     "why": "HTTP 404, 7348 chars, 0 dates"
-    },
-    {
-     "source": "ianvisits-events",
-     "url": "https://www.ianvisits.co.uk/events/",
-     "failStreak": 1,
-     "critical": false,
-     "why": "HTTP 404, 7348 chars, 0 dates"
+     "why": "HTTP 200, 17619 chars, 0 dates"
     }
    ]
   },
   "paris": {
-   "fetched": "2026-12-14T06:28:35.016Z",
+   "fetched": "2026-12-14T06:31:59.364Z",
    "sources": 30,
    "ok": 26,
    "criticalFailing": [
-    "comedie-francaise"
+    "comedie-francaise",
+    "comedie-francaise-calendar"
    ],
    "repeatedFailing": [
     "comedie-francaise",
+    "comedie-francaise-calendar",
     "timeout-christmas",
     "petit-palais"
    ],
@@ -57,35 +43,35 @@
     {
      "source": "comedie-francaise",
      "url": "https://www.comedie-francaise.fr/en/node/11840?type%5B596%5D=596&sort_bef_combine=field_date_range_ASC",
-     "failStreak": 2,
+     "failStreak": 3,
      "critical": true,
      "why": "HTTP 200, 10927 chars, 0 dates"
     },
     {
+     "source": "comedie-francaise-calendar",
+     "url": "https://www.comedie-francaise.fr/calendrier-2026-2027",
+     "failStreak": 2,
+     "critical": true,
+     "why": "HTTP 200, 31807 chars, 0 dates"
+    },
+    {
      "source": "timeout-christmas",
      "url": "https://www.timeout.com/paris/en/things-to-do/christmas-in-paris",
-     "failStreak": 2,
+     "failStreak": 3,
      "critical": false,
      "why": "HTTP 200, 11758 chars, 0 dates"
     },
     {
      "source": "petit-palais",
      "url": "https://www.petitpalais.paris.fr/en/discover-programme/expositions",
-     "failStreak": 2,
+     "failStreak": 3,
      "critical": false,
      "why": "HTTP 200, 5088 chars, 0 dates"
-    },
-    {
-     "source": "comedie-francaise-calendar",
-     "url": "https://www.comedie-francaise.fr/calendrier-2026-2027",
-     "failStreak": 1,
-     "critical": false,
-     "why": "HTTP 200, 31807 chars, 0 dates"
     }
    ]
   },
   "rome": {
-   "fetched": "2026-12-14T06:28:29.124Z",
+   "fetched": "2026-12-14T06:31:42.053Z",
    "sources": 25,
    "ok": 24,
    "criticalFailing": [],
@@ -96,14 +82,14 @@
     {
      "source": "galleria-borghese",
      "url": "https://galleriaborghese.cultura.gov.it/en/",
-     "failStreak": 2,
+     "failStreak": 3,
      "critical": false,
      "why": "HTTP 200, 17891 chars, 2 dates"
     }
    ]
   },
   "vienna": {
-   "fetched": "2026-12-14T06:28:32.191Z",
+   "fetched": "2026-12-14T06:31:59.832Z",
    "sources": 59,
    "ok": 59,
    "criticalFailing": [],
