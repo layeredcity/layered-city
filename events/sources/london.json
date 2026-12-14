@@ -65,15 +65,10 @@
     "timeout-christmas-markets": "https://www.timeout.com/london/shopping/christmas-markets-and-fairs-in-london",
     "timeout-carols": "https://www.timeout.com/london/opera-classical/christmas-carol-concerts-in-london-choral",
     "timeout-new-year": "https://www.timeout.com/london/new-year",
-    "timeout-exhibitions": {
-      "url": "https://www.timeout.com/london/art/top-ten-exhibitions-in-london",
-      "critical": true
-    },
     "westminster-abbey-christmas": {
       "url": "https://www.westminster-abbey.org/worship-and-music/services-and-times/advent-and-christmas/",
       "minDates": 1
     },
-    "ianvisits-exhibitions": "https://www.ianvisits.co.uk/exhibitions/",
-    "ianvisits-events": "https://www.ianvisits.co.uk/events/"
+    "timeout-art": "https://www.timeout.com/london/art"
   }
 }

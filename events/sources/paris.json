@@ -23,7 +23,8 @@
     "radio-france": "https://www.maisondelaradioetdelamusique.fr/agenda",
     "comedie-francaise": {
       "url": "https://www.comedie-francaise.fr/en/node/11840?type%5B596%5D=596&sort_bef_combine=field_date_range_ASC",
-      "critical": true
+      "critical": true,
+      "render": true
     },
     "theatre-de-la-ville": "https://www.theatredelaville-paris.com/en",
     "cinematheque": "https://www.cinematheque.fr/calendrier.html",
@@ -32,7 +33,10 @@
       "critical": true
     },
     "grand-palais": "https://www.grandpalais.fr/en",
-    "petit-palais": "https://www.petitpalais.paris.fr/en/discover-programme/expositions",
+    "petit-palais": {
+      "url": "https://www.petitpalais.paris.fr/en/discover-programme/expositions",
+      "render": true
+    },
     "carnavalet": "https://www.carnavalet.paris.fr/en/expositions",
     "bourse-de-commerce": "https://www.pinaultcollection.com/en/boursedecommerce",
     "palais-de-tokyo": "https://palaisdetokyo.com/en/",
@@ -56,6 +60,10 @@
       "url": "https://www.sortiraparis.com/en/what-to-visit-in-paris/exhibit-museum",
       "critical": true
     },
-    "comedie-francaise-calendar": "https://www.comedie-francaise.fr/calendrier-2026-2027"
+    "comedie-francaise-calendar": {
+      "url": "https://www.comedie-francaise.fr/calendrier-2026-2027",
+      "render": true,
+      "critical": true
+    }
   }
 }
