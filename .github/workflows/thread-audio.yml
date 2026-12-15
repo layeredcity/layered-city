@@ -6,7 +6,7 @@ on:
   workflow_dispatch: {}
   push:
     branches: [main]
-    paths: [data/thread-audio.json, scripts/thread-audio.mjs, src/data/threads.json, src/utils/sentences.js, .github/workflows/thread-audio.yml]
+    paths: [data/thread-audio.json, scripts/thread-audio.mjs, scripts/chime-intros.mjs, public/audio/chime.mp3, src/data/threads.json, src/utils/sentences.js, .github/workflows/thread-audio.yml]
 permissions:
   contents: write
 jobs:
@@ -21,6 +21,7 @@ jobs:
           node scripts/thread-audio.mjs
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+      - run: node scripts/chime-intros.mjs
       - run: |
           git add public/audio
           git diff --cached --quiet && exit 0

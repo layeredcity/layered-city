@@ -130,29 +130,34 @@ export default function ThreadView({ thread, onClose, backLabel = null, renderSt
       return
     }
     setAtEnd(false)
-    // Opening chime. It plays on the same audio element as the narration, and
-    // the title starts when it ends. (An earlier version started the narration
-    // on a second, muted element under the chime's fade; on some phones the
-    // intro ran on silently and the listener heard chapter 1 first.) The intro
-    // file is fetched while the chime plays, so it starts without a gap.
+    // Opening chime. Each intro also exists as a file with the chime mixed in
+    // at its start (segments[0].chimed, made by scripts/chime-intros.mjs), so
+    // the title comes in under the chime's fade on one audio element. Older
+    // recordings without it play the chime first and the title after. (An
+    // earlier version played the intro on a second, muted element under the
+    // chime; on some phones it ran on silently and chapter 1 came first.)
     const opening = chime && !chimedRef.current
+    if (opening) chimedRef.current = true
     const sg = narration.segments[n]
-    const src = `/audio/${audioDir}/${sg.file}`
+    const mixed = opening && sg.chimed
+    const lead = mixed ? sg.chimed.lead || 0 : 0
+    const src = `/audio/${audioDir}/${mixed ? sg.chimed.file : sg.file}`
     const start = () => {
       a.volume = 1
       a.src = src
       a.ontimeupdate = () => {
+        const t = a.currentTime - lead
+        if (t < 0) { setReadingKey(null); return }
         let k = sg.marks[0]?.key
-        for (const m of sg.marks) { if (m.t <= a.currentTime + 0.05) k = m.key; else break }
+        for (const m of sg.marks) { if (m.t <= t + 0.05) k = m.key; else break }
         setReadingKey(k)
       }
       a.onended = () => playSegment(n + 1)
       a.play().catch(() => {})
-      setReadingKey(sg.marks[0]?.key || null)
+      setReadingKey(lead ? null : sg.marks[0]?.key || null)
     }
     setSeg(n); setPaused(false)
-    if (opening) {
-      chimedRef.current = true
+    if (opening && !mixed) {
       try { fetch(src).catch(() => {}) } catch { /* only a warm-up */ }
       setReadingKey(null)
       playChime(a, start)
