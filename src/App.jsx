@@ -1970,15 +1970,6 @@ function CityHero({ city }) {
         <div className="city-hero__name">{city.name}</div>
         <div className="city-hero__country">{city.country}</div>
       </div>
-      {/* Photo credit (src/data/hero-credits.json, by city slug). */}
-      {(() => {
-        const c = HERO_CREDITS[slugify(city.name)]
-        if (!c) return null
-        const text = `Photo: ${creditName(c.author)}${c.license ? ` · ${c.license}` : ''}`
-        return c.page
-          ? <a className="city-hero__credit" href={c.page} target="_blank" rel="noreferrer">{text}</a>
-          : <span className="city-hero__credit">{text}</span>
-      })()}
     </div>
   )
 }
@@ -2556,6 +2547,23 @@ export default function App() {
                   </figure>
                 ))}
               </div>
+              {/* Credits for the city photos at the top of each city page that
+                  came from Wikimedia Commons (src/data/hero-credits.json). */}
+              <section className="about__section about__credits">
+                <h2 className="about__heading">Photo credits</h2>
+                <p className="about__p">The photos at the top of each city page are by Ryan Nee or from Unsplash, except these, from Wikimedia Commons:</p>
+                <ul className="about__credit-list">
+                  {Object.entries(HERO_CREDITS)
+                    .map(([slug, c]) => ({ c, name: cities.find(x => slugify(x.name) === slug)?.name || slug }))
+                    .sort((x, y) => x.name.localeCompare(y.name))
+                    .map(({ c, name }) => (
+                      <li key={name}>
+                        <span className="about__credit-city">{name}</span>{' '}
+                        <a href={c.page} target="_blank" rel="noreferrer">{creditName(c.author)}{c.license ? ` · ${c.license}` : ''}</a>
+                      </li>
+                    ))}
+                </ul>
+              </section>
             </div>
           )}
         </div>
