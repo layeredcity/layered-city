@@ -10,6 +10,7 @@
 import fs from 'node:fs/promises'
 import crypto from 'node:crypto'
 import sharp from 'sharp'
+import { cleanAuthor } from './clean-author.mjs'
 
 const UA = { 'User-Agent': 'LayeredCityBot/1.0 (https://layeredcity.com)' }
 const sleep = ms => new Promise(r => setTimeout(r, ms))
@@ -38,7 +39,7 @@ for (const file of files) {
     const hash = crypto.createHash('sha1').update(out).digest('hex').slice(0, 10)
     await fs.writeFile(`public/threads/${hash}.webp`, out)
     const meta = info.extmetadata || {}
-    photos[file] = { src: `/threads/${hash}.webp`, author: strip(meta.Artist?.value) || 'Unknown', license: strip(meta.LicenseShortName?.value) || '', page: info.descriptionurl, w, h }
+    photos[file] = { src: `/threads/${hash}.webp`, author: cleanAuthor(strip(meta.Artist?.value)), license: strip(meta.LicenseShortName?.value) || '', page: info.descriptionurl, w, h }
     console.log(`::notice::${file}: ${photos[file].license}, ${photos[file].author}`)
   } catch (e) { console.log(`::warning::${file}: ${e.message}`) }
   await sleep(700)

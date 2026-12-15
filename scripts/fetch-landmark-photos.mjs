@@ -7,6 +7,7 @@
 import fs from 'node:fs/promises'
 import crypto from 'node:crypto'
 import sharp from 'sharp'
+import { cleanAuthor } from './clean-author.mjs'
 
 const CITIES = (process.env.CITIES || 'Vienna').split(',').map(s => s.trim())
 const UA = { 'user-agent': 'LayeredCityBot/1.0 (https://layeredcity.com; landmark photos)' }
@@ -70,7 +71,7 @@ for (const city of CITIES) {
       await fs.writeFile(`public/landmarks/${slug(city)}/${lm.id}-${hash}.webp`, out)
       photos[key] = {
         src: `/landmarks/${slug(city)}/${lm.id}-${hash}.webp`,
-        author: strip(meta.Artist?.value) || 'Unknown',
+        author: cleanAuthor(strip(meta.Artist?.value)),
         license: strip(meta.LicenseShortName?.value) || '',
         page: info.descriptionurl,
         article: lm.wikipedia,
