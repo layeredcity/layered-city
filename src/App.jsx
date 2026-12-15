@@ -18,6 +18,7 @@ import { smartQuotes } from './utils/smartQuotes'
 import THREAD_PHOTOS from './data/thread-photos.json'
 import STORY_ARTWORKS from './data/story-artworks.json'
 import HERO_CREDITS from './data/hero-credits.json'
+import { creditName } from './utils/credit'
 import AUDIO_MINUTES from 'virtual:audio-minutes'
 import ABOUT, { TIP_URL, TIP_TEXT } from './data/about'
 import { trackPageview } from './utils/analytics'
@@ -630,7 +631,7 @@ function ThreadLinks({ ids, onDark, heading }) {
 // thread photo store (scripts/fetch-thread-photos.mjs). It closes the story,
 // running edge to edge to the bottom of the frame; tap for full screen,
 // where its title, artist, and location appear.
-const photoCredit = p => p.author.replace(/^(.+?)\1$/, '$1') + (p.license ? ` · ${p.license}` : '')
+const photoCredit = p => creditName(p.author) + (p.license ? ` · ${p.license}` : '')
 function StoryArtwork({ storyId }) {
   const [open, setOpen] = useState(false)
   const key = STORY_ARTWORKS.stories[storyId]
@@ -706,7 +707,7 @@ function LandmarkDetail({ story, onOpenStory, omdbCache, bookCache }) {
           </div>
           <p className="landmark-top__desc">{lm.description}</p>
           <RyanTake take={lm.take} onDark />
-          <a className="landmark-hero__credit" href={lm.photo.page} target="_blank" rel="noreferrer">Photo: {lm.photo.author}{lm.photo.license ? ` · ${lm.photo.license}` : ''}</a>
+          <a className="landmark-hero__credit" href={lm.photo.page} target="_blank" rel="noreferrer">Photo: {creditName(lm.photo.author)}{lm.photo.license ? ` · ${lm.photo.license}` : ''}</a>
         </div>
         <div className="landmark-detail__stories">
           <LandmarkStories story={story} onOpenStory={onOpenStory} omdbCache={omdbCache} bookCache={bookCache} />
@@ -1973,7 +1974,7 @@ function CityHero({ city }) {
       {(() => {
         const c = HERO_CREDITS[slugify(city.name)]
         if (!c) return null
-        const text = `Photo: ${c.author}${c.license ? ` · ${c.license}` : ''}`
+        const text = `Photo: ${creditName(c.author)}${c.license ? ` · ${c.license}` : ''}`
         return c.page
           ? <a className="city-hero__credit" href={c.page} target="_blank" rel="noreferrer">{text}</a>
           : <span className="city-hero__credit">{text}</span>

@@ -10,6 +10,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import mapboxgl from 'mapbox-gl'
 import { fetchStoriesByIds } from '../utils/contentful'
 import PHOTOS from '../data/thread-photos.json'
+import { creditName } from '../utils/credit'
 import LABELS from '../data/thread-photo-labels.json'
 import { sentences } from '../utils/sentences'
 
@@ -26,7 +27,7 @@ function ThreadPhoto({ file, className }) {
   return (
     <figure className={className}>
       <div className={className + '__frame'}><img src={p.src} alt="" width={p.w} height={p.h} /></div>
-      <figcaption>{LABELS[file] && <span className="thread-cap__label">{LABELS[file]}</span>}{(() => { const credit = p.author.replace(/^(.+?)\1$/, '$1') + (p.license ? ` · ${p.license}` : ''); return p.page ? <a href={p.page} target="_blank" rel="noreferrer">{credit}</a> : <span>{credit}</span> })()}</figcaption>
+      <figcaption>{LABELS[file] && <span className="thread-cap__label">{LABELS[file]}</span>}{(() => { const credit = creditName(p.author) + (p.license ? ` · ${p.license}` : ''); return p.page ? <a href={p.page} target="_blank" rel="noreferrer">{credit}</a> : <span>{credit}</span> })()}</figcaption>
     </figure>
   )
 }
@@ -458,7 +459,7 @@ export default function ThreadView({ thread, onClose, backLabel = null, renderSt
             })()}
             {hero && (
               <a className="thread-top__credit" href={hero.page} target="_blank" rel="noreferrer">
-                {LABELS[thread.image] ? `${LABELS[thread.image]} · ` : ''}Photo: {hero.author.replace(/^(.+?)\1$/, '$1')}{hero.license ? ` · ${hero.license}` : ''}
+                {LABELS[thread.image] ? `${LABELS[thread.image]} · ` : ''}Photo: {creditName(hero.author)}{hero.license ? ` · ${hero.license}` : ''}
               </a>
             )}
           </header>
