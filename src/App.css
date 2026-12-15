@@ -68,6 +68,9 @@ body { font-family: var(--font-body); background: var(--cream); color: var(--ink
 img.city-hero__img { opacity: 0; transition: opacity 0.5s ease; }
 img.city-hero__img.is-loaded { opacity: 1; }
 .city-hero__overlay { position: absolute; inset: 0; background: rgba(26,23,20,0.45); }
+/* Sits in the hero's bottom fade, where the page shows through. */
+.city-hero__credit { position: absolute; right: 14px; bottom: 6px; z-index: 4; max-width: calc(100% - 28px); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 10.5px; color: rgba(255,255,255,0.5); text-decoration: none; }
+a.city-hero__credit:hover { text-decoration: underline; }
 .city-hero__text { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 20px; text-align: center; z-index: 3; }
 .city-hero__name { font-family: var(--font-display); font-size: 56px; color: white; line-height: 1; }
 .city-hero__country { font-size: 13px; font-weight: 700; color: rgba(255,255,255,0.7); letter-spacing: 0.1em; text-transform: uppercase; margin-top: 6px; }

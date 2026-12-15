@@ -17,6 +17,7 @@ import THREADS_DATA from './data/threads.json'
 import { smartQuotes } from './utils/smartQuotes'
 import THREAD_PHOTOS from './data/thread-photos.json'
 import STORY_ARTWORKS from './data/story-artworks.json'
+import HERO_CREDITS from './data/hero-credits.json'
 import AUDIO_MINUTES from 'virtual:audio-minutes'
 import ABOUT, { TIP_URL, TIP_TEXT } from './data/about'
 import { trackPageview } from './utils/analytics'
@@ -1968,6 +1969,15 @@ function CityHero({ city }) {
         <div className="city-hero__name">{city.name}</div>
         <div className="city-hero__country">{city.country}</div>
       </div>
+      {/* Photo credit (src/data/hero-credits.json, by city slug). */}
+      {(() => {
+        const c = HERO_CREDITS[slugify(city.name)]
+        if (!c) return null
+        const text = `Photo: ${c.author}${c.license ? ` · ${c.license}` : ''}`
+        return c.page
+          ? <a className="city-hero__credit" href={c.page} target="_blank" rel="noreferrer">{text}</a>
+          : <span className="city-hero__credit">{text}</span>
+      })()}
     </div>
   )
 }
