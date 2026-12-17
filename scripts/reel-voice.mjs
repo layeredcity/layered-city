@@ -3,7 +3,8 @@
 // For each data/reels/<slug>.json named in data/reels/voice-run, records every
 // entry of its `voice` array to data/reels/<slug>-voice/<n>.mp3 and writes
 // data/reels/<slug>-voice/index.json with each clip's length. Lines whose text
-// and voice haven't changed are skipped. Needs ELEVENLABS_API_KEY.
+// and voice haven't changed are skipped. A reel may set "speed": { "m": 1.2, "f": 1.1 }
+// to ask ElevenLabs for faster delivery per voice (0.7–1.2). Needs ELEVENLABS_API_KEY.
 import fs from 'node:fs/promises'
 import crypto from 'node:crypto'
 import { execFile } from 'node:child_process'
@@ -38,10 +39,11 @@ try {
     const old = JSON.parse(await fs.readFile(`${dir}/index.json`, 'utf8').catch(() => '[]'))
     const index = []
     for (const [n, line] of reel.voice.entries()) {
-      const hash = crypto.createHash('sha1').update(`${model}|${idOf(VOICE[line.who])}|${line.text}`).digest('hex').slice(0, 12)
+      const speed = reel.speed?.[line.who]
+      const hash = crypto.createHash('sha1').update(`${model}|${idOf(VOICE[line.who])}|${line.text}${speed ? `|${speed}` : ''}`).digest('hex').slice(0, 12)
       const f = `${dir}/${n}.mp3`
       if (old[n]?.hash === hash) { index.push(old[n]); continue }
-      const res = await el(`/v1/text-to-speech/${await useVoice(VOICE[line.who])}/with-timestamps?output_format=mp3_44100_128`, { method: 'POST', body: JSON.stringify({ text: line.text, model_id: model, voice_settings: { stability: 0.5 } }) })
+      const res = await el(`/v1/text-to-speech/${await useVoice(VOICE[line.who])}/with-timestamps?output_format=mp3_44100_128`, { method: 'POST', body: JSON.stringify({ text: line.text, model_id: model, voice_settings: { stability: 0.5, ...(speed ? { speed } : {}) } }) })
       if (!res.ok) throw new Error(`${res.status} ${await res.text()}`)
       const d = await res.json()
       const raw = `${dir}/${n}-raw.mp3`; await fs.writeFile(raw, Buffer.from(d.audio_base64, 'base64'))
