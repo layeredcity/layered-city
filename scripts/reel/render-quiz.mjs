@@ -21,7 +21,7 @@ const voice = SILENT
 const dur = k => voice.filter(v => v.scene === k).reduce((a, v) => a + v.seconds, 0)
 const CHIME_FILE = path.join(here, '..', '..', 'public', 'audio', 'chime.mp3'), CHIME = 3.03, CHIME_LEAD = 2.0
 const COUNT = 4.0 // seconds of countdown before the answer
-const HOLD = 0.5 // extra seconds the map holds on the pin and its label
+const HOLD = 1.0 // extra seconds the map holds on the pin and its label
 // When each narration line starts, by scene, and the scene boundaries.
 const start = { q: CHIME_LEAD }
 start.q2 = start.q + dur('q') + 0.5
@@ -41,6 +41,7 @@ const CHIME_OUT = start.e + dur('e') + 0.4
 S.end = CHIME_OUT + CHIME
 const OPT = [0, 1, 2].map(i => start.q2 + i * dur('q2') / 3) // each option appears as it is read
 const PIN = S.b + FLY - 1.0 // the pin drops as the zoom settles
+const TAG = S.b + 0.6 // the place label is up for most of the zoom, so it can be read
 const chan = R.channelImage && fs.existsSync(path.join(path.dirname(cfgPath), R.channelImage)) ? path.resolve(path.dirname(cfgPath), R.channelImage) : null
 const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;')
 const font = f => 'file://' + path.join(here, 'fonts', f)
@@ -104,7 +105,7 @@ body{width:1080px;height:1920px;overflow:hidden;background:#0d2661;font-family:P
 <div class="layer" id="d"><div class="card">${chan ? `<div class="chan"><img src="file://${chan}"><div><div class="kicker">${esc(R.kind)}</div><div class="show">${esc(R.show)}</div>${R.publisher ? `<div class="pub">${esc(R.publisher)}</div>` : ''}</div></div>` : `<div class="kicker">${esc(R.kind)}</div>`}<h2>${esc(R.episode)}</h2><div class="meta">${chan ? '' : esc(R.show) + ' · '}${R.minutes} min</div></div></div>
 <div class="layer" id="e"><img src="file://${here}/logo.png"><p>The guidebook companion for curious travelers in Europe</p><div class="url">${esc(R.url)}</div></div>
 <script>
-const S=${JSON.stringify(S)}, PIN=${PIN}, OPT=${JSON.stringify(OPT)}, ANS=${R.answer}, START=${JSON.stringify(start)}, FLYN=${fly.length}, FLYDIR=${JSON.stringify(flyDir)}, FLYF=${JSON.stringify(fly)};
+const S=${JSON.stringify(S)}, PIN=${PIN}, TAG=${TAG}, OPT=${JSON.stringify(OPT)}, ANS=${R.answer}, START=${JSON.stringify(start)}, FLYN=${fly.length}, FLYDIR=${JSON.stringify(flyDir)}, FLYF=${JSON.stringify(fly)};
 const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)), io=t=>t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2, out=t=>1-Math.pow(1-t,3);
 const $=id=>document.getElementById(id);
 const back=t=>{const x=1-t;return 1-(x*x*(2.6*x-1.6))};
@@ -139,7 +140,7 @@ window.setT=async t=>{
   const pinT=cl((t-PIN)/0.45);
   $('pin').style.transform='translateY('+(-120*(1-back(pinT)))+'px)'; $('pin').style.opacity=pinT>0?1:0;
   const rT=cl((t-PIN-0.45)/0.9); $('pin').querySelector('.ring').style.transform='scale('+(1+2.2*rT)+')'; $('pin').querySelector('.ring').style.opacity=rT>0?1-rT:0;
-  const tagT=out(cl((t-PIN-0.4)/0.5)); $('tag').style.opacity=tagT; $('tag').style.transform='translateX(-50%) translateY('+(20*(1-tagT))+'px)';
+  const tagT=out(cl((t-TAG)/0.5)); $('tag').style.opacity=tagT; $('tag').style.transform='translateX(-50%) translateY('+(20*(1-tagT))+'px)';
   // C: description
   $('shadeC').style.opacity=t<S.c?0:1;
   // The description slides up and shrinks to make room for the media card.
