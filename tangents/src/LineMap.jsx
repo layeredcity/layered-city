@@ -2,7 +2,8 @@ import { useEffect, useRef } from 'react'
 import mapboxgl from 'mapbox-gl'
 import 'mapbox-gl/dist/mapbox-gl.css'
 
-mapboxgl.accessToken = import.meta.env.VITE_MAPBOX_TOKEN
+const TOKEN = import.meta.env.VITE_MAPBOX_TOKEN
+if (TOKEN) mapboxgl.accessToken = TOKEN
 
 // The thread drawn as a transit line: its stops in order, joined in the
 // thread's color, on a globe so a line can cross oceans. `active` is the
@@ -16,7 +17,7 @@ export default function LineMap({ chapters, color, active, onStop }) {
   const pts = chapters.map(c => [c.lon, c.lat])
 
   useEffect(() => {
-    if (!mapboxgl.accessToken || !box.current) return
+    if (!TOKEN || !box.current) return
     const m = new mapboxgl.Map({
       container: box.current,
       style: 'mapbox://styles/mapbox/dark-v11',
@@ -59,7 +60,7 @@ export default function LineMap({ chapters, color, active, onStop }) {
     else m.fitBounds(bounds(pts), { padding: 40, duration: 1500 })
   }, [active])
 
-  if (!mapboxgl.accessToken) return null
+  if (!TOKEN) return null
   return <div ref={box} className="tg-map" />
 
   function stops(p, on) {
