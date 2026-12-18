@@ -1,0 +1,68 @@
+{
+  "slug": "lisbon-carnation-quiz",
+  "format": "quiz",
+  "city": "Lisbon",
+  "year": "1974",
+  "title": "The Carnation Revolution",
+  "place": "Largo do Carmo",
+  "question": "In 1974, soldiers ended Portugal’s dictatorship in a day. What did people put in their rifles?",
+  "options": [
+    "White ribbons",
+    "Red carnations",
+    "Olive branches"
+  ],
+  "answer": 1,
+  "answerName": "A restaurant worker handed out the first ones",
+  "explanation": "On April 25, 1974, army officers overthrew the dictatorship that had ruled Portugal for almost 50 years, and almost no shots were fired. Celeste Caeiro, a restaurant worker, handed carnations to the soldiers, and others followed. The prime minister surrendered at the Carmo barracks, on this square.",
+  "kind": "Podcast",
+  "show": "Witness History",
+  "publisher": "BBC World Service",
+  "episode": "Asserting the right to think, speak, and write freely",
+  "minutes": 9,
+  "photo": "lisbon-carnation-quiz-photo.jpg",
+  "fly": "lisbon-carnation-quiz-fly.mp4",
+  "channelImage": "lisbon-carnation-quiz-channel.png",
+  "photoCredit": "",
+  "url": "layeredcity.com/lisbon",
+  "voice": [
+    {
+      "who": "m",
+      "scene": "q",
+      "text": "Lisbon, 1974. Soldiers ended Portugal’s dictatorship in a single day. What did people put in their rifles?"
+    },
+    {
+      "who": "m",
+      "scene": "q2",
+      "text": "White ribbons? Red carnations? Or olive branches?"
+    },
+    {
+      "who": "m",
+      "scene": "r",
+      "text": "The answer: red carnations."
+    },
+    {
+      "who": "m",
+      "scene": "b",
+      "text": "The revolution ended here, at Largo do Carmo, in central Lisbon."
+    },
+    {
+      "who": "f",
+      "scene": "c",
+      "text": "On April 25, 1974, army officers overthrew the dictatorship that had ruled Portugal for almost 50 years, and almost no shots were fired. Celeste Caeiro, a restaurant worker, handed carnations to the soldiers, and others followed. The prime minister surrendered at the Carmo barracks, on this square."
+    },
+    {
+      "who": "m",
+      "scene": "d",
+      "text": "Hear the whole story in a nine-minute episode of Witness History, from the BBC World Service."
+    },
+    {
+      "who": "f",
+      "scene": "e",
+      "text": "Layered City is the guidebook companion for curious travelers in Europe. Find more stories from Lisbon and more than 50 other cities at layeredcity dot com."
+    }
+  ],
+  "speed": {
+    "m": 1.2,
+    "f": 1.1
+  }
+}

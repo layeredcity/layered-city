@@ -1,0 +1,68 @@
+{
+  "slug": "madrid-coup-quiz",
+  "format": "quiz",
+  "city": "Madrid",
+  "year": "1981",
+  "title": "The coup that failed",
+  "place": "Congress of Deputies",
+  "question": "In 1981, armed Civil Guards took Spain’s parliament hostage. What ended the coup?",
+  "options": [
+    "A tank assault",
+    "The king on television",
+    "A general strike"
+  ],
+  "answer": 1,
+  "answerName": "A broadcast just after 1 a.m.",
+  "explanation": "On February 23, 1981, about 200 Civil Guards burst into Spain’s Congress of Deputies during a vote, and their leader fired shots into the ceiling. Spain had been a democracy for only a few years. Just after 1 a.m., King Juan Carlos went on television to back the constitution. The coup collapsed, and the deputies were freed the next day, after 18 hours.",
+  "kind": "Podcast",
+  "show": "Witness History",
+  "publisher": "BBC World Service",
+  "episode": "What it’s like to be held hostage during a failed coup",
+  "minutes": 9,
+  "photo": "madrid-coup-quiz-photo.jpg",
+  "fly": "madrid-coup-quiz-fly.mp4",
+  "channelImage": "madrid-coup-quiz-channel.png",
+  "photoCredit": "",
+  "url": "layeredcity.com/madrid",
+  "voice": [
+    {
+      "who": "m",
+      "scene": "q",
+      "text": "Madrid, 1981. Armed Civil Guards took Spain’s parliament hostage. What ended the coup?"
+    },
+    {
+      "who": "m",
+      "scene": "q2",
+      "text": "A tank assault? The king on television? Or a general strike?"
+    },
+    {
+      "who": "m",
+      "scene": "r",
+      "text": "The answer: the king, on live television."
+    },
+    {
+      "who": "m",
+      "scene": "b",
+      "text": "It happened here, at the Congress of Deputies in Madrid."
+    },
+    {
+      "who": "f",
+      "scene": "c",
+      "text": "On February 23, 1981, about 200 Civil Guards burst into Spain’s Congress of Deputies during a vote, and their leader fired shots into the ceiling. Spain had been a democracy for only a few years. Just after 1 a.m., King Juan Carlos went on television to back the constitution. The coup collapsed, and the deputies were freed the next day, after 18 hours."
+    },
+    {
+      "who": "m",
+      "scene": "d",
+      "text": "Hear the whole story in a nine-minute episode of Witness History, from the BBC World Service."
+    },
+    {
+      "who": "f",
+      "scene": "e",
+      "text": "Layered City is the guidebook companion for curious travelers in Europe. Find more stories from Madrid and more than 50 other cities at layeredcity dot com."
+    }
+  ],
+  "speed": {
+    "m": 1.2,
+    "f": 1.1
+  }
+}
