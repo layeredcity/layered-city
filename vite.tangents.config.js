@@ -9,6 +9,7 @@ import path from 'node:path'
 export default defineConfig({
   root: path.resolve('tangents'),
   base: '/tangents/',
+  envDir: path.resolve('.'),
   plugins: [react()],
   build: { outDir: path.resolve('dist/tangents'), emptyOutDir: true },
   server: { fs: { allow: [path.resolve('.')] } },

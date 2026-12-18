@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState, useCallback } from 'react'
 import { THREADS, SECTIONS, crossingsAt, crossingCount, cover, photo, loadStories, loadNarration } from './data.js'
 import { sentences } from '../../src/utils/sentences.js'
+import LineMap from './LineMap.jsx'
 
 // Routes live in the hash so deep links work on a static host:
 // #/  ·  #/s/<section>  ·  #/t/<thread>[/<chapter>]
@@ -53,7 +54,7 @@ function Img({ p, className, alt = '' }) {
 // ── Home ────────────────────────────────────────────────────────────
 function Home({ player }) {
   const last = recall('tg-last')
-  const cont = THREADS[last?.slug] ? last : { slug: 'van-gogh', seg: 0 }
+  const cont = THREADS[last?.slug] ? last : { slug: 'coffee-world', seg: 0 }
   const t = THREADS[cont.slug]
   const at = cont.seg > 0 ? t.chapters[cont.seg - 1]?.short : 'Start'
   return (
@@ -180,6 +181,7 @@ function Thread({ slug: slugName, chapter, player }) {
         </div>
 
         <h2 className="tg-eyebrow tg-eyebrow--section">The line</h2>
+        <LineMap chapters={t.chapters} color={t.color} active={here ? player.seg - 1 : chapter ?? -1} onStop={i => go(`#/t/${slugName}/${i}`)} />
         <ol className="tg-line">
           {t.chapters.map((c, i) => {
             const isNow = here && player.seg === i + 1
@@ -219,7 +221,7 @@ function Thread({ slug: slugName, chapter, player }) {
                     const on = active === `c${i}-m${j}`
                     return (
                       <a key={id} data-k={`c${i}-m${j}`} className={'tg-media' + (on ? ' tg-media--on' : '')} href={st.url} target="_blank" rel="noreferrer">
-                        {st.cover ? <img src={st.cover} alt="" loading="lazy" /> : <span className="tg-media__ph" />}
+                        {st.cover ? <img src={st.cover} alt="" loading="lazy" /> : <span className="tg-media__ph"><TypeIcon type={st.type} /></span>}
                         <div className="tg-media__text">
                           <div className="tg-media__type">{[label(st.type), st.minutes && `${st.minutes} min`].filter(Boolean).join(' · ')}</div>
                           <div className="tg-media__title">{st.title}</div>
@@ -236,6 +238,16 @@ function Thread({ slug: slugName, chapter, player }) {
       </div>
     </main>
   )
+}
+
+// Shown when a story has no cover image.
+function TypeIcon({ type }) {
+  const p = {
+    podcast: 'M12 3a7 7 0 0 0-7 7v5a2 2 0 0 0 2 2h1v-6H7v-1a5 5 0 0 1 10 0v1h-1v6h1a2 2 0 0 0 2-2v-5a7 7 0 0 0-7-7z',
+    book: 'M5 4h6a2 2 0 0 1 2 2v14a2 2 0 0 0-2-2H5zM19 4h-4a2 2 0 0 0-2 2v14a2 2 0 0 1 2-2h4z',
+    video: 'M8 5l11 7-11 7z',
+  }[type] || 'M8 5l11 7-11 7z'
+  return <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d={p} fill="#9AA1BD" /></svg>
 }
 
 const TYPE_LABEL = { podcast: 'Podcast', video: 'Video', book: 'Book', music: 'Song', movie: 'Film', tv: 'TV', audiotour: 'Audio tour' }

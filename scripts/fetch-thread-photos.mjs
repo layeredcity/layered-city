@@ -16,6 +16,7 @@ const UA = { 'User-Agent': 'LayeredCityBot/1.0 (https://layeredcity.com)' }
 const sleep = ms => new Promise(r => setTimeout(r, ms))
 const strip = s => (s || '').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim()
 const threads = JSON.parse(await fs.readFile('src/data/threads.json', 'utf8'))
+threads.push(...JSON.parse(await fs.readFile('tangents/src/data/world-threads.json', 'utf8').catch(() => '[]')))
 const mapPath = 'src/data/thread-photos.json'
 const photos = JSON.parse(await fs.readFile(mapPath, 'utf8').catch(() => '{}'))
 const files = new Set()

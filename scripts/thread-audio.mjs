@@ -27,6 +27,8 @@ process.on('unhandledRejection', fail); process.on('uncaughtException', fail)
 
 const cfg = JSON.parse(await fs.readFile('data/thread-audio.json', 'utf8'))
 const threads = JSON.parse(await fs.readFile('src/data/threads.json', 'utf8'))
+// Tangents-only threads (tangents/src/data/world-threads.json) are narrated the same way.
+threads.push(...JSON.parse(await fs.readFile('tangents/src/data/world-threads.json', 'utf8').catch(() => '[]')))
 const model = cfg.model || 'eleven_multilingual_v2'
 const GAP = 0.6 // seconds of silence between the title voice and the body voice
 const FADE = 0.06 // seconds faded out at the end of each clip before the next voice
