@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState, useCallback } from 'react'
-import { THREADS, SECTIONS, listTitle, crossingsAt, crossingCount, cover, photo, loadStories, loadNarration } from './data.js'
+import { THREADS, SECTIONS, listTitle, findCover, crossingsAt, crossingCount, cover, photo, loadStories, loadNarration } from './data.js'
 import { sentences } from '../../src/utils/sentences.js'
 import LineMap from './LineMap.jsx'
 
@@ -277,7 +277,7 @@ function Thread({ slug: slugName, chapter, player }) {
                     const on = active === `c${i}-m${j}`
                     return (
                       <a key={id} data-k={`c${i}-m${j}`} className={'tg-media' + (on ? ' tg-media--on' : '')} href={st.url} target="_blank" rel="noreferrer">
-                        {st.cover ? <img src={st.cover} alt="" loading="lazy" /> : <span className="tg-media__ph"><TypeIcon type={st.type} /></span>}
+                        <Cover st={st} />
                         <div className="tg-media__text">
                           <div className="tg-media__type">{[label(st.type), st.minutes && `${st.minutes} min`].filter(Boolean).join(' · ')}</div>
                           <div className="tg-media__title">{st.title}</div>
@@ -294,6 +294,60 @@ function Thread({ slug: slugName, chapter, player }) {
       </div>
     </main>
   )
+}
+
+// A story's thumbnail, built the same way as Layered City's so the same
+// animations apply (see story-icons.css): a book in a cover that swings open,
+// a film in a case with a disc, a record in its sleeve, a podcast square that
+// tilts, a video channel in a circle with a ring, a tour photo in a stack.
+function Cover({ st }) {
+  const [found, setFound] = useState(null)
+  const [failed, setFailed] = useState(false)
+  useEffect(() => { let on = true; findCover(st).then(u => on && u && setFound(u)); return () => { on = false } }, [st])
+  const t = st.type
+  const portrait = t === 'book' || t === 'movie' || t === 'tv'
+  const own = st.cover || (portrait || t === 'music' || t === 'audiotour' ? found : null)
+  const chan = st.channel || (t === 'podcast' || t === 'video' ? found : null)
+  // Podcasts and videos show their channel's icon; everything else its own cover.
+  const src = failed ? null : (t === 'podcast' || t === 'video') ? (chan || own) : (own || chan)
+  const img = cls => <img className={cls} src={src} alt="" loading="lazy" onError={() => setFailed(true)} />
+  const ph = cls => <span className={'story-item__icon--placeholder ' + cls} style={t === 'video' ? { borderRadius: '50%' } : t === 'podcast' ? { borderRadius: 4 } : undefined}><TypeIcon type={t} /></span>
+  if (t === 'book') return (
+    <span className="story-item__icon-book">
+      <span className="story-item__icon-book__pages" aria-hidden="true" />
+      <span className="story-item__icon-book__cover">{src ? img('story-item__icon-poster story-item__icon-poster--book') : ph('story-item__icon--placeholder-poster story-item__icon-poster--book')}</span>
+    </span>
+  )
+  if (t === 'movie' || t === 'tv') return (
+    <span className="story-item__icon-case">
+      <span className="story-item__icon-case__disc" aria-hidden="true" />
+      {src ? img('story-item__icon-poster') : ph('story-item__icon--placeholder-poster')}
+    </span>
+  )
+  if (t === 'music') return src ? (
+    <span className="story-item__icon-record">
+      <span className="story-item__icon-record__vinyl" aria-hidden="true" />
+      {img('story-item__icon-album')}
+    </span>
+  ) : ph('')
+  if (t === 'audiotour') return (
+    <span className="story-item__icon-tourstack">
+      <span className="story-item__icon-tourstack__back story-item__icon-tourstack__back--2" aria-hidden="true" />
+      <span className="story-item__icon-tourstack__back story-item__icon-tourstack__back--1" aria-hidden="true" />
+      <span className="story-item__icon-tourwrap">
+        {src ? img('story-item__icon-tour') : <span className="story-item__icon-tour story-item__icon-tour--placeholder"><TypeIcon type={t} /></span>}
+        <span className="story-item__icon-tourwrap__flash" aria-hidden="true" />
+      </span>
+    </span>
+  )
+  if (t === 'video') return (
+    <span className="story-item__icon-reel">
+      {src ? img('story-item__icon-video') : ph('')}
+      <span className="story-item__icon-reel__ring" aria-hidden="true" />
+      <span className="story-item__icon-reel__play" aria-hidden="true" />
+    </span>
+  )
+  return <span className="story-item__icon-viz">{src ? img('story-item__icon-podcast') : ph('')}</span>
 }
 
 // Shown when a story has no cover image.
@@ -313,7 +367,7 @@ function Change({ slug: o }) {
   const t = THREADS[o]
   return (
     <a className="tg-change" href={`#/t/${o}`}>
-      <span className="tg-change__dot" style={{ background: t.color }} />Change for {t.title}
+      <span className="tg-change__dot" style={{ background: t.color }} />Change for {listTitle(t)}
     </a>
   )
 }

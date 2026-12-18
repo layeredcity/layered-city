@@ -1,0 +1,233 @@
+/* Cover thumbnails and their hover animations, copied from Layered City
+   (src/App.css, the .story-item__icon rules) so both apps move the same way:
+   books swing open, films slide out a disc, records slide out vinyl,
+   podcasts tilt, video channels sweep a ring, and tour photos flash.
+   Layered City's ".story-item:hover" and ".is-described" (the narrator is
+   describing it) become ".tg-media:hover" and ".tg-media--on" here. */
+.tg-media { --border: #222B57; --ink-light: #9AA1BD; }
+.story-item__icon-podcast { width: 64px; height: 64px; border-radius: 4px; object-fit: cover; flex-shrink: 0; background: var(--border); box-shadow: 0 2px 8px rgba(0,0,0,0.2); }
+.story-item__icon-video { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; flex-shrink: 0; background: var(--border); border: 2px solid white; box-shadow: 0 2px 8px rgba(0,0,0,0.2); }
+.story-item__icon-album { width: 64px; height: 64px; border-radius: 2px; object-fit: cover; flex-shrink: 0; background: var(--border); box-shadow: 0 2px 8px rgba(0,0,0,0.2); }
+/* Audio-tour covers are landscape (VoiceMap art), so a wide thumbnail. */
+.story-item__icon-tour { width: 54px; height: 36px; border-radius: 4px; object-fit: cover; flex-shrink: 0; background: var(--border); box-shadow: 0 2px 8px rgba(0,0,0,0.2); }
+.story-item__icon-tour--placeholder { display: flex; align-items: center; justify-content: center; }
+/* Tour cover: a haphazard little stack of Polaroids — a few blank ones tilted
+   behind the real photo on top. On hover the whole stack grows, tilts, and
+   lifts; the top photo fires a camera flash, then slowly develops. */
+.story-item__icon-tourstack {
+  position: relative; display: inline-block; line-height: 0; flex-shrink: 0;
+  transform-origin: center;
+  transition: transform 0.4s cubic-bezier(.2,.7,.2,1);
+}
+/* Blank photos hidden directly behind the top one at rest (so you see a single
+   photo), then fanning out to their own angles on hover. */
+.story-item__icon-tourstack__back {
+  position: absolute; inset: 0; background: #fff; border-radius: 2px;
+  box-shadow: none;
+  transition: transform 0.45s cubic-bezier(.2,.7,.2,1), box-shadow 0.45s ease;
+}
+.tg-media:hover .story-item__icon-tourstack__back,
+.tg-media.tg-media--on .story-item__icon-tourstack__back,
+.story-item__icon-tourstack:hover .story-item__icon-tourstack__back { box-shadow: 0 1px 4px rgba(0,0,0,0.22); }
+.tg-media:hover .story-item__icon-tourstack__back--1,
+.tg-media.tg-media--on .story-item__icon-tourstack__back--1,
+.story-item__icon-tourstack:hover .story-item__icon-tourstack__back--1 { transform: rotate(3deg) translate(2px, 1px); }
+.tg-media:hover .story-item__icon-tourstack__back--2,
+.tg-media.tg-media--on .story-item__icon-tourstack__back--2,
+.story-item__icon-tourstack:hover .story-item__icon-tourstack__back--2 { transform: rotate(-4.5deg) translate(-3px, 2px); }
+/* The top photo: white Polaroid frame, clips its image + flash. */
+.story-item__icon-tourwrap {
+  position: relative; display: inline-block; line-height: 0;
+  border: 5px solid #fff; border-radius: 2px; overflow: hidden;
+  box-shadow: 0 1px 5px rgba(0,0,0,0.22);
+  transition: box-shadow 0.4s ease;
+}
+.story-item__icon-tourwrap .story-item__icon-tour { display: block; box-shadow: none; border-radius: 0; }
+.story-item__icon-tourwrap__flash { position: absolute; inset: 0; background: #fff; opacity: 0; pointer-events: none; }
+.tg-media:hover .story-item__icon-tourstack,
+.tg-media.tg-media--on .story-item__icon-tourstack,
+.story-item__icon-tourstack:hover { transform: scale(1.08) rotate(-2.5deg); z-index: 3; }
+.tg-media:hover .story-item__icon-tourwrap,
+.tg-media.tg-media--on .story-item__icon-tourwrap,
+.story-item__icon-tourstack:hover .story-item__icon-tourwrap { box-shadow: 0 10px 24px rgba(0,0,0,0.32); }
+.tg-media:hover .story-item__icon-tourwrap .story-item__icon-tour,
+.tg-media.tg-media--on .story-item__icon-tourwrap .story-item__icon-tour,
+.story-item__icon-tourstack:hover .story-item__icon-tourwrap .story-item__icon-tour { animation: tour-develop 4.2s cubic-bezier(.2,.7,.2,1); }
+.tg-media:hover .story-item__icon-tourwrap__flash,
+.tg-media.tg-media--on .story-item__icon-tourwrap__flash,
+.story-item__icon-tourstack:hover .story-item__icon-tourwrap__flash { animation: tour-flash 1.2s ease-out; }
+@keyframes tour-flash { 0% { opacity: 0; } 4% { opacity: 0.92; } 24% { opacity: 0; } 100% { opacity: 0; } }
+@keyframes tour-develop { 0%, 8% { filter: brightness(1.9) contrast(0.3) saturate(0.1); } 100% { filter: none; } }
+@media (prefers-reduced-motion: reduce) {
+  .tg-media:hover .story-item__icon-tourstack,
+.tg-media.tg-media--on .story-item__icon-tourstack,
+.story-item__icon-tourstack:hover,
+.tg-media:hover .story-item__icon-tourstack__back,
+.tg-media.tg-media--on .story-item__icon-tourstack__back,
+.story-item__icon-tourstack:hover .story-item__icon-tourstack__back { transform: none; }
+  .tg-media:hover .story-item__icon-tourwrap .story-item__icon-tour,
+.tg-media.tg-media--on .story-item__icon-tourwrap .story-item__icon-tour,
+.story-item__icon-tourstack:hover .story-item__icon-tourwrap .story-item__icon-tour,
+.tg-media:hover .story-item__icon-tourwrap__flash,
+.tg-media.tg-media--on .story-item__icon-tourwrap__flash,
+.story-item__icon-tourstack:hover .story-item__icon-tourwrap__flash { animation: none; }
+}
+/* Music: album cover is a record sleeve; a vinyl disc slides out on hover. */
+.story-item__icon-record { position: relative; display: inline-block; line-height: 0; flex-shrink: 0; perspective: 700px; }
+.story-item__icon-record__vinyl {
+  position: absolute; top: 0; left: 0; width: 64px; height: 64px; border-radius: 50%; z-index: 0;
+  background:
+    radial-gradient(circle at 50% 50%, #0d0d0d 0 3%, rgba(0,0,0,0) 3.4%),
+    radial-gradient(circle at 50% 50%, #c2410c 0 21%, rgba(0,0,0,0) 21.4%),
+    repeating-radial-gradient(circle at 50% 50%, rgba(255,255,255,0.11) 0 1px, rgba(0,0,0,0) 1px 3px),
+    radial-gradient(circle at 38% 32%, #3a3a3a 0%, #141414 55%, #000 100%);
+  /* No shadow at rest — it would blur past the sleeve edges while hidden.
+     The shadow fades in (offset right, where the disc emerges) on hover. */
+  box-shadow: 0 0 0 rgba(0,0,0,0);
+  transform: translateX(0) rotate(0deg);
+  transition: transform 0.55s cubic-bezier(.2,.7,.2,1), box-shadow 0.4s ease;
+  will-change: transform;
+}
+.story-item__icon-record .story-item__icon-album {
+  position: relative; z-index: 1; transform-origin: left center;
+  transition: transform 0.55s cubic-bezier(.2,.7,.2,1), box-shadow 0.55s ease;
+}
+.tg-media:hover .story-item__icon-record__vinyl,
+.tg-media.tg-media--on .story-item__icon-record__vinyl,
+.story-item__icon-record:hover .story-item__icon-record__vinyl { transform: translateX(8px) rotate(22deg); box-shadow: 4px 0 9px rgba(0,0,0,0.2); }
+.tg-media:hover .story-item__icon-record .story-item__icon-album,
+.tg-media.tg-media--on .story-item__icon-record .story-item__icon-album,
+.story-item__icon-record:hover .story-item__icon-album { transform: translateX(-8px) rotateY(-20deg); box-shadow: 4px 3px 14px rgba(0,0,0,0.3); }
+/* Podcast: the cover tile tilts on hover. */
+.story-item__icon-viz { position: relative; display: inline-block; line-height: 0; flex-shrink: 0; perspective: 340px; }
+.story-item__icon-viz > :first-child { transition: transform 0.4s cubic-bezier(.2,.7,.2,1), box-shadow 0.4s ease; transform-origin: center center; }
+.tg-media:hover .story-item__icon-viz > :first-child,
+.tg-media.tg-media--on .story-item__icon-viz > :first-child,
+.story-item__icon-viz:hover > :first-child { transform: rotateY(32deg); box-shadow: -4px 3px 12px rgba(0,0,0,0.28); }
+.story-item__icon-poster { width: 60px; height: 90px; border-radius: 2px; object-fit: cover; flex-shrink: 0; background: var(--border); box-shadow: 0 2px 8px rgba(0,0,0,0.2); }
+.story-item__icon--placeholder { background: var(--border); display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 600; color: var(--ink-light); flex-shrink: 0; width: 64px; height: 64px; }
+.story-item__icon--placeholder-poster { width: 60px; height: 90px; border-radius: 2px; font-size: 11px; letter-spacing: 0.03em; box-shadow: 0 2px 8px rgba(0,0,0,0.2); }
+/* Songs with no album art show the music-note glyph instead of a text label. */
+.story-item__icon--placeholder-glyph { display: flex; opacity: 0.5; }
+.story-item__icon--placeholder-glyph svg { width: 26px; height: 26px; display: block; }
+/* Video: a royal-blue ring sweeps once around the round channel avatar, like a
+   progress bar filling, and a small play button pops in at the lower right. */
+@property --reel-sweep { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
+.story-item__icon-reel { position: relative; display: inline-block; line-height: 0; flex-shrink: 0; border-radius: 50%; }
+.story-item__icon-reel > :first-child { transition: transform 0.45s cubic-bezier(.2,.7,.2,1); }
+.story-item__icon-reel__ring {
+  position: absolute; inset: -5px; border-radius: 50%; pointer-events: none;
+  --reel-sweep: 0deg;
+  background: conic-gradient(from 0deg, #153B8F var(--reel-sweep), transparent 0);
+  -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 3px), #000 calc(100% - 2.5px));
+  mask: radial-gradient(farthest-side, transparent calc(100% - 3px), #000 calc(100% - 2.5px));
+  opacity: 0; transition: opacity 0.2s ease, --reel-sweep 0s 0.2s;
+}
+.story-item__icon-reel__play {
+  position: absolute; right: -2px; bottom: -2px; width: 22px; height: 22px; border-radius: 50%;
+  background: #153B8F; border: 2px solid #fff; box-shadow: 0 1px 4px rgba(0,0,0,0.25);
+  transform: scale(0); opacity: 0;
+  transition: transform 0.3s cubic-bezier(.3,1.6,.5,1), opacity 0.15s ease;
+}
+.story-item__icon-reel__play::after {
+  content: ''; position: absolute; top: 50%; left: 50%; margin: -4px 0 0 -2px;
+  border-style: solid; border-width: 4px 0 4px 7px; border-color: transparent transparent transparent #fff;
+}
+.tg-media:hover .story-item__icon-reel > :first-child,
+.tg-media.tg-media--on .story-item__icon-reel > :first-child,
+.story-item__icon-reel:hover > :first-child { transform: scale(1.04); }
+.tg-media:hover .story-item__icon-reel__ring,
+.tg-media.tg-media--on .story-item__icon-reel__ring,
+.story-item__icon-reel:hover .story-item__icon-reel__ring { opacity: 1; --reel-sweep: 360deg; transition: opacity 0.15s ease, --reel-sweep 1.3s cubic-bezier(.45,.05,.3,1); }
+.tg-media:hover .story-item__icon-reel__play,
+.tg-media.tg-media--on .story-item__icon-reel__play,
+.story-item__icon-reel:hover .story-item__icon-reel__play { transform: scale(1); opacity: 1; transition-delay: 0.9s; }
+@media (prefers-reduced-motion: reduce) {
+  .story-item__icon-reel__ring, .story-item__icon-reel__play { transition: opacity 0.2s ease !important; }
+  .tg-media:hover .story-item__icon-reel > :first-child,
+  .tg-media.tg-media--on .story-item__icon-reel > :first-child,
+  .story-item__icon-reel:hover > :first-child { transform: none; }
+}
+/* Movie/TV: poster is a DVD/Blu-ray case; a shiny disc slides out on hover. */
+.story-item__icon-case { position: relative; display: inline-block; line-height: 0; flex-shrink: 0; perspective: 680px; --case-slide: -10px; }
+.story-item__icon-case .story-item__icon-poster,
+.story-item__icon-case .story-item__icon--placeholder-poster {
+  position: relative; z-index: 1; transform-origin: left center;
+  transition: transform 0.55s cubic-bezier(.2,.7,.2,1), box-shadow 0.55s ease;
+}
+.story-item__icon-case__disc {
+  position: absolute; top: 50%; left: 0; width: 60px; height: 60px; margin-top: -30px; border-radius: 50%; z-index: 0; overflow: hidden;
+  background:
+    radial-gradient(circle closest-side at 50% 50%, transparent 0 4.6%, rgba(150,158,170,0.6) 5% 5.6%, transparent 6%),
+    radial-gradient(circle closest-side at 50% 50%, #eaeef3 0 9%, transparent 9.5%),
+    radial-gradient(circle closest-side at 50% 50%, transparent 0 9.5%, #ccd2da 10% 14%, transparent 14.5%),
+    radial-gradient(circle closest-side at 50% 50%, transparent 0 14.5%, rgba(36,39,45,0.5) 15% 24%, transparent 24.5%),
+    repeating-radial-gradient(circle closest-side at 50% 50%, rgba(255,255,255,0.12) 0 1px, transparent 1px 3px),
+    radial-gradient(circle closest-side at 50% 50%, #f2f5f9 0%, #e0e6ee 55%, #c6cedb 90%, #b0b9c6 97%, #9aa2b0 100%);
+  box-shadow: 0 0 0 rgba(0,0,0,0);
+  transform: translateX(0);
+  transition: transform 0.55s cubic-bezier(.2,.7,.2,1), box-shadow 0.4s ease;
+  will-change: transform;
+}
+/* Rotating iridescent sheen — the DVD shimmer — over the data area only. */
+.story-item__icon-case__disc::before {
+  content: ''; position: absolute; inset: 0; border-radius: 50%; pointer-events: none;
+  background: conic-gradient(from 0deg at 50% 50%,
+    rgba(90,200,255,0.34), rgba(255,120,220,0.34), rgba(255,235,140,0.34),
+    rgba(140,255,180,0.34), rgba(120,150,255,0.34), rgba(90,200,255,0.34));
+  -webkit-mask: radial-gradient(circle closest-side at 50% 50%, transparent 0 24%, #000 26% 100%);
+  mask: radial-gradient(circle closest-side at 50% 50%, transparent 0 24%, #000 26% 100%);
+}
+.tg-media:hover .story-item__icon-case__disc,
+.tg-media.tg-media--on .story-item__icon-case__disc,
+.story-item__icon-case:hover .story-item__icon-case__disc { transform: translateX(12px); box-shadow: 0 1px 3px rgba(0,0,0,0.22); }
+.tg-media:hover .story-item__icon-case__disc::before,
+.tg-media.tg-media--on .story-item__icon-case__disc::before,
+.story-item__icon-case:hover .story-item__icon-case__disc::before { animation: discShimmer 2.6s linear infinite; }
+@keyframes discShimmer { to { transform: rotate(1turn); } }
+.tg-media:hover .story-item__icon-case .story-item__icon-poster,
+.tg-media.tg-media--on .story-item__icon-case .story-item__icon-poster,
+.tg-media:hover .story-item__icon-case .story-item__icon--placeholder-poster,
+.tg-media.tg-media--on .story-item__icon-case .story-item__icon--placeholder-poster,
+.story-item__icon-case:hover .story-item__icon-poster,
+.story-item__icon-case:hover .story-item__icon--placeholder-poster { transform: translateX(var(--case-slide)) rotateY(-34deg); box-shadow: 4px 3px 14px rgba(0,0,0,0.3); }
+/* Books get a faux binding on the left edge + asymmetric corner rounding.
+   Slightly wider than the 2:3 poster box so covers crop less on the sides. */
+.story-item__icon-poster--book { width: 64px; height: 88px; border-radius: 1px 3px 3px 1px; }
+/* The book is a 3D scene: a cover layer that opens over a pages layer. */
+.story-item__icon-book { position: relative; display: inline-block; line-height: 0; flex-shrink: 0; perspective: 520px; }
+/* Interior pages, revealed as the cover swings open. Vertical striations
+   read as the stacked page edges of a book fanning open. */
+.story-item__icon-book__pages {
+  position: absolute; inset: 0; border-radius: 1px 3px 3px 1px;
+  background:
+    repeating-linear-gradient(to right, rgba(150,130,95,0.09) 0, rgba(150,130,95,0.09) 1px, transparent 1px, transparent 3px),
+    linear-gradient(to right, #f6efe0 0%, #fffdf7 60%, #f4edde 100%);
+  box-shadow: inset -2px 0 2px rgba(0,0,0,0.06), inset 1px 0 2px rgba(0,0,0,0.07);
+  /* Tilt the page block so its fore-edge leans toward the viewer: perspective
+     then renders the front pages taller and the ones near the spine shorter. */
+  transform-origin: left center; transform: rotateY(-14deg);
+  opacity: 0; transition: opacity 0.25s ease;
+}
+.tg-media:hover .story-item__icon-book__pages,
+.tg-media.tg-media--on .story-item__icon-book__pages,
+.story-item__icon-book:hover .story-item__icon-book__pages { opacity: 1; }
+/* The cover: rotates around the spine (left edge) on hover. */
+.story-item__icon-book__cover {
+  position: relative; display: inline-block; line-height: 0;
+  transform-origin: left center; transform: rotateY(0deg); will-change: transform;
+  transition: transform 0.5s cubic-bezier(.2,.7,.2,1);
+}
+.tg-media:hover .story-item__icon-book__cover,
+.tg-media.tg-media--on .story-item__icon-book__cover,
+.story-item__icon-book:hover .story-item__icon-book__cover { transform: rotateY(-40deg); }
+/* Binding lines live on the cover so they swing with it. */
+.story-item__icon-book__cover::before,
+.story-item__icon-book__cover::after { content: ''; position: absolute; top: 0; bottom: 0; width: 1px; pointer-events: none; z-index: 1; }
+.story-item__icon-book__cover::before { left: 2px; background: rgba(0,0,0,0.08); }
+.story-item__icon-book__cover::after { left: 3px; background: rgba(255,255,255,0.23); }
+/* Deepen + throw the cover's shadow as it lifts. */
+.story-item__icon-book__cover .story-item__icon-poster--book { transition: box-shadow 0.5s ease; }
+.tg-media:hover .story-item__icon-poster--book,
+.tg-media.tg-media--on .story-item__icon-poster--book,
+.story-item__icon-book:hover .story-item__icon-poster--book { box-shadow: 4px 3px 14px rgba(0,0,0,0.32); }
