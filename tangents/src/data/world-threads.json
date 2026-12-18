@@ -239,5 +239,250 @@
    }
   ],
   "replaces": "coffeehouses"
+ },
+ {
+  "slug": "film-world",
+  "replaces": "film",
+  "kind": "Books, film, and ideas",
+  "title": "Film cities",
+  "dates": "Lyon to Seoul",
+  "intro": [
+   "Cinema began in Lyon in 1895, with a short film of workers leaving a factory. Within twenty years, studios were opening from Los Angeles to Bombay, and every country that made films gave them a shape of its own.",
+   "This thread follows film around the world, from Lyon to Seoul, with a film or two to watch at every stop."
+  ],
+  "image": "Fontaine Trevi - Rome.jpg",
+  "chapters": [
+   {
+    "city": "Lyon",
+    "place": "Monplaisir, Lyon",
+    "when": "1895",
+    "heading": "The first film",
+    "short": "The first film",
+    "lat": 45.7454,
+    "lon": 4.8697,
+    "zoom": 14,
+    "text": "The story begins in Lyon, a large city on the Rhône in southeast France. Antoine Lumière ran a factory there that made photographic plates, and his sons, Auguste and Louis, worked in the business. In 1894 they set out to build a machine for moving pictures. Their Cinématographe was a camera, a printer, and a projector in one, and it was light enough to carry. In March 1895 they filmed the workers streaming out of the factory gates for their lunch break. The film lasts 46 seconds. That December, they showed it with nine others to a paying audience in the basement of a Paris café, and cinema as a public show was born. The shed where they shot it still stands, and the family villa next to it is now the Institut Lumière, a film museum.",
+    "stories": [
+     "7Teipu7zUeZQPFH7TBPpv",
+     "49QBvG9mkxrmY8igS7aMXk",
+     "72RbNqo2P4oXpkMJEoq7Zy"
+    ],
+    "mediaNote": {
+     "lead": "Here are three ways to see where it started.",
+     "items": [
+      "The first film itself takes less than a minute to watch.",
+      "A podcast episode tells the story of the two brothers and their father’s factory.",
+      "And Lumière!, a feature-length selection of more than a hundred of their short films, shows how quickly they learned to frame a shot."
+     ]
+    },
+    "image": "Hangar du Premier-Film (Lyon) décembre 2023.JPG"
+   },
+   {
+    "city": "Los Angeles",
+    "place": "Sunset Boulevard and Gower Street, Hollywood",
+    "when": "1911–1927",
+    "heading": "The studio town",
+    "short": "Hollywood",
+    "lat": 34.0979,
+    "lon": -118.3222,
+    "zoom": 12,
+    "text": "Twenty years later, the center of film had moved to California. American companies went west to Los Angeles for its sunshine, its cheap land, and its mix of desert, mountains, and sea. On October 27, 1911, the Nestor company opened the first film studio in Hollywood, then a quiet suburb, in an old tavern at the corner of Sunset Boulevard and Gower Street. Within a few years the big studios followed, and the name of the suburb came to stand for the whole American film industry. Many of the studio founders were Jewish immigrants from Central and Eastern Europe, who had started out running cinemas in East Coast cities. After the First World War, their films filled cinemas around the world. In 1927 The Jazz Singer brought spoken dialogue to a feature film, and the silent era began to end.",
+    "stories": [
+     "w-empire-of-their-own",
+     "w-singin-in-the-rain"
+    ],
+    "mediaNote": {
+     "lead": "Here are two ways into early Hollywood.",
+     "items": [
+      "Neal Gabler’s An Empire of Their Own tells how a handful of immigrants built the Hollywood studios.",
+      "And Singin’ in the Rain is a comedy about a silent film studio struggling with the arrival of sound."
+     ]
+    },
+    "image": "Nestor Studios, exterior (00013623).jpg"
+   },
+   {
+    "city": "Mumbai",
+    "place": "Coronation Cinema, Girgaon, Mumbai",
+    "when": "1896–1913",
+    "heading": "India’s first feature",
+    "short": "Bombay",
+    "lat": 18.9565,
+    "lon": 72.8166,
+    "zoom": 12,
+    "text": "Film reached India almost at once. In July 1896, only months after Paris, the Lumière brothers’ films were shown in Bombay, now Mumbai. Dadasaheb Phalke, a printer and photographer, decided to make Indian films after seeing a film about the life of Christ in 1911. He pawned his furniture and his family’s jewelry to finish his first feature, Raja Harishchandra, the story of a legendary king who never told a lie. It opened at the Coronation Cinema in Girgaon, a crowded Bombay neighborhood, on May 3, 1913. No woman would play the queen, so the part went to a young man who worked as a cook in a restaurant. Bombay became the home of Hindi-language film, later nicknamed Bollywood, and India now makes more films than any other country.",
+    "stories": [
+     "w-harishchandrachi-factory",
+     "w-sholay"
+    ],
+    "mediaNote": {
+     "lead": "Here are two ways into Indian film.",
+     "items": [
+      "Harishchandrachi Factory is a gentle comedy about Phalke and his family making that first film.",
+      "And Sholay, from 1975, is the Bombay action film that many Indians still know by heart."
+     ]
+    }
+   },
+   {
+    "city": "Potsdam",
+    "place": "Babelsberg Studio, Potsdam",
+    "when": "1917–1933",
+    "heading": "Metropolis",
+    "short": "Metropolis",
+    "shortPlace": "Babelsberg",
+    "lat": 52.3858,
+    "lon": 13.119,
+    "zoom": 11,
+    "text": "In Europe, the most ambitious studio was in Germany. UFA was founded in 1917 to make films for the German war effort, and it built its studios at Babelsberg, on the edge of Potsdam, near Berlin. In the 1920s its directors made some of the most daring films in the world. Fritz Lang’s Metropolis, from 1927, imagines a city of the future where workers toil underground while the rich live in towers. It took well over a year to film and almost ruined the studio. After the Nazis came to power in 1933, many of UFA’s directors and actors left, and Lang and others went on to Hollywood.",
+    "stories": [
+     "w-metropolis",
+     "w-caligari"
+    ],
+    "mediaNote": {
+     "lead": "Here are two films from Germany’s great silent years.",
+     "items": [
+      "Metropolis is Fritz Lang’s vision of a city split between workers and the rich.",
+      "And The Cabinet of Dr. Caligari, from 1920, is a nightmare told through crooked, painted sets."
+     ]
+    },
+    "image": "Potsdam-Babelsberg „gläsernes Filmatelier“.jpg"
+   },
+   {
+    "city": "Rome",
+    "place": "Porta Portese, Rome",
+    "when": "1945–1951",
+    "heading": "Neorealism",
+    "short": "Neorealism",
+    "lat": 41.884,
+    "lon": 12.47,
+    "zoom": 14,
+    "text": "Within forty years, film had become an industry, and dictators knew its power. In 1937, Mussolini opened Cinecittà, a huge film studio outside Rome, to make Italian films for the Fascist state. After the war, it was being used as a refugee camp. Italian directors had little money and no studio, so they filmed in the ruined streets, often with people who had never acted. The style became known as neorealism. In Bicycle Thieves, from 1948, Vittorio De Sica follows a poor man and his son as they search Rome for his stolen bicycle, which he needs for his job. The lead was played by a factory worker.",
+    "image": "Porta Portese 28 09 2019.jpg",
+    "stories": [
+     "3MMe5Ih7K1jP4q1YYssL6e",
+     "3ZW2ZyUTM28sdzJuqtN2d3"
+    ],
+    "mediaNote": {
+     "lead": "Here are two neorealist films to watch.",
+     "items": [
+      "Bicycle Thieves follows a father and son through postwar Rome.",
+      "Paisà, by Roberto Rossellini, tells the story of Italy’s liberation in six episodes, including one in Florence."
+     ]
+    }
+   },
+   {
+    "city": "Tokyo",
+    "place": "Tokyo",
+    "when": "1950–1954",
+    "heading": "Japan’s golden age",
+    "short": "Kurosawa",
+    "lat": 35.6812,
+    "lon": 139.7671,
+    "zoom": 10,
+    "text": "A few years later, films from Japan reached the West just as suddenly. In 1951, Rashomon, by Akira Kurosawa, won the top prize at the Venice Film Festival. It tells the story of a crime from four points of view, each different from the others, and European audiences had seen nothing like it. Two years later, Yasujirō Ozu made Tokyo Story, about an elderly couple who visit their busy grown-up children in Tokyo and are politely neglected. In 1954 Kurosawa made Seven Samurai, which Hollywood later remade as a western, The Magnificent Seven.",
+    "stories": [
+     "w-tokyo-story",
+     "w-rashomon"
+    ],
+    "mediaNote": {
+     "lead": "Here are two Japanese films that changed how the world saw cinema.",
+     "items": [
+      "Tokyo Story is Ozu’s quiet film about parents and children.",
+      "And Rashomon is Kurosawa’s story of one crime and four versions of the truth."
+     ]
+    },
+    "image": "Tokyo Monogatari 1953.jpg"
+   },
+   {
+    "city": "Paris",
+    "place": "Champs-Élysées, Paris",
+    "when": "1959–1960",
+    "heading": "The New Wave",
+    "short": "The New Wave",
+    "lat": 48.87,
+    "lon": 2.307,
+    "zoom": 14,
+    "stories": [
+     "awebhhZjyi3meN9Iqnf8n",
+     "4ZUjqbytLASJeq0eI2WxoV"
+    ],
+    "mediaNote": {
+     "lead": "Here are two films that started the New Wave.",
+     "items": [
+      "The 400 Blows is Truffaut’s semi-autobiographical film about a boy adrift in Paris.",
+      "And Breathless is Godard’s jump-cut story of a crook and a student on the Champs-Élysées."
+     ]
+    },
+    "image": "Auto's op de Champs-Elysées, met op de achtergrond de verlichte showroom van Cit, Bestanddeelnr 191-0378.jpg",
+    "text": "Back in Paris, a group of young critics at a magazine called Cahiers du cinéma watched films from Hollywood to Tokyo, and decided they could make better ones themselves. They used light cameras, real streets, and small budgets. In 1959, François Truffaut, aged twenty-seven, made The 400 Blows, about a neglected Paris boy drifting into trouble, and won the prize for best director at Cannes. A year later, Jean-Luc Godard made Breathless, about a small-time crook and an American student who sells newspapers on the Champs-Élysées. Its jumpy editing broke all the rules. The movement became known as the New Wave."
+   },
+   {
+    "city": "Hong Kong",
+    "place": "Movietown, Clearwater Bay, Hong Kong",
+    "when": "1961–1973",
+    "heading": "Kung fu",
+    "short": "Bruce Lee",
+    "lat": 22.302,
+    "lon": 114.274,
+    "zoom": 10,
+    "text": "In Hong Kong, the Shaw Brothers studio opened Movietown at Clearwater Bay in 1961. It was modeled on the Hollywood studio lots, and it made films around the clock. In 1970 two of its executives left to start a rival studio, Golden Harvest. They signed Bruce Lee, a martial artist who had grown up in Hong Kong and worked in American television. His films made kung fu popular around the world. Enter the Dragon, made with the Hollywood studio Warner Bros., was his biggest, but Lee died in July 1973, aged thirty-two, a few weeks before it opened. Hong Kong went on to make action films that Hollywood copied, and later the moody, romantic films of Wong Kar-wai.",
+    "stories": [
+     "w-enter-the-dragon",
+     "w-in-the-mood"
+    ],
+    "mediaNote": {
+     "lead": "Here are two sides of Hong Kong film.",
+     "items": [
+      "Enter the Dragon is the film that made Bruce Lee a world star.",
+      "And In the Mood for Love is Wong Kar-wai’s story of two neighbors in 1960s Hong Kong."
+     ]
+    },
+    "image": "Avenue of Stars Hong Kong Bruce Lee Statue.jpg"
+   },
+   {
+    "city": "Lagos",
+    "place": "Lagos",
+    "when": "Since 1992",
+    "heading": "Straight to video",
+    "short": "Nollywood",
+    "lat": 6.4541,
+    "lon": 3.3947,
+    "zoom": 10,
+    "text": "In Nigeria, a new kind of film industry grew out of a pile of blank tapes. In 1992 Kenneth Nnebue, an electronics trader, had more video cassettes than he could sell. He used them to make Living in Bondage, about a man who joins a secret cult and sacrifices his wife for wealth. It went straight to tape, skipping cinemas entirely, and it sold hundreds of thousands of copies. Hundreds of producers followed, shooting fast and cheaply on video, often in a few weeks. The industry became known as Nollywood, with Lagos, the country’s largest city, at its center. Today it releases more films each year than Hollywood, second only to India’s.",
+    "stories": [
+     "w-nollywood-babylon",
+     "w-bondage-breaking-free"
+    ],
+    "mediaNote": {
+     "lead": "Here are two ways into Nollywood.",
+     "items": [
+      "Nollywood Babylon is a documentary about the busy, chaotic world of Lagos filmmaking.",
+      "And Living in Bondage: Breaking Free is the glossy 2019 sequel to the film that started it all."
+     ]
+    },
+    "image": "Nollywood BTS 73.jpg"
+   },
+   {
+    "city": "Seoul",
+    "place": "Seoul",
+    "when": "1990s–2020",
+    "heading": "Parasite",
+    "short": "Parasite",
+    "lat": 37.5665,
+    "lon": 126.978,
+    "zoom": 10,
+    "text": "The thread ends in Seoul. South Korea’s film industry grew quickly after military rule ended in the late 1980s and film censorship was struck down in the 1990s. Its directors mixed genres freely, turning thrillers into comedies and back again. In 2019, Bong Joon-ho’s Parasite, about a poor family who talk their way into jobs with a rich one, won the top prize at Cannes. A few months later it became the first film not in English to win the Oscar for best picture. Its poor family lives in a banjiha, a half-basement apartment, and the film made those homes a symbol of inequality in Seoul.",
+    "stories": [
+     "w-parasite",
+     "w-memories-of-murder"
+    ],
+    "mediaNote": {
+     "lead": "Here are two films by Bong Joon-ho.",
+     "items": [
+      "Parasite is the comedy-thriller that won Cannes and the Oscars.",
+      "And Memories of Murder is his earlier film about detectives hunting a serial killer in the 1980s countryside."
+     ]
+    }
+   }
+  ]
  }
 ]

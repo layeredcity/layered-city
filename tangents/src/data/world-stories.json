@@ -1,21 +1,209 @@
 {
- "w-mother-coffee": {"type": "podcast", "title": "Mother Coffee: The history and heritage of Ethiopia’s wild coffee forests", "source": "A History of Coffee", "minutes": 49, "url": "https://open.spotify.com/search/A%20History%20of%20Coffee%20Mother%20Coffee"},
- "w-wild-coffee-grows": {"type": "book", "title": "Where the Wild Coffee Grows", "source": "Jeff Koehler, 2017", "url": "https://www.goodreads.com/book/show/33590621"},
- "w-monk-of-mokha": {"type": "book", "title": "The Monk of Mokha", "source": "Dave Eggers, 2018", "url": "https://goodreads.com/search?q=Dave%20Eggers%20The%20Monk%20of%20Mokha"},
- "w-sporkful-war": {"type": "podcast", "title": "How To Export Coffee In A War (Part 1)", "source": "The Sporkful", "minutes": 31, "url": "https://open.spotify.com/search/Sporkful%20How%20To%20Export%20Coffee%20In%20A%20War"},
- "w-in-our-time-coffee": {"type": "podcast", "title": "Coffee", "source": "In Our Time, BBC Radio 4", "url": "https://www.bbc.co.uk/sounds/search?q=In%20Our%20Time%20Coffee"},
- "w-lloyds": {"type": "podcast", "title": "The Insurers Who Always Paid Out: The Lloyd’s of London Story, Part I", "source": "Business History", "minutes": 32, "url": "https://www.pushkin.fm/podcasts/business-history/the-insurers-who-always-paid-out-the-lloyds-of-london-story-part-i"},
- "w-ellis-coffee-house": {"type": "book", "title": "The Coffee-House: A Cultural History", "source": "Markman Ellis, 2004", "url": "https://goodreads.com/search?q=Markman%20Ellis%20The%20Coffee-House"},
- "w-max-havelaar": {"type": "book", "title": "Max Havelaar", "source": "Multatuli, 1860", "url": "https://goodreads.com/search?q=Multatuli%20Max%20Havelaar"},
- "w-delishtory": {"type": "video", "title": "How Coffee Conquered the World", "source": "Delishtory, PBS", "minutes": 11, "url": "https://www.pbs.org/video/how-coffee-conquered-the-world-fdqjgl/"},
- "w-lasting-stain": {"type": "podcast", "title": "A Lasting Stain: Haiti, Colonialism and Coffee", "source": "A History of Coffee", "minutes": 48, "url": "https://open.spotify.com/search/A%20History%20of%20Coffee%20A%20Lasting%20Stain"},
- "w-revolutions-sd": {"type": "podcast", "title": "4.01 Saint-Domingue", "source": "Revolutions", "url": "https://open.spotify.com/search/Revolutions%20Mike%20Duncan%20Saint-Domingue"},
- "w-catches-fire": {"type": "podcast", "title": "Coffee Catches Fire", "source": "A History of Coffee", "minutes": 40, "url": "https://open.spotify.com/search/A%20History%20of%20Coffee%20Coffee%20Catches%20Fire"},
- "w-uncommon-grounds": {"type": "book", "title": "Uncommon Grounds", "source": "Mark Pendergrast", "url": "https://goodreads.com/search?q=Mark%20Pendergrast%20Uncommon%20Grounds"},
- "w-espresso-lungo": {"type": "podcast", "title": "Espresso Lungo: The slow road to Italy’s democratic espresso culture", "source": "A History of Coffee", "minutes": 45, "url": "https://open.spotify.com/search/A%20History%20of%20Coffee%20Espresso%20Lungo"},
- "w-history-extra": {"type": "podcast", "title": "Coffee history: everything you wanted to know", "source": "HistoryExtra", "minutes": 58, "url": "https://open.spotify.com/search/HistoryExtra%20Coffee%20history%20everything%20you%20wanted%20to%20know"},
- "w-deja-brew": {"type": "podcast", "title": "Déjà-Brew: How Coffee Got Bad, Then Worse, and, Finally, Good Again", "source": "Gastropod", "url": "https://gastropod.com/deja-brew-how-coffee-got-bad-then-worse-and-finally-good-again/"},
- "w-pour-your-heart": {"type": "book", "title": "Pour Your Heart Into It", "source": "Howard Schultz, 1997", "url": "https://goodreads.com/search?q=Howard%20Schultz%20Pour%20Your%20Heart%20Into%20It"},
- "w-dark-bitter-powder": {"type": "podcast", "title": "A Dark Bitter Powder", "source": "A History of Coffee", "minutes": 36, "url": "https://open.spotify.com/search/A%20History%20of%20Coffee%20A%20Dark%20Bitter%20Powder"},
- "w-morris-global": {"type": "book", "title": "Coffee: A Global History", "source": "Jonathan Morris, 2018", "url": "https://goodreads.com/search?q=Jonathan%20Morris%20Coffee%20A%20Global%20History"}
+ "w-mother-coffee": {
+  "type": "podcast",
+  "title": "Mother Coffee: The history and heritage of Ethiopia’s wild coffee forests",
+  "source": "A History of Coffee",
+  "minutes": 49,
+  "url": "https://open.spotify.com/search/A%20History%20of%20Coffee%20Mother%20Coffee"
+ },
+ "w-wild-coffee-grows": {
+  "type": "book",
+  "title": "Where the Wild Coffee Grows",
+  "source": "Jeff Koehler, 2017",
+  "url": "https://www.goodreads.com/book/show/33590621"
+ },
+ "w-monk-of-mokha": {
+  "type": "book",
+  "title": "The Monk of Mokha",
+  "source": "Dave Eggers, 2018",
+  "url": "https://goodreads.com/search?q=Dave%20Eggers%20The%20Monk%20of%20Mokha"
+ },
+ "w-sporkful-war": {
+  "type": "podcast",
+  "title": "How To Export Coffee In A War (Part 1)",
+  "source": "The Sporkful",
+  "minutes": 31,
+  "url": "https://open.spotify.com/search/Sporkful%20How%20To%20Export%20Coffee%20In%20A%20War"
+ },
+ "w-in-our-time-coffee": {
+  "type": "podcast",
+  "title": "Coffee",
+  "source": "In Our Time, BBC Radio 4",
+  "url": "https://www.bbc.co.uk/sounds/search?q=In%20Our%20Time%20Coffee"
+ },
+ "w-lloyds": {
+  "type": "podcast",
+  "title": "The Insurers Who Always Paid Out: The Lloyd’s of London Story, Part I",
+  "source": "Business History",
+  "minutes": 32,
+  "url": "https://www.pushkin.fm/podcasts/business-history/the-insurers-who-always-paid-out-the-lloyds-of-london-story-part-i"
+ },
+ "w-ellis-coffee-house": {
+  "type": "book",
+  "title": "The Coffee-House: A Cultural History",
+  "source": "Markman Ellis, 2004",
+  "url": "https://goodreads.com/search?q=Markman%20Ellis%20The%20Coffee-House"
+ },
+ "w-max-havelaar": {
+  "type": "book",
+  "title": "Max Havelaar",
+  "source": "Multatuli, 1860",
+  "url": "https://goodreads.com/search?q=Multatuli%20Max%20Havelaar"
+ },
+ "w-delishtory": {
+  "type": "video",
+  "title": "How Coffee Conquered the World",
+  "source": "Delishtory, PBS",
+  "minutes": 11,
+  "url": "https://www.pbs.org/video/how-coffee-conquered-the-world-fdqjgl/"
+ },
+ "w-lasting-stain": {
+  "type": "podcast",
+  "title": "A Lasting Stain: Haiti, Colonialism and Coffee",
+  "source": "A History of Coffee",
+  "minutes": 48,
+  "url": "https://open.spotify.com/search/A%20History%20of%20Coffee%20A%20Lasting%20Stain"
+ },
+ "w-revolutions-sd": {
+  "type": "podcast",
+  "title": "4.01 Saint-Domingue",
+  "source": "Revolutions",
+  "url": "https://open.spotify.com/search/Revolutions%20Mike%20Duncan%20Saint-Domingue"
+ },
+ "w-catches-fire": {
+  "type": "podcast",
+  "title": "Coffee Catches Fire",
+  "source": "A History of Coffee",
+  "minutes": 40,
+  "url": "https://open.spotify.com/search/A%20History%20of%20Coffee%20Coffee%20Catches%20Fire"
+ },
+ "w-uncommon-grounds": {
+  "type": "book",
+  "title": "Uncommon Grounds",
+  "source": "Mark Pendergrast",
+  "url": "https://goodreads.com/search?q=Mark%20Pendergrast%20Uncommon%20Grounds"
+ },
+ "w-espresso-lungo": {
+  "type": "podcast",
+  "title": "Espresso Lungo: The slow road to Italy’s democratic espresso culture",
+  "source": "A History of Coffee",
+  "minutes": 45,
+  "url": "https://open.spotify.com/search/A%20History%20of%20Coffee%20Espresso%20Lungo"
+ },
+ "w-history-extra": {
+  "type": "podcast",
+  "title": "Coffee history: everything you wanted to know",
+  "source": "HistoryExtra",
+  "minutes": 58,
+  "url": "https://open.spotify.com/search/HistoryExtra%20Coffee%20history%20everything%20you%20wanted%20to%20know"
+ },
+ "w-deja-brew": {
+  "type": "podcast",
+  "title": "Déjà-Brew: How Coffee Got Bad, Then Worse, and, Finally, Good Again",
+  "source": "Gastropod",
+  "url": "https://gastropod.com/deja-brew-how-coffee-got-bad-then-worse-and-finally-good-again/"
+ },
+ "w-pour-your-heart": {
+  "type": "book",
+  "title": "Pour Your Heart Into It",
+  "source": "Howard Schultz, 1997",
+  "url": "https://goodreads.com/search?q=Howard%20Schultz%20Pour%20Your%20Heart%20Into%20It"
+ },
+ "w-dark-bitter-powder": {
+  "type": "podcast",
+  "title": "A Dark Bitter Powder",
+  "source": "A History of Coffee",
+  "minutes": 36,
+  "url": "https://open.spotify.com/search/A%20History%20of%20Coffee%20A%20Dark%20Bitter%20Powder"
+ },
+ "w-morris-global": {
+  "type": "book",
+  "title": "Coffee: A Global History",
+  "source": "Jonathan Morris, 2018",
+  "url": "https://goodreads.com/search?q=Jonathan%20Morris%20Coffee%20A%20Global%20History"
+ },
+ "w-empire-of-their-own": {
+  "type": "book",
+  "title": "An Empire of Their Own: How the Jews Invented Hollywood",
+  "source": "Neal Gabler, 1988",
+  "url": "https://goodreads.com/search?q=Neal%20Gabler%20An%20Empire%20of%20Their%20Own"
+ },
+ "w-singin-in-the-rain": {
+  "type": "movie",
+  "title": "Singin’ in the Rain",
+  "source": "Stanley Donen and Gene Kelly, 1952",
+  "url": "https://justwatch.com/us/search?q=Singin%20in%20the%20Rain"
+ },
+ "w-harishchandrachi-factory": {
+  "type": "movie",
+  "title": "Harishchandrachi Factory",
+  "source": "Paresh Mokashi, 2009",
+  "url": "https://justwatch.com/us/search?q=Harishchandrachi%20Factory"
+ },
+ "w-sholay": {
+  "type": "movie",
+  "title": "Sholay",
+  "source": "Ramesh Sippy, 1975",
+  "url": "https://justwatch.com/us/search?q=Sholay"
+ },
+ "w-metropolis": {
+  "type": "movie",
+  "title": "Metropolis",
+  "source": "Fritz Lang, 1927",
+  "url": "https://justwatch.com/us/search?q=Metropolis%201927"
+ },
+ "w-caligari": {
+  "type": "movie",
+  "title": "The Cabinet of Dr. Caligari",
+  "source": "Robert Wiene, 1920",
+  "url": "https://justwatch.com/us/search?q=The%20Cabinet%20of%20Dr.%20Caligari"
+ },
+ "w-tokyo-story": {
+  "type": "movie",
+  "title": "Tokyo Story",
+  "source": "Yasujirō Ozu, 1953",
+  "url": "https://justwatch.com/us/search?q=Tokyo%20Story"
+ },
+ "w-rashomon": {
+  "type": "movie",
+  "title": "Rashomon",
+  "source": "Akira Kurosawa, 1950",
+  "url": "https://justwatch.com/us/search?q=Rashomon"
+ },
+ "w-enter-the-dragon": {
+  "type": "movie",
+  "title": "Enter the Dragon",
+  "source": "Robert Clouse, 1973",
+  "url": "https://justwatch.com/us/search?q=Enter%20the%20Dragon"
+ },
+ "w-in-the-mood": {
+  "type": "movie",
+  "title": "In the Mood for Love",
+  "source": "Wong Kar-wai, 2000",
+  "url": "https://justwatch.com/us/search?q=In%20the%20Mood%20for%20Love"
+ },
+ "w-nollywood-babylon": {
+  "type": "movie",
+  "title": "Nollywood Babylon",
+  "source": "Ben Addelman and Samir Mallal, 2008",
+  "url": "https://justwatch.com/us/search?q=Nollywood%20Babylon"
+ },
+ "w-bondage-breaking-free": {
+  "type": "movie",
+  "title": "Living in Bondage: Breaking Free",
+  "source": "Ramsey Nouah, 2019",
+  "url": "https://justwatch.com/us/search?q=Living%20in%20Bondage%20Breaking%20Free"
+ },
+ "w-parasite": {
+  "type": "movie",
+  "title": "Parasite",
+  "source": "Bong Joon-ho, 2019",
+  "url": "https://justwatch.com/us/search?q=Parasite%202019"
+ },
+ "w-memories-of-murder": {
+  "type": "movie",
+  "title": "Memories of Murder",
+  "source": "Bong Joon-ho, 2003",
+  "url": "https://justwatch.com/us/search?q=Memories%20of%20Murder"
+ }
 }
