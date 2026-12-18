@@ -12,9 +12,8 @@ import WORLD_STORIES from './data/world-stories.json'
 
 // One color per section, like the lines on a subway map: every thread in a
 // section shares its color. Colors run through the rainbow in section order,
-// red at the top to violet and pink, with the city histories in sand last.
-const RAINBOW = ['#F2665A', '#FF8A3D', '#F2A541', '#F5D547', '#A8D45A', '#5CCB7A', '#3CC7A6', '#4FD6E0', '#4FA8F0', '#7C8CFF', '#A07CF0', '#E87BB3']
-const CITIES_COLOR = '#D9C39A'
+// red at the top to pink at the bottom.
+const RAINBOW = ['#F2665A', '#FF8A3D', '#F2A541', '#F5D547', '#A8D45A', '#5CCB7A', '#3CC7A6', '#4FD6E0', '#4FA8F0', '#7C8CFF', '#A07CF0', '#C77DDB', '#E87BB3']
 
 // A world thread can replace a Layered City thread on the same subject
 // (`replaces`): it takes that thread's place in its section, and the
@@ -24,12 +23,14 @@ const byReplaced = Object.fromEntries(WORLD.filter(w => w.replaces).map(w => [w.
 const list = [...WORLD.filter(w => !w.replaces), ...base.map(t => byReplaced[t.slug] || t)]
 function sectionOf(t) { return t.kind === 'City' ? 'Cities' : t.kind || 'Around the world' }
 
-// Sections in the order their kinds first appear; the city histories last.
-const order = []
-for (const t of list) { const k = sectionOf(t); if (!order.includes(k)) order.push(k) }
-export const SECTIONS = [...order.filter(k => k !== 'Cities'), 'Cities'].map((name, i) => ({
-  name, slug: slug(name), color: name === 'Cities' ? CITIES_COLOR : RAINBOW[i % RAINBOW.length],
-  threads: list.filter(t => sectionOf(t) === name).map(t => t.slug),
+// Sections in alphabetical order, and the threads in each section too.
+// Sorting ignores a leading “The” or “A”, so The Habsburgs files under H.
+const sortKey = t => t.replace(/^(the|a|an) /i, '')
+const byTitle = (a, b) => sortKey(a.title).localeCompare(sortKey(b.title), 'en', { numeric: true })
+const names = [...new Set(list.map(sectionOf))].sort((a, b) => a.localeCompare(b, 'en'))
+export const SECTIONS = names.map((name, i) => ({
+  name, slug: slug(name), color: RAINBOW[i % RAINBOW.length],
+  threads: list.filter(t => sectionOf(t) === name).sort(byTitle).map(t => t.slug),
 }))
 const colorOf = Object.fromEntries(SECTIONS.map(s => [s.name, s.color]))
 export const THREADS = Object.fromEntries(list.map(t => [t.slug, { ...t, section: sectionOf(t), color: colorOf[sectionOf(t)] }]))
