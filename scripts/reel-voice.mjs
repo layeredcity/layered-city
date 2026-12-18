@@ -4,7 +4,8 @@
 // entry of its `voice` array to data/reels/<slug>-voice/<n>.mp3 and writes
 // data/reels/<slug>-voice/index.json with each clip's length. Lines whose text
 // and voice haven't changed are skipped. A reel may set "speed": { "m": 1.2, "f": 1.1 }
-// to ask ElevenLabs for faster delivery per voice (0.7–1.2). Needs ELEVENLABS_API_KEY.
+// for faster delivery per voice. eleven_v3 ignores the API's speed setting, so the
+// clip is sped up afterwards with ffmpeg's atempo, which keeps the pitch. Needs ELEVENLABS_API_KEY.
 import fs from 'node:fs/promises'
 import crypto from 'node:crypto'
 import { execFile } from 'node:child_process'
@@ -43,7 +44,7 @@ try {
       const hash = crypto.createHash('sha1').update(`${model}|${idOf(VOICE[line.who])}|${line.text}${speed ? `|${speed}` : ''}`).digest('hex').slice(0, 12)
       const f = `${dir}/${n}.mp3`
       if (old[n]?.hash === hash) { index.push(old[n]); continue }
-      const res = await el(`/v1/text-to-speech/${await useVoice(VOICE[line.who])}/with-timestamps?output_format=mp3_44100_128`, { method: 'POST', body: JSON.stringify({ text: line.text, model_id: model, voice_settings: { stability: 0.5, ...(speed ? { speed } : {}) } }) })
+      const res = await el(`/v1/text-to-speech/${await useVoice(VOICE[line.who])}/with-timestamps?output_format=mp3_44100_128`, { method: 'POST', body: JSON.stringify({ text: line.text, model_id: model, voice_settings: { stability: 0.5 } }) })
       if (!res.ok) throw new Error(`${res.status} ${await res.text()}`)
       const d = await res.json()
       const raw = `${dir}/${n}-raw.mp3`; await fs.writeFile(raw, Buffer.from(d.audio_base64, 'base64'))
@@ -54,7 +55,7 @@ try {
       const loud = i => { let sum = 0; for (let j = i * FR; j < (i + 1) * FR; j++) sum += (s[j] / 32768) ** 2; return 10 * Math.log10(sum / FR + 1e-12) > -40 }
       let i = Math.min(Math.floor((wordEnd + 0.12) * 100), Math.floor(s.length / FR) - 1); while (i > 0 && !loud(i)) i--
       const lastLoud = (i + 1) / 100, end = lastLoud > wordEnd - 0.4 ? Math.min(lastLoud, wordEnd + 0.12) + 0.04 : wordEnd + 0.1
-      await run('ffmpeg', ['-y', '-i', raw, '-af', `atrim=end=${end.toFixed(3)},afade=t=out:st=${(end - 0.07).toFixed(3)}:d=0.07`, '-c:a', 'libmp3lame', '-b:a', '128k', '-ar', '44100', f])
+      await run('ffmpeg', ['-y', '-i', raw, '-af', `atrim=end=${end.toFixed(3)},afade=t=out:st=${(end - 0.07).toFixed(3)}:d=0.07${speed ? `,atempo=${speed}` : ''}`, '-c:a', 'libmp3lame', '-b:a', '128k', '-ar', '44100', f])
       await fs.rm(raw)
       index.push({ n, who: line.who, scene: line.scene, hash, seconds: +(await dur(f)).toFixed(3) })
       console.log(`::notice::${slug} ${n} (${line.who}) ${index.at(-1).seconds}s`)
