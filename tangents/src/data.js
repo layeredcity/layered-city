@@ -10,15 +10,11 @@ import COVERS from '../../src/data/covers.json'
 import WORLD from './data/world-threads.json'
 import WORLD_STORIES from './data/world-stories.json'
 
-// One color per section, like the lines on a subway map: every thread in
-// Artists is pink, every thread in Pivotal years is blue, and so on.
-const SECTION_COLORS = {
-  'Around the world': '#3CC7A6', Artists: '#E87BB3', Music: '#8E7CF0', 'Empires and rulers': '#F2A541',
-  'War and resistance': '#F2665A', 'Pivotal years': '#4FA8F0', 'People and communities': '#A8D45A',
-  'Crime and punishment': '#B0B8D9', 'Books, film, and ideas': '#F5D547', 'Architecture and design': '#D9C39A',
-  'City life': '#4FD6E0', 'Food and drink': '#FF8A3D', Sport: '#7C8CFF', Cities: '#C9895A',
-}
-const SPARE = ['#3CC7A6', '#F2A541', '#8E7CF0', '#F2665A', '#4FA8F0', '#E87BB3']
+// One color per section, like the lines on a subway map: every thread in a
+// section shares its color. Colors run through the rainbow in section order,
+// red at the top to violet and pink, with the city histories in sand last.
+const RAINBOW = ['#F2665A', '#FF8A3D', '#F2A541', '#F5D547', '#A8D45A', '#5CCB7A', '#3CC7A6', '#4FD6E0', '#4FA8F0', '#7C8CFF', '#A07CF0', '#E87BB3']
+const CITIES_COLOR = '#D9C39A'
 
 // A world thread can replace a Layered City thread on the same subject
 // (`replaces`): it takes that thread's place in its section, and the
@@ -32,7 +28,7 @@ function sectionOf(t) { return t.kind === 'City' ? 'Cities' : t.kind || 'Around 
 const order = []
 for (const t of list) { const k = sectionOf(t); if (!order.includes(k)) order.push(k) }
 export const SECTIONS = [...order.filter(k => k !== 'Cities'), 'Cities'].map((name, i) => ({
-  name, slug: slug(name), color: SECTION_COLORS[name] || SPARE[i % SPARE.length],
+  name, slug: slug(name), color: name === 'Cities' ? CITIES_COLOR : RAINBOW[i % RAINBOW.length],
   threads: list.filter(t => sectionOf(t) === name).map(t => t.slug),
 }))
 const colorOf = Object.fromEntries(SECTIONS.map(s => [s.name, s.color]))
