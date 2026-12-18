@@ -1,0 +1,60 @@
+{
+ "id": "4BR6iRK3EwWsq0Jk3fOrEd",
+ "fields": {
+  "storyTitle": "Asserting the right to think, speak, and write freely",
+  "numberOfMinutes": 9,
+  "numberOfSeconds": 7,
+  "storyDescription": "On April 25, 1974, army officers toppled Portugal’s half-century fascist regime in a bloodless coup known as the Carnation Revolution. This episode of Witness History shares how the events culminated at Largo do Carmo, a charming plaza in central Lisbon.",
+  "qualityRating": 4,
+  "storyLocation": {
+   "lon": -9.14080688095092,
+   "lat": 38.712103244152004
+  },
+  "locationName": "Largo do Carmo square",
+  "channel": {
+   "sys": {
+    "type": "Link",
+    "linkType": "Entry",
+    "id": "4NjKHD6Gx1hwMa7PG9n3M0"
+   }
+  },
+  "relatedCity": {
+   "sys": {
+    "type": "Link",
+    "linkType": "Entry",
+    "id": "4Sbg7ooMwgj1rfMVCzAxMb"
+   }
+  },
+  "categories": [
+   {
+    "sys": {
+     "type": "Link",
+     "linkType": "Entry",
+     "id": "7rPyY7PDsyJujJYp2rYlue"
+    }
+   }
+  ],
+  "mediaUrl": "https://overcast.fm/+Ewi0szWcY",
+  "secondaryUrl": "https://podcasts.apple.com/us/podcast/the-carnation-revolution-in-portugal/id1005619847?i=1000368648945",
+  "originalPublishDate": "2014-04-24T00:00+01:00",
+  "expirationDate": "2030-09-01T00:00+01:00",
+  "hostIsFemale": true,
+  "hostIsAPersonOfColor": false
+ },
+ "channel": {
+  "id": "4NjKHD6Gx1hwMa7PG9n3M0",
+  "fields": {
+   "channelName": "Witness History",
+   "publisherName": "BBC",
+   "channelIcon": {
+    "sys": {
+     "type": "Link",
+     "linkType": "Asset",
+     "id": "7L7YIbqkJa6JlVRnPrxwXH"
+    }
+   },
+   "mediaType": "podcast"
+  }
+ },
+ "channelImage": "lisbon-carnation-quiz-channel.png"
+}

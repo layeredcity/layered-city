@@ -1,0 +1,60 @@
+{
+ "id": "5BulXZ8x0GmynNhGVioFU2",
+ "fields": {
+  "storyTitle": "What it’s like to be held hostage during a failed coup",
+  "numberOfMinutes": 9,
+  "numberOfSeconds": 15,
+  "storyDescription": "In 1981, 350 politicians in newly-democratic Spain met at Madrid’s Congress of Deputies to elect a new prime minister. This episode of Witness History describes what happened next: an armed far-right military leader held them hostage and attempted a coup.",
+  "qualityRating": 4,
+  "storyLocation": {
+   "lon": -3.6966,
+   "lat": 40.41639
+  },
+  "locationName": "Congress of Deputies (parliament)",
+  "channel": {
+   "sys": {
+    "type": "Link",
+    "linkType": "Entry",
+    "id": "4NjKHD6Gx1hwMa7PG9n3M0"
+   }
+  },
+  "relatedCity": {
+   "sys": {
+    "type": "Link",
+    "linkType": "Entry",
+    "id": "4gzItq3hCVPBDQtHGQIVDK"
+   }
+  },
+  "categories": [
+   {
+    "sys": {
+     "type": "Link",
+     "linkType": "Entry",
+     "id": "7rPyY7PDsyJujJYp2rYlue"
+    }
+   }
+  ],
+  "mediaUrl": "https://overcast.fm/+L1D0JVT9g",
+  "secondaryUrl": "https://podcasts.apple.com/us/podcast/spanish-coup-attempt/id1345477018?i=1000401601957",
+  "originalPublishDate": "2015-02-25T00:00+01:00",
+  "expirationDate": "2030-08-01T00:00+01:00",
+  "hostIsFemale": true,
+  "hostIsAPersonOfColor": false
+ },
+ "channel": {
+  "id": "4NjKHD6Gx1hwMa7PG9n3M0",
+  "fields": {
+   "channelName": "Witness History",
+   "publisherName": "BBC",
+   "channelIcon": {
+    "sys": {
+     "type": "Link",
+     "linkType": "Asset",
+     "id": "7L7YIbqkJa6JlVRnPrxwXH"
+    }
+   },
+   "mediaType": "podcast"
+  }
+ },
+ "channelImage": "madrid-coup-quiz-channel.png"
+}
