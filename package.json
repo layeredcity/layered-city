@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "vite build && vite build -c vite.tangents.config.js",
     "preview": "vite preview",
     "validate:songs": "node scripts/validate-songs.mjs",
     "import": "node scripts/import-content.mjs",
