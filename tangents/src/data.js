@@ -49,6 +49,10 @@ export function crossingCount(slugName) {
   return THREADS[slugName].chapters.filter((_, i) => crossingsAt(slugName, i).length).length
 }
 
+// In lists, a city history is named by its city alone (“Lisbon”, not
+// “A short history of Lisbon”), since it already sits under Cities.
+export function listTitle(t) { return t.title.replace(/^A short history of /, '') }
+
 export function photo(key) { return key && PHOTOS[key] ? PHOTOS[key] : null }
 export function cover(slugName) { return photo(THREADS[slugName].image) }
 

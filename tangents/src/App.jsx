@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState, useCallback } from 'react'
-import { THREADS, SECTIONS, crossingsAt, crossingCount, cover, photo, loadStories, loadNarration } from './data.js'
+import { THREADS, SECTIONS, listTitle, crossingsAt, crossingCount, cover, photo, loadStories, loadNarration } from './data.js'
 import { sentences } from '../../src/utils/sentences.js'
 import LineMap from './LineMap.jsx'
 
@@ -132,7 +132,7 @@ function Lines() {
                       <i className="tg-station__dot" />
                       <Img p={cover(x)} className="tg-station__img" />
                       <span className="tg-station__text">
-                        <span className="tg-station__title">{t.title}</span>
+                        <span className="tg-station__title">{listTitle(t)}</span>
                         <span className="tg-dim tg-small">{[plural(t.chapters.length, 'stop'), mins[x] && `${mins[x]} min`].filter(Boolean).join(' · ')}</span>
                       </span>
                     </a>
@@ -169,7 +169,7 @@ function Section({ name }) {
               <span className="tg-row__line" style={{ background: t.color }} />
               <Img p={cover(slugName)} className="tg-row__img" />
               <div className="tg-row__text">
-                <div className="tg-row__title">{t.title}</div>
+                <div className="tg-row__title">{listTitle(t)}</div>
                 <div className="tg-muted tg-small">{[plural(t.chapters.length, 'stop'), mins[slugName] && `${mins[slugName]} min`].filter(Boolean).join(' · ')}</div>
                 {n > 0 && <div className="tg-dim tg-small">{plural(n, 'crossing')}</div>}
               </div>
