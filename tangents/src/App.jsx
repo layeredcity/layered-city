@@ -74,20 +74,76 @@ function Home({ player }) {
           </button>
         </div>
       </a>
-      <h2 className="tg-eyebrow tg-eyebrow--section">Browse the lines</h2>
-      <div className="tg-grid">
+      <Lines />
+    </main>
+  )
+}
+
+// The lines map: sections down the left, like a legend of subway lines,
+// staying in view while the threads of every section scroll past on the
+// right. Each section's threads sit on one track in the section's color.
+function Lines() {
+  const [on, setOn] = useState(SECTIONS[0].slug)
+  const [mins, setMins] = useState({})
+  const rail = useRef(null)
+  useEffect(() => {
+    Object.keys(THREADS).forEach(x => loadNarration(x).then(n => {
+      if (n) setMins(m => ({ ...m, [x]: Math.round(n.segments.reduce((a, s) => a + (s.dur || 0), 0) / 60) }))
+    }))
+    // The section whose heading most recently passed the top of the screen.
+    const els = SECTIONS.map(s => document.getElementById(`sec-${s.slug}`))
+    const pick = () => {
+      let cur = SECTIONS[0].slug
+      els.forEach((el, i) => { if (el && el.getBoundingClientRect().top < 140) cur = SECTIONS[i].slug })
+      setOn(cur)
+    }
+    addEventListener('scroll', pick, { passive: true }); pick()
+    return () => removeEventListener('scroll', pick)
+  }, [])
+  useEffect(() => {
+    rail.current?.querySelector(`[data-s="${on}"]`)?.scrollIntoView({ block: 'nearest' })
+  }, [on])
+  const jump = (e, s) => {
+    e.preventDefault()
+    const el = document.getElementById(`sec-${s}`)
+    if (el) scrollTo({ top: el.getBoundingClientRect().top + scrollY - 16, behavior: 'smooth' })
+  }
+  return (
+    <div className="tg-lines">
+      <nav className="tg-rail" ref={rail} aria-label="Sections">
         {SECTIONS.map(s => (
-          <a key={s.slug} className="tg-tile" href={`#/s/${s.slug}`}>
-            <Img p={cover(s.threads[0])} className="tg-tile__img" />
-            <div className="tg-tile__body">
-              <div className="tg-ticks">{s.threads.slice(0, 5).map(x => <span key={x} style={{ background: THREADS[x].color }} />)}</div>
-              <div className="tg-tile__title">{s.name}</div>
-              <div className="tg-muted tg-small">{plural(s.threads.length, 'line')}</div>
-            </div>
+          <a key={s.slug} data-s={s.slug} href={`#/s/${s.slug}`} onClick={e => jump(e, s.slug)}
+            className={'tg-rail__item' + (on === s.slug ? ' tg-rail__item--on' : '')}
+            style={{ '--c': s.color }}>
+            <span className="tg-rail__bar" />{s.name}
           </a>
         ))}
+      </nav>
+      <div className="tg-lines__list">
+        {SECTIONS.map(s => (
+          <section key={s.slug} id={`sec-${s.slug}`} className="tg-sec" style={{ '--c': s.color }}>
+            <h2 className="tg-sec__name">{s.name}</h2>
+            <ol className="tg-sec__track">
+              {s.threads.map(x => {
+                const t = THREADS[x]
+                return (
+                  <li key={x}>
+                    <a className="tg-station" href={`#/t/${x}`}>
+                      <i className="tg-station__dot" />
+                      <Img p={cover(x)} className="tg-station__img" />
+                      <span className="tg-station__text">
+                        <span className="tg-station__title">{t.title}</span>
+                        <span className="tg-dim tg-small">{[plural(t.chapters.length, 'stop'), mins[x] && `${mins[x]} min`].filter(Boolean).join(' · ')}</span>
+                      </span>
+                    </a>
+                  </li>
+                )
+              })}
+            </ol>
+          </section>
+        ))}
       </div>
-    </main>
+    </div>
   )
 }
 

@@ -10,19 +10,33 @@ import COVERS from '../../src/data/covers.json'
 import WORLD from './data/world-threads.json'
 import WORLD_STORIES from './data/world-stories.json'
 
-// The eight line colors, in order. A thread keeps the same color everywhere.
-export const LINE_COLORS = ['#3CC7A6', '#F2A541', '#8E7CF0', '#F2665A', '#4FA8F0', '#E87BB3', '#A8D45A', '#D9C39A']
+// One color per section, like the lines on a subway map: every thread in
+// Artists is pink, every thread in Pivotal years is blue, and so on.
+const SECTION_COLORS = {
+  'Around the world': '#3CC7A6', Artists: '#E87BB3', Music: '#8E7CF0', 'Empires and rulers': '#F2A541',
+  'War and resistance': '#F2665A', 'Pivotal years': '#4FA8F0', 'People and communities': '#A8D45A',
+  'Crime and punishment': '#B0B8D9', 'Books, film, and ideas': '#F5D547', 'Architecture and design': '#D9C39A',
+  'City life': '#4FD6E0', 'Food and drink': '#FF8A3D', Sport: '#7C8CFF', Cities: '#C9895A',
+}
+const SPARE = ['#3CC7A6', '#F2A541', '#8E7CF0', '#F2665A', '#4FA8F0', '#E87BB3']
 
-const list = [...WORLD, ...(Array.isArray(ALL) ? ALL : ALL.threads)]
-export const THREADS = Object.fromEntries(list.map((t, i) => [t.slug, { ...t, color: LINE_COLORS[i % LINE_COLORS.length] }]))
+// A world thread can replace a Layered City thread on the same subject
+// (`replaces`): it takes that thread's place in its section, and the
+// Europe-only version is left out of Tangents.
+const base = Array.isArray(ALL) ? ALL : ALL.threads
+const byReplaced = Object.fromEntries(WORLD.filter(w => w.replaces).map(w => [w.replaces, w]))
+const list = [...WORLD.filter(w => !w.replaces), ...base.map(t => byReplaced[t.slug] || t)]
+function sectionOf(t) { return t.kind === 'City' ? 'Cities' : t.kind || 'Around the world' }
 
 // Sections in the order their kinds first appear; the city histories last.
 const order = []
 for (const t of list) { const k = sectionOf(t); if (!order.includes(k)) order.push(k) }
-export const SECTIONS = [...order.filter(k => k !== 'Cities'), 'Cities'].map(name => ({
-  name, slug: slug(name), threads: list.filter(t => sectionOf(t) === name).map(t => t.slug),
+export const SECTIONS = [...order.filter(k => k !== 'Cities'), 'Cities'].map((name, i) => ({
+  name, slug: slug(name), color: SECTION_COLORS[name] || SPARE[i % SPARE.length],
+  threads: list.filter(t => sectionOf(t) === name).map(t => t.slug),
 }))
-function sectionOf(t) { return t.world ? 'Around the world' : t.kind === 'City' ? 'Cities' : t.kind }
+const colorOf = Object.fromEntries(SECTIONS.map(s => [s.name, s.color]))
+export const THREADS = Object.fromEntries(list.map(t => [t.slug, { ...t, section: sectionOf(t), color: colorOf[sectionOf(t)] }]))
 function slug(s) { return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') }
 
 // Crossings: two threads cross at a chapter when both use the same story
