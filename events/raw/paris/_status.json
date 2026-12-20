@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-14T06:41:47.742Z",
+ "fetched": "2026-12-20T09:28:48.794Z",
  "status": {
   "quefaire": {
    "url": "https://quefaire.paris.fr/",
@@ -16,7 +16,7 @@
    "url": "https://www.timeout.com/paris/en/things-to-do/christmas-in-paris",
    "via": "fetch",
    "ok": false,
-   "failStreak": 4,
+   "failStreak": 5,
    "final": "https://www.timeout.com/paris/en/christmas-in-paris",
    "http": 200,
    "chars": 11758,
@@ -30,8 +30,8 @@
    "failStreak": 0,
    "final": "https://www.sortiraparis.com/en/",
    "http": 200,
-   "chars": 103101,
-   "dates": 35,
+   "chars": 102960,
+   "dates": 31,
    "structuredEvents": 0
   },
   "opera-de-paris": {
@@ -42,8 +42,8 @@
    "critical": true,
    "final": "https://www.operadeparis.fr/en",
    "http": 200,
-   "chars": 35210,
-   "dates": 43,
+   "chars": 35050,
+   "dates": 44,
    "structuredEvents": 0
   },
   "philharmonie": {
@@ -54,7 +54,7 @@
    "critical": true,
    "final": "https://philharmoniedeparis.fr/en/calendar",
    "http": 200,
-   "chars": 12933,
+   "chars": 12834,
    "dates": 6,
    "structuredEvents": 0
   },
@@ -87,7 +87,7 @@
    "failStreak": 0,
    "final": "https://www.chatelet.com/en/home/",
    "http": 200,
-   "chars": 5919,
+   "chars": 5917,
    "dates": 17,
    "structuredEvents": 0
   },
@@ -98,7 +98,7 @@
    "failStreak": 0,
    "final": "https://www.maisondelaradioetdelamusique.fr/agenda",
    "http": 200,
-   "chars": 20130,
+   "chars": 21774,
    "dates": 7,
    "structuredEvents": 0
   },
@@ -106,10 +106,10 @@
    "url": "https://www.comedie-francaise.fr/en/node/11840?type%5B596%5D=596&sort_bef_combine=field_date_range_ASC",
    "via": "browser",
    "ok": false,
-   "failStreak": 4,
+   "failStreak": 5,
    "final": "https://prod.comfran-vt-prod-www-lamp01.dcsrv.eu/en",
    "http": 200,
-   "chars": 10927,
+   "chars": 10959,
    "dates": 0,
    "structuredEvents": 0
   },
@@ -120,8 +120,8 @@
    "failStreak": 0,
    "final": "https://www.theatredelaville-paris.com/en",
    "http": 200,
-   "chars": 13324,
-   "dates": 34,
+   "chars": 16263,
+   "dates": 55,
    "structuredEvents": 0
   },
   "cinematheque": {
@@ -131,7 +131,7 @@
    "failStreak": 0,
    "final": "https://www.cinematheque.fr/calendrier",
    "http": 200,
-   "chars": 53998,
+   "chars": 54321,
    "dates": 32,
    "structuredEvents": 0
   },
@@ -143,7 +143,7 @@
    "critical": true,
    "final": "https://www.louvre.fr/en/what-s-on",
    "http": 200,
-   "chars": 8764,
+   "chars": 8165,
    "dates": 21,
    "structuredEvents": 0
   },
@@ -154,7 +154,7 @@
    "failStreak": 0,
    "final": "https://www.grandpalais.fr/en",
    "http": 200,
-   "chars": 17986,
+   "chars": 19921,
    "dates": 31,
    "structuredEvents": 0
   },
@@ -162,10 +162,10 @@
    "url": "https://www.petitpalais.paris.fr/en/discover-programme/expositions",
    "via": "browser",
    "ok": false,
-   "failStreak": 4,
+   "failStreak": 5,
    "final": "https://www.petitpalais.paris.fr/en/discover-programme/expositions",
    "http": 200,
-   "chars": 5088,
+   "chars": 5138,
    "dates": 0,
    "structuredEvents": 0
   },
@@ -187,7 +187,7 @@
    "failStreak": 0,
    "final": "https://www.pinaultcollection.com/en/boursedecommerce",
    "http": 200,
-   "chars": 14438,
+   "chars": 14218,
    "dates": 13,
    "structuredEvents": 1
   },
@@ -209,8 +209,8 @@
    "failStreak": 0,
    "final": "https://jeudepaume.org/en/",
    "http": 200,
-   "chars": 6083,
-   "dates": 10,
+   "chars": 6102,
+   "dates": 12,
    "structuredEvents": 0
   },
   "mad": {
@@ -220,8 +220,8 @@
    "failStreak": 0,
    "final": "https://madparis.fr/en",
    "http": 200,
-   "chars": 9398,
-   "dates": 52,
+   "chars": 10015,
+   "dates": 58,
    "structuredEvents": 0
   },
   "quai-branly": {
@@ -231,7 +231,7 @@
    "failStreak": 0,
    "final": "https://www.quaibranly.fr/en",
    "http": 200,
-   "chars": 11710,
+   "chars": 11683,
    "dates": 16,
    "structuredEvents": 0
   },
@@ -242,9 +242,9 @@
    "failStreak": 0,
    "final": "https://www.newmorning.com/",
    "http": 200,
-   "chars": 25951,
-   "dates": 254,
-   "structuredEvents": 65
+   "chars": 28388,
+   "dates": 281,
+   "structuredEvents": 72
   },
   "duc-des-lombards": {
    "url": "https://www.ducdeslombards.com/",
@@ -253,8 +253,8 @@
    "failStreak": 0,
    "final": "https://ducdeslombards.com/",
    "http": 200,
-   "chars": 5917,
-   "dates": 21,
+   "chars": 6143,
+   "dates": 23,
    "structuredEvents": 0
   },
   "sunset-sunside": {
@@ -264,8 +264,8 @@
    "failStreak": 0,
    "final": "https://www.sunset-sunside.com/",
    "http": 200,
-   "chars": 7676,
-   "dates": 20,
+   "chars": 7860,
+   "dates": 15,
    "structuredEvents": 0
   },
   "reg-puces-saint-ouen": {
@@ -275,7 +275,7 @@
    "failStreak": 0,
    "final": "https://www.pucesdeparissaintouen.com/en/",
    "http": 200,
-   "chars": 15766,
+   "chars": 15632,
    "dates": 11,
    "structuredEvents": 0
   },
@@ -295,10 +295,10 @@
    "via": "fetch",
    "ok": true,
    "failStreak": 0,
-   "final": "https://www.sortiraparis.com/en/news/in-paris/guides/47103-weekend-of-december-11-13-in-paris-events-you-won-t-want-to-miss",
+   "final": "https://www.sortiraparis.com/en/news/in-paris/guides/47103-weekend-of-december-18-20-in-paris-events-not-to-miss",
    "http": 200,
-   "chars": 196776,
-   "dates": 337,
+   "chars": 200000,
+   "dates": 331,
    "structuredEvents": 0
   },
   "sortiraparis-christmas": {
@@ -308,8 +308,8 @@
    "failStreak": 0,
    "final": "https://www.sortiraparis.com/en/news/christmas-and-holidays",
    "http": 200,
-   "chars": 140986,
-   "dates": 260,
+   "chars": 150852,
+   "dates": 284,
    "structuredEvents": 0
   },
   "sortiraparis-exhibitions": {
@@ -320,18 +320,18 @@
    "critical": true,
    "final": "https://www.sortiraparis.com/en/what-to-visit-in-paris/exhibit-museum",
    "http": 200,
-   "chars": 157909,
-   "dates": 322,
+   "chars": 147633,
+   "dates": 323,
    "structuredEvents": 0
   },
   "comedie-francaise-calendar": {
    "url": "https://www.comedie-francaise.fr/calendrier-2026-2027",
    "via": "browser",
    "ok": false,
-   "failStreak": 3,
+   "failStreak": 4,
    "final": "https://www.comedie-francaise.fr/calendrier-2026-2027",
    "http": 200,
-   "chars": 31807,
+   "chars": 31233,
    "dates": 0,
    "structuredEvents": 0
   }

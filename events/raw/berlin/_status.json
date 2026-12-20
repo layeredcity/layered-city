@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-14T06:41:43.092Z",
+ "fetched": "2026-12-20T09:29:01.767Z",
  "status": {
   "visitberlin-calendar": {
    "url": "https://www.visitberlin.de/en/event-calendar-berlin",
@@ -9,8 +9,8 @@
    "critical": true,
    "final": "https://www.visitberlin.de/en/event-calendar-berlin",
    "http": 200,
-   "chars": 24335,
-   "dates": 15,
+   "chars": 24361,
+   "dates": 17,
    "structuredEvents": 0
   },
   "visitberlin-christmas": {
@@ -20,8 +20,8 @@
    "failStreak": 0,
    "final": "https://www.visitberlin.de/en/christmas-markets-berlin",
    "http": 200,
-   "chars": 13208,
-   "dates": 16,
+   "chars": 12880,
+   "dates": 17,
    "structuredEvents": 0
   },
   "exberliner": {
@@ -31,7 +31,7 @@
    "failStreak": 0,
    "final": "https://www.the-berliner.com/events/whats-on-this-week-daily-tips-berlin/",
    "http": 200,
-   "chars": 9882,
+   "chars": 9730,
    "dates": 2,
    "structuredEvents": 0
   },
@@ -42,8 +42,8 @@
    "failStreak": 0,
    "final": "https://www.staatsoper-berlin.de/en/programme/",
    "http": 200,
-   "chars": 10100,
-   "dates": 5,
+   "chars": 11431,
+   "dates": 10,
    "structuredEvents": 0
   },
   "deutsche-oper": {
@@ -51,10 +51,10 @@
    "via": "browser",
    "ok": true,
    "failStreak": 0,
-   "final": "https://deutscheoperberlin.de/en_EN/calendar?p=&date_from=2026-12-14&location=alle&category=alle&status=alle&q=",
+   "final": "https://deutscheoperberlin.de/en_EN/calendar?p=&date_from=2026-12-20&location=alle&category=alle&status=alle&q=",
    "http": 200,
-   "chars": 10462,
-   "dates": 13,
+   "chars": 9775,
+   "dates": 15,
    "structuredEvents": 0
   },
   "komische-oper": {
@@ -65,8 +65,8 @@
    "critical": true,
    "final": "https://www.komische-oper-berlin.de/en/what/schedule/",
    "http": 200,
-   "chars": 39248,
-   "dates": 197,
+   "chars": 36856,
+   "dates": 191,
    "structuredEvents": 0
   },
   "philharmonie": {
@@ -77,8 +77,8 @@
    "critical": true,
    "final": "https://www.berliner-philharmoniker.de/en/concerts/calendar/#/",
    "http": 200,
-   "chars": 49488,
-   "dates": 127,
+   "chars": 49489,
+   "dates": 126,
    "structuredEvents": 0
   },
   "konzerthaus": {
@@ -87,10 +87,10 @@
    "ok": true,
    "failStreak": 0,
    "critical": true,
-   "final": "https://www.konzerthaus.de/en/programm/14-12-2026",
+   "final": "https://www.konzerthaus.de/en/programm/20-12-2026",
    "http": 200,
-   "chars": 25245,
-   "dates": 67,
+   "chars": 23942,
+   "dates": 61,
    "structuredEvents": 0
   },
   "berliner-ensemble": {
@@ -101,7 +101,7 @@
    "critical": true,
    "final": "https://www.berliner-ensemble.de/index.php/en/schedule",
    "http": 200,
-   "chars": 19330,
+   "chars": 19423,
    "dates": 22,
    "structuredEvents": 0
   },
@@ -112,8 +112,8 @@
    "failStreak": 0,
    "final": "https://www.schaubuehne.de/en/start/index.html",
    "http": 200,
-   "chars": 9210,
-   "dates": 5,
+   "chars": 10181,
+   "dates": 4,
    "structuredEvents": 0
   },
   "gorki": {
@@ -123,8 +123,8 @@
    "failStreak": 0,
    "final": "https://www.gorki.de/en/schedule",
    "http": 200,
-   "chars": 31080,
-   "dates": 119,
+   "chars": 32514,
+   "dates": 113,
    "structuredEvents": 60
   },
   "deutsches-theater": {
@@ -134,8 +134,8 @@
    "failStreak": 0,
    "final": "https://www.deutschestheater.de/en/program/events",
    "http": 200,
-   "chars": 51137,
-   "dates": 217,
+   "chars": 46577,
+   "dates": 197,
    "structuredEvents": 0
   },
   "volksbuehne": {
@@ -145,8 +145,8 @@
    "failStreak": 0,
    "final": "https://www.volksbuehne-berlin.de/en/",
    "http": 200,
-   "chars": 42276,
-   "dates": 240,
+   "chars": 38099,
+   "dates": 225,
    "structuredEvents": 0
   },
   "festspiele": {
@@ -156,7 +156,7 @@
    "failStreak": 0,
    "final": "https://www.berlinerfestspiele.de/en",
    "http": 200,
-   "chars": 16616,
+   "chars": 16751,
    "dates": 27,
    "structuredEvents": 0
   },
@@ -167,8 +167,8 @@
    "failStreak": 0,
    "final": "https://www.berlinerfestspiele.de/en/jazzfest-berlin",
    "http": 200,
-   "chars": 19968,
-   "dates": 12,
+   "chars": 20005,
+   "dates": 19,
    "structuredEvents": 0
   },
   "gropius-bau": {
@@ -178,20 +178,20 @@
    "failStreak": 0,
    "final": "https://www.berlinerfestspiele.de/en/gropius-bau",
    "http": 200,
-   "chars": 8770,
-   "dates": 8,
+   "chars": 9029,
+   "dates": 11,
    "structuredEvents": 0
   },
   "smb-exhibitions": {
    "url": "https://www.smb.museum/en/exhibitions/",
-   "via": "browser",
+   "via": "fetch",
    "ok": true,
    "failStreak": 0,
    "critical": true,
    "final": "https://www.smb.museum/en/exhibitions/current/",
    "http": 200,
-   "chars": 33453,
-   "dates": 114,
+   "chars": 34078,
+   "dates": 118,
    "structuredEvents": 0
   },
   "berlinische-galerie": {
@@ -201,7 +201,7 @@
    "failStreak": 0,
    "final": "https://berlinischegalerie.de/en/exhibitions/",
    "http": 200,
-   "chars": 40143,
+   "chars": 40041,
    "dates": 813,
    "structuredEvents": 0
   },
@@ -212,7 +212,7 @@
    "failStreak": 0,
    "final": "https://www.kw-berlin.de/en/",
    "http": 200,
-   "chars": 7066,
+   "chars": 6946,
    "dates": 23,
    "structuredEvents": 0
   },
@@ -223,7 +223,7 @@
    "failStreak": 0,
    "final": "https://co-berlin.org/en/program/exhibitions",
    "http": 200,
-   "chars": 6111,
+   "chars": 6067,
    "dates": 24,
    "structuredEvents": 0
   },
@@ -234,7 +234,7 @@
    "failStreak": 0,
    "final": "https://www.jmberlin.de/en/current-exhibitions",
    "http": 200,
-   "chars": 8330,
+   "chars": 8366,
    "dates": 12,
    "structuredEvents": 0
   },
@@ -245,7 +245,7 @@
    "failStreak": 0,
    "final": "https://www.humboldtforum.org/en/programme-2/",
    "http": 200,
-   "chars": 17278,
+   "chars": 17942,
    "dates": 1,
    "structuredEvents": 0
   },
@@ -256,8 +256,8 @@
    "failStreak": 0,
    "final": "https://www.hkw.de/en/calendar",
    "http": 200,
-   "chars": 3921,
-   "dates": 12,
+   "chars": 4949,
+   "dates": 20,
    "structuredEvents": 0
   },
   "arsenal": {
@@ -267,8 +267,8 @@
    "failStreak": 0,
    "final": "https://www.arsenal-berlin.de/en/",
    "http": 200,
-   "chars": 11835,
-   "dates": 29,
+   "chars": 11612,
+   "dates": 25,
    "structuredEvents": 0
   },
   "wall-memorial": {
@@ -289,7 +289,7 @@
    "failStreak": 0,
    "final": "https://markthalleneun.de/en/",
    "http": 200,
-   "chars": 9951,
+   "chars": 9508,
    "dates": 10,
    "structuredEvents": 0
   },
@@ -300,8 +300,8 @@
    "failStreak": 0,
    "final": "https://www.berliner-philharmoniker.de/en/concerts/lunch-concerts/",
    "http": 200,
-   "chars": 13616,
-   "dates": 50,
+   "chars": 13744,
+   "dates": 48,
    "structuredEvents": 0
   },
   "visitberlin-events": {
@@ -311,7 +311,7 @@
    "failStreak": 0,
    "final": "https://www.visitberlin.de/en/events-berlin",
    "http": 200,
-   "chars": 20757,
+   "chars": 20916,
    "dates": 8,
    "structuredEvents": 0
   },
@@ -322,8 +322,8 @@
    "failStreak": 0,
    "final": "https://www.visitberlin.de/en/events-classic-music-berlin",
    "http": 200,
-   "chars": 18334,
-   "dates": 27,
+   "chars": 17739,
+   "dates": 30,
    "structuredEvents": 0
   },
   "visitberlin-markets": {
@@ -344,8 +344,8 @@
    "failStreak": 0,
    "final": "https://www.berliner-ensemble.de/index.php/en/schedule?page=1",
    "http": 200,
-   "chars": 19706,
-   "dates": 26,
+   "chars": 18674,
+   "dates": 28,
    "structuredEvents": 0
   },
   "reg-mauerpark": {
@@ -367,8 +367,8 @@
    "critical": true,
    "final": "https://www.staatsoper-berlin.de/en/programme/01-12-2026/",
    "http": 200,
-   "chars": 10245,
-   "dates": 6,
+   "chars": 11576,
+   "dates": 11,
    "structuredEvents": 0
   },
   "hkw-home": {
@@ -378,8 +378,8 @@
    "failStreak": 0,
    "final": "https://www.hkw.de/en",
    "http": 200,
-   "chars": 6294,
-   "dates": 13,
+   "chars": 7659,
+   "dates": 28,
    "structuredEvents": 0
   },
   "staatsoper-mid-dec": {
@@ -390,8 +390,8 @@
    "critical": true,
    "final": "https://www.staatsoper-berlin.de/en/programme/16-12-2026/",
    "http": 200,
-   "chars": 21300,
-   "dates": 43,
+   "chars": 11576,
+   "dates": 11,
    "structuredEvents": 0
   },
   "staatsoper-dec-2": {
@@ -401,8 +401,8 @@
    "failStreak": 0,
    "final": "https://www.staatsoper-berlin.de/en/programme/08-12-2026/",
    "http": 200,
-   "chars": 10245,
-   "dates": 6,
+   "chars": 11576,
+   "dates": 11,
    "structuredEvents": 0
   },
   "staatsoper-late-dec": {
@@ -413,7 +413,7 @@
    "critical": true,
    "final": "https://www.staatsoper-berlin.de/en/programme/23-12-2026/",
    "http": 200,
-   "chars": 19141,
+   "chars": 19284,
    "dates": 41,
    "structuredEvents": 0
   },
@@ -425,7 +425,7 @@
    "critical": true,
    "final": "https://www.staatsoper-berlin.de/en/programme/01-01-2027/",
    "http": 200,
-   "chars": 15006,
+   "chars": 15008,
    "dates": 23,
    "structuredEvents": 0
   },
@@ -434,10 +434,10 @@
    "via": "browser",
    "ok": true,
    "failStreak": 0,
-   "final": "https://deutscheoperberlin.de/en_EN/calendar?p=&date_from=2026-12-14&location=alle&category=alle&status=alle&q=",
+   "final": "https://deutscheoperberlin.de/en_EN/calendar?p=&date_from=2026-12-20&location=alle&category=alle&status=alle&q=",
    "http": 200,
-   "chars": 10462,
-   "dates": 13,
+   "chars": 9775,
+   "dates": 15,
    "structuredEvents": 0
   },
   "berliner-ensemble-jan": {
@@ -447,7 +447,7 @@
    "failStreak": 0,
    "final": "https://www.berliner-ensemble.de/index.php/en/schedule?f%5B0%5D=month%3A2027-01",
    "http": 200,
-   "chars": 19816,
+   "chars": 19757,
    "dates": 27,
    "structuredEvents": 0
   },
@@ -458,8 +458,8 @@
    "failStreak": 0,
    "final": "https://www.visitberlin.de/en/events-new-years-eve-berlin",
    "http": 200,
-   "chars": 12696,
-   "dates": 15,
+   "chars": 12844,
+   "dates": 14,
    "structuredEvents": 0
   }
  }

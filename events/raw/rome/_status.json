@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-14T06:41:22.116Z",
+ "fetched": "2026-12-20T09:28:41.982Z",
  "status": {
   "turismoroma-events": {
    "url": "https://www.turismoroma.it/en/romalive",
@@ -9,8 +9,8 @@
    "critical": true,
    "final": "https://www.turismoroma.it/en/romalive",
    "http": 200,
-   "chars": 26031,
-   "dates": 19,
+   "chars": 28052,
+   "dates": 20,
    "structuredEvents": 0
   },
   "romeing": {
@@ -20,8 +20,8 @@
    "failStreak": 0,
    "final": "https://www.romeing.it/category/events-in-rome/",
    "http": 200,
-   "chars": 44675,
-   "dates": 33,
+   "chars": 44641,
+   "dates": 32,
    "structuredEvents": 0
   },
   "culture-roma": {
@@ -31,8 +31,8 @@
    "failStreak": 0,
    "final": "https://culture.roma.it/",
    "http": 200,
-   "chars": 6653,
-   "dates": 13,
+   "chars": 8876,
+   "dates": 19,
    "structuredEvents": 0
   },
   "opera-roma": {
@@ -43,7 +43,7 @@
    "critical": true,
    "final": "https://www.operaroma.it/en/",
    "http": 200,
-   "chars": 42859,
+   "chars": 41706,
    "dates": 17,
    "structuredEvents": 0
   },
@@ -55,8 +55,8 @@
    "critical": true,
    "final": "https://santacecilia.it/en/",
    "http": 200,
-   "chars": 29415,
-   "dates": 5,
+   "chars": 29778,
+   "dates": 7,
    "structuredEvents": 0
   },
   "auditorium": {
@@ -67,8 +67,8 @@
    "critical": true,
    "final": "https://www.auditorium.com/en/",
    "http": 200,
-   "chars": 9870,
-   "dates": 25,
+   "chars": 10286,
+   "dates": 26,
    "structuredEvents": 0
   },
   "teatro-di-roma": {
@@ -78,8 +78,8 @@
    "failStreak": 0,
    "final": "https://www.teatrodiroma.net/",
    "http": 200,
-   "chars": 13699,
-   "dates": 37,
+   "chars": 13079,
+   "dates": 32,
    "structuredEvents": 0
   },
   "filarmonica-romana": {
@@ -89,8 +89,8 @@
    "failStreak": 0,
    "final": "https://www.filarmonicaromana.org/",
    "http": 200,
-   "chars": 4503,
-   "dates": 9,
+   "chars": 4508,
+   "dates": 10,
    "structuredEvents": 0
   },
   "alexanderplatz": {
@@ -100,8 +100,8 @@
    "failStreak": 0,
    "final": "https://www.alexanderplatzjazz.com/",
    "http": 200,
-   "chars": 6368,
-   "dates": 21,
+   "chars": 5296,
+   "dates": 15,
    "structuredEvents": 0
   },
   "casa-del-jazz": {
@@ -111,7 +111,7 @@
    "failStreak": 0,
    "final": "https://www.casadeljazz.com/",
    "http": 200,
-   "chars": 7796,
+   "chars": 7866,
    "dates": 15,
    "structuredEvents": 0
   },
@@ -123,8 +123,8 @@
    "critical": true,
    "final": "https://www.museiincomuneroma.it/en/mostre_ed_eventi/mostre",
    "http": 200,
-   "chars": 36374,
-   "dates": 120,
+   "chars": 37822,
+   "dates": 123,
    "structuredEvents": 0
   },
   "scuderie": {
@@ -145,8 +145,8 @@
    "failStreak": 0,
    "final": "https://www.mostrepalazzobonaparte.it/",
    "http": 200,
-   "chars": 5304,
-   "dates": 6,
+   "chars": 5571,
+   "dates": 10,
    "structuredEvents": 0
   },
   "maxxi": {
@@ -156,19 +156,19 @@
    "failStreak": 0,
    "final": "https://www.maxxi.art/en/",
    "http": 200,
-   "chars": 33170,
-   "dates": 143,
+   "chars": 29870,
+   "dates": 111,
    "structuredEvents": 0
   },
   "palazzo-esposizioni": {
    "url": "https://www.palazzoesposizioni.it/",
    "via": "fetch",
-   "ok": true,
-   "failStreak": 0,
+   "ok": false,
+   "failStreak": 1,
    "final": "https://www.palazzoesposizioniroma.it/",
-   "http": 200,
-   "chars": 22530,
-   "dates": 35,
+   "http": 503,
+   "chars": 63,
+   "dates": 0,
    "structuredEvents": 0
   },
   "chiostro-bramante": {
@@ -178,7 +178,7 @@
    "failStreak": 0,
    "final": "https://www.chiostrodelbramante.it/",
    "http": 200,
-   "chars": 11115,
+   "chars": 11263,
    "dates": 2,
    "structuredEvents": 0
   },
@@ -189,7 +189,7 @@
    "failStreak": 0,
    "final": "https://barberinicorsini.org/en/",
    "http": 200,
-   "chars": 7094,
+   "chars": 7088,
    "dates": 5,
    "structuredEvents": 0
   },
@@ -197,10 +197,10 @@
    "url": "https://galleriaborghese.cultura.gov.it/en/",
    "via": "browser",
    "ok": false,
-   "failStreak": 4,
+   "failStreak": 5,
    "final": "https://galleriaborghese.cultura.gov.it/en/",
    "http": 200,
-   "chars": 17891,
+   "chars": 17866,
    "dates": 2,
    "structuredEvents": 0
   },
@@ -233,8 +233,8 @@
    "failStreak": 0,
    "final": "https://www.museiincomuneroma.it/en/mostre_ed_eventi/eventi",
    "http": 200,
-   "chars": 25234,
-   "dates": 59,
+   "chars": 24720,
+   "dates": 58,
    "structuredEvents": 0
   },
   "romeing-month": {
@@ -244,8 +244,8 @@
    "failStreak": 0,
    "final": "https://www.romeing.it/best-events-in-december-rome/",
    "http": 200,
-   "chars": 57745,
-   "dates": 67,
+   "chars": 57528,
+   "dates": 65,
    "structuredEvents": 1
   },
   "romeing-exhibitions": {
@@ -255,7 +255,7 @@
    "failStreak": 0,
    "final": "https://www.romeing.it/exhibitions-in-rome/",
    "http": 200,
-   "chars": 45437,
+   "chars": 45376,
    "dates": 48,
    "structuredEvents": 0
   },

@@ -1,352 +1,6 @@
 [
  {
   "@type": "TheaterEvent",
-  "name": "Vielleicht gibt es einen Zauberbann, der mich in Mexiko festhält (Perhaps There Is a Spell That Holds Me in Mexico)",
-  "description": "Ulrike Ottinger is a traveller, an observer, a globetrotter. Her exhibition Perhaps There Is a Spell That Holds Me in Mexico is therefore not only about her stage adaptation of Leonora Carrington’s novel The Hearing Trumpet, but also offers an insight into the world of her work. Her artistic…",
-  "url": "https://www.gorki.de/en/vielleicht-gibt-es-einen-zauberbann-der-mich-in-mexiko-festhaelt",
-  "image": [
-   "https://www.gorki.de/api/media/file/Ottinger_Exhibition_Card_contrast2.jpg?prefix=staging"
-  ],
-  "startDate": "2026-12-14T12:00:00.000Z",
-  "endDate": "2026-12-14T20:00:00.000Z",
-  "eventStatus": "https://schema.org/EventScheduled",
-  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-  "location": {
-   "@type": "Place",
-   "name": "Gallery",
-   "url": "https://www.gorki.de/en/spielorte/gallery"
-  },
-  "organizer": {
-   "@id": "https://www.gorki.de/#organization"
-  },
-  "performer": [
-   {
-    "@type": "Person",
-    "name": "Ulrike Ottinger"
-   }
-  ],
-  "offers": {
-   "@type": "Offer",
-   "availability": "https://schema.org/InStock",
-   "price": "0",
-   "priceCurrency": "EUR"
-  }
- },
- {
-  "@type": "TheaterEvent",
-  "name": "Vielleicht gibt es einen Zauberbann, der mich in Mexiko festhält (Perhaps There Is a Spell That Holds Me in Mexico)",
-  "description": "Ulrike Ottinger is a traveller, an observer, a globetrotter. Her exhibition Perhaps There Is a Spell That Holds Me in Mexico is therefore not only about her stage adaptation of Leonora Carrington’s novel The Hearing Trumpet, but also offers an insight into the world of her work. Her artistic…",
-  "url": "https://www.gorki.de/en/vielleicht-gibt-es-einen-zauberbann-der-mich-in-mexiko-festhaelt",
-  "image": [
-   "https://www.gorki.de/api/media/file/Ottinger_Exhibition_Card_contrast2.jpg?prefix=staging"
-  ],
-  "startDate": "2026-12-15T12:00:00.000Z",
-  "endDate": "2026-12-15T20:00:00.000Z",
-  "eventStatus": "https://schema.org/EventScheduled",
-  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-  "location": {
-   "@type": "Place",
-   "name": "Gallery",
-   "url": "https://www.gorki.de/en/spielorte/gallery"
-  },
-  "organizer": {
-   "@id": "https://www.gorki.de/#organization"
-  },
-  "performer": [
-   {
-    "@type": "Person",
-    "name": "Ulrike Ottinger"
-   }
-  ],
-  "offers": {
-   "@type": "Offer",
-   "availability": "https://schema.org/InStock",
-   "price": "0",
-   "priceCurrency": "EUR"
-  }
- },
- {
-  "@type": "TheaterEvent",
-  "name": "Vielleicht gibt es einen Zauberbann, der mich in Mexiko festhält (Perhaps There Is a Spell That Holds Me in Mexico)",
-  "description": "Ulrike Ottinger is a traveller, an observer, a globetrotter. Her exhibition Perhaps There Is a Spell That Holds Me in Mexico is therefore not only about her stage adaptation of Leonora Carrington’s novel The Hearing Trumpet, but also offers an insight into the world of her work. Her artistic…",
-  "url": "https://www.gorki.de/en/vielleicht-gibt-es-einen-zauberbann-der-mich-in-mexiko-festhaelt",
-  "image": [
-   "https://www.gorki.de/api/media/file/Ottinger_Exhibition_Card_contrast2.jpg?prefix=staging"
-  ],
-  "startDate": "2026-12-16T12:00:00.000Z",
-  "endDate": "2026-12-16T20:00:00.000Z",
-  "eventStatus": "https://schema.org/EventScheduled",
-  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-  "location": {
-   "@type": "Place",
-   "name": "Gallery",
-   "url": "https://www.gorki.de/en/spielorte/gallery"
-  },
-  "organizer": {
-   "@id": "https://www.gorki.de/#organization"
-  },
-  "performer": [
-   {
-    "@type": "Person",
-    "name": "Ulrike Ottinger"
-   }
-  ],
-  "offers": {
-   "@type": "Offer",
-   "availability": "https://schema.org/InStock",
-   "price": "0",
-   "priceCurrency": "EUR"
-  }
- },
- {
-  "@type": "TheaterEvent",
-  "name": "Vielleicht gibt es einen Zauberbann, der mich in Mexiko festhält (Perhaps There Is a Spell That Holds Me in Mexico)",
-  "description": "Ulrike Ottinger is a traveller, an observer, a globetrotter. Her exhibition Perhaps There Is a Spell That Holds Me in Mexico is therefore not only about her stage adaptation of Leonora Carrington’s novel The Hearing Trumpet, but also offers an insight into the world of her work. Her artistic…",
-  "url": "https://www.gorki.de/en/vielleicht-gibt-es-einen-zauberbann-der-mich-in-mexiko-festhaelt",
-  "image": [
-   "https://www.gorki.de/api/media/file/Ottinger_Exhibition_Card_contrast2.jpg?prefix=staging"
-  ],
-  "startDate": "2026-12-17T12:00:00.000Z",
-  "endDate": "2026-12-17T18:30:00.000Z",
-  "eventStatus": "https://schema.org/EventScheduled",
-  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-  "location": {
-   "@type": "Place",
-   "name": "Gallery",
-   "url": "https://www.gorki.de/en/spielorte/gallery"
-  },
-  "organizer": {
-   "@id": "https://www.gorki.de/#organization"
-  },
-  "performer": [
-   {
-    "@type": "Person",
-    "name": "Ulrike Ottinger"
-   }
-  ],
-  "offers": {
-   "@type": "Offer",
-   "availability": "https://schema.org/InStock",
-   "price": "0",
-   "priceCurrency": "EUR"
-  }
- },
- {
-  "@type": "TheaterEvent",
-  "name": "HELLZAPOPPIN’: What about the bees?",
-  "description": "American choreographer and filmmaker Yvonne Rainer is one of the most influential artistic figures of the last fifty years and a major innovator in several disciplines, from dance and film to feminist theory and poetry. As a founding member of the Judson Dance Theatre in New York – an informal…",
-  "url": "https://www.gorki.de/en/hellzapoppin-what-about-the-bees",
-  "image": [
-   "https://www.gorki.de/api/media/file/Gorki_Rainer-1-1920x2718.jpg?prefix=staging"
-  ],
-  "startDate": "2026-12-17T19:00:00.000Z",
-  "endDate": "2026-12-17T20:30:00.000Z",
-  "eventStatus": "https://schema.org/EventScheduled",
-  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-  "location": {
-   "@type": "Place",
-   "name": "Stage",
-   "url": "https://www.gorki.de/en/spielorte/saal"
-  },
-  "organizer": {
-   "@id": "https://www.gorki.de/#organization"
-  },
-  "performer": [
-   {
-    "@type": "Person",
-    "name": "Yvonne Rainer"
-   }
-  ],
-  "offers": {
-   "@type": "Offer",
-   "url": "https://tickets.gorki.de/eventim.webshop/webticket/shop?event=14177",
-   "availability": "https://schema.org/InStock"
-  }
- },
- {
-  "@type": "TheaterEvent",
-  "name": "Vielleicht gibt es einen Zauberbann, der mich in Mexiko festhält (Perhaps There Is a Spell That Holds Me in Mexico)",
-  "description": "Ulrike Ottinger is a traveller, an observer, a globetrotter. Her exhibition Perhaps There Is a Spell That Holds Me in Mexico is therefore not only about her stage adaptation of Leonora Carrington’s novel The Hearing Trumpet, but also offers an insight into the world of her work. Her artistic…",
-  "url": "https://www.gorki.de/en/vielleicht-gibt-es-einen-zauberbann-der-mich-in-mexiko-festhaelt",
-  "image": [
-   "https://www.gorki.de/api/media/file/Ottinger_Exhibition_Card_contrast2.jpg?prefix=staging"
-  ],
-  "startDate": "2026-12-18T12:00:00.000Z",
-  "endDate": "2026-12-18T18:30:00.000Z",
-  "eventStatus": "https://schema.org/EventScheduled",
-  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-  "location": {
-   "@type": "Place",
-   "name": "Gallery",
-   "url": "https://www.gorki.de/en/spielorte/gallery"
-  },
-  "organizer": {
-   "@id": "https://www.gorki.de/#organization"
-  },
-  "performer": [
-   {
-    "@type": "Person",
-    "name": "Ulrike Ottinger"
-   }
-  ],
-  "offers": {
-   "@type": "Offer",
-   "availability": "https://schema.org/InStock",
-   "price": "0",
-   "priceCurrency": "EUR"
-  }
- },
- {
-  "@type": "TheaterEvent",
-  "name": "HELLZAPOPPIN’: What about the bees?",
-  "description": "American choreographer and filmmaker Yvonne Rainer is one of the most influential artistic figures of the last fifty years and a major innovator in several disciplines, from dance and film to feminist theory and poetry. As a founding member of the Judson Dance Theatre in New York – an informal…",
-  "url": "https://www.gorki.de/en/hellzapoppin-what-about-the-bees",
-  "image": [
-   "https://www.gorki.de/api/media/file/Gorki_Rainer-1-1920x2718.jpg?prefix=staging"
-  ],
-  "startDate": "2026-12-18T19:00:00.000Z",
-  "endDate": "2026-12-18T20:30:00.000Z",
-  "eventStatus": "https://schema.org/EventScheduled",
-  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-  "location": {
-   "@type": "Place",
-   "name": "Stage",
-   "url": "https://www.gorki.de/en/spielorte/saal"
-  },
-  "organizer": {
-   "@id": "https://www.gorki.de/#organization"
-  },
-  "performer": [
-   {
-    "@type": "Person",
-    "name": "Yvonne Rainer"
-   }
-  ],
-  "offers": {
-   "@type": "Offer",
-   "url": "https://tickets.gorki.de/eventim.webshop/webticket/shop?event=14185",
-   "availability": "https://schema.org/InStock"
-  }
- },
- {
-  "@type": "TheaterEvent",
-  "name": "UNSPEAKABLE Sittenausstellung",
-  "description": "in Kronprinzenpalais – Unter den Linden 3, Berlin Exactly ninety years to the day after Samuel Beckett visited the Kronprinzenpalais in Berlin on December 19, 1936, the Maxim Gorki Theater is launching an exhibition project at this historic site that takes the Irish writer and future Nobel…",
-  "url": "https://www.gorki.de/en/unspeakable-sittenausstellung",
-  "image": [
-   "https://www.gorki.de/api/media/file/Gorki_UNSPEAKABLE-1920x2291.jpg?prefix=staging"
-  ],
-  "startDate": "2026-12-19T12:00:00.000Z",
-  "endDate": "2026-12-19T20:00:00.000Z",
-  "eventStatus": "https://schema.org/EventScheduled",
-  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-  "location": {
-   "@type": "Place",
-   "name": "Kronprinzenpalais",
-   "url": "https://www.gorki.de/en/spielorte/kronprinzenpalais"
-  },
-  "organizer": {
-   "@id": "https://www.gorki.de/#organization"
-  },
-  "performer": [
-   {
-    "@type": "Person",
-    "name": "Ryan Gander"
-   },
-   {
-    "@type": "Person",
-    "name": "Blalla W. Hallmann"
-   },
-   {
-    "@type": "Person",
-    "name": "Paul McCarthy"
-   },
-   {
-    "@type": "Person",
-    "name": "Lilith Stangenberg"
-   },
-   {
-    "@type": "Person",
-    "name": "Jordan Wolfson"
-   },
-   {
-    "@type": "Person",
-    "name": "Käthe Kollwitz"
-   }
-  ],
-  "offers": {
-   "@type": "Offer",
-   "url": "https://tickets.gorki.de/eventim.webshop/webticket/shop?event=14242",
-   "availability": "https://schema.org/InStock"
-  }
- },
- {
-  "@type": "TheaterEvent",
-  "name": "Vielleicht gibt es einen Zauberbann, der mich in Mexiko festhält (Perhaps There Is a Spell That Holds Me in Mexico)",
-  "description": "Ulrike Ottinger is a traveller, an observer, a globetrotter. Her exhibition Perhaps There Is a Spell That Holds Me in Mexico is therefore not only about her stage adaptation of Leonora Carrington’s novel The Hearing Trumpet, but also offers an insight into the world of her work. Her artistic…",
-  "url": "https://www.gorki.de/en/vielleicht-gibt-es-einen-zauberbann-der-mich-in-mexiko-festhaelt",
-  "image": [
-   "https://www.gorki.de/api/media/file/Ottinger_Exhibition_Card_contrast2.jpg?prefix=staging"
-  ],
-  "startDate": "2026-12-19T12:00:00.000Z",
-  "endDate": "2026-12-19T18:30:00.000Z",
-  "eventStatus": "https://schema.org/EventScheduled",
-  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-  "location": {
-   "@type": "Place",
-   "name": "Gallery",
-   "url": "https://www.gorki.de/en/spielorte/gallery"
-  },
-  "organizer": {
-   "@id": "https://www.gorki.de/#organization"
-  },
-  "performer": [
-   {
-    "@type": "Person",
-    "name": "Ulrike Ottinger"
-   }
-  ],
-  "offers": {
-   "@type": "Offer",
-   "availability": "https://schema.org/InStock",
-   "price": "0",
-   "priceCurrency": "EUR"
-  }
- },
- {
-  "@type": "TheaterEvent",
-  "name": "HELLZAPOPPIN’: What about the bees?",
-  "description": "American choreographer and filmmaker Yvonne Rainer is one of the most influential artistic figures of the last fifty years and a major innovator in several disciplines, from dance and film to feminist theory and poetry. As a founding member of the Judson Dance Theatre in New York – an informal…",
-  "url": "https://www.gorki.de/en/hellzapoppin-what-about-the-bees",
-  "image": [
-   "https://www.gorki.de/api/media/file/Gorki_Rainer-1-1920x2718.jpg?prefix=staging"
-  ],
-  "startDate": "2026-12-19T19:00:00.000Z",
-  "endDate": "2026-12-19T20:30:00.000Z",
-  "eventStatus": "https://schema.org/EventScheduled",
-  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-  "location": {
-   "@type": "Place",
-   "name": "Stage",
-   "url": "https://www.gorki.de/en/spielorte/saal"
-  },
-  "organizer": {
-   "@id": "https://www.gorki.de/#organization"
-  },
-  "performer": [
-   {
-    "@type": "Person",
-    "name": "Yvonne Rainer"
-   }
-  ],
-  "offers": {
-   "@type": "Offer",
-   "url": "https://tickets.gorki.de/eventim.webshop/webticket/shop?event=14186",
-   "availability": "https://schema.org/InStock"
-  }
- },
- {
-  "@type": "TheaterEvent",
   "name": "UNSPEAKABLE Sittenausstellung",
   "description": "in Kronprinzenpalais – Unter den Linden 3, Berlin Exactly ninety years to the day after Samuel Beckett visited the Kronprinzenpalais in Berlin on December 19, 1936, the Maxim Gorki Theater is launching an exhibition project at this historic site that takes the Irish writer and future Nobel…",
   "url": "https://www.gorki.de/en/unspeakable-sittenausstellung",
@@ -475,7 +129,12 @@
     "@type": "Person",
     "name": "Käthe Kollwitz"
    }
-  ]
+  ],
+  "offers": {
+   "@type": "Offer",
+   "url": "https://tickets.gorki.de/eventim.webshop/webticket/shop?event=14243",
+   "availability": "https://schema.org/InStock"
+  }
  },
  {
   "@type": "TheaterEvent",
@@ -1043,9 +702,12 @@
  },
  {
   "@type": "TheaterEvent",
-  "name": "Ottinger - Exhibition – Vielleicht gibt es einen Zauberbann, der mich in Mexiko festhält (Perhaps There Is a Spell That Holds Me in Mexico)",
-  "description": "The exhibition runs December 3–December 31, daily from 13:00 to 21:00. Admission is free.",
-  "url": "https://www.gorki.de/en/vielleicht-gibt-es-einen-zauberbann-der-mich-in-mexiko-festhaelt/ottinger-exhibition",
+  "name": "Vielleicht gibt es einen Zauberbann, der mich in Mexiko festhält (Perhaps There Is a Spell That Holds Me in Mexico)",
+  "description": "Ulrike Ottinger is a traveller, an observer, a globetrotter. Her exhibition Perhaps There Is a Spell That Holds Me in Mexico is therefore not only about her stage adaptation of Leonora Carrington’s novel The Hearing Trumpet, but also offers an insight into the world of her work. Her artistic…",
+  "url": "https://www.gorki.de/en/vielleicht-gibt-es-einen-zauberbann-der-mich-in-mexiko-festhaelt",
+  "image": [
+   "https://www.gorki.de/api/media/file/Ottinger_Exhibition_Card_contrast2.jpg?prefix=staging"
+  ],
   "startDate": "2026-12-27T12:00:00.000Z",
   "endDate": "2026-12-27T18:30:00.000Z",
   "eventStatus": "https://schema.org/EventScheduled",
@@ -1058,6 +720,12 @@
   "organizer": {
    "@id": "https://www.gorki.de/#organization"
   },
+  "performer": [
+   {
+    "@type": "Person",
+    "name": "Ulrike Ottinger"
+   }
+  ],
   "offers": {
    "@type": "Offer",
    "availability": "https://schema.org/InStock",
@@ -1110,7 +778,12 @@
     "@type": "Person",
     "name": "Käthe Kollwitz"
    }
-  ]
+  ],
+  "offers": {
+   "@type": "Offer",
+   "url": "https://tickets.gorki.de/eventim.webshop/webticket/shop?event=14248",
+   "availability": "https://schema.org/InStock"
+  }
  },
  {
   "@type": "TheaterEvent",
@@ -1827,7 +1500,12 @@
     "@type": "Person",
     "name": "Käthe Kollwitz"
    }
-  ]
+  ],
+  "offers": {
+   "@type": "Offer",
+   "url": "https://tickets.gorki.de/eventim.webshop/webticket/shop?event=14253",
+   "availability": "https://schema.org/InStock"
+  }
  },
  {
   "@type": "TheaterEvent",
@@ -2264,6 +1942,373 @@
   ],
   "startDate": "2027-01-09T12:00:00.000Z",
   "endDate": "2027-01-09T18:30:00.000Z",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Gallery",
+   "url": "https://www.gorki.de/en/spielorte/gallery"
+  },
+  "organizer": {
+   "@id": "https://www.gorki.de/#organization"
+  },
+  "performer": [
+   {
+    "@type": "Person",
+    "name": "Ulrike Ottinger"
+   }
+  ],
+  "offers": {
+   "@type": "Offer",
+   "availability": "https://schema.org/InStock",
+   "price": "0",
+   "priceCurrency": "EUR"
+  }
+ },
+ {
+  "@type": "TheaterEvent",
+  "name": "The Hearing Trumpet",
+  "description": "The Hearing Trumpet by Leonora Carrington, written in the 1950s and first published in 1974, is an outburst of literary energy and a surrealist-revolutionary attack on the humorless and unchallenged nature of patriarchal power. The 92-year-old title character, Marian Leatherby, rebels alongside…",
+  "url": "https://www.gorki.de/en/the-hearing-trumpet",
+  "image": [
+   "https://www.gorki.de/api/media/file/Gorki_Ottinger_Banner_261116.png?prefix=staging"
+  ],
+  "startDate": "2027-01-09T18:30:00.000Z",
+  "endDate": "2027-01-09T22:00:00.000Z",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Stage",
+   "url": "https://www.gorki.de/en/spielorte/saal"
+  },
+  "organizer": {
+   "@id": "https://www.gorki.de/#organization"
+  },
+  "performer": [
+   {
+    "@type": "Person",
+    "name": "Ulrike Ottinger"
+   }
+  ],
+  "offers": {
+   "@type": "Offer",
+   "url": "https://tickets.gorki.de/eventim.webshop/webticket/shop?event=14290",
+   "availability": "https://schema.org/InStock"
+  }
+ },
+ {
+  "@type": "TheaterEvent",
+  "name": "UNSPEAKABLE Sittenausstellung",
+  "description": "in Kronprinzenpalais – Unter den Linden 3, Berlin Exactly ninety years to the day after Samuel Beckett visited the Kronprinzenpalais in Berlin on December 19, 1936, the Maxim Gorki Theater is launching an exhibition project at this historic site that takes the Irish writer and future Nobel…",
+  "url": "https://www.gorki.de/en/unspeakable-sittenausstellung",
+  "image": [
+   "https://www.gorki.de/api/media/file/Gorki_UNSPEAKABLE-1920x2291.jpg?prefix=staging"
+  ],
+  "startDate": "2027-01-10T12:00:00.000Z",
+  "endDate": "2027-01-10T20:00:00.000Z",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Kronprinzenpalais",
+   "url": "https://www.gorki.de/en/spielorte/kronprinzenpalais"
+  },
+  "organizer": {
+   "@id": "https://www.gorki.de/#organization"
+  },
+  "performer": [
+   {
+    "@type": "Person",
+    "name": "Ryan Gander"
+   },
+   {
+    "@type": "Person",
+    "name": "Blalla W. Hallmann"
+   },
+   {
+    "@type": "Person",
+    "name": "Paul McCarthy"
+   },
+   {
+    "@type": "Person",
+    "name": "Lilith Stangenberg"
+   },
+   {
+    "@type": "Person",
+    "name": "Jordan Wolfson"
+   },
+   {
+    "@type": "Person",
+    "name": "Käthe Kollwitz"
+   }
+  ],
+  "offers": {
+   "@type": "Offer",
+   "url": "https://tickets.gorki.de/eventim.webshop/webticket/shop?event=14257",
+   "availability": "https://schema.org/InStock"
+  }
+ },
+ {
+  "@type": "TheaterEvent",
+  "name": "Vielleicht gibt es einen Zauberbann, der mich in Mexiko festhält (Perhaps There Is a Spell That Holds Me in Mexico)",
+  "description": "Ulrike Ottinger is a traveller, an observer, a globetrotter. Her exhibition Perhaps There Is a Spell That Holds Me in Mexico is therefore not only about her stage adaptation of Leonora Carrington’s novel The Hearing Trumpet, but also offers an insight into the world of her work. Her artistic…",
+  "url": "https://www.gorki.de/en/vielleicht-gibt-es-einen-zauberbann-der-mich-in-mexiko-festhaelt",
+  "image": [
+   "https://www.gorki.de/api/media/file/Ottinger_Exhibition_Card_contrast2.jpg?prefix=staging"
+  ],
+  "startDate": "2027-01-10T12:00:00.000Z",
+  "endDate": "2027-01-10T18:30:00.000Z",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Gallery",
+   "url": "https://www.gorki.de/en/spielorte/gallery"
+  },
+  "organizer": {
+   "@id": "https://www.gorki.de/#organization"
+  },
+  "performer": [
+   {
+    "@type": "Person",
+    "name": "Ulrike Ottinger"
+   }
+  ],
+  "offers": {
+   "@type": "Offer",
+   "availability": "https://schema.org/InStock",
+   "price": "0",
+   "priceCurrency": "EUR"
+  }
+ },
+ {
+  "@type": "TheaterEvent",
+  "name": "The Hearing Trumpet",
+  "description": "The Hearing Trumpet by Leonora Carrington, written in the 1950s and first published in 1974, is an outburst of literary energy and a surrealist-revolutionary attack on the humorless and unchallenged nature of patriarchal power. The 92-year-old title character, Marian Leatherby, rebels alongside…",
+  "url": "https://www.gorki.de/en/the-hearing-trumpet",
+  "image": [
+   "https://www.gorki.de/api/media/file/Gorki_Ottinger_Banner_261116.png?prefix=staging"
+  ],
+  "startDate": "2027-01-10T17:00:00.000Z",
+  "endDate": "2027-01-10T20:30:00.000Z",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Stage",
+   "url": "https://www.gorki.de/en/spielorte/saal"
+  },
+  "organizer": {
+   "@id": "https://www.gorki.de/#organization"
+  },
+  "performer": [
+   {
+    "@type": "Person",
+    "name": "Ulrike Ottinger"
+   }
+  ],
+  "offers": {
+   "@type": "Offer",
+   "url": "https://tickets.gorki.de/eventim.webshop/webticket/shop?event=14291",
+   "availability": "https://schema.org/InStock"
+  }
+ },
+ {
+  "@type": "TheaterEvent",
+  "name": "Vielleicht gibt es einen Zauberbann, der mich in Mexiko festhält (Perhaps There Is a Spell That Holds Me in Mexico)",
+  "description": "Ulrike Ottinger is a traveller, an observer, a globetrotter. Her exhibition Perhaps There Is a Spell That Holds Me in Mexico is therefore not only about her stage adaptation of Leonora Carrington’s novel The Hearing Trumpet, but also offers an insight into the world of her work. Her artistic…",
+  "url": "https://www.gorki.de/en/vielleicht-gibt-es-einen-zauberbann-der-mich-in-mexiko-festhaelt",
+  "image": [
+   "https://www.gorki.de/api/media/file/Ottinger_Exhibition_Card_contrast2.jpg?prefix=staging"
+  ],
+  "startDate": "2027-01-11T12:00:00.000Z",
+  "endDate": "2027-01-11T20:00:00.000Z",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Gallery",
+   "url": "https://www.gorki.de/en/spielorte/gallery"
+  },
+  "organizer": {
+   "@id": "https://www.gorki.de/#organization"
+  },
+  "performer": [
+   {
+    "@type": "Person",
+    "name": "Ulrike Ottinger"
+   }
+  ],
+  "offers": {
+   "@type": "Offer",
+   "availability": "https://schema.org/InStock",
+   "price": "0",
+   "priceCurrency": "EUR"
+  }
+ },
+ {
+  "@type": "TheaterEvent",
+  "name": "Vielleicht gibt es einen Zauberbann, der mich in Mexiko festhält (Perhaps There Is a Spell That Holds Me in Mexico)",
+  "description": "Ulrike Ottinger is a traveller, an observer, a globetrotter. Her exhibition Perhaps There Is a Spell That Holds Me in Mexico is therefore not only about her stage adaptation of Leonora Carrington’s novel The Hearing Trumpet, but also offers an insight into the world of her work. Her artistic…",
+  "url": "https://www.gorki.de/en/vielleicht-gibt-es-einen-zauberbann-der-mich-in-mexiko-festhaelt",
+  "image": [
+   "https://www.gorki.de/api/media/file/Ottinger_Exhibition_Card_contrast2.jpg?prefix=staging"
+  ],
+  "startDate": "2027-01-12T12:00:00.000Z",
+  "endDate": "2027-01-12T20:00:00.000Z",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Gallery",
+   "url": "https://www.gorki.de/en/spielorte/gallery"
+  },
+  "organizer": {
+   "@id": "https://www.gorki.de/#organization"
+  },
+  "performer": [
+   {
+    "@type": "Person",
+    "name": "Ulrike Ottinger"
+   }
+  ],
+  "offers": {
+   "@type": "Offer",
+   "availability": "https://schema.org/InStock",
+   "price": "0",
+   "priceCurrency": "EUR"
+  }
+ },
+ {
+  "@type": "TheaterEvent",
+  "name": "Vielleicht gibt es einen Zauberbann, der mich in Mexiko festhält (Perhaps There Is a Spell That Holds Me in Mexico)",
+  "description": "Ulrike Ottinger is a traveller, an observer, a globetrotter. Her exhibition Perhaps There Is a Spell That Holds Me in Mexico is therefore not only about her stage adaptation of Leonora Carrington’s novel The Hearing Trumpet, but also offers an insight into the world of her work. Her artistic…",
+  "url": "https://www.gorki.de/en/vielleicht-gibt-es-einen-zauberbann-der-mich-in-mexiko-festhaelt",
+  "image": [
+   "https://www.gorki.de/api/media/file/Ottinger_Exhibition_Card_contrast2.jpg?prefix=staging"
+  ],
+  "startDate": "2027-01-13T12:00:00.000Z",
+  "endDate": "2027-01-13T20:00:00.000Z",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Gallery",
+   "url": "https://www.gorki.de/en/spielorte/gallery"
+  },
+  "organizer": {
+   "@id": "https://www.gorki.de/#organization"
+  },
+  "performer": [
+   {
+    "@type": "Person",
+    "name": "Ulrike Ottinger"
+   }
+  ],
+  "offers": {
+   "@type": "Offer",
+   "availability": "https://schema.org/InStock",
+   "price": "0",
+   "priceCurrency": "EUR"
+  }
+ },
+ {
+  "@type": "TheaterEvent",
+  "name": "Vielleicht gibt es einen Zauberbann, der mich in Mexiko festhält (Perhaps There Is a Spell That Holds Me in Mexico)",
+  "description": "Ulrike Ottinger is a traveller, an observer, a globetrotter. Her exhibition Perhaps There Is a Spell That Holds Me in Mexico is therefore not only about her stage adaptation of Leonora Carrington’s novel The Hearing Trumpet, but also offers an insight into the world of her work. Her artistic…",
+  "url": "https://www.gorki.de/en/vielleicht-gibt-es-einen-zauberbann-der-mich-in-mexiko-festhaelt",
+  "image": [
+   "https://www.gorki.de/api/media/file/Ottinger_Exhibition_Card_contrast2.jpg?prefix=staging"
+  ],
+  "startDate": "2027-01-13T16:30:00.000Z",
+  "endDate": "2027-01-13T18:00:00.000Z",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Gallery",
+   "url": "https://www.gorki.de/en/spielorte/gallery"
+  },
+  "organizer": {
+   "@id": "https://www.gorki.de/#organization"
+  },
+  "performer": [
+   {
+    "@type": "Person",
+    "name": "Ulrike Ottinger"
+   }
+  ],
+  "offers": {
+   "@type": "Offer",
+   "url": "https://tickets.gorki.de/eventim.webshop/webticket/shop?event=14306",
+   "availability": "https://schema.org/InStock",
+   "price": "0",
+   "priceCurrency": "EUR"
+  }
+ },
+ {
+  "@type": "TheaterEvent",
+  "name": "UNSPEAKABLE Sittenausstellung",
+  "description": "in Kronprinzenpalais – Unter den Linden 3, Berlin Exactly ninety years to the day after Samuel Beckett visited the Kronprinzenpalais in Berlin on December 19, 1936, the Maxim Gorki Theater is launching an exhibition project at this historic site that takes the Irish writer and future Nobel…",
+  "url": "https://www.gorki.de/en/unspeakable-sittenausstellung",
+  "image": [
+   "https://www.gorki.de/api/media/file/Gorki_UNSPEAKABLE-1920x2291.jpg?prefix=staging"
+  ],
+  "startDate": "2027-01-14T12:00:00.000Z",
+  "endDate": "2027-01-14T20:00:00.000Z",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Kronprinzenpalais",
+   "url": "https://www.gorki.de/en/spielorte/kronprinzenpalais"
+  },
+  "organizer": {
+   "@id": "https://www.gorki.de/#organization"
+  },
+  "performer": [
+   {
+    "@type": "Person",
+    "name": "Ryan Gander"
+   },
+   {
+    "@type": "Person",
+    "name": "Blalla W. Hallmann"
+   },
+   {
+    "@type": "Person",
+    "name": "Paul McCarthy"
+   },
+   {
+    "@type": "Person",
+    "name": "Lilith Stangenberg"
+   },
+   {
+    "@type": "Person",
+    "name": "Jordan Wolfson"
+   },
+   {
+    "@type": "Person",
+    "name": "Käthe Kollwitz"
+   }
+  ],
+  "offers": {
+   "@type": "Offer",
+   "url": "https://tickets.gorki.de/eventim.webshop/webticket/shop?event=14258",
+   "availability": "https://schema.org/InStock"
+  }
+ },
+ {
+  "@type": "TheaterEvent",
+  "name": "Vielleicht gibt es einen Zauberbann, der mich in Mexiko festhält (Perhaps There Is a Spell That Holds Me in Mexico)",
+  "description": "Ulrike Ottinger is a traveller, an observer, a globetrotter. Her exhibition Perhaps There Is a Spell That Holds Me in Mexico is therefore not only about her stage adaptation of Leonora Carrington’s novel The Hearing Trumpet, but also offers an insight into the world of her work. Her artistic…",
+  "url": "https://www.gorki.de/en/vielleicht-gibt-es-einen-zauberbann-der-mich-in-mexiko-festhaelt",
+  "image": [
+   "https://www.gorki.de/api/media/file/Ottinger_Exhibition_Card_contrast2.jpg?prefix=staging"
+  ],
+  "startDate": "2027-01-14T12:00:00.000Z",
+  "endDate": "2027-01-14T20:00:00.000Z",
   "eventStatus": "https://schema.org/EventScheduled",
   "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
   "location": {

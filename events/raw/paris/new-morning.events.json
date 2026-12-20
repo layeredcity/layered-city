@@ -29,199 +29,6 @@
   "@type": "Event",
   "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
   "eventStatus": "https://schema.org/EventScheduled",
-  "name": "Digable Planets",
-  "startDate": "2026-12-16T19:30:00+01:00",
-  "endDate": "2026-12-16T23:30:00+01:00",
-  "doorTime": "2026-12-16T18:30:00+01:00",
-  "url": "https://www.newmorning.com/20261216-7813-digable-planets.html",
-  "location": {
-   "@type": "Place",
-   "name": "New Morning",
-   "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "7-9, Rue des Petites Ecuries",
-    "postalCode": "75010",
-    "addressCountry": "FR",
-    "addressLocality": "Paris"
-   },
-   "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 48.87306825765204,
-    "longitude": 2.3533229065468597
-   }
-  },
-  "offers": {
-   "@type": "Offer",
-   "url": "https://www.newmorning.com/20261216-7813-digable-planets.html",
-   "category": "primary",
-   "availability": "https://schema.org/SoldOut"
-  },
-  "performer": [
-   {
-    "@type": "MusicGroup",
-    "name": "Digable Planets"
-   }
-  ],
-  "organizer": {
-   "@type": "Organization",
-   "name": "New Morning",
-   "url": "https://www.newmorning.com/"
-  },
-  "description": "Digable Planets : Le trio mythique des 90s au New Morning avec un live band troue littéralement le plafond du hip-hop américain. Jamais auparavant avait-on entendu ce parfait équilibre entre un son jazzy et un flow précis, calme et groovy : même le meilleur des productions d'un Prince Paul ou d'un DJ Premier évoluait toujours dans un univers plus funk, teinté d'une désinvolture joyeuse ou grave, certes géniale mais toujours empreinte d'une course à la virilité qui semblait inhérente au genre.",
-  "image": "https://www.newmorning.com/photos/evenements/formations/800/8521.jpg"
- },
- {
-  "@context": "https://schema.org",
-  "@type": "Event",
-  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-  "eventStatus": "https://schema.org/EventScheduled",
-  "name": "The Puppini Sisters",
-  "startDate": "2026-12-17T20:30:00+01:00",
-  "endDate": "2026-12-17T23:30:00+01:00",
-  "doorTime": "2026-12-17T19:30:00+01:00",
-  "url": "https://www.newmorning.com/20261217-7709-the-puppini-sisters.html",
-  "location": {
-   "@type": "Place",
-   "name": "New Morning",
-   "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "7-9, Rue des Petites Ecuries",
-    "postalCode": "75010",
-    "addressCountry": "FR",
-    "addressLocality": "Paris"
-   },
-   "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 48.87306825765204,
-    "longitude": 2.3533229065468597
-   }
-  },
-  "offers": {
-   "@type": "Offer",
-   "url": "https://www.newmorning.com/20261217-7709-the-puppini-sisters.html",
-   "category": "primary",
-   "price": "0.00",
-   "priceCurrency": "EUR",
-   "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-14T00:00:05+01:00"
-  },
-  "performer": [
-   {
-    "@type": "MusicGroup",
-    "name": "The Puppini Sisters"
-   }
-  ],
-  "organizer": {
-   "@type": "Organization",
-   "name": "New Morning",
-   "url": "https://www.newmorning.com/"
-  },
-  "description": "The Puppini Sisters : Harmonies serrées, corsets, robes fabuleuses et reprises astucieuses sont une poignée de mots pour définir les Puppini Sisters !",
-  "image": "https://www.newmorning.com/photos/evenements/formations/800/8414.jpg"
- },
- {
-  "@context": "https://schema.org",
-  "@type": "Event",
-  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-  "eventStatus": "https://schema.org/EventScheduled",
-  "name": "MUSIC IS OUR SANCTUARY : TRIBUTE TO MIZELL BROTHERS by ALDORANDE & Friends",
-  "startDate": "2026-12-18T20:30:00+01:00",
-  "endDate": "2026-12-18T23:30:00+01:00",
-  "doorTime": "2026-12-18T19:30:00+01:00",
-  "url": "https://www.newmorning.com/20261218-7810-music-is-our-sanctuary-tribute-to-mizell-brothers-by-aldorande-friends.html",
-  "location": {
-   "@type": "Place",
-   "name": "New Morning",
-   "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "7-9, Rue des Petites Ecuries",
-    "postalCode": "75010",
-    "addressCountry": "FR",
-    "addressLocality": "Paris"
-   },
-   "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 48.87306825765204,
-    "longitude": 2.3533229065468597
-   }
-  },
-  "offers": {
-   "@type": "Offer",
-   "url": "https://www.newmorning.com/20261218-7810-music-is-our-sanctuary-tribute-to-mizell-brothers-by-aldorande-friends.html",
-   "category": "primary",
-   "price": "21.00",
-   "priceCurrency": "EUR",
-   "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-14T00:00:05+01:00"
-  },
-  "performer": [
-   {
-    "@type": "MusicGroup",
-    "name": "MUSIC IS OUR SANCTUARY : TRIBUTE TO MIZELL BROTHERS by ALDORANDE & Friends"
-   }
-  ],
-  "organizer": {
-   "@type": "Organization",
-   "name": "New Morning",
-   "url": "https://www.newmorning.com/"
-  },
-  "description": "MUSIC IS OUR SANCTUARY : TRIBUTE TO MIZELL BROTHERS by ALDORANDE & Friends : La soirée « Music is Our Sanctuary » célèbre l'héritage des Mizell Brothers, producteurs visionnaires qui ont révolutionné le jazz-funk des années 70 (de Motown à Blue Note) et inspiré le hip-hop moderne. Ce groove spatial et cinématique est ravivé aujourd'hui par Aldorande (mené par Virgile Raffaëlli et Florian Pellissier), référence du jazz-funk français signée chez Favorite Recordings. En plus de revisiter cet ADN cosmique, le groupe présentera en exclusivité son tout nouveau maxi directement inspiré par le génie des frères Mizell. Rendez-vous sous les lumières rouges...",
-  "image": "https://www.newmorning.com/photos/evenements/formations/800/8518.jpg"
- },
- {
-  "@context": "https://schema.org",
-  "@type": "Event",
-  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-  "eventStatus": "https://schema.org/EventScheduled",
-  "name": "Echoes Of x Jéroboam",
-  "startDate": "2026-12-19T20:30:00+01:00",
-  "endDate": "2026-12-19T23:30:00+01:00",
-  "doorTime": "2026-12-19T19:30:00+01:00",
-  "url": "https://www.newmorning.com/20261219-8015-echoes-of-x-jeroboam.html",
-  "location": {
-   "@type": "Place",
-   "name": "New Morning",
-   "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "7-9, Rue des Petites Ecuries",
-    "postalCode": "75010",
-    "addressCountry": "FR",
-    "addressLocality": "Paris"
-   },
-   "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 48.87306825765204,
-    "longitude": 2.3533229065468597
-   }
-  },
-  "offers": {
-   "@type": "Offer",
-   "url": "https://www.newmorning.com/20261219-8015-echoes-of-x-jeroboam.html",
-   "category": "primary",
-   "price": "18.20",
-   "priceCurrency": "EUR",
-   "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-14T00:00:05+01:00"
-  },
-  "performer": [
-   {
-    "@type": "MusicGroup",
-    "name": "Echoes Of x Jéroboam"
-   }
-  ],
-  "organizer": {
-   "@type": "Organization",
-   "name": "New Morning",
-   "url": "https://www.newmorning.com/"
-  },
-  "description": "Echoes Of x Jéroboam : Retrouvez la plus grosse machine funk parisienne, ECHOES OF, pour célébrer les 11 ans de leur fameuse résidence \"Funk & The City\" au New Morning ! Après avoir développé de nouvelles collaborations internationales sur scène comme en studio avec Kyoto Jazz Massive, ECHOES OF invite JÉROBOAM, le nouveau projet original dans lequel le groupe se mue depuis 4 ans. L'occasion de se redécouvrir en live leur incroyable 1er album sorti en juin 2026 chez Favorite Recordings. Préparez-vous autant à replonger dans la frénésie des villes du Funk qu'à les suivre dans de nouvelles aventures !",
-  "image": "https://www.newmorning.com/photos/evenements/formations/800/8725.jpg"
- },
- {
-  "@context": "https://schema.org",
-  "@type": "Event",
-  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-  "eventStatus": "https://schema.org/EventScheduled",
   "name": "No Mess ! The James Brown Tribute",
   "startDate": "2026-12-26T20:30:00+01:00",
   "endDate": "2026-12-26T23:30:00+01:00",
@@ -250,7 +57,7 @@
    "price": "21.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-14T00:00:05+01:00"
+   "validFrom": "2026-12-20T00:01:35+01:00"
   },
   "performer": [
    {
@@ -299,7 +106,7 @@
    "price": "0.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-14T00:00:05+01:00"
+   "validFrom": "2026-12-20T00:01:35+01:00"
   },
   "performer": [
    {
@@ -348,7 +155,7 @@
    "price": "27.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-14T00:00:05+01:00"
+   "validFrom": "2026-12-20T00:01:35+01:00"
   },
   "performer": [
    {
@@ -397,7 +204,7 @@
    "price": "0.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-14T00:00:05+01:00"
+   "validFrom": "2026-12-20T00:01:35+01:00"
   },
   "performer": [
    {
@@ -446,7 +253,7 @@
    "price": "20.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-14T00:00:05+01:00"
+   "validFrom": "2026-12-20T00:01:35+01:00"
   },
   "performer": [
    {
@@ -499,7 +306,7 @@
    "price": "21.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-14T00:00:05+01:00"
+   "validFrom": "2026-12-20T00:01:35+01:00"
   },
   "performer": [
    {
@@ -548,7 +355,7 @@
    "price": "0.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-14T00:00:05+01:00"
+   "validFrom": "2026-12-20T00:01:35+01:00"
   },
   "performer": [
    {
@@ -597,7 +404,7 @@
    "price": "0.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-14T00:00:05+01:00"
+   "validFrom": "2026-12-20T00:01:35+01:00"
   },
   "performer": [
    {
@@ -646,7 +453,7 @@
    "price": "0.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-14T00:00:05+01:00"
+   "validFrom": "2026-12-20T00:01:35+01:00"
   },
   "performer": [
    {
@@ -695,7 +502,7 @@
    "price": "20.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-14T00:00:05+01:00"
+   "validFrom": "2026-12-20T00:01:35+01:00"
   },
   "performer": [
    {
@@ -744,7 +551,7 @@
    "price": "0.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-14T00:00:05+01:00"
+   "validFrom": "2026-12-20T00:01:35+01:00"
   },
   "performer": [
    {
@@ -793,7 +600,7 @@
    "price": "24.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-14T00:00:05+01:00"
+   "validFrom": "2026-12-20T00:01:35+01:00"
   },
   "performer": [
    {
@@ -842,7 +649,7 @@
    "price": "0.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-14T00:00:05+01:00"
+   "validFrom": "2026-12-20T00:01:35+01:00"
   },
   "performer": [
    {
@@ -891,7 +698,7 @@
    "price": "20.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-14T00:00:05+01:00"
+   "validFrom": "2026-12-20T00:01:35+01:00"
   },
   "performer": [
    {
@@ -940,7 +747,7 @@
    "price": "27.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-14T00:00:05+01:00"
+   "validFrom": "2026-12-20T00:01:35+01:00"
   },
   "performer": [
    {
@@ -955,6 +762,55 @@
   },
   "description": "La La Brooks (of the Crystals) : Légende du rock 'n' roll, Dolores « La La » Brooks, membre de The Crystals, propose une interprétation scénique exceptionnelle de l'ère des groupes vocaux féminins (« girl groups »).",
   "image": "https://www.newmorning.com/photos/evenements/formations/800/8464.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "Franck Monbaylet",
+  "startDate": "2027-02-03T20:30:00+01:00",
+  "endDate": "2027-02-03T23:30:00+01:00",
+  "doorTime": "2027-02-03T19:30:00+01:00",
+  "url": "https://www.newmorning.com/20270203-8068-franck-monbaylet.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270203-8068-franck-monbaylet.html",
+   "category": "primary",
+   "price": "25.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-20T00:01:35+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "Franck Monbaylet"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "Franck Monbaylet : La musique de Franck Monbaylet frappe d'abord par sa clarté et sa puissance évocatrice. Elle est à la fois orchestrée et intime, narrative et cinématographique, capable de stimuler l'imaginaire en touchant directement les émotions. Son socle est profondément jazz, avec des couleurs classiques, des accents espagnols, sud-américains ou africains, toujours intégrés avec naturel. Sur scène, cette richesse d'influences se traduit par une dynamique qui capte immédiatement l'attention, donnant à chaque morceau un souffle unique et palpable.",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8780.jpg"
  },
  {
   "@context": "https://schema.org",
@@ -989,7 +845,7 @@
    "price": "30.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-14T00:00:05+01:00"
+   "validFrom": "2026-12-20T00:01:35+01:00"
   },
   "performer": [
    {
@@ -1038,7 +894,7 @@
    "price": "26.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-14T00:00:05+01:00"
+   "validFrom": "2026-12-20T00:01:35+01:00"
   },
   "performer": [
    {
@@ -1087,7 +943,7 @@
    "price": "23.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-14T00:00:05+01:00"
+   "validFrom": "2026-12-20T00:01:35+01:00"
   },
   "performer": [
    {
@@ -1136,7 +992,7 @@
    "price": "27.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-14T00:00:05+01:00"
+   "validFrom": "2026-12-20T00:01:35+01:00"
   },
   "performer": [
    {
@@ -1185,7 +1041,7 @@
    "price": "27.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-14T00:00:05+01:00"
+   "validFrom": "2026-12-20T00:01:35+01:00"
   },
   "performer": [
    {
@@ -1234,7 +1090,7 @@
    "price": "24.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-14T00:00:05+01:00"
+   "validFrom": "2026-12-20T00:01:35+01:00"
   },
   "performer": [
    {
@@ -1283,7 +1139,7 @@
    "price": "0.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-14T00:00:05+01:00"
+   "validFrom": "2026-12-20T00:01:35+01:00"
   },
   "performer": [
    {
@@ -1332,7 +1188,7 @@
    "price": "30.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-14T00:00:05+01:00"
+   "validFrom": "2026-12-20T00:01:35+01:00"
   },
   "performer": [
    {
@@ -1381,7 +1237,7 @@
    "price": "0.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-14T00:00:05+01:00"
+   "validFrom": "2026-12-20T00:01:35+01:00"
   },
   "performer": [
    {
@@ -1430,7 +1286,7 @@
    "price": "29.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-14T00:00:05+01:00"
+   "validFrom": "2026-12-20T00:01:35+01:00"
   },
   "performer": [
    {
@@ -1479,7 +1335,7 @@
    "price": "30.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-14T00:00:05+01:00"
+   "validFrom": "2026-12-20T00:01:35+01:00"
   },
   "performer": [
    {
@@ -1528,7 +1384,7 @@
    "price": "0.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-14T00:00:05+01:00"
+   "validFrom": "2026-12-20T00:01:35+01:00"
   },
   "performer": [
    {
@@ -1577,7 +1433,7 @@
    "price": "21.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-14T00:00:05+01:00"
+   "validFrom": "2026-12-20T00:01:35+01:00"
   },
   "performer": [
    {
@@ -1630,7 +1486,7 @@
    "price": "0.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-14T00:00:05+01:00"
+   "validFrom": "2026-12-20T00:01:35+01:00"
   },
   "performer": [
    {
@@ -1679,7 +1535,7 @@
    "price": "27.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-14T00:00:05+01:00"
+   "validFrom": "2026-12-20T00:01:35+01:00"
   },
   "performer": [
    {
@@ -1728,7 +1584,7 @@
    "price": "21.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-14T00:00:05+01:00"
+   "validFrom": "2026-12-20T00:01:35+01:00"
   },
   "performer": [
    {
@@ -1869,7 +1725,7 @@
    "price": "22.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-14T00:00:05+01:00"
+   "validFrom": "2026-12-20T00:01:35+01:00"
   },
   "performer": [
    {
@@ -1918,7 +1774,7 @@
    "price": "28.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-14T00:00:05+01:00"
+   "validFrom": "2026-12-20T00:01:35+01:00"
   },
   "performer": [
    {
@@ -1967,7 +1823,7 @@
    "price": "28.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-14T00:00:05+01:00"
+   "validFrom": "2026-12-20T00:01:35+01:00"
   },
   "performer": [
    {
@@ -2016,7 +1872,7 @@
    "price": "27.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-14T00:00:05+01:00"
+   "validFrom": "2026-12-20T00:01:35+01:00"
   },
   "performer": [
    {
@@ -2065,7 +1921,7 @@
    "price": "33.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-14T00:00:05+01:00"
+   "validFrom": "2026-12-20T00:01:35+01:00"
   },
   "performer": [
    {
@@ -2114,7 +1970,7 @@
    "price": "33.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-14T00:00:05+01:00"
+   "validFrom": "2026-12-20T00:01:35+01:00"
   },
   "performer": [
    {
@@ -2163,7 +2019,7 @@
    "price": "0.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-14T00:00:05+01:00"
+   "validFrom": "2026-12-20T00:01:35+01:00"
   },
   "performer": [
    {
@@ -2178,6 +2034,55 @@
   },
   "description": "Vincen García : Vincen García s'impose comme l'un des bassistes les plus prometteurs de la scène instrumentale espagnole. À la croisée du funk, du jazz, de la fusion et du rock, il développe un son puissant et singulier, porté par une virtuosité exceptionnelle et une énergie communicative.",
   "image": "https://www.newmorning.com/photos/evenements/formations/800/8771.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "Chicago Blues Spirit",
+  "startDate": "2027-03-23T20:30:00+01:00",
+  "endDate": "2027-03-23T23:30:00+01:00",
+  "doorTime": "2027-03-23T19:30:00+01:00",
+  "url": "https://www.newmorning.com/20270323-8064-chicago-blues-spirit.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270323-8064-chicago-blues-spirit.html",
+   "category": "primary",
+   "price": "0.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-20T00:01:35+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "Chicago Blues Spirit"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "Chicago Blues Spirit : Dans l'esprit revendiqué du Chicago Blues, la tournée Chicago Spirit présentera un assemblage de plusieurs musiciens reconnus de la scène de la capitale du blues électrique !",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8776.jpg"
  },
  {
   "@context": "https://schema.org",
@@ -2212,7 +2117,7 @@
    "price": "29.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-14T00:00:05+01:00"
+   "validFrom": "2026-12-20T00:01:35+01:00"
   },
   "performer": [
    {
@@ -2261,7 +2166,7 @@
    "price": "30.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-14T00:00:05+01:00"
+   "validFrom": "2026-12-20T00:01:35+01:00"
   },
   "performer": [
    {
@@ -2310,7 +2215,7 @@
    "price": "29.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-14T00:00:05+01:00"
+   "validFrom": "2026-12-20T00:01:35+01:00"
   },
   "performer": [
    {
@@ -2359,7 +2264,7 @@
    "price": "23.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-14T00:00:05+01:00"
+   "validFrom": "2026-12-20T00:01:35+01:00"
   },
   "performer": [
    {
@@ -2408,7 +2313,7 @@
    "price": "24.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-14T00:00:05+01:00"
+   "validFrom": "2026-12-20T00:01:35+01:00"
   },
   "performer": [
    {
@@ -2457,7 +2362,7 @@
    "price": "29.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-14T00:00:05+01:00"
+   "validFrom": "2026-12-20T00:01:35+01:00"
   },
   "performer": [
    {
@@ -2506,7 +2411,7 @@
    "price": "29.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-14T00:00:05+01:00"
+   "validFrom": "2026-12-20T00:01:35+01:00"
   },
   "performer": [
    {
@@ -2555,7 +2460,7 @@
    "price": "0.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-14T00:00:05+01:00"
+   "validFrom": "2026-12-20T00:01:35+01:00"
   },
   "performer": [
    {
@@ -2570,6 +2475,104 @@
   },
   "description": "Aaron Parks : Après une soirée avec un énorme succès en mai 2026, Aaron Parks et son trio reviennent pour une soirée à ne pas louper !",
   "image": "https://www.newmorning.com/photos/evenements/formations/800/8494.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "Apollo Brown & Skyzoo & Philmore Greene",
+  "startDate": "2027-04-10T20:30:00+02:00",
+  "endDate": "2027-04-10T23:30:00+02:00",
+  "doorTime": "2027-04-10T19:30:00+02:00",
+  "url": "https://www.newmorning.com/20270410-8065-apollo-brown-skyzoo-philmore-greene.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270410-8065-apollo-brown-skyzoo-philmore-greene.html",
+   "category": "primary",
+   "price": "28.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-20T00:01:35+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "Apollo Brown & Skyzoo & Philmore Greene"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "Apollo Brown & Skyzoo & Philmore Greene : Deux des figures les plus respectées du hip-hop indépendant, le producteur de Détroit Apollo Brown et le rappeur de Brooklyn Skyzoo, se retrouvent pour la tournée « The Easy Luxury Tour Part II », portant leur célèbre collaboration sur les scènes européennes en avril prochain. Ils seront accompagnés par un invité spécial : le rappeur de Chicago Philmore Greene.",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8777.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "Charlie Hunter & Ella Feingold",
+  "startDate": "2027-04-13T20:30:00+02:00",
+  "endDate": "2027-04-13T23:30:00+02:00",
+  "doorTime": "2027-04-13T19:30:00+02:00",
+  "url": "https://www.newmorning.com/20270413-8066-charlie-hunter-ella-feingold.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270413-8066-charlie-hunter-ella-feingold.html",
+   "category": "primary",
+   "price": "0.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-20T00:01:35+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "Charlie Hunter & Ella Feingold"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "Charlie Hunter & Ella Feingold : À la croisée du jazz, du funk, de la soul et du groove, Charlie Hunter & Ella Feingold forment un duo de guitaristes virtuoses à l'approche résolument libre et improvisée.",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8778.jpg"
  },
  {
   "@context": "https://schema.org",
@@ -2604,7 +2607,7 @@
    "price": "27.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-14T00:00:05+01:00"
+   "validFrom": "2026-12-20T00:01:35+01:00"
   },
   "performer": [
    {
@@ -2619,6 +2622,55 @@
   },
   "description": "Sullivan Fortner Trio : Lauréat du GRAMMY Award du Meilleur album de jazz instrumental en 2025, compagnon de route de Cécile McLorin Salvant et de Roy Hargrove, Sullivan Fortner est celui que Brad Mehldau considère comme le meilleur pianiste de sa génération. Le natif de La Nouvelle-Orléans a aussi joué avec Wynton Marsalis, John Scofield, Dianne Reeves ou encore Paul Simon.",
   "image": "https://www.newmorning.com/photos/evenements/formations/800/8753.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "Souls of Mischief",
+  "startDate": "2027-04-15T19:30:00+02:00",
+  "endDate": "2027-04-15T23:30:00+02:00",
+  "doorTime": "2027-04-15T18:30:00+02:00",
+  "url": "https://www.newmorning.com/20270415-8067-souls-of-mischief.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270415-8067-souls-of-mischief.html",
+   "category": "primary",
+   "price": "33.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-20T00:01:35+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "Souls of Mischief"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "Souls of Mischief : Figure clé de la scène west coast alternative, Souls of Mischief a contribué à redéfinir le son californien en s'éloignant des codes gangsta dominants pour proposer un rap plus jazzé, technique et introspectif. Leur album 93 'til Infinity est aujourd'hui considéré comme un classique intemporel, ayant influencé des générations d'artistes et consolidé la place d'Oakland comme pôle créatif majeur du hip-hop.",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8779.jpg"
  },
  {
   "@context": "https://schema.org",
@@ -2653,7 +2705,7 @@
    "price": "27.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-14T00:00:05+01:00"
+   "validFrom": "2026-12-20T00:01:35+01:00"
   },
   "performer": [
    {
@@ -2702,7 +2754,7 @@
    "price": "26.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-14T00:00:05+01:00"
+   "validFrom": "2026-12-20T00:01:35+01:00"
   },
   "performer": [
    {
@@ -2751,7 +2803,7 @@
    "price": "32.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-14T00:00:05+01:00"
+   "validFrom": "2026-12-20T00:01:35+01:00"
   },
   "performer": [
    {
@@ -2800,7 +2852,7 @@
    "price": "0.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-14T00:00:05+01:00"
+   "validFrom": "2026-12-20T00:01:35+01:00"
   },
   "performer": [
    {
@@ -2849,7 +2901,7 @@
    "price": "0.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-14T00:00:05+01:00"
+   "validFrom": "2026-12-20T00:01:35+01:00"
   },
   "performer": [
    {
@@ -2898,7 +2950,7 @@
    "price": "31.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-14T00:00:05+01:00"
+   "validFrom": "2026-12-20T00:01:35+01:00"
   },
   "performer": [
    {
@@ -2947,7 +2999,7 @@
    "price": "34.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-14T00:00:05+01:00"
+   "validFrom": "2026-12-20T00:01:35+01:00"
   },
   "performer": [
    {
@@ -2962,6 +3014,202 @@
   },
   "description": "Victor Wooten & The Wooten Brothers : Une famille légendaire menée par le virtuose de la basse Victor Wooten.",
   "image": "https://www.newmorning.com/photos/evenements/formations/800/8748.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "Yarol Poupaud & Dhoad \" Rajasonic\" & Do Not Do",
+  "startDate": "2027-05-05T20:30:00+02:00",
+  "endDate": "2027-05-05T23:30:00+02:00",
+  "doorTime": "2027-05-05T19:30:00+02:00",
+  "url": "https://www.newmorning.com/20270505-8073-yarol-poupaud-dhoad-rajasonic-do-not-do.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270505-8073-yarol-poupaud-dhoad-rajasonic-do-not-do.html",
+   "category": "primary",
+   "price": "0.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-20T00:01:35+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "Yarol Poupaud & Dhoad \" Rajasonic\" & Do Not Do"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "Yarol Poupaud & Dhoad \" Rajasonic\" & Do Not Do : Guitariste, chanteur et compositeur, member fondateur de FFF et ancien directeur musical de Johnny Halliday, Yarol Poupaud est une figure majeure du rock français. Pour ette soirée au New Morning, il mote sur scène avec Dhoad et Do Not Do pour un concert commun.",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8785.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "Kurt Elling",
+  "startDate": "2027-05-11T20:30:00+02:00",
+  "endDate": "2027-05-11T23:30:00+02:00",
+  "doorTime": "2027-05-11T19:30:00+02:00",
+  "url": "https://www.newmorning.com/20270511-8074-kurt-elling.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270511-8074-kurt-elling.html",
+   "category": "primary",
+   "price": "32.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-20T00:01:35+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "Kurt Elling"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "Kurt Elling : Avec son baryton immédiatement reconnaissable, son goût du scat et du vocalese, le chanteur américain s'est imposé depuis les années 90 comme l'une des grandes voix du jazz contemporain.",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8786.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "Fred Wesley & The New JB's",
+  "startDate": "2027-05-13T20:30:00+02:00",
+  "endDate": "2027-05-13T23:30:00+02:00",
+  "doorTime": "2027-05-13T19:30:00+02:00",
+  "url": "https://www.newmorning.com/20270513-8071-fred-wesley-the-new-jb-s.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270513-8071-fred-wesley-the-new-jb-s.html",
+   "category": "primary",
+   "price": "33.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-20T00:01:35+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "Fred Wesley & The New JB's"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "Fred Wesley & The New JB's : Depuis plus d'un demi-siècle, Fred Wesley souffle l'ouragan du funk éternel, bouillonnant et sans édulcorant. En grand équipage !",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8783.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "Fred Wesley & The New JB's",
+  "startDate": "2027-05-14T20:30:00+02:00",
+  "endDate": "2027-05-14T23:30:00+02:00",
+  "doorTime": "2027-05-14T19:30:00+02:00",
+  "url": "https://www.newmorning.com/20270514-8072-fred-wesley-the-new-jb-s.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270514-8072-fred-wesley-the-new-jb-s.html",
+   "category": "primary",
+   "price": "33.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-20T00:01:35+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "Fred Wesley & The New JB's"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "Fred Wesley & The New JB's : Depuis plus d'un demi-siècle, Fred Wesley souffle l'ouragan du funk éternel, bouillonnant et sans édulcorant. En grand équipage !",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8784.jpg"
  },
  {
   "@context": "https://schema.org",
@@ -2996,7 +3244,7 @@
    "price": "0.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-14T00:00:05+01:00"
+   "validFrom": "2026-12-20T00:01:35+01:00"
   },
   "performer": [
    {
@@ -3045,7 +3293,7 @@
    "price": "24.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-14T00:00:05+01:00"
+   "validFrom": "2026-12-20T00:01:35+01:00"
   },
   "performer": [
    {
@@ -3094,7 +3342,7 @@
    "price": "26.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-14T00:00:05+01:00"
+   "validFrom": "2026-12-20T00:01:35+01:00"
   },
   "performer": [
    {
@@ -3109,6 +3357,104 @@
   },
   "description": "The Black Seeds : Décrits en 2011 par le magazine Rolling Stone comme « le meilleur groupe de reggae au monde actuellement », The Black Seeds insufflent une énergie brute et des ondes positives à chacune de leurs performances live, où qu'ils se produisent. Leur musique et leurs concerts électrisants leur ont permis de décrocher plusieurs disques de platine et de séduire un public toujours plus nombreux à travers le monde.",
   "image": "https://www.newmorning.com/photos/evenements/formations/800/8761.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "Mario Biondi",
+  "startDate": "2027-05-28T19:30:00+02:00",
+  "endDate": "2027-05-28T23:30:00+02:00",
+  "doorTime": "2027-05-28T18:30:00+02:00",
+  "url": "https://www.newmorning.com/20270528-8069-mario-biondi.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270528-8069-mario-biondi.html",
+   "category": "primary",
+   "price": "34.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-20T00:01:35+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "Mario Biondi"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "Mario Biondi : En 2006, le titre « This Is What You Are », diffusé pour la première fois à la radio, révèle au grand public la voix de Mario Biondi, originaire de Catane. Son talent vocal exceptionnel et sa voix chaude et veloutée évoquent immédiatement celles de grands chanteurs afro-américains tels que Teddy Pendergrass, Isaac Hayes et Barry White, trois des plus grandes voix noires de tous les temps.",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8781.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "47Soul",
+  "startDate": "2027-06-19T20:30:00+02:00",
+  "endDate": "2027-06-19T23:30:00+02:00",
+  "doorTime": "2027-06-19T19:30:00+02:00",
+  "url": "https://www.newmorning.com/20270619-8070-47soul.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270619-8070-47soul.html",
+   "category": "primary",
+   "price": "28.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-20T00:01:35+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "47Soul"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "47Soul : Les trois musiciens de 47SOUL brisent les frontières à coups de musique électronique et de chant incantatoire dans une fusion originale avec la musique et les pas de danse de la dabke du Levant.",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8782.jpg"
  },
  {
   "@context": "https://schema.org",
@@ -3143,7 +3489,7 @@
    "price": "24.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-14T00:00:05+01:00"
+   "validFrom": "2026-12-20T00:01:35+01:00"
   },
   "performer": [
    {
@@ -3156,7 +3502,7 @@
    "name": "New Morning",
    "url": "https://www.newmorning.com/"
   },
-  "description": "AMG : Un jazz contemporain, énergique et expérimental, nourri de spiritual jazz, de hip-hop et de musiques électroniques. Porté par quatre jeunes musiciens issus de la scène jazz parisienne, le groupe revendique un jazz ancré dans son époque, où l'héritage du jazz moderne rencontre les nouvelles esthétiques urbaines et électroniques.",
+  "description": "AMG : Porté par quatre jeunes musiciens issus de la scène jazz parisienne, AMG revendique un spiritual jazz ancré dans son époque, où l'héritage du jazz moderne rencontre les nouvelles esthétiques urbaines.",
   "image": "https://www.newmorning.com/photos/evenements/formations/800/8775.jpg"
  }
 ]
