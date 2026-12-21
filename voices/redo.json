@@ -147,7 +147,7 @@
   "city": "Kraków",
   "kind": "food",
   "text": "Szarlotka",
-  "round": 1
+  "round": 2
  },
  {
   "city": "Marseille",
@@ -267,6 +267,12 @@
   "city": "Tallinn",
   "kind": "words",
   "text": "Menüü, palun",
+  "round": 1
+ },
+ {
+  "city": "Marseille",
+  "kind": "words",
+  "text": "La carte, s’il vous plaît",
   "round": 1
  }
 ]
