@@ -38,7 +38,10 @@
       "minDates": 1
     },
     "barberini-corsini": "https://www.barberinicorsini.org/en/",
-    "galleria-borghese": "https://galleriaborghese.cultura.gov.it/en/",
+    "galleria-borghese": {
+      "url": "https://galleriaborghese.cultura.gov.it/en/",
+      "minDates": 0
+    },
     "vatican-museums": {
       "url": "https://www.museivaticani.va/content/museivaticani/en.html",
       "minDates": 1
@@ -54,6 +57,8 @@
     "vatican-home": {
       "url": "https://www.vatican.va/content/vatican/en.html",
       "minDates": 0
-    }
+    },
+    "romeing-january": "https://www.romeing.it/best-events-in-january-rome/",
+    "romeing-concerts-january": "https://www.romeing.it/rome-live-music-concerts-in-january/"
   }
 }

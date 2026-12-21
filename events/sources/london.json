@@ -69,6 +69,14 @@
       "url": "https://www.westminster-abbey.org/worship-and-music/services-and-times/advent-and-christmas/",
       "minDates": 1
     },
-    "timeout-art": "https://www.timeout.com/london/art"
+    "rbo-2": "https://www.rbo.org.uk/tickets-and-events?page=2",
+    "rbo-3": "https://www.rbo.org.uk/tickets-and-events?page=3",
+    "barbican-classical": "https://www.barbican.org.uk/whats-on/classical-music",
+    "timeout-january": "https://www.timeout.com/london/london-events-in-january",
+    "timeout-new-years-parade": {
+      "url": "https://www.timeout.com/london/things-to-do/new-years-day-parade",
+      "minDates": 1
+    },
+    "timeout-exhibitions": "https://www.timeout.com/london/art/top-10-art-exhibitions-in-london"
   }
 }

@@ -4,10 +4,6 @@
   "notes": "Pages the weekly Events refresh reads for Paris. The GitHub job fetches each one and saves the text (with links) and any structured event data to events/raw/paris/. A source can be a URL or {\"url\", \"render\", \"critical\", \"minDates\"}: see scripts/fetch-event-sources.mjs. Failures and streaks are in events/raw/paris/_status.json and events/raw/_health.json.",
   "urls": {
     "quefaire": "https://quefaire.paris.fr/",
-    "timeout-christmas": {
-      "url": "https://www.timeout.com/paris/en/things-to-do/christmas-in-paris",
-      "minDates": 1
-    },
     "sortiraparis": "https://www.sortiraparis.com/en/",
     "opera-de-paris": {
       "url": "https://www.operadeparis.fr/en",
@@ -21,10 +17,6 @@
     "opera-comique": "https://www.opera-comique.com/en",
     "chatelet": "https://www.chatelet.com/en/",
     "radio-france": "https://www.maisondelaradioetdelamusique.fr/agenda",
-    "comedie-francaise": {
-      "url": "https://www.comedie-francaise.fr/en/node/11840?type%5B596%5D=596&sort_bef_combine=field_date_range_ASC",
-      "render": true
-    },
     "theatre-de-la-ville": "https://www.theatredelaville-paris.com/en",
     "cinematheque": "https://www.cinematheque.fr/calendrier.html",
     "louvre": {
@@ -32,10 +24,6 @@
       "critical": true
     },
     "grand-palais": "https://www.grandpalais.fr/en",
-    "petit-palais": {
-      "url": "https://www.petitpalais.paris.fr/en/discover-programme/expositions",
-      "render": true
-    },
     "carnavalet": "https://www.carnavalet.paris.fr/en/expositions",
     "bourse-de-commerce": "https://www.pinaultcollection.com/en/boursedecommerce",
     "palais-de-tokyo": "https://palaisdetokyo.com/en/",
@@ -53,7 +41,7 @@
       "url": "https://www.paris.fr/pages/les-marches-parisiens-2428",
       "minDates": 0
     },
-    "sortiraparis-weekend": "https://www.sortiraparis.com/en/news/in-paris/guides/47103-weekend-of-december-11-13-in-paris-events-you-won-t-want-to-miss",
+    "sortiraparis-weekend": "https://www.sortiraparis.com/en/news/in-paris/guides/121534-the-best-things-to-do-in-paris-and-ile-de-france-december-21-27-2026",
     "sortiraparis-christmas": "https://www.sortiraparis.com/en/news/christmas-and-holidays",
     "sortiraparis-exhibitions": {
       "url": "https://www.sortiraparis.com/en/what-to-visit-in-paris/exhibit-museum",
@@ -61,7 +49,10 @@
     },
     "comedie-francaise-calendar": {
       "url": "https://www.comedie-francaise.fr/calendrier-2026-2027",
-      "render": true
-    }
+      "render": true,
+      "minDates": 0
+    },
+    "philharmonie-jan": "https://philharmoniedeparis.fr/en/calendar?startDate=2027-01-05",
+    "chatelet-shows": "https://www.chatelet.com/en/season/26-27/all"
   }
 }

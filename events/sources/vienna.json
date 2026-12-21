@@ -108,6 +108,22 @@
       "url": "https://www.wiener-staatsoper.at/en/calendar/2027/january/",
       "critical": true
     },
-    "wieninfo-nye": "https://www.wien.info/en/now-on/christmas/new-years-eve-354224"
+    "wieninfo-nye": "https://www.wien.info/en/now-on/christmas/new-years-eve-354224",
+    "volksoper-jan": {
+      "url": "https://www.volksoper.at/spielplan/j%C3%A4nner-2027.de.html",
+      "critical": true
+    },
+    "wieninfo-balls": {
+      "url": "https://www.wien.info/en/art-culture/music-stage-shows/dance/ball-season-340214",
+      "minDates": 1
+    },
+    "wieninfo-winter": {
+      "url": "https://www.wien.info/en/now-on/winter-in-vienna/winter-in-vienna-413266",
+      "minDates": 1
+    },
+    "wieninfo-ice": {
+      "url": "https://www.wien.info/en/now-on/winter-in-vienna/ice-world-348598",
+      "minDates": 1
+    }
   }
 }
