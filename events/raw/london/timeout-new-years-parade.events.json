@@ -1,0 +1,25 @@
+[
+ {
+  "@type": "TheaterEvent",
+  "name": "London’s New Year’s Day Parade will welcome 2027",
+  "image": "https://media.timeout.com/images/101248177/image.jpg",
+  "startDate": "2027-01-01T13:00:00Z",
+  "endDate": "2027-01-01T13:00:00Z",
+  "offers": {
+   "@type": "Offer",
+   "price": "Free",
+   "priceCurrency": "GBP",
+   "availability": "http://schema.org/InStock",
+   "url": "https://www.timeout.com/london/things-to-do/new-years-day-parade"
+  },
+  "location": {
+   "@type": "PerformingArtsTheater",
+   "name": "Piccadilly",
+   "address": {
+    "@type": "PostalAddress",
+    "postalCode": "W1V 8DH",
+    "addressCountry": "UK"
+   }
+  }
+ }
+]

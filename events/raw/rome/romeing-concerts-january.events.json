@@ -1,0 +1,45 @@
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "Live Music in Rome This January: Top Concerts and Venues",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "image": {
+   "@type": "ImageObject",
+   "url": "https://romeing.b-cdn.net/wp-content/uploads/2025/12/Max-pezzali.jpeg",
+   "width": 1200,
+   "height": 675
+  },
+  "description": "A list of the best music concerts and festivals to check out during January 2027 in Rome.",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": null,
+    "addressLocality": null,
+    "postalCode": null,
+    "addressRegion": "Lazio",
+    "addressCountry": {
+     "@type": "Country",
+     "name": "IT"
+    }
+   }
+  },
+  "startDate": "2027-01-01T00:00:00+0000",
+  "endDate": "2027-01-31",
+  "previousStartDate": null,
+  "offers": {
+   "@type": "Offer",
+   "price": null,
+   "availability": null,
+   "priceCurrency": "EUR",
+   "validFrom": null
+  },
+  "organizer": {
+   "@type": "Organization",
+   "name": null,
+   "url": null
+  }
+ }
+]

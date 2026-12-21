@@ -7,179 +7,6 @@
   "image": [
    "https://www.gorki.de/api/media/file/Gorki_UNSPEAKABLE-1920x2291.jpg?prefix=staging"
   ],
-  "startDate": "2026-12-20T12:00:00.000Z",
-  "endDate": "2026-12-20T20:00:00.000Z",
-  "eventStatus": "https://schema.org/EventScheduled",
-  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-  "location": {
-   "@type": "Place",
-   "name": "Kronprinzenpalais",
-   "url": "https://www.gorki.de/en/spielorte/kronprinzenpalais"
-  },
-  "organizer": {
-   "@id": "https://www.gorki.de/#organization"
-  },
-  "performer": [
-   {
-    "@type": "Person",
-    "name": "Ryan Gander"
-   },
-   {
-    "@type": "Person",
-    "name": "Blalla W. Hallmann"
-   },
-   {
-    "@type": "Person",
-    "name": "Paul McCarthy"
-   },
-   {
-    "@type": "Person",
-    "name": "Lilith Stangenberg"
-   },
-   {
-    "@type": "Person",
-    "name": "Jordan Wolfson"
-   },
-   {
-    "@type": "Person",
-    "name": "Käthe Kollwitz"
-   }
-  ],
-  "offers": {
-   "@type": "Offer",
-   "url": "https://tickets.gorki.de/eventim.webshop/webticket/shop?event=14243",
-   "availability": "https://schema.org/InStock"
-  }
- },
- {
-  "@type": "TheaterEvent",
-  "name": "Vielleicht gibt es einen Zauberbann, der mich in Mexiko festhält (Perhaps There Is a Spell That Holds Me in Mexico)",
-  "description": "Ulrike Ottinger is a traveller, an observer, a globetrotter. Her exhibition Perhaps There Is a Spell That Holds Me in Mexico is therefore not only about her stage adaptation of Leonora Carrington’s novel The Hearing Trumpet, but also offers an insight into the world of her work. Her artistic…",
-  "url": "https://www.gorki.de/en/vielleicht-gibt-es-einen-zauberbann-der-mich-in-mexiko-festhaelt",
-  "image": [
-   "https://www.gorki.de/api/media/file/Ottinger_Exhibition_Card_contrast2.jpg?prefix=staging"
-  ],
-  "startDate": "2026-12-20T12:00:00.000Z",
-  "endDate": "2026-12-20T18:30:00.000Z",
-  "eventStatus": "https://schema.org/EventScheduled",
-  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-  "location": {
-   "@type": "Place",
-   "name": "Gallery",
-   "url": "https://www.gorki.de/en/spielorte/gallery"
-  },
-  "organizer": {
-   "@id": "https://www.gorki.de/#organization"
-  },
-  "performer": [
-   {
-    "@type": "Person",
-    "name": "Ulrike Ottinger"
-   }
-  ],
-  "offers": {
-   "@type": "Offer",
-   "availability": "https://schema.org/InStock",
-   "price": "0",
-   "priceCurrency": "EUR"
-  }
- },
- {
-  "@type": "TheaterEvent",
-  "name": "UNSPEAKABLE Sittenausstellung",
-  "description": "in Kronprinzenpalais – Unter den Linden 3, Berlin Exactly ninety years to the day after Samuel Beckett visited the Kronprinzenpalais in Berlin on December 19, 1936, the Maxim Gorki Theater is launching an exhibition project at this historic site that takes the Irish writer and future Nobel…",
-  "url": "https://www.gorki.de/en/unspeakable-sittenausstellung",
-  "image": [
-   "https://www.gorki.de/api/media/file/Gorki_UNSPEAKABLE-1920x2291.jpg?prefix=staging"
-  ],
-  "startDate": "2026-12-20T16:00:00.000Z",
-  "endDate": "2026-12-20T17:00:00.000Z",
-  "eventStatus": "https://schema.org/EventScheduled",
-  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-  "location": {
-   "@type": "Place",
-   "name": "Kronprinzenpalais",
-   "url": "https://www.gorki.de/en/spielorte/kronprinzenpalais"
-  },
-  "organizer": {
-   "@id": "https://www.gorki.de/#organization"
-  },
-  "performer": [
-   {
-    "@type": "Person",
-    "name": "Ryan Gander"
-   },
-   {
-    "@type": "Person",
-    "name": "Blalla W. Hallmann"
-   },
-   {
-    "@type": "Person",
-    "name": "Paul McCarthy"
-   },
-   {
-    "@type": "Person",
-    "name": "Lilith Stangenberg"
-   },
-   {
-    "@type": "Person",
-    "name": "Jordan Wolfson"
-   },
-   {
-    "@type": "Person",
-    "name": "Käthe Kollwitz"
-   }
-  ],
-  "offers": {
-   "@type": "Offer",
-   "url": "https://tickets.gorki.de/eventim.webshop/webticket/shop?event=14243",
-   "availability": "https://schema.org/InStock"
-  }
- },
- {
-  "@type": "TheaterEvent",
-  "name": "Back to the Present. New Version",
-  "description": "Memory is fragile, garbage lasts forever. In 2003, Constanza Macras and her company DorkyPark created the legendary piece Back to the Present, which premiered in the abandoned Jandorf department store. Now, more than 20 years later, Back to the Present is coming to the Gorki—to a new venue and…",
-  "url": "https://www.gorki.de/en/back-to-the-present",
-  "image": [
-   "https://www.gorki.de/api/media/file/Gorki_Dorkypark-1920x2717.jpg?prefix=staging"
-  ],
-  "startDate": "2026-12-20T18:30:00.000Z",
-  "endDate": "2026-12-20T21:10:00.000Z",
-  "eventStatus": "https://schema.org/EventScheduled",
-  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-  "location": {
-   "@type": "Place",
-   "name": "Stage",
-   "url": "https://www.gorki.de/en/spielorte/saal"
-  },
-  "organizer": {
-   "@id": "https://www.gorki.de/#organization"
-  },
-  "performer": [
-   {
-    "@type": "Person",
-    "name": "Constanza Macras"
-   },
-   {
-    "@type": "Person",
-    "name": "DorkyPark "
-   }
-  ],
-  "offers": {
-   "@type": "Offer",
-   "url": "https://tickets.gorki.de/eventim.webshop/webticket/shop?event=14196",
-   "availability": "https://schema.org/InStock"
-  }
- },
- {
-  "@type": "TheaterEvent",
-  "name": "UNSPEAKABLE Sittenausstellung",
-  "description": "in Kronprinzenpalais – Unter den Linden 3, Berlin Exactly ninety years to the day after Samuel Beckett visited the Kronprinzenpalais in Berlin on December 19, 1936, the Maxim Gorki Theater is launching an exhibition project at this historic site that takes the Irish writer and future Nobel…",
-  "url": "https://www.gorki.de/en/unspeakable-sittenausstellung",
-  "image": [
-   "https://www.gorki.de/api/media/file/Gorki_UNSPEAKABLE-1920x2291.jpg?prefix=staging"
-  ],
   "startDate": "2026-12-21T12:00:00.000Z",
   "endDate": "2026-12-21T20:00:00.000Z",
   "eventStatus": "https://schema.org/EventScheduled",
@@ -2330,6 +2157,177 @@
    "availability": "https://schema.org/InStock",
    "price": "0",
    "priceCurrency": "EUR"
+  }
+ },
+ {
+  "@type": "TheaterEvent",
+  "name": "Vielleicht gibt es einen Zauberbann, der mich in Mexiko festhält (Perhaps There Is a Spell That Holds Me in Mexico)",
+  "description": "Ulrike Ottinger is a traveller, an observer, a globetrotter. Her exhibition Perhaps There Is a Spell That Holds Me in Mexico is therefore not only about her stage adaptation of Leonora Carrington’s novel The Hearing Trumpet, but also offers an insight into the world of her work. Her artistic…",
+  "url": "https://www.gorki.de/en/vielleicht-gibt-es-einen-zauberbann-der-mich-in-mexiko-festhaelt",
+  "image": [
+   "https://www.gorki.de/api/media/file/Ottinger_Exhibition_Card_contrast2.jpg?prefix=staging"
+  ],
+  "startDate": "2027-01-14T16:30:00.000Z",
+  "endDate": "2027-01-14T18:00:00.000Z",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Gallery",
+   "url": "https://www.gorki.de/en/spielorte/gallery"
+  },
+  "organizer": {
+   "@id": "https://www.gorki.de/#organization"
+  },
+  "performer": [
+   {
+    "@type": "Person",
+    "name": "Ulrike Ottinger"
+   }
+  ],
+  "offers": {
+   "@type": "Offer",
+   "url": "https://tickets.gorki.de/eventim.webshop/webticket/shop?event=14307",
+   "availability": "https://schema.org/InStock",
+   "price": "0",
+   "priceCurrency": "EUR"
+  }
+ },
+ {
+  "@type": "TheaterEvent",
+  "name": "UNSPEAKABLE Sittenausstellung",
+  "description": "in Kronprinzenpalais – Unter den Linden 3, Berlin Exactly ninety years to the day after Samuel Beckett visited the Kronprinzenpalais in Berlin on December 19, 1936, the Maxim Gorki Theater is launching an exhibition project at this historic site that takes the Irish writer and future Nobel…",
+  "url": "https://www.gorki.de/en/unspeakable-sittenausstellung",
+  "image": [
+   "https://www.gorki.de/api/media/file/Gorki_UNSPEAKABLE-1920x2291.jpg?prefix=staging"
+  ],
+  "startDate": "2027-01-15T12:00:00.000Z",
+  "endDate": "2027-01-15T20:00:00.000Z",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Kronprinzenpalais",
+   "url": "https://www.gorki.de/en/spielorte/kronprinzenpalais"
+  },
+  "organizer": {
+   "@id": "https://www.gorki.de/#organization"
+  },
+  "performer": [
+   {
+    "@type": "Person",
+    "name": "Ryan Gander"
+   },
+   {
+    "@type": "Person",
+    "name": "Blalla W. Hallmann"
+   },
+   {
+    "@type": "Person",
+    "name": "Paul McCarthy"
+   },
+   {
+    "@type": "Person",
+    "name": "Lilith Stangenberg"
+   },
+   {
+    "@type": "Person",
+    "name": "Jordan Wolfson"
+   },
+   {
+    "@type": "Person",
+    "name": "Käthe Kollwitz"
+   }
+  ],
+  "offers": {
+   "@type": "Offer",
+   "url": "https://tickets.gorki.de/eventim.webshop/webticket/shop?event=14259",
+   "availability": "https://schema.org/InStock"
+  }
+ },
+ {
+  "@type": "TheaterEvent",
+  "name": "Vielleicht gibt es einen Zauberbann, der mich in Mexiko festhält (Perhaps There Is a Spell That Holds Me in Mexico)",
+  "description": "Ulrike Ottinger is a traveller, an observer, a globetrotter. Her exhibition Perhaps There Is a Spell That Holds Me in Mexico is therefore not only about her stage adaptation of Leonora Carrington’s novel The Hearing Trumpet, but also offers an insight into the world of her work. Her artistic…",
+  "url": "https://www.gorki.de/en/vielleicht-gibt-es-einen-zauberbann-der-mich-in-mexiko-festhaelt",
+  "image": [
+   "https://www.gorki.de/api/media/file/Ottinger_Exhibition_Card_contrast2.jpg?prefix=staging"
+  ],
+  "startDate": "2027-01-15T12:00:00.000Z",
+  "endDate": "2027-01-15T20:00:00.000Z",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Gallery",
+   "url": "https://www.gorki.de/en/spielorte/gallery"
+  },
+  "organizer": {
+   "@id": "https://www.gorki.de/#organization"
+  },
+  "performer": [
+   {
+    "@type": "Person",
+    "name": "Ulrike Ottinger"
+   }
+  ],
+  "offers": {
+   "@type": "Offer",
+   "availability": "https://schema.org/InStock",
+   "price": "0",
+   "priceCurrency": "EUR"
+  }
+ },
+ {
+  "@type": "TheaterEvent",
+  "name": "UNSPEAKABLE Sittenausstellung",
+  "description": "in Kronprinzenpalais – Unter den Linden 3, Berlin Exactly ninety years to the day after Samuel Beckett visited the Kronprinzenpalais in Berlin on December 19, 1936, the Maxim Gorki Theater is launching an exhibition project at this historic site that takes the Irish writer and future Nobel…",
+  "url": "https://www.gorki.de/en/unspeakable-sittenausstellung",
+  "image": [
+   "https://www.gorki.de/api/media/file/Gorki_UNSPEAKABLE-1920x2291.jpg?prefix=staging"
+  ],
+  "startDate": "2027-01-16T12:00:00.000Z",
+  "endDate": "2027-01-16T20:00:00.000Z",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Kronprinzenpalais",
+   "url": "https://www.gorki.de/en/spielorte/kronprinzenpalais"
+  },
+  "organizer": {
+   "@id": "https://www.gorki.de/#organization"
+  },
+  "performer": [
+   {
+    "@type": "Person",
+    "name": "Ryan Gander"
+   },
+   {
+    "@type": "Person",
+    "name": "Blalla W. Hallmann"
+   },
+   {
+    "@type": "Person",
+    "name": "Paul McCarthy"
+   },
+   {
+    "@type": "Person",
+    "name": "Lilith Stangenberg"
+   },
+   {
+    "@type": "Person",
+    "name": "Jordan Wolfson"
+   },
+   {
+    "@type": "Person",
+    "name": "Käthe Kollwitz"
+   }
+  ],
+  "offers": {
+   "@type": "Offer",
+   "url": "https://tickets.gorki.de/eventim.webshop/webticket/shop?event=14260",
+   "availability": "https://schema.org/InStock"
   }
  }
 ]

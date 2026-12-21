@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-20T09:28:41.982Z",
+ "fetched": "2026-12-21T05:56:25.731Z",
  "status": {
   "turismoroma-events": {
    "url": "https://www.turismoroma.it/en/romalive",
@@ -9,8 +9,8 @@
    "critical": true,
    "final": "https://www.turismoroma.it/en/romalive",
    "http": 200,
-   "chars": 28052,
-   "dates": 20,
+   "chars": 25120,
+   "dates": 22,
    "structuredEvents": 0
   },
   "romeing": {
@@ -31,8 +31,8 @@
    "failStreak": 0,
    "final": "https://culture.roma.it/",
    "http": 200,
-   "chars": 8876,
-   "dates": 19,
+   "chars": 7560,
+   "dates": 17,
    "structuredEvents": 0
   },
   "opera-roma": {
@@ -43,7 +43,7 @@
    "critical": true,
    "final": "https://www.operaroma.it/en/",
    "http": 200,
-   "chars": 41706,
+   "chars": 41324,
    "dates": 17,
    "structuredEvents": 0
   },
@@ -67,8 +67,8 @@
    "critical": true,
    "final": "https://www.auditorium.com/en/",
    "http": 200,
-   "chars": 10286,
-   "dates": 26,
+   "chars": 9922,
+   "dates": 25,
    "structuredEvents": 0
   },
   "teatro-di-roma": {
@@ -89,8 +89,8 @@
    "failStreak": 0,
    "final": "https://www.filarmonicaromana.org/",
    "http": 200,
-   "chars": 4508,
-   "dates": 10,
+   "chars": 4494,
+   "dates": 9,
    "structuredEvents": 0
   },
   "alexanderplatz": {
@@ -100,8 +100,8 @@
    "failStreak": 0,
    "final": "https://www.alexanderplatzjazz.com/",
    "http": 200,
-   "chars": 5296,
-   "dates": 15,
+   "chars": 5111,
+   "dates": 14,
    "structuredEvents": 0
   },
   "casa-del-jazz": {
@@ -111,7 +111,7 @@
    "failStreak": 0,
    "final": "https://www.casadeljazz.com/",
    "http": 200,
-   "chars": 7866,
+   "chars": 7855,
    "dates": 15,
    "structuredEvents": 0
   },
@@ -123,8 +123,8 @@
    "critical": true,
    "final": "https://www.museiincomuneroma.it/en/mostre_ed_eventi/mostre",
    "http": 200,
-   "chars": 37822,
-   "dates": 123,
+   "chars": 37408,
+   "dates": 122,
    "structuredEvents": 0
   },
   "scuderie": {
@@ -156,19 +156,19 @@
    "failStreak": 0,
    "final": "https://www.maxxi.art/en/",
    "http": 200,
-   "chars": 29870,
-   "dates": 111,
+   "chars": 32873,
+   "dates": 149,
    "structuredEvents": 0
   },
   "palazzo-esposizioni": {
    "url": "https://www.palazzoesposizioni.it/",
    "via": "fetch",
-   "ok": false,
-   "failStreak": 1,
+   "ok": true,
+   "failStreak": 0,
    "final": "https://www.palazzoesposizioniroma.it/",
-   "http": 503,
-   "chars": 63,
-   "dates": 0,
+   "http": 200,
+   "chars": 22976,
+   "dates": 43,
    "structuredEvents": 0
   },
   "chiostro-bramante": {
@@ -195,14 +195,10 @@
   },
   "galleria-borghese": {
    "url": "https://galleriaborghese.cultura.gov.it/en/",
-   "via": "browser",
-   "ok": false,
-   "failStreak": 5,
-   "final": "https://galleriaborghese.cultura.gov.it/en/",
-   "http": 200,
-   "chars": 17866,
-   "dates": 2,
-   "structuredEvents": 0
+   "via": "fetch",
+   "ok": null,
+   "failStreak": 6,
+   "error": "fetch failed; browser: page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://galleriaborghese.cultura.gov.it/en/\", waiting until \"domcontentloaded\"\n"
   },
   "vatican-museums": {
    "url": "https://www.museivaticani.va/content/museivaticani/en.html",
@@ -233,8 +229,8 @@
    "failStreak": 0,
    "final": "https://www.museiincomuneroma.it/en/mostre_ed_eventi/eventi",
    "http": 200,
-   "chars": 24720,
-   "dates": 58,
+   "chars": 24306,
+   "dates": 57,
    "structuredEvents": 0
   },
   "romeing-month": {
@@ -255,7 +251,7 @@
    "failStreak": 0,
    "final": "https://www.romeing.it/exhibitions-in-rome/",
    "http": 200,
-   "chars": 45376,
+   "chars": 45306,
    "dates": 48,
    "structuredEvents": 0
   },
@@ -266,7 +262,7 @@
    "failStreak": 0,
    "final": "https://www.auditorium.com/it/festival/natale-auditorium-2026-2027/",
    "http": 200,
-   "chars": 4272,
+   "chars": 4205,
    "dates": 4,
    "structuredEvents": 0
   },
@@ -280,6 +276,28 @@
    "chars": 33504,
    "dates": 3,
    "structuredEvents": 0
+  },
+  "romeing-january": {
+   "url": "https://www.romeing.it/best-events-in-january-rome/",
+   "via": "fetch",
+   "ok": true,
+   "failStreak": 0,
+   "final": "https://www.romeing.it/best-events-in-january-rome/",
+   "http": 200,
+   "chars": 52121,
+   "dates": 52,
+   "structuredEvents": 1
+  },
+  "romeing-concerts-january": {
+   "url": "https://www.romeing.it/rome-live-music-concerts-in-january/",
+   "via": "fetch",
+   "ok": true,
+   "failStreak": 0,
+   "final": "https://www.romeing.it/rome-live-music-concerts-in-january/",
+   "http": 200,
+   "chars": 42500,
+   "dates": 24,
+   "structuredEvents": 1
   }
  }
 }
