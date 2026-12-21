@@ -379,6 +379,9 @@ export default function ThreadView({ thread, onClose, backLabel = null, renderSt
   useEffect(() => {
     const map = mapRef.current
     if (!map) return
+    // A short history's intro shows every number filled red, for some color
+    // on the pale map; once a chapter is reached they return to red on white.
+    mapEl.current?.classList.toggle('thread__map--intro', isCity && active < 0)
     markersRef.current.forEach(({ i, el, wrap }) => {
       el.classList.toggle('is-active', i === active)
       el.classList.toggle('is-past', i < active)
