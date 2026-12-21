@@ -275,7 +275,6 @@ export default function ThreadView({ thread, onClose, backLabel = null, renderSt
     map.addControl(new mapboxgl.AttributionControl({ compact: true }), 'bottom-right')
     mapRef.current = map
     map.on('load', () => {
-      if (isCity) return
       const main = thread.chapters.filter(c => !c.points?.length).map(c => [c.lon, c.lat])
       map.addSource('route', { type: 'geojson', data: { type: 'Feature', geometry: { type: 'LineString', coordinates: main } } })
       map.addLayer({ id: 'route', type: 'line', source: 'route', paint: { 'line-color': ROUTE_COLOR, 'line-width': 2.5, 'line-opacity': 0.75 }, layout: { 'line-cap': 'round', 'line-join': 'round' } })
