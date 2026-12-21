@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-21T05:56:25.731Z",
+ "fetched": "2026-12-21T06:10:14.957Z",
  "status": {
   "turismoroma-events": {
    "url": "https://www.turismoroma.it/en/romalive",
@@ -9,8 +9,8 @@
    "critical": true,
    "final": "https://www.turismoroma.it/en/romalive",
    "http": 200,
-   "chars": 25120,
-   "dates": 22,
+   "chars": 25199,
+   "dates": 21,
    "structuredEvents": 0
   },
   "romeing": {
@@ -196,9 +196,13 @@
   "galleria-borghese": {
    "url": "https://galleriaborghese.cultura.gov.it/en/",
    "via": "fetch",
-   "ok": null,
-   "failStreak": 6,
-   "error": "fetch failed; browser: page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://galleriaborghese.cultura.gov.it/en/\", waiting until \"domcontentloaded\"\n"
+   "ok": true,
+   "failStreak": 0,
+   "final": "https://galleriaborghese.cultura.gov.it/en/",
+   "http": 200,
+   "chars": 13660,
+   "dates": 1,
+   "structuredEvents": 0
   },
   "vatican-museums": {
    "url": "https://www.museivaticani.va/content/museivaticani/en.html",

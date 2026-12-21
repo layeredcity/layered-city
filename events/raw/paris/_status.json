@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-21T05:55:16.718Z",
+ "fetched": "2026-12-21T06:10:18.824Z",
  "status": {
   "quefaire": {
    "url": "https://quefaire.paris.fr/",
@@ -275,8 +275,8 @@
    "failStreak": 0,
    "final": "https://www.sortiraparis.com/en/news/christmas-and-holidays",
    "http": 200,
-   "chars": 149410,
-   "dates": 292,
+   "chars": 148358,
+   "dates": 268,
    "structuredEvents": 0
   },
   "sortiraparis-exhibitions": {
@@ -287,8 +287,8 @@
    "critical": true,
    "final": "https://www.sortiraparis.com/en/what-to-visit-in-paris/exhibit-museum",
    "http": 200,
-   "chars": 148967,
-   "dates": 315,
+   "chars": 150299,
+   "dates": 299,
    "structuredEvents": 0
   },
   "comedie-francaise-calendar": {
@@ -300,17 +300,6 @@
    "http": 200,
    "chars": 31361,
    "dates": 0,
-   "structuredEvents": 0
-  },
-  "philharmonie-jan": {
-   "url": "https://philharmoniedeparis.fr/en/calendar?startDate=2027-01-05",
-   "via": "fetch",
-   "ok": true,
-   "failStreak": 0,
-   "final": "https://philharmoniedeparis.fr/en/calendar?startDate=2027-01-05",
-   "http": 200,
-   "chars": 12876,
-   "dates": 8,
    "structuredEvents": 0
   },
   "chatelet-shows": {

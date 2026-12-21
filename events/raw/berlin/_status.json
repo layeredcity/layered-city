@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-21T05:55:46.611Z",
+ "fetched": "2026-12-21T06:11:04.142Z",
  "status": {
   "visitberlin-calendar": {
    "url": "https://www.visitberlin.de/en/event-calendar-berlin",
@@ -9,8 +9,8 @@
    "critical": true,
    "final": "https://www.visitberlin.de/en/event-calendar-berlin",
    "http": 200,
-   "chars": 24646,
-   "dates": 17,
+   "chars": 24164,
+   "dates": 16,
    "structuredEvents": 0
   },
   "visitberlin-christmas": {
@@ -20,7 +20,7 @@
    "failStreak": 0,
    "final": "https://www.visitberlin.de/en/christmas-markets-berlin",
    "http": 200,
-   "chars": 13097,
+   "chars": 13429,
    "dates": 14,
    "structuredEvents": 0
   },
@@ -112,7 +112,7 @@
    "failStreak": 0,
    "final": "https://www.schaubuehne.de/en/start/index.html",
    "http": 200,
-   "chars": 9989,
+   "chars": 9980,
    "dates": 4,
    "structuredEvents": 0
   },
@@ -344,7 +344,7 @@
    "failStreak": 0,
    "final": "https://www.berliner-ensemble.de/index.php/en/schedule?page=1",
    "http": 200,
-   "chars": 18368,
+   "chars": 18608,
    "dates": 29,
    "structuredEvents": 0
   },
@@ -436,7 +436,7 @@
    "failStreak": 0,
    "final": "https://www.berliner-ensemble.de/index.php/en/schedule?f%5B0%5D=month%3A2027-01",
    "http": 200,
-   "chars": 19656,
+   "chars": 19766,
    "dates": 27,
    "structuredEvents": 0
   },
@@ -447,7 +447,7 @@
    "failStreak": 0,
    "final": "https://www.visitberlin.de/en/events-new-years-eve-berlin",
    "http": 200,
-   "chars": 12717,
+   "chars": 12835,
    "dates": 14,
    "structuredEvents": 0
   },
@@ -483,17 +483,6 @@
    "http": 200,
    "chars": 12794,
    "dates": 13,
-   "structuredEvents": 0
-  },
-  "schaubuehne-schedule": {
-   "url": "https://www.schaubuehne.de/en/start/schedule/programm.html",
-   "via": "fetch",
-   "ok": false,
-   "failStreak": 1,
-   "final": "https://www.schaubuehne.de/en/start/schedule/programm.html",
-   "http": 404,
-   "chars": 116,
-   "dates": 0,
    "structuredEvents": 0
   }
  }

@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-21T05:56:03.718Z",
+ "fetched": "2026-12-21T06:11:11.952Z",
  "status": {
   "wieninfo-now": {
    "url": "https://www.wien.info/en/now-on",
@@ -87,7 +87,7 @@
    "failStreak": 0,
    "final": "https://www.burgtheater.at/spielplan",
    "http": 200,
-   "chars": 14069,
+   "chars": 14089,
    "dates": 73,
    "structuredEvents": 0
   },
@@ -164,7 +164,7 @@
    "failStreak": 0,
    "final": "https://www.khm.at/en/exhibitions",
    "http": 200,
-   "chars": 18915,
+   "chars": 17411,
    "dates": 11,
    "structuredEvents": 0
   },
@@ -418,7 +418,7 @@
    "failStreak": 0,
    "final": "https://www.khm.at/en/exhibitions/upcoming",
    "http": 200,
-   "chars": 9862,
+   "chars": 8358,
    "dates": 13,
    "structuredEvents": 0
   },

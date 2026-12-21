@@ -1,24 +1,16 @@
 {
- "generated": "2026-12-21T05:56:25.766Z",
+ "generated": "2026-12-21T06:11:11.998Z",
  "cities": {
   "berlin": {
-   "fetched": "2026-12-21T05:55:46.611Z",
-   "sources": 44,
+   "fetched": "2026-12-21T06:11:04.142Z",
+   "sources": 43,
    "ok": 43,
    "criticalFailing": [],
    "repeatedFailing": [],
-   "failing": [
-    {
-     "source": "schaubuehne-schedule",
-     "url": "https://www.schaubuehne.de/en/start/schedule/programm.html",
-     "failStreak": 1,
-     "critical": false,
-     "why": "HTTP 404, 116 chars, 0 dates"
-    }
-   ]
+   "failing": []
   },
   "london": {
-   "fetched": "2026-12-21T05:55:23.366Z",
+   "fetched": "2026-12-21T06:10:33.085Z",
    "sources": 36,
    "ok": 36,
    "criticalFailing": [],
@@ -26,33 +18,23 @@
    "failing": []
   },
   "paris": {
-   "fetched": "2026-12-21T05:55:16.718Z",
-   "sources": 29,
-   "ok": 29,
+   "fetched": "2026-12-21T06:10:18.824Z",
+   "sources": 28,
+   "ok": 28,
    "criticalFailing": [],
    "repeatedFailing": [],
    "failing": []
   },
   "rome": {
-   "fetched": "2026-12-21T05:56:25.731Z",
+   "fetched": "2026-12-21T06:10:14.957Z",
    "sources": 27,
-   "ok": 26,
+   "ok": 27,
    "criticalFailing": [],
-   "repeatedFailing": [
-    "galleria-borghese"
-   ],
-   "failing": [
-    {
-     "source": "galleria-borghese",
-     "url": "https://galleriaborghese.cultura.gov.it/en/",
-     "failStreak": 6,
-     "critical": false,
-     "why": "fetch failed; browser: page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://galleriaborghese.cultura.gov.it/en/\", waiting until \"domcontentloaded\"\n"
-    }
-   ]
+   "repeatedFailing": [],
+   "failing": []
   },
   "vienna": {
-   "fetched": "2026-12-21T05:56:03.718Z",
+   "fetched": "2026-12-21T06:11:11.952Z",
    "sources": 63,
    "ok": 63,
    "criticalFailing": [],
