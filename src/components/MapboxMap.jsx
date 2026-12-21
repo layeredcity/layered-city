@@ -1,4 +1,5 @@
 import { useEffect, useRef } from 'react'
+import { mainMap } from '../utils/mainMap'
 import mapboxgl from 'mapbox-gl'
 import { placeholderGlyphMarkup } from '../mediaGlyphs'
 import { sizedAsset } from '../utils/images'
@@ -119,6 +120,7 @@ export default function MapboxMap({ city, cities, allStories, stories, omdbCache
       showUserHeading: true,
     }), 'top-right')
     mapRef.current = map
+    mainMap.current = map
     map.once('load', () => { styleReadyRef.current = true })
     onReady?.(map)
     map.on('zoom', () => {
@@ -131,7 +133,7 @@ export default function MapboxMap({ city, cities, allStories, stories, omdbCache
         el.style.pointerEvents = visible ? 'auto' : 'none'
       })
     })
-    return () => map.remove()
+    return () => { if (mainMap.current === map) mainMap.current = null; map.remove() }
   }, [])
 
   // On phones the map lives in a hidden layer until the Map button opens it;

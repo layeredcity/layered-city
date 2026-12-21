@@ -1188,6 +1188,21 @@ html[data-vt] .panel-story { transition: none !important; }
 .thread-overlay--slide.is-leaving .thread { transform: translateX(100%); transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1); }
 @keyframes thread-slide-in { from { transform: translateX(100%); } to { transform: translateX(0); } }
 @media (prefers-reduced-motion: reduce) { .thread-overlay--slide .thread { animation: none; } }
+/* Desktop: the history doesn't slide across the whole screen. Its text column
+   fades in beside the city list, and its map fades in over the city map
+   (starting from the same view, then easing to the history's area). Leaving
+   reverses both. Phones keep the slide. */
+@media (min-width: 769px) {
+  .thread-overlay--slide .thread { animation: none; background: transparent; }
+  .thread-overlay--slide .thread__scroll { background: #FBF8F3; animation: hist-text-in 0.34s cubic-bezier(0.22, 1, 0.36, 1); }
+  .thread-overlay--slide .thread__map { animation: hist-map-in 0.45s ease; }
+  .thread-overlay--slide.is-leaving .thread { transform: none; transition: none; }
+  .thread-overlay--slide.is-leaving .thread__scroll { opacity: 0; transform: translateX(-16px); transition: opacity 0.3s ease, transform 0.3s ease; }
+  .thread-overlay--slide.is-leaving .thread__map { opacity: 0; transition: opacity 0.36s ease; }
+}
+@keyframes hist-text-in { from { opacity: 0; transform: translateX(-16px); } to { opacity: 1; transform: none; } }
+@keyframes hist-map-in { from { opacity: 0; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .thread-overlay--slide .thread__scroll, .thread-overlay--slide .thread__map { animation: none; } }
 
 /* Thread photo captions: what the place is, then the credit. */
 .thread-hero figcaption, .thread-img figcaption { display: flex; align-items: baseline; gap: 12px; text-align: left; }

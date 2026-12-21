@@ -7,6 +7,7 @@
 // The chapters and their story IDs live in src/data/threads.json; the
 // stories themselves are ordinary Contentful stories, fetched by ID.
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import { mainMap } from '../utils/mainMap'
 import mapboxgl from 'mapbox-gl'
 import { fetchStoriesByIds } from '../utils/contentful'
 import PHOTOS from '../data/thread-photos.json'
@@ -260,13 +261,17 @@ export default function ThreadView({ thread, onClose, backLabel = null, renderSt
   // Map: route line plus a numbered marker per chapter (one per point for
   // chapters that span several cities).
   useEffect(() => {
+    // On desktop a short history starts its map where the city map was and
+    // eases to the history's area while it fades in (see .thread-overlay--slide).
+    const from = isCity && window.matchMedia('(min-width: 769px)').matches && mainMap.current
+    const fit = { padding: 70, ...(isCity ? { maxZoom: 14 } : {}) }
     const map = new mapboxgl.Map({
       container: mapEl.current,
       style: 'mapbox://styles/mapbox/light-v11',
-      bounds,
-      fitBoundsOptions: { padding: 70, ...(isCity ? { maxZoom: 14 } : {}) },
+      ...(from ? { center: from.getCenter(), zoom: from.getZoom(), bearing: from.getBearing(), pitch: from.getPitch() } : { bounds, fitBoundsOptions: fit }),
       attributionControl: false,
     })
+    if (from) map.once('load', () => map.fitBounds(bounds, { ...fit, duration: 1200, essential: true }))
     map.addControl(new mapboxgl.AttributionControl({ compact: true }), 'bottom-right')
     mapRef.current = map
     map.on('load', () => {
@@ -438,7 +443,11 @@ export default function ThreadView({ thread, onClose, backLabel = null, renderSt
             )}
           <header className={'thread__head' + (hero ? ' thread__head--over' : '')}>
             <div className="thread__kicker">{isCity ? 'Short history' : 'Thread'}</div>
-            <h1 className={"thread__title " + rd('title')} data-rk="title">{thread.title}</h1>
+            <h1 className={"thread__title " + rd('title')} data-rk="title">{(() => {
+              // City histories break after "A short history", as on the city page's card.
+              const m = isCity && thread.title.match(/^(A short history) (of .+)$/)
+              return m ? <>{m[1]}<br />{m[2]}</> : thread.title
+            })()}</h1>
             <div className="thread__dates">{thread.dates}</div>
             {narration && (
               <button type="button" className="thread-listen" onClick={() => (seg < 0 ? playSegment(0) : togglePause())}>
