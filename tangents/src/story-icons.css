@@ -105,12 +105,20 @@
 .tg-media.tg-media--on .story-item__icon-viz > :first-child,
 .story-item__icon-viz:hover > :first-child { transform: rotateY(32deg); box-shadow: -4px 3px 12px rgba(0,0,0,0.28); }
 .story-item__icon-viz--podcast > :first-child { position: relative; z-index: 1; }
-.story-item__icon-viz__pulse { position: absolute; inset: 0; border-radius: 6px; pointer-events: none; z-index: 0; opacity: 0; }
-.tg-media:hover .story-item__icon-viz__pulse,
-.tg-media.tg-media--on .story-item__icon-viz__pulse,
-.story-item__icon-viz:hover .story-item__icon-viz__pulse { animation: podcast-pulse 1.8s ease-out infinite; }
-@keyframes podcast-pulse { 0% { opacity: 0.55; box-shadow: 0 0 0 0 rgba(21,59,143,0.45); } 100% { opacity: 0; box-shadow: 0 0 0 14px rgba(21,59,143,0); } }
-@media (prefers-reduced-motion: reduce) { .story-item__icon-viz__pulse { animation: none !important; } }
+.story-item__icon-viz__pulse { position: absolute; inset: 0; pointer-events: none; z-index: 0; }
+.story-item__icon-viz__pulse::before,
+.story-item__icon-viz__pulse::after { content: ''; position: absolute; top: 18%; bottom: 18%; width: 14px; border: 0 solid #153B8F; border-radius: 50%; opacity: 0; }
+.story-item__icon-viz__pulse::before { left: 2px; border-left-width: 2px; --wave-dir: -1; }
+.story-item__icon-viz__pulse::after { right: 2px; border-right-width: 2px; --wave-dir: 1; }
+.tg-media:hover .story-item__icon-viz__pulse::before, .tg-media:hover .story-item__icon-viz__pulse::after,
+.tg-media.tg-media--on .story-item__icon-viz__pulse::before, .tg-media.tg-media--on .story-item__icon-viz__pulse::after,
+.story-item__icon-viz:hover .story-item__icon-viz__pulse::before,
+.story-item__icon-viz:hover .story-item__icon-viz__pulse::after { animation: podcast-wave 1.6s ease-out infinite; }
+@keyframes podcast-wave {
+  0% { opacity: 0.7; transform: translateX(0) scaleY(0.8); }
+  100% { opacity: 0; transform: translateX(calc(var(--wave-dir) * 16px)) scaleY(1.15); }
+}
+@media (prefers-reduced-motion: reduce) { .story-item__icon-viz__pulse::before, .story-item__icon-viz__pulse::after { animation: none !important; } }
 .story-item__icon-poster { width: 60px; height: 90px; border-radius: 2px; object-fit: cover; flex-shrink: 0; background: var(--border); box-shadow: 0 2px 8px rgba(0,0,0,0.2); }
 .story-item__icon--placeholder { background: var(--border); display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 600; color: var(--ink-light); flex-shrink: 0; width: 64px; height: 64px; }
 .story-item__icon--placeholder-poster { width: 60px; height: 90px; border-radius: 2px; font-size: 11px; letter-spacing: 0.03em; box-shadow: 0 2px 8px rgba(0,0,0,0.2); }
