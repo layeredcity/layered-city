@@ -1006,6 +1006,27 @@ function CityThreadItem({ t, chs, onOpen }) {
   )
 }
 
+// Phones get a floating tab bar at the bottom instead of the tabs under the
+// logo. It only ever calls onSelect, so an iOS app can swap in Apple's native
+// tab bar later and drive the same function.
+const TAB_ICONS = {
+  cities: <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d="M3 21h18" /><path d="M5 21V8l5-3v16" /><path d="M10 21V3l9 4v14" /><path d="M13.5 9h2M13.5 12.5h2M13.5 16h2M6.8 11h1M6.8 14.5h1" /></svg>,
+  threads: <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><circle cx="5" cy="18" r="2.2" /><circle cx="12" cy="7" r="2.2" /><circle cx="19" cy="15" r="2.2" /><path d="M6.4 16.3 10.6 8.8M13.6 8.6l4 4.6" /></svg>,
+  about: <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="8" r="3.6" /><path d="M4.5 20.5c1.2-3.8 4.2-5.6 7.5-5.6s6.3 1.8 7.5 5.6" /></svg>,
+}
+function TabBar({ active, onSelect }) {
+  return (
+    <nav className="tab-bar" aria-label="Sections">
+      {[['cities', 'Cities'], ['threads', 'Threads'], ['about', 'About']].map(([k, label]) => (
+        <button key={k} type="button" className={'tab-bar__tab' + (active === k ? ' is-active' : '')} aria-current={active === k ? 'page' : undefined} onClick={() => onSelect(k)}>
+          {TAB_ICONS[k]}
+          <span>{label}</span>
+        </button>
+      ))}
+    </nav>
+  )
+}
+
 // The city's short history, at the top of its page: a photo, the title, and
 // a Listen button when it has been narrated. The minutes are worked out at build
 // time (vite.config.js), so the button is right from the first frame.
@@ -2186,6 +2207,13 @@ export default function App() {
     setLeftTab(k)
   }, [goHome])
 
+  // The phone tab bar: tapping Cities while a city is open goes back to the
+  // list, the way tapping the current tab works in iOS apps.
+  const selectBarTab = useCallback(k => {
+    if (k === 'cities' && leftTab === 'cities' && selectedCityRef.current) { goHome(); setMediaStory(null); return }
+    selectTab(k)
+  }, [leftTab, selectTab, goHome])
+
   // URL is /{city} at the overview and /{city}/{section} once a section is open.
   const selectedCityRef = useRef(null)
   selectedCityRef.current = selectedCity
@@ -2954,6 +2982,7 @@ export default function App() {
           )
         })()}
       </div>
+      {!openThreadData && !mobileMapOpen && !selectedStory && <TabBar active={leftTab} onSelect={selectBarTab} />}
       {openThreadData && (
         <ThreadView
           key={openThreadData.slug}
