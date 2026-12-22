@@ -1,0 +1,26 @@
+# Compiles the iOS app for the simulator, without signing, whenever the native
+# project changes. Catches build errors before the TestFlight workflow runs,
+# and needs no App Store Connect key.
+name: iOS build check
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['ios/**', 'capacitor.config.json', 'app-shell/**', 'package.json', '.github/workflows/ios-check.yml']
+concurrency: { group: ios-check, cancel-in-progress: true }
+jobs:
+  build:
+    runs-on: macos-26
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: maxim-lobanov/setup-xcode@v1
+        with: { xcode-version: latest-stable }
+      - uses: actions/setup-node@v4
+        with: { node-version: 24, cache: npm }
+      - run: npm ci
+      - run: npx cap sync ios
+      - run: |
+          xcodebuild build -project ios/App/App.xcodeproj -scheme App -configuration Debug \
+            -destination 'generic/platform=iOS Simulator' CODE_SIGNING_ALLOWED=NO | tail -40
+          exit ${PIPESTATUS[0]}
