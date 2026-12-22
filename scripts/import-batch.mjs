@@ -241,6 +241,13 @@ for (const p of [...await read('podcasts'), ...await read('podcasts-add')]) {
 }
 for (const v of [...await read('videos'), ...await read('videos-add')]) {
   await tryAdd(v, 'video', async () => {
+    // A video hosted elsewhere (Vimeo, PBS, Dailymotion) gives `url` instead
+    // of `youtube`, and must name an existing channel in `show`.
+    if (!v.youtube && v.url) {
+      const secs = v.minutes != null ? v.minutes * 60 + (v.seconds || 0) : null
+      return { channel: link(await channelFor(v.show, 'video', null, null)), mediaUrl: v.url,
+        numberOfMinutes: secs ? Math.floor(secs / 60) : null, numberOfSeconds: secs ? secs % 60 : null, originalPublishDate: v.date || null }
+    }
     const c = check.videos[v.youtube] || {}
     if (c.oembed && c.oembed !== 200) throw new Error(`YouTube says ${c.oembed} (removed or private?)`)
     const name = c.channel || v.show
