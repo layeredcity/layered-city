@@ -107,7 +107,9 @@
 .story-item__icon-viz--podcast > :first-child { position: relative; z-index: 1; }
 .story-item__icon-viz__pulse { position: absolute; inset: 0; pointer-events: none; z-index: 0; }
 .story-item__icon-viz__pulse::before,
-.story-item__icon-viz__pulse::after { content: ''; position: absolute; width: 2px; background: #153B8F; border-radius: 1px; opacity: 0; }
+.story-item__icon-viz__pulse::after { content: ''; position: absolute; width: 2px; background: #153B8F; border-radius: 1px; opacity: 0;
+  /* Two fainter copies of the bar, 5px and 10px further out. */
+  box-shadow: calc(var(--wave-dir) * 5px) 0 0 rgba(21,59,143,0.55), calc(var(--wave-dir) * 10px) 0 0 rgba(21,59,143,0.25); }
 /* Each bar matches its edge of the tilted cover: rotateY(32deg) at 340px
    perspective makes the near (left) edge about 5% taller than the icon and the
    far (right) edge about 5% shorter, and pulls both edges inward. */
@@ -119,7 +121,7 @@
 .story-item__icon-viz:hover .story-item__icon-viz__pulse::after { animation: podcast-wave 1.6s ease-out infinite; }
 @keyframes podcast-wave {
   0% { opacity: 0.35; transform: translateX(0); }
-  100% { opacity: 0; transform: translateX(calc(var(--wave-dir) * 16px)); }
+  100% { opacity: 0; transform: translateX(calc(var(--wave-dir) * 10px)); }
 }
 @media (prefers-reduced-motion: reduce) { .story-item__icon-viz__pulse::before, .story-item__icon-viz__pulse::after { animation: none !important; } }
 .story-item__icon-poster { width: 60px; height: 90px; border-radius: 2px; object-fit: cover; flex-shrink: 0; background: var(--border); box-shadow: 0 2px 8px rgba(0,0,0,0.2); }
