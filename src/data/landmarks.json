@@ -858,6 +858,26 @@
    "take": {
     "text": "A small but fascinating museum full of well-curated glimpses into life in the former East Germany."
    }
+  },
+  {
+   "id": "holocaust-memorial",
+   "name": "Memorial to the Murdered Jews of Europe",
+   "type": "landmark",
+   "places": [
+    "Memorial to the Murdered Jews of Europe"
+   ],
+   "description": "A field of 2,711 concrete slabs near the Brandenburg Gate, dedicated in 2005.",
+   "wikipedia": "Memorial to the Murdered Jews of Europe"
+  },
+  {
+   "id": "tv-tower",
+   "name": "TV Tower",
+   "type": "landmark",
+   "places": [
+    "TV Tower (Fernsehturm)"
+   ],
+   "description": "The 368-meter tower East Germany built on Alexanderplatz in 1969.",
+   "wikipedia": "Fernsehturm Berlin"
   }
  ],
  "Brussels": [
@@ -1140,6 +1160,16 @@
    ],
    "description": "A courtyard behind the Corvin Cinema where young fighters held off Soviet tanks during the 1956 revolution.",
    "wikipedia": "Corvin Cinema"
+  },
+  {
+   "id": "szimpla-kert",
+   "name": "Szimpla Kert",
+   "type": "cafe",
+   "places": [
+    "Szimpla Kert ruin bar"
+   ],
+   "description": "The first and best-known of the ruin bars in the old Jewish Quarter, opened in a derelict building in 2004.",
+   "wikipedia": "Szimpla Kert"
   }
  ],
  "Copenhagen": [
@@ -4416,6 +4446,16 @@
    ],
    "description": "The city zoo on the east bank of the Vistula. The director’s villa inside, where Jews were hidden during the war, is open to visitors.",
    "noPhoto": true
+  },
+  {
+   "id": "polin",
+   "name": "POLIN Museum of the History of Polish Jews",
+   "type": "museum",
+   "places": [
+    "POLIN Museum of the History of Polish Jews"
+   ],
+   "description": "A museum of a thousand years of Jewish life in Poland, built in the middle of the former Warsaw Ghetto.",
+   "wikipedia": "POLIN Museum of the History of Polish Jews"
   }
  ],
  "Belfast": [
