@@ -347,7 +347,7 @@ function Cover({ st }) {
       <span className="story-item__icon-reel__play" aria-hidden="true" />
     </span>
   )
-  return <span className="story-item__icon-viz">{src ? img('story-item__icon-podcast') : ph('')}</span>
+  return <span className="story-item__icon-viz story-item__icon-viz--podcast">{src ? img('story-item__icon-podcast') : ph('')}<span className="story-item__icon-viz__pulse" aria-hidden="true" /></span>
 }
 
 // Shown when a story has no cover image.

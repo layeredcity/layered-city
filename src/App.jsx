@@ -1447,11 +1447,13 @@ function StoryIcon({ story, omdbData, bookData }) {
       {el}
     </span>
   )
-  // Podcast icons: on hover the cover art tilts. (No equalizer overlay: it read
-  // as "now playing", which nothing in the app does.)
+  // Podcast icons: on hover the cover art tilts and a soft ring of light pulses
+  // out from behind it, like sound. (No equalizer overlay: it read as "now
+  // playing", which nothing in the app does.)
   const wrapViz = (el) => (
-    <span className="story-item__icon-viz">
+    <span className="story-item__icon-viz story-item__icon-viz--podcast">
       {el}
+      <span className="story-item__icon-viz__pulse" aria-hidden="true" />
     </span>
   )
   // Movie/TV posters are DVD/Blu-ray cases: on hover the case tilts and a shiny
