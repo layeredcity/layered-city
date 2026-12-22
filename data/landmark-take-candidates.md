@@ -1,0 +1,166 @@
+# Landmarks that could appear with one story plus a take
+
+Each of these 114 places has exactly one story pinned there. If you add a take, it will show as a landmark. The story already there is in parentheses so you know what the landmark card would hold.
+
+- **Amsterdam:**
+  - Westerkerk (Art and Architecture in Amsterdam’s Golden Age: A Tour with Context)
+  - Rembrandt House (How Rembrandt made his etchings)
+  - Portuguese Synagogue (Betraying Spinoza)
+- **Athens:**
+  - Panathenaic Stadium (Athens revives the Olympics, 1896)
+  - Monastiraki (Where to find the best traditional Greek food hidden in Athens)
+  - Hellenic Parliament (Colonels seize Greece in a bloodless coup)
+- **Barcelona:**
+  - Boqueria (Catalan Cuisine)
+  - Casa Batlló (Rival architects line up their showpieces on one boulevard)
+  - Barcelona Cathedral (La Santa Espina)
+  - Plaça Reial (Homage to Barcelona)
+- **Belfast:**
+  - Shankill Road (Northern Protestants: An Unsettled People)
+  - Ulster Museum (Cups of Armada gold come ashore in a museum)
+- **Belgrade:**
+  - Church of Saint Sava (The Serbs: History, Myth and the Destruction of Yugoslavia)
+  - Republic Square (The Death of Yugoslavia)
+  - Zemun (In the Hold)
+- **Berlin:**
+  - Museum Island (Berlin: Imagine a City)
+  - Topography of Terror (The Ghosts of Berlin)
+  - Tiergarten (In the Garden of Beasts)
+  - Berlin Cathedral (The search for the queen (new podcast))
+  - TV Tower (Inside the TV Tower at 55 (new video))
+- **Bordeaux:**
+  - Cité du Vin (Mondovino)
+  - Rue Sainte-Catherine (Canelés)
+  - Saint-Émilion (Left Bank and Right Bank)
+- **Bruges:**
+  - Basilica of the Holy Blood (The Holy Blood procession)
+  - Groeninge Museum (A painting you can step into)
+  - Minnewater (Brugse Wals)
+- **Brussels:**
+  - Manneken Pis (A Tall Man in a Low Land)
+  - Royal Palace (Medieval and Modern Brussels: A Tour through the Heart of Europe)
+  - Cathedral of St. Michael and St. Gudula (Villette)
+  - EU Quarter / Berlaymont (The Passage to Europe)
+- **Budapest:**
+  - Buda Castle (A castle hill and a parliament line the same stretch of river)
+  - Memento Park (Where Budapest sent its unwanted Lenins and Marxes)
+  - Szimpla Kert (Szimpla Kert, the first ruin bar (new podcast))
+- **Copenhagen:**
+  - Tivoli (Champagne Galop)
+  - Rosenborg (A king’s summer house still guards the crown jewels)
+- **Dublin:**
+  - Guinness Storehouse (A 9,000-year lease begins a brewing dynasty)
+  - Kilmainham Gaol (A prison tour looks for the queer lives behind Kilmainham’s walls)
+  - Croke Park (Gunfire interrupts a football match)
+  - Ha’penny Bridge (Adam & Paul)
+- **Dubrovnik:**
+  - City Walls (The Walls of Liberty: A Tour of Dubrovnik’s City Walls)
+- **Edinburgh:**
+  - Arthur’s Seat (The Private Memoirs and Confessions of a Justified Sinner)
+- **Glasgow:**
+  - Riverside Museum (Trams, locomotives, and a tall ship on the riverbank)
+- **Granada:**
+  - Generalife (Noches en los jardines de España: En el Generalife)
+- **Helsinki:**
+  - Löyly / saunas (A public sauna on the shore looks like a slab of rock)
+  - Ateneum (The Kalevala)
+- **Istanbul:**
+  - Blue Mosque (Six minarets and 20,000 blue tiles face the old cathedral)
+  - Basilica Cistern (An underground lake hides a carved Medusa head)
+  - Spice Bazaar (Empires Fell, Cats Stayed: Istanbul’s Spice Bazaar to Topkapi Tour)
+  - Dolmabahçe (Every clock in this palace stopped at 9:05)
+- **Kraków:**
+  - Cloth Hall (A historian walks the streets of Poland’s old royal capital)
+  - Auschwitz (If This Is a Man)
+- **Lisbon:**
+  - Belém Tower (Canção do Mar)
+- **Liverpool:**
+  - Royal Liver Building (Concrete, clock towers, and two copper birds)
+  - Goodison Park (Everton fans tell their own club’s story)
+- **Ljubljana:**
+  - National and University Library (Plečnik’s “New Athens”)
+- **London:**
+  - Tower Bridge (Raising the drawbridge at Tower Bridge)
+  - Natural History Museum (Studying tiny bees in a big museum)
+- **Lyon:**
+  - Les Halles Paul Bocuse (A food capital)
+- **Madrid:**
+  - Mercado de San Miguel (An assemblage of flavors at Mercado San Miguel)
+  - El Rastro (Sights and sounds of El Rastro market)
+- **Manchester:**
+  - Etihad Stadium (A stoppage-time goal snatches the league title from the neighbors)
+  - John Rylands Library (A widow builds a cathedral of books)
+  - Science and Industry Museum (A Nobel Prize starts with pencil lead and sticky tape)
+- **Marseille:**
+  - Notre-Dame de la Garde (Bande organisée)
+  - Stade Vélodrome (Marseille’s ultras carry their flares and chants to a European final)
+- **Milan:**
+  - Galleria Vittorio Emanuele II (A glass-roofed arcade between cathedral and opera)
+- **Munich:**
+  - Dachau (The liberation of Dachau, 1945)
+  - Viktualienmarkt (From the town hall glockenspiel to the city’s open-air food market)
+- **Naples:**
+  - Herculaneum (AI finally reads scrolls burned solid by Vesuvius)
+  - Cappella Sansevero (A prince-composer catches his wife with her lover and kills them both)
+  - Teatro di San Carlo (A city founded by a siren never stops singing)
+  - Napoli Underground (A wine-fueled chat descends into the city’s spookiest depths)
+  - Capodimonte (The Flagellation of Christ by Caravaggio)
+- **Nice:**
+  - Old Town (Vieux Nice) (The real salade niçoise)
+  - Castle Hill (Nissa la Bella)
+  - Chagall Museum (Chagall, remembered by his granddaughter)
+- **Oslo:**
+  - Opera House (A sloping marble roof invites the whole city to walk on the opera)
+  - Holmenkollen (A ski jump towers over the city that made skiing a sport)
+- **Paris:**
+  - Panthéon (J’ai deux amours)
+  - Sainte-Chapelle (The spectacular stained glass of the Sainte-Chapelle)
+  - Catacombs (How Paris moved six million dead into old quarries)
+- **Porto:**
+  - Livraria Lello (The bookshop with the crimson staircase)
+  - São Bento Station (Tiles that tell history)
+  - Bolhão Market (Vayorken)
+- **Reykjavík:**
+  - National Museum (Wine and vodka are legal but beer stays banned until 1989)
+- **Riga:**
+  - Old Town / House of the Blackheads (Riga and the Hanseatic League)
+  - Central Market (Vasara bez internetiem)
+  - Corner House (KGB) (The Corner House)
+- **Rome:**
+  - Campo de’ Fiori (A friar burns for insisting the universe has no edge)
+- **Salzburg:**
+  - Hohensalzburg Fortress (A fortress that was never taken)
+  - Hellbrunn (An archbishop’s practical jokes)
+- **Sarajevo:**
+  - Sarajevo City Hall (Vijećnica) (The city and the siege)
+  - Tunnel of Hope (The tunnel)
+  - Trebević / bobsled track (Olympic ruins)
+- **Seville:**
+  - Plaza de España (Seville’s Plaza de España: A Window into the Rich History of Spain)
+  - Metropol Parasol (Setas) (Six giant timber mushrooms shade a medieval market square)
+- **Stockholm:**
+  - City Hall (The town hall where Nobel laureates dine each December)
+  - Royal Palace (A king dies after a feast of cream-filled buns)
+  - Skansen (Old farmhouses from across Sweden rebuilt on one hill)
+- **Tallinn:**
+  - Kadriorg (Peter the Great takes Tallinn)
+  - Telliskivi (Good Man Down)
+  - Patarei Prison (A sea fortress turned Soviet prison)
+- **Valletta:**
+  - Hypogeum (A temple carved underground)
+- **Venice:**
+  - Peggy Guggenheim (Peggy Guggenheim: Art Addict)
+- **Vienna:**
+  - Naschmarkt (Olives, kebabs, and tiny open sandwiches on the market lanes)
+- **Vilnius:**
+  - Gate of Dawn (Vilnius: City of Strangers)
+  - St. Anne’s Church (The old town)
+  - Paneriai (Ponar)
+- **Warsaw:**
+  - Chopin Museum (Chopin, and the national spirit)
+  - POLIN Museum (Building POLIN (new podcast))
+- **Zurich:**
+  - Fraumünster (Chagall windows) (From the luxury shops of Bahnhofstrasse to Chagall’s glowing windows)
+  - Bahnhofstrasse (Swiss Watching)
+  - Swiss National Museum (A raw concrete wing grows out of a castle-like museum)
+  - Lindenhof (Green Henry)

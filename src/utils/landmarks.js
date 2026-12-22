@@ -24,7 +24,8 @@ export function cityLandmarks(cityName, stories) {
   return defs.map(def => {
     const keys = new Set(def.places.map(placeKey))
     const members = stories.filter(s => s.location && keys.has(placeKey(s.locationName)))
-    if (members.length < MIN_STORIES) return null
+    // A landmark with Ryan’s take needs only one story.
+    if (members.length < (def.take?.text ? 1 : MIN_STORIES)) return null
     const pts = members.map(s => ({ lat: s.location.lat ?? s.location.coordinates?.[1], lon: s.location.lon ?? s.location.coordinates?.[0] }))
     const lat = pts.reduce((a, p) => a + p.lat, 0) / pts.length
     const lon = pts.reduce((a, p) => a + p.lon, 0) / pts.length
