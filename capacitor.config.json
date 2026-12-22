@@ -1,0 +1,13 @@
+{
+  "appId": "com.layeredcity.app",
+  "appName": "Layered City",
+  "webDir": "app-shell",
+  "server": {
+    "url": "https://layeredcity.com",
+    "errorPath": "index.html"
+  },
+  "ios": {
+    "contentInset": "never",
+    "backgroundColor": "#F7F3EE"
+  }
+}
