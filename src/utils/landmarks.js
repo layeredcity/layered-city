@@ -10,11 +10,20 @@ const citySlug = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/
 
 const MIN_STORIES = 2
 
+// Place names are matched loosely, so that a story pinned at “St. Paul’s
+// Cathedral” or “Shakespeare’s Globe theater” still counts toward a landmark
+// listed as “St Paul’s Cathedral” or “… theatre”: case, periods, and British
+// spellings are ignored.
+const placeKey = s => (s || '').toLowerCase().replace(/\./g, '')
+  .replace(/theatre/g, 'theater').replace(/harbour/g, 'harbor').replace(/centre/g, 'center').replace(/colour/g, 'color')
+  .replace(/\s+/g, ' ').trim()
+
 export function cityLandmarks(cityName, stories) {
   const defs = data[cityName]
   if (!defs || !stories?.length) return []
   return defs.map(def => {
-    const members = stories.filter(s => s.location && def.places.includes(s.locationName))
+    const keys = new Set(def.places.map(placeKey))
+    const members = stories.filter(s => s.location && keys.has(placeKey(s.locationName)))
     if (members.length < MIN_STORIES) return null
     const pts = members.map(s => ({ lat: s.location.lat ?? s.location.coordinates?.[1], lon: s.location.lon ?? s.location.coordinates?.[0] }))
     const lat = pts.reduce((a, p) => a + p.lat, 0) / pts.length
