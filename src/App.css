@@ -219,13 +219,13 @@ img.city-hero__img.is-loaded { opacity: 1; }
 .story-item:hover .story-item__icon-viz > :first-child,
 .is-described .story-item .story-item__icon-viz > :first-child,
 .story-item__icon-viz:hover > :first-child { transform: rotateY(32deg); box-shadow: -4px 3px 12px rgba(0,0,0,0.28); }
-/* Podcasts: while hovered, curved waves pulse out from the left and right edges, like sound. */
+/* Podcasts: while hovered, thin vertical bars pulse out from the left and right edges. */
 .story-item__icon-viz--podcast > :first-child { position: relative; z-index: 1; }
 .story-item__icon-viz__pulse { position: absolute; inset: 0; pointer-events: none; z-index: 0; }
 .story-item__icon-viz__pulse::before,
-.story-item__icon-viz__pulse::after { content: ''; position: absolute; top: 18%; bottom: 18%; width: 14px; border: 0 solid #153B8F; border-radius: 50%; opacity: 0; }
-.story-item__icon-viz__pulse::before { left: 2px; border-left-width: 2px; --wave-dir: -1; }
-.story-item__icon-viz__pulse::after { right: 2px; border-right-width: 2px; --wave-dir: 1; }
+.story-item__icon-viz__pulse::after { content: ''; position: absolute; top: 18%; bottom: 18%; width: 2px; background: #153B8F; border-radius: 1px; opacity: 0; }
+.story-item__icon-viz__pulse::before { left: 4px; --wave-dir: -1; }
+.story-item__icon-viz__pulse::after { right: 4px; --wave-dir: 1; }
 .story-item:hover .story-item__icon-viz__pulse::before, .story-item:hover .story-item__icon-viz__pulse::after,
 .is-described .story-item .story-item__icon-viz__pulse::before, .is-described .story-item .story-item__icon-viz__pulse::after,
 .story-item__icon-viz:hover .story-item__icon-viz__pulse::before,

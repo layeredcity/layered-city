@@ -107,9 +107,9 @@
 .story-item__icon-viz--podcast > :first-child { position: relative; z-index: 1; }
 .story-item__icon-viz__pulse { position: absolute; inset: 0; pointer-events: none; z-index: 0; }
 .story-item__icon-viz__pulse::before,
-.story-item__icon-viz__pulse::after { content: ''; position: absolute; top: 18%; bottom: 18%; width: 14px; border: 0 solid #153B8F; border-radius: 50%; opacity: 0; }
-.story-item__icon-viz__pulse::before { left: 2px; border-left-width: 2px; --wave-dir: -1; }
-.story-item__icon-viz__pulse::after { right: 2px; border-right-width: 2px; --wave-dir: 1; }
+.story-item__icon-viz__pulse::after { content: ''; position: absolute; top: 18%; bottom: 18%; width: 2px; background: #153B8F; border-radius: 1px; opacity: 0; }
+.story-item__icon-viz__pulse::before { left: 4px; --wave-dir: -1; }
+.story-item__icon-viz__pulse::after { right: 4px; --wave-dir: 1; }
 .tg-media:hover .story-item__icon-viz__pulse::before, .tg-media:hover .story-item__icon-viz__pulse::after,
 .tg-media.tg-media--on .story-item__icon-viz__pulse::before, .tg-media.tg-media--on .story-item__icon-viz__pulse::after,
 .story-item__icon-viz:hover .story-item__icon-viz__pulse::before,
