@@ -1,6 +1,6 @@
 # Landmarks that could appear with one story plus a take
 
-Each of these 114 places has exactly one story pinned there. If you add a take, it will show as a landmark. The story already there is in parentheses so you know what the landmark card would hold.
+Each of these 113 places has exactly one story pinned there. If you add a take, it will show as a landmark. The story already there is in parentheses so you know what the landmark card would hold.
 
 - **Amsterdam:**
   - Westerkerk (Art and Architecture in Amsterdam’s Golden Age: A Tour with Context)
@@ -26,7 +26,6 @@ Each of these 114 places has exactly one story pinned there. If you add a take, 
   - Museum Island (Berlin: Imagine a City)
   - Topography of Terror (The Ghosts of Berlin)
   - Tiergarten (In the Garden of Beasts)
-  - Berlin Cathedral (The search for the queen (new podcast))
   - TV Tower (Inside the TV Tower at 55 (new video))
 - **Bordeaux:**
   - Cité du Vin (Mondovino)
