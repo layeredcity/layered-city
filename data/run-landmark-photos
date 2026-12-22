@@ -1,2 +1,3 @@
-Barcelona
-only=picasso-museum
+# Cities to fetch landmark photos for (comma-separated), then optional only=<ids>.
+Dubrovnik,Nice,Edinburgh,Rome,Sarajevo,Sofia,Madrid,Belgrade,Salzburg,Marseille,Budapest,Reykjavík,London,Dublin,Vilnius,Kraków,Istanbul,Naples,Valletta,Liverpool,Glasgow,Copenhagen,Barcelona,Riga,Oslo,Vienna
+only=stradun,st-blaise,promenade-des-anglais,princes-palace-monaco,negresco,royal-mile,via-veneto,jewish-ghetto,doria-pamphilj,ferhadija,srebrenica-memorial,gazi-husrev-beg,vitosha-boulevard,alexander-nevsky,boyana-church,gran-via,skadarlija,monchsberg,mozart-residence,la-canebiere,corvin-passage,laugavegur,tjornin,hampton-court,soane-museum,banqueting-house,imperial-war-museum,st-patricks-cathedral,grafton-street,gediminas-tower,uzupis,ghetto-heroes-square,szeroka-street,pera-palace,istiklal,spaccanapoli,city-gate,upper-barrakka,manoel-theatre,strait-street,walker-art-gallery,necropolis,christiania,montjuic-castle,latvian-national-opera,karl-johans-gate,karl-marx-hof,kahlenberg

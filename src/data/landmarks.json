@@ -182,10 +182,21 @@
    "name": "Karl-Marx-Hof",
    "type": "building",
    "places": [
-    "Karl-Marx-Hof housing estate"
+    "Karl-Marx-Hof housing estate",
+    "Karl-Marx-Hof housing project"
    ],
-   "description": "A kilometre-long block of public housing built in 1927–30, the showpiece of ‘Red Vienna’ and its social housing programme.",
+   "description": "A kilometer-long block of public housing built by “Red Vienna” in the 1920s, and a battleground in the civil war of 1934.",
    "wikipedia": "Karl-Marx-Hof"
+  },
+  {
+   "id": "kahlenberg",
+   "name": "Kahlenberg",
+   "type": "landmark",
+   "places": [
+    "Kahlenberg hill and church"
+   ],
+   "description": "A wooded hill at the edge of the Vienna Woods with views over the city, where the relief army gathered before the Battle of Vienna in 1683.",
+   "wikipedia": "Kahlenberg"
   }
  ],
  "Amsterdam": [
@@ -570,6 +581,16 @@
    "take": {
     "text": "Picasso’s wild creativity and genius are easiest to appreciate when you can see many of his paintings and sculptures at the same time. Get a quick sense of how old he was when he created each piece by adding 18 to the last two digits of the year it was made — for example, a painting made in 1902 was painted at age 20."
    }
+  },
+  {
+   "id": "montjuic-castle",
+   "name": "Montjuïc Castle",
+   "type": "building",
+   "places": [
+    "Montjuïc Castle"
+   ],
+   "description": "The military fortress on top of Montjuïc, long used as a prison. Lluís Companys, president of Catalonia, was executed there in 1940.",
+   "wikipedia": "Montjuïc Castle"
   }
  ],
  "Belgrade": [
@@ -646,6 +667,16 @@
     "Red Star Stadium (Marakana)"
    ],
    "description": "Red Star Belgrade’s football stadium, nicknamed the Marakana, and the biggest stadium in Serbia."
+  },
+  {
+   "id": "skadarlija",
+   "name": "Skadarlija",
+   "type": "landmark",
+   "places": [
+    "Skadarlija street"
+   ],
+   "description": "A sloping cobbled street of old taverns with live music, Belgrade’s bohemian quarter since the late 1800s.",
+   "wikipedia": "Skadarlija"
   }
  ],
  "Berlin": [
@@ -1099,6 +1130,16 @@
     "Columbo statue, Falk Miksa Street"
    ],
    "description": "A life-size bronze statue of the TV detective Columbo and his dog, on Falk Miksa Street."
+  },
+  {
+   "id": "corvin-passage",
+   "name": "Corvin Passage",
+   "type": "landmark",
+   "places": [
+    "Corvin Passage (Corvin köz)"
+   ],
+   "description": "A courtyard behind the Corvin Cinema where young fighters held off Soviet tanks during the 1956 revolution.",
+   "wikipedia": "Corvin Cinema"
   }
  ],
  "Copenhagen": [
@@ -1193,6 +1234,16 @@
     "CopenHill power plant (Amager Bakke)"
    ],
    "description": "A waste-to-energy power plant with an artificial ski slope, a hiking trail and a climbing wall on its roof and walls."
+  },
+  {
+   "id": "christiania",
+   "name": "Freetown Christiania",
+   "type": "landmark",
+   "places": [
+    "Freetown Christiania"
+   ],
+   "description": "A former army base in Christianshavn taken over by squatters in 1971 and run as a self-governing community ever since.",
+   "wikipedia": "Freetown Christiania"
   }
  ],
  "Dublin": [
@@ -1282,6 +1333,26 @@
     "Chester Beatty museum, Dublin Castle"
    ],
    "description": "The former seat of British rule in Ireland, with state apartments, courtyards, and the Chester Beatty museum of manuscripts in its grounds."
+  },
+  {
+   "id": "st-patricks-cathedral",
+   "name": "St. Patrick’s Cathedral",
+   "type": "church",
+   "places": [
+    "St. Patrick’s Cathedral"
+   ],
+   "description": "Ireland’s largest church, founded in 1191. Jonathan Swift, the author of Gulliver’s Travels, was its dean and is buried inside.",
+   "wikipedia": "St Patrick's Cathedral, Dublin"
+  },
+  {
+   "id": "grafton-street",
+   "name": "Grafton Street",
+   "type": "landmark",
+   "places": [
+    "Grafton Street"
+   ],
+   "description": "Dublin’s main shopping street, running from Trinity College to St. Stephen’s Green and known for its buskers.",
+   "wikipedia": "Grafton Street"
   }
  ],
  "Edinburgh": [
@@ -1391,6 +1462,16 @@
     "Site of Kirk o’ Field, Old College"
    ],
    "description": "The university’s neoclassical quadrangle, built on the site of Kirk o’ Field, where Mary Queen of Scots’ husband was killed in 1567."
+  },
+  {
+   "id": "royal-mile",
+   "name": "Royal Mile",
+   "type": "landmark",
+   "places": [
+    "Royal Mile"
+   ],
+   "description": "The old town’s spine, running downhill from the castle to Holyrood Palace, lined with closes and wynds, narrow alleys that drop away on either side.",
+   "wikipedia": "Royal Mile"
   }
  ],
  "Florence": [
@@ -1766,6 +1847,26 @@
     "Grand Bazaar"
    ],
    "description": "One of the oldest and largest covered markets in the world: thousands of shops in a maze of vaulted lanes."
+  },
+  {
+   "id": "pera-palace",
+   "name": "Pera Palace Hotel",
+   "type": "building",
+   "places": [
+    "Pera Palace Hotel"
+   ],
+   "description": "A grand hotel built in 1892 for passengers of the Orient Express. Agatha Christie and Atatürk both stayed there.",
+   "wikipedia": "Pera Palace Hotel"
+  },
+  {
+   "id": "istiklal",
+   "name": "İstiklal Avenue",
+   "type": "landmark",
+   "places": [
+    "İstiklal Avenue"
+   ],
+   "description": "The long pedestrian avenue from Taksim Square to Galata, lined with 19th-century buildings and served by a red heritage tram.",
+   "wikipedia": "İstiklal Avenue"
   }
  ],
  "Kraków": [
@@ -1853,6 +1954,27 @@
     "Sigismund Tower, Wawel Cathedral"
    ],
    "description": "The royal cathedral on Wawel Hill, where Polish kings were crowned and buried. The great Sigismund Bell hangs in its tower."
+  },
+  {
+   "id": "ghetto-heroes-square",
+   "name": "Ghetto Heroes Square",
+   "type": "landmark",
+   "places": [
+    "Ghetto Heroes Square (Plac Bohaterów Getta)",
+    "Under the Eagle Pharmacy museum, Ghetto Heroes Square"
+   ],
+   "description": "The main square of the wartime Kraków Ghetto, where Jews were assembled for deportation. Seventy empty chairs now stand as a memorial.",
+   "wikipedia": "Ghetto Heroes Square"
+  },
+  {
+   "id": "szeroka-street",
+   "name": "Szeroka Street",
+   "type": "landmark",
+   "places": [
+    "Szeroka Street"
+   ],
+   "description": "The wide main street of Kazimierz, Kraków’s old Jewish quarter, with the Old Synagogue at its southern end.",
+   "wikipedia": "Szeroka Street, Kraków"
   }
  ],
  "Lisbon": [
@@ -2262,6 +2384,46 @@
     "Bloomberg building"
    ],
    "description": "The remains of a Roman temple to the god Mithras, shown in the basement of the Bloomberg building in the City. Entry is free."
+  },
+  {
+   "id": "hampton-court",
+   "name": "Hampton Court Palace",
+   "type": "palace",
+   "places": [
+    "Hampton Court Palace"
+   ],
+   "description": "Henry VIII’s Tudor palace on the Thames, west of London, later rebuilt in part by Christopher Wren.",
+   "wikipedia": "Hampton Court Palace"
+  },
+  {
+   "id": "soane-museum",
+   "name": "Sir John Soane’s Museum",
+   "type": "museum",
+   "places": [
+    "Sir John Soane’s Museum"
+   ],
+   "description": "The architect John Soane’s house in Lincoln’s Inn Fields, kept as he left it in 1837 and crammed with antiquities and paintings.",
+   "wikipedia": "Sir John Soane's Museum"
+  },
+  {
+   "id": "banqueting-house",
+   "name": "Banqueting House",
+   "type": "building",
+   "places": [
+    "Banqueting House, Whitehall"
+   ],
+   "description": "The last surviving part of Whitehall Palace, with a ceiling painted by Rubens. Charles I was executed outside it in 1649.",
+   "wikipedia": "Banqueting House, Whitehall"
+  },
+  {
+   "id": "imperial-war-museum",
+   "name": "Imperial War Museum",
+   "type": "museum",
+   "places": [
+    "Imperial War Museum London"
+   ],
+   "description": "Britain’s national museum of modern war, in the former Bethlem Royal Hospital in Lambeth.",
+   "wikipedia": "Imperial War Museum"
   }
  ],
  "Madrid": [
@@ -2378,6 +2540,16 @@
     "Friars’ Garden, Royal Monastery of El Escorial"
    ],
    "description": "A vast 16th-century monastery and royal palace in the hills northwest of Madrid, with a basilica, library, royal tombs and terraced gardens."
+  },
+  {
+   "id": "gran-via",
+   "name": "Gran Vía",
+   "type": "landmark",
+   "places": [
+    "Gran Vía avenue"
+   ],
+   "description": "Madrid’s grand avenue of the early 1900s, lined with theaters, cinemas, and early skyscrapers.",
+   "wikipedia": "Gran Vía (Madrid)"
   }
  ],
  "Manchester": [
@@ -2491,6 +2663,17 @@
    ],
    "description": "Le Corbusier’s 1952 concrete housing block on stilts, with shops and a hotel on an inside street and a terrace on the roof.",
    "noPhoto": true
+  },
+  {
+   "id": "la-canebiere",
+   "name": "La Canebière",
+   "type": "landmark",
+   "places": [
+    "La Canebière avenue",
+    "La Canebière at the Palais de la Bourse"
+   ],
+   "description": "The broad avenue running up from the Vieux-Port, once the city’s showcase and still its main street.",
+   "wikipedia": "La Canebière"
   }
  ],
  "Munich": [
@@ -2707,7 +2890,9 @@
    "name": "Pompeii",
    "type": "landmark",
    "places": [
-    "Porta Marina gate, Pompeii"
+    "Porta Marina gate, Pompeii",
+    "Pompeii archaeological site",
+    "Villa of the Mysteries, Pompeii"
    ],
    "description": "The Roman town buried by Vesuvius in AD 79, south of Naples. Porta Marina is the main gate into its excavated streets and houses.",
    "photoSearch": true
@@ -2756,6 +2941,16 @@
     "Castel Nuovo (Maschio Angioino)"
    ],
    "description": "A medieval castle by the port with five round towers and a white marble triumphal arch at the entrance. It houses the civic museum."
+  },
+  {
+   "id": "spaccanapoli",
+   "name": "Spaccanapoli",
+   "type": "landmark",
+   "places": [
+    "Spaccanapoli street"
+   ],
+   "description": "The straight, narrow street that splits the old center in two, following the line of a Greek road.",
+   "wikipedia": "Spaccanapoli"
   }
  ],
  "Oslo": [
@@ -2846,6 +3041,18 @@
     "Akershus Fortress waterfront"
    ],
    "description": "A medieval castle and fortress on the harbour, later a royal residence, with ramparts you can walk and a museum of the wartime resistance."
+  },
+  {
+   "id": "karl-johans-gate",
+   "name": "Karl Johans gate",
+   "type": "landmark",
+   "places": [
+    "Karl Johans gate (main street)",
+    "Grand Café, Karl Johans gate",
+    "University Aula, Karl Johans gate"
+   ],
+   "description": "Oslo’s main street, running from the central station to the Royal Palace past the Parliament and the old university.",
+   "wikipedia": "Karl Johans gate"
   }
  ],
  "Paris": [
@@ -3252,6 +3459,27 @@
    ],
    "description": "A museum devoted to penises, with a large collection of specimens from Iceland’s land and sea mammals, in the Hafnartorg development by the harbour.",
    "photoSearch": true
+  },
+  {
+   "id": "laugavegur",
+   "name": "Laugavegur",
+   "type": "landmark",
+   "places": [
+    "Laugavegur street"
+   ],
+   "description": "Reykjavík’s main shopping street, once the path to the hot springs where people did their laundry.",
+   "wikipedia": "Laugavegur (street)"
+  },
+  {
+   "id": "tjornin",
+   "name": "Tjörnin",
+   "type": "landmark",
+   "places": [
+    "Tjörnin pond",
+    "City Hall (Ráðhús), by Tjörnin"
+   ],
+   "description": "The pond in the center of town, ringed by old houses and the modern City Hall, and busy with birds year-round.",
+   "wikipedia": "Tjörnin"
   }
  ],
  "Rome": [
@@ -3546,6 +3774,37 @@
     "Rooms of St Stanislas Kostka, Sant’Andrea al Quirinale"
    ],
    "description": "A small oval church by Bernini, with the rooms next door where the young Jesuit St Stanislas Kostka lived and died."
+  },
+  {
+   "id": "via-veneto",
+   "name": "Via Veneto",
+   "type": "landmark",
+   "places": [
+    "Via Veneto"
+   ],
+   "description": "A curving street of grand hotels and cafés, the center of Rome’s glamorous nightlife in the 1950s and the setting of Fellini’s La Dolce Vita.",
+   "wikipedia": "Via Vittorio Veneto"
+  },
+  {
+   "id": "jewish-ghetto",
+   "name": "Jewish Ghetto",
+   "type": "landmark",
+   "places": [
+    "Jewish Ghetto, Via del Portico d’Ottavia",
+    "Jewish Ghetto (area)"
+   ],
+   "description": "One of the oldest Jewish communities in Europe, walled in by the popes from 1555 to 1870, beside the ruins of the Portico of Octavia.",
+   "wikipedia": "Roman Ghetto"
+  },
+  {
+   "id": "doria-pamphilj",
+   "name": "Doria Pamphilj Gallery",
+   "type": "museum",
+   "places": [
+    "Doria Pamphilj Gallery"
+   ],
+   "description": "A private palace on the Via del Corso with one of Rome’s great family art collections, still owned by the Doria Pamphilj family.",
+   "wikipedia": "Galleria Doria Pamphilj"
   }
  ],
  "Seville": [
@@ -4374,6 +4633,16 @@
     "Mersey Ferries terminal, Pier Head"
    ],
    "description": "The Pier Head terminal for the ferries across the River Mersey to the Wirral. River cruises leave from here every day."
+  },
+  {
+   "id": "walker-art-gallery",
+   "name": "Walker Art Gallery",
+   "type": "museum",
+   "places": [
+    "Walker Art Gallery"
+   ],
+   "description": "Liverpool’s main art museum, opened in 1877, with a strong collection of Pre-Raphaelite paintings.",
+   "wikipedia": "Walker Art Gallery"
   }
  ],
  "Glasgow": [
@@ -4473,6 +4742,17 @@
    ],
    "description": "A statue at Govan Cross of Mary Barbour, who led the 1915 rent strikes against Glasgow’s landlords. It was unveiled in 2018.",
    "photoSearch": "Mary Barbour statue Govan"
+  },
+  {
+   "id": "necropolis",
+   "name": "Glasgow Necropolis",
+   "type": "cemetery",
+   "places": [
+    "Glasgow Necropolis",
+    "Southern Necropolis"
+   ],
+   "description": "A Victorian garden cemetery on a hill beside the cathedral, crowded with monuments to the city’s merchants.",
+   "wikipedia": "Glasgow Necropolis"
   }
  ],
  "Porto": [
@@ -4630,6 +4910,26 @@
    ],
    "description": "A fortress on a sea cliff outside the western walls, used as a stage for open-air plays in summer.",
    "wikipedia": "Lovrijenac"
+  },
+  {
+   "id": "stradun",
+   "name": "Stradun",
+   "type": "landmark",
+   "places": [
+    "Stradun"
+   ],
+   "description": "The old town’s main street, paved in limestone polished smooth by centuries of feet, running from Pile Gate to the Old Port.",
+   "wikipedia": "Stradun (street)"
+  },
+  {
+   "id": "st-blaise",
+   "name": "Church of St. Blaise",
+   "type": "church",
+   "places": [
+    "Church of St. Blaise"
+   ],
+   "description": "A Baroque church to Dubrovnik’s patron saint, at the eastern end of the Stradun. His feast on February 3 is the city’s biggest celebration.",
+   "wikipedia": "Church of St. Blaise, Dubrovnik"
   }
  ],
  "Salzburg": [
@@ -4726,6 +5026,26 @@
    "description": "The villa where the von Trapp family lived before they left Austria in 1938. It is now a hotel.",
    "wikipedia": "Villa Trapp",
    "wikipediaLang": "de"
+  },
+  {
+   "id": "monchsberg",
+   "name": "Mönchsberg",
+   "type": "landmark",
+   "places": [
+    "Mönchsberg"
+   ],
+   "description": "The forested cliff above the old town, with walking paths, city views, and the Museum der Moderne at its edge.",
+   "wikipedia": "Mönchsberg"
+  },
+  {
+   "id": "mozart-residence",
+   "name": "Mozart Residence",
+   "type": "museum",
+   "places": [
+    "Mozart Residence"
+   ],
+   "description": "The house on Makartplatz where the Mozart family lived from 1773, now a museum with Mozart’s own fortepiano.",
+   "wikipedia": "Mozart's Residence"
   }
  ],
  "Nice": [
@@ -4861,6 +5181,36 @@
    ],
    "description": "A small chapel in Vence designed by the painter Henri Matisse and completed in 1951, with his stained glass and wall drawings.",
    "wikipedia": "Chapelle du Rosaire de Vence"
+  },
+  {
+   "id": "promenade-des-anglais",
+   "name": "Promenade des Anglais",
+   "type": "landmark",
+   "places": [
+    "Promenade des Anglais"
+   ],
+   "description": "The seafront boulevard curving for seven kilometers along the Baie des Anges, first laid out in the 1820s with money from the English winter colony.",
+   "wikipedia": "Promenade des Anglais"
+  },
+  {
+   "id": "princes-palace-monaco",
+   "name": "Prince’s Palace of Monaco",
+   "type": "palace",
+   "places": [
+    "Prince’s Palace of Monaco"
+   ],
+   "description": "The Grimaldi family’s palace on the Rock of Monaco, a fortress since 1191, with a changing of the guard every day just before noon.",
+   "wikipedia": "Prince's Palace of Monaco"
+  },
+  {
+   "id": "negresco",
+   "name": "Le Negresco",
+   "type": "building",
+   "places": [
+    "Le Negresco"
+   ],
+   "description": "The pink-domed Belle Époque hotel on the Promenade des Anglais, opened in 1913 and full of art.",
+   "wikipedia": "Hotel Negresco"
   }
  ],
  "Tallinn": [
@@ -5018,6 +5368,46 @@
    ],
    "description": "Malta’s parliament building beside the city gate, designed by the Italian architect Renzo Piano and opened in 2015.",
    "wikipedia": "Parliament House, Valletta"
+  },
+  {
+   "id": "city-gate",
+   "name": "City Gate",
+   "type": "building",
+   "places": [
+    "City Gate"
+   ],
+   "description": "Valletta’s main entrance, rebuilt by Renzo Piano in 2014 along with the new Parliament building just inside it.",
+   "wikipedia": "City Gate (Valletta)"
+  },
+  {
+   "id": "upper-barrakka",
+   "name": "Upper Barrakka Gardens",
+   "type": "landmark",
+   "places": [
+    "Upper Barrakka Gardens"
+   ],
+   "description": "Arcaded gardens on the city walls with a view across the Grand Harbour, where a cannon is fired at noon every day.",
+   "wikipedia": "Upper Barrakka Gardens"
+  },
+  {
+   "id": "manoel-theatre",
+   "name": "Manoel Theatre",
+   "type": "music",
+   "places": [
+    "Manoel Theatre"
+   ],
+   "description": "A small, gilded theater built in 1731, one of the oldest working theaters in Europe.",
+   "wikipedia": "Manoel Theatre"
+  },
+  {
+   "id": "strait-street",
+   "name": "Strait Street",
+   "type": "landmark",
+   "places": [
+    "Strait Street, Valletta"
+   ],
+   "description": "A narrow street once packed with bars and music halls for sailors, known as “the Gut,” now slowly coming back to life.",
+   "wikipedia": "Strait Street"
   }
  ],
  "Granada": [
@@ -5275,6 +5665,38 @@
     "Bridge of Suada and Olga"
    ],
    "description": "A bridge named for two women shot there at a peace protest on April 5, 1992, often counted as the first victims of the siege."
+  },
+  {
+   "id": "ferhadija",
+   "name": "Ferhadija Street",
+   "type": "landmark",
+   "places": [
+    "Ferhadija Street",
+    "Eternal Flame, Ferhadija",
+    "Sarajevo Meeting of Cultures, Ferhadija"
+   ],
+   "description": "The pedestrian street where Ottoman Sarajevo meets Austro-Hungarian Sarajevo, marked by a line in the pavement. The Eternal Flame for the victims of World War II burns at its eastern end.",
+   "wikipedia": "Ferhadija Street"
+  },
+  {
+   "id": "srebrenica-memorial",
+   "name": "Srebrenica Memorial",
+   "type": "landmark",
+   "places": [
+    "Srebrenica Memorial Center, Potočari"
+   ],
+   "description": "The memorial and cemetery at Potočari for the more than 8,000 Bosniak men and boys killed by Bosnian Serb forces in July 1995, about two and a half hours’ drive from Sarajevo.",
+   "wikipedia": "Srebrenica Genocide Memorial"
+  },
+  {
+   "id": "gazi-husrev-beg",
+   "name": "Gazi Husrev-beg Mosque",
+   "type": "church",
+   "places": [
+    "Gazi Husrev-beg Mosque"
+   ],
+   "description": "The largest historic mosque in Bosnia, built in 1530 at the heart of Baščaršija.",
+   "wikipedia": "Gazi Husrev-beg Mosque"
   }
  ],
  "Ljubljana": [
@@ -5425,6 +5847,16 @@
    ],
    "description": "A Gothic church with a tall spire and a viewing platform, first mentioned in 1209.",
    "wikipedia": "St. Peter's Church, Riga"
+  },
+  {
+   "id": "latvian-national-opera",
+   "name": "Latvian National Opera",
+   "type": "music",
+   "places": [
+    "Latvian National Opera"
+   ],
+   "description": "Riga’s opera house, built in 1863 beside the city canal. Richard Wagner had conducted in the city’s earlier theater in the 1830s.",
+   "wikipedia": "Latvian National Opera"
   }
  ],
  "Vilnius": [
@@ -5481,6 +5913,26 @@
    ],
    "description": "The city’s main Catholic cathedral, rebuilt in neoclassical style in the late 1700s, with a freestanding bell tower on its square.",
    "wikipedia": "Vilnius Cathedral"
+  },
+  {
+   "id": "gediminas-tower",
+   "name": "Gediminas Tower",
+   "type": "building",
+   "places": [
+    "Gediminas Castle Tower"
+   ],
+   "description": "The brick tower on Castle Hill, the last remnant of Vilnius’s upper castle and a symbol of Lithuanian independence.",
+   "wikipedia": "Gediminas' Tower"
+  },
+  {
+   "id": "uzupis",
+   "name": "Užupis",
+   "type": "landmark",
+   "places": [
+    "Constitution of the Republic of Užupis"
+   ],
+   "description": "An artists’ neighborhood across the Vilnia River that declared itself a republic in 1997, with its own tongue-in-cheek constitution posted on a wall.",
+   "wikipedia": "Užupis"
   }
  ],
  "Lyon": [
@@ -5611,6 +6063,37 @@
    ],
    "description": "The headquarters of the country’s public radio broadcaster, with studios and a concert hall.",
    "wikipedia": "Bulgarian National Radio"
+  },
+  {
+   "id": "vitosha-boulevard",
+   "name": "Vitosha Boulevard",
+   "type": "landmark",
+   "places": [
+    "Vitosha Boulevard"
+   ],
+   "description": "Sofia’s main shopping street, pedestrian for much of its length, with Vitosha mountain rising at its southern end.",
+   "wikipedia": "Vitosha Boulevard"
+  },
+  {
+   "id": "alexander-nevsky",
+   "name": "Alexander Nevsky Cathedral",
+   "type": "church",
+   "places": [
+    "Alexander Nevsky Cathedral",
+    "Alexander Nevsky Square"
+   ],
+   "description": "The gold-domed Orthodox cathedral built in memory of the Russian soldiers who died freeing Bulgaria from Ottoman rule in 1878.",
+   "wikipedia": "Alexander Nevsky Cathedral, Sofia"
+  },
+  {
+   "id": "boyana-church",
+   "name": "Boyana Church",
+   "type": "church",
+   "places": [
+    "Boyana Church"
+   ],
+   "description": "A small medieval church at the foot of Vitosha, with frescoes from 1259 that are some of the finest in Eastern Europe.",
+   "wikipedia": "Boyana Church"
   }
  ],
  "Bordeaux": [
