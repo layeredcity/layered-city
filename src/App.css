@@ -1623,3 +1623,20 @@ html.theme-dark .thread__map { background: #0B1430; }
   html.is-standalone body .panel-detail > .mobile-map-btn { top: calc(env(safe-area-inset-top) + 38px); }
   html body .panel-detail > .mobile-map-btn svg { width: 16px; height: 16px; }
 }
+
+/* Phones, map view: the List button takes the Map button's place at the top
+   right, so the toggle stays put when switching between list and map. Zoom
+   and "where am I" move to the bottom right. */
+@media (max-width: 768px) {
+  html body .map-mobile-close {
+    top: calc(max(14px, env(safe-area-inset-top)) - 6px); bottom: auto; right: 14px; left: auto; transform: none;
+    gap: 6px; padding: 6px 14px; font-size: 14px; color: #fff;
+    background: rgba(13,24,52,0.78); border: 1px solid rgba(255,255,255,0.22);
+    -webkit-backdrop-filter: blur(12px) saturate(160%); backdrop-filter: blur(12px) saturate(160%);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.25);
+  }
+  html.is-standalone body .map-mobile-close { top: calc(env(safe-area-inset-top) + 38px); }
+  html body .map-mobile-close svg { width: 16px; height: 16px; }
+  .panel-map--mobile-open .mapboxgl-ctrl-top-right { top: auto; bottom: calc(env(safe-area-inset-bottom) + var(--bar-gap) + 14px); }
+  .panel-map--mobile-open { background: var(--cream); }
+}
