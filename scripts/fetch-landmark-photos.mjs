@@ -33,7 +33,7 @@ const photos = JSON.parse(await fs.readFile(mapPath, 'utf8').catch(() => '{}'))
 for (const city of CITIES) {
   for (const lm of landmarks[city] || []) {
     const key = `${slug(city)}/${lm.id}`
-    if (lm.noPhoto || (photos[key] && !process.env.REFRESH && !(process.env.ONLY || '').split(',').includes(lm.id))) continue
+    if (lm.noPhoto || lm.photoManual || (photos[key] && !process.env.REFRESH && !(process.env.ONLY || '').split(',').includes(lm.id))) continue
     if (process.env.ONLY && !process.env.ONLY.split(',').includes(lm.id)) continue
     const wiki = (lm.wikipediaLang || 'en') + '.wikipedia.org'
     try {
