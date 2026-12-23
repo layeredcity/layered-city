@@ -1640,3 +1640,11 @@ html.theme-dark .thread__map { background: #0B1430; }
   .panel-map--mobile-open .mapboxgl-ctrl-top-right { top: auto; bottom: calc(env(safe-area-inset-bottom) + var(--bar-gap) + 14px); }
   .panel-map--mobile-open { background: var(--cream); }
 }
+
+/* Phones, threads and histories: the map is a card above the reading pane.
+   The pane runs under it, starting 24px up so the top of the photo is tucked
+   beneath the map's rounded bottom corners, and scrolls up under the map. */
+@media (max-width: 768px) {
+  .thread__map { z-index: 2; border-radius: 0 0 20px 20px; overflow: hidden; box-shadow: 0 6px 18px rgba(5,16,43,0.28); background: #E9EEF5; }
+  .thread__scroll { grid-row: 1 / 3; z-index: 1; padding-top: calc(34vh - 24px); }
+}
