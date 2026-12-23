@@ -12,6 +12,7 @@ import mapboxgl from 'mapbox-gl'
 import { fetchStoriesByIds } from '../utils/contentful'
 import PHOTOS from '../utils/threadPhotos'
 import { remote } from '../utils/remote'
+import { mapStyle } from '../utils/theme'
 import { creditName } from '../utils/credit'
 import LABELS from '../data/thread-photo-labels.json'
 import { sentences } from '../utils/sentences'
@@ -275,7 +276,7 @@ export default function ThreadView({ thread, onClose, backLabel = null, renderSt
     const fit = { padding: 70, ...(isCity ? { maxZoom: 14 } : {}) }
     const map = new mapboxgl.Map({
       container: mapEl.current,
-      style: 'mapbox://styles/mapbox/light-v11',
+      style: mapStyle('mapbox://styles/mapbox/light-v11'),
       ...(from ? { center: from.getCenter(), zoom: from.getZoom(), bearing: from.getBearing(), pitch: from.getPitch() } : { bounds, fitBoundsOptions: fit }),
       attributionControl: false,
     })

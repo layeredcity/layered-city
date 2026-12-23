@@ -26,6 +26,11 @@ final class LCBridgeViewController: CAPBridgeViewController {
         // The site keeps its screens in the browser history, so this steps
         // back through them.
         webView?.allowsBackForwardNavigationGestures = true
+        // Cream in light mode, near-black blue in dark mode, so nothing flashes
+        // the wrong color while the page draws.
+        webView?.isOpaque = false
+        webView?.backgroundColor = .lcBackground
+        webView?.scrollView.backgroundColor = .lcBackground
         // Follow the text size set in Settings › Display & Brightness.
         webView?.configuration.userContentController.addUserScript(
             WKUserScript(source: Self.textSizeScript(), injectionTime: .atDocumentStart, forMainFrameOnly: true))
@@ -72,7 +77,7 @@ final class WebHostViewController: UIViewController {
 
     override func viewDidLoad() {
         super.viewDidLoad()
-        view.backgroundColor = UIColor(red: 0.969, green: 0.957, blue: 0.937, alpha: 1)
+        view.backgroundColor = .lcBackground
     }
 
     override func viewWillAppear(_ animated: Bool) {
@@ -174,5 +179,14 @@ public class TabBarPlugin: CAPPlugin, CAPBridgedPlugin {
             self.controller?.setBarHidden(hidden)
             call.resolve()
         }
+    }
+}
+
+extension UIColor {
+    /// The page background: cream (#F7F4EF) in light mode, #070D1F in dark mode.
+    static let lcBackground = UIColor { traits in
+        traits.userInterfaceStyle == .dark
+            ? UIColor(red: 0.027, green: 0.051, blue: 0.122, alpha: 1)
+            : UIColor(red: 0.969, green: 0.957, blue: 0.937, alpha: 1)
     }
 }

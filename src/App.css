@@ -1537,3 +1537,72 @@ a.artwork-viewer__credit:hover { text-decoration: underline; }
 @media (min-width: 769px) {
   html.is-native .app { box-sizing: border-box; padding-top: env(safe-area-inset-top); }
 }
+
+/* ---------- Dark mode ----------
+   html.theme-dark is set in index.html: it follows the device's light or dark
+   setting. Near-black royal blue backgrounds, white and gray text, red accents.
+   The variables carry most of it; the rules after them cover colors written
+   out in the light theme. */
+html.theme-dark {
+  color-scheme: dark;
+  --cream: #070D1F;          /* page and panels */
+  --white: #0F1832;          /* raised surfaces: cards, modals, buttons */
+  --ink: #F1F2F6;
+  --ink-light: #A9B1C6;
+  --ink-xlight: #6F7892;
+  --ink-icon: #8A93AB;
+  --accent: #F2645A;         /* the red, lifted to read on dark */
+  --border: #1E2947;
+  --tint: #0B1430;           /* the light blue lists and headers */
+  --tint-strong: #132251;
+  --tint-border: #1F2F5E;
+}
+html.theme-dark .panel-cities,
+html.theme-dark .panel-cities__header,
+html.theme-dark .city-item { background: var(--cream); }
+html.theme-dark .stories-header,
+html.theme-dark .story-group-heading,
+html.theme-dark .stories-scroll,
+html.theme-dark .overview-list,
+html.theme-dark .city-story { background: var(--tint); }
+html.theme-dark .city-story:hover,
+html.theme-dark .story-modal__btn--secondary:hover { background: var(--tint-strong); }
+html.theme-dark .story-group-heading--events,
+html.theme-dark .landmark-group-heading,
+html.theme-dark .about__tipbox,
+html.theme-dark .dig-deeper { background: var(--tint-strong); color: #C9D3EA; border-color: var(--tint-border); }
+html.theme-dark .thread,
+html.theme-dark .thread-overlay--slide .thread__scroll { background: var(--cream); }
+html.theme-dark .currency-cheatsheet__select option { background: var(--white); }
+html.theme-dark .about__photo,
+html.theme-dark .about-photo__face img { background: #1A2440; }
+html.theme-dark .logo__img { box-shadow: 0 0 0 1px rgba(255,255,255,0.08); }
+html.theme-dark ::selection { background: rgba(242,100,90,0.35); }
+/* Body text written in fixed dark shades. */
+html.theme-dark .words__advice li,
+html.theme-dark .food-item__desc,
+html.theme-dark .event-item__desc,
+html.theme-dark .event-item__why,
+html.theme-dark .thread__intro,
+html.theme-dark .about__p { color: #C3C8D6; }
+html.theme-dark .overview-item__line,
+html.theme-dark .city-story__meta { color: var(--ink-light); }
+html.theme-dark .thread-ch__text { color: #E4E6EE; }
+html.theme-dark .dig-deeper__heading { color: #C9D3EA; }
+html.theme-dark .overview-item { border-bottom-color: rgba(255,255,255,0.07); }
+html.theme-dark .city-story__kicker,
+html.theme-dark .landmark-group-heading__icon { color: #8FB4FF; }
+html.theme-dark .story-modal__btn--secondary { color: #CFE0FF; box-shadow: inset 0 0 0 1.5px #5B84E0; }
+html.theme-dark .thread-ch__tip { background: #121B38; }
+/* The dark Map pill becomes a light one. */
+html.theme-dark .mobile-map-btn,
+html.theme-dark .map-mobile-close,
+html.theme-dark .event-chip.is-active { background: #F1F2F6; color: #0B1430; border-color: #F1F2F6; }
+/* The phone tab bar: dark glass. */
+html.theme-dark .tab-bar { background: rgba(14,22,46,0.72); border-color: rgba(255,255,255,0.1); box-shadow: 0 8px 28px rgba(0,0,0,0.5); }
+html.theme-dark .tab-bar__tab { color: #A9B1C6; }
+html.theme-dark .tab-bar__tab.is-active { background: rgba(242,100,90,0.16); color: var(--accent); }
+/* Behind the map while its dark style loads. */
+html.theme-dark .panel-map,
+html.theme-dark .mapbox-map,
+html.theme-dark .thread__map { background: #0B1430; }

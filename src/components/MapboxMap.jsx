@@ -3,6 +3,9 @@ import { mainMap } from '../utils/mainMap'
 import mapboxgl from 'mapbox-gl'
 import { placeholderGlyphMarkup } from '../mediaGlyphs'
 import { sizedAsset } from '../utils/images'
+import { mapStyle, onThemeChange } from '../utils/theme'
+
+const LIGHT_STYLE = 'mapbox://styles/mapbox/streets-v12'
 
 mapboxgl.accessToken = import.meta.env.VITE_MAPBOX_TOKEN
 
@@ -107,7 +110,7 @@ export default function MapboxMap({ city, cities, allStories, stories, omdbCache
     if (!containerRef.current) return
     const map = new mapboxgl.Map({
       container: containerRef.current,
-      style: 'mapbox://styles/mapbox/streets-v12',
+      style: mapStyle(LIGHT_STYLE),
       center: [7.75, 48.57],
       zoom: 3.8,
     })
@@ -122,6 +125,9 @@ export default function MapboxMap({ city, cities, allStories, stories, omdbCache
     mapRef.current = map
     mainMap.current = map
     map.once('load', () => { styleReadyRef.current = true })
+    // Follow a switch between light and dark while the app is open. The
+    // thread lines on the map are drawn again on the next hover.
+    const stopTheme = onThemeChange(() => { styleReadyRef.current = false; map.setStyle(mapStyle(LIGHT_STYLE)); map.once('style.load', () => { styleReadyRef.current = true }) })
     onReady?.(map)
     map.on('zoom', () => {
       const grouped = map.getZoom() < GROUP_ZOOM
@@ -133,7 +139,7 @@ export default function MapboxMap({ city, cities, allStories, stories, omdbCache
         el.style.pointerEvents = visible ? 'auto' : 'none'
       })
     })
-    return () => { if (mainMap.current === map) mainMap.current = null; map.remove() }
+    return () => { stopTheme(); if (mainMap.current === map) mainMap.current = null; map.remove() }
   }, [])
 
   // On phones the map lives in a hidden layer until the Map button opens it;

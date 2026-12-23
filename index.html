@@ -20,6 +20,31 @@
       if (location.protocol === 'capacitor:') {
         document.documentElement.classList.add('is-native')
       }
+      // Dark mode (html.theme-dark, see App.css). The iOS app follows the
+      // device's light or dark setting. On the website it's in preview until
+      // DARK_ON_WEB is turned on: ?theme=dark or ?theme=light pins a theme in
+      // this browser, ?theme=auto goes back to following the device.
+      (function () {
+        var DARK_ON_WEB = false
+        var root = document.documentElement
+        var pref = null
+        try {
+          var q = new URLSearchParams(location.search).get('theme')
+          if (q === 'auto') localStorage.removeItem('lc-theme')
+          else if (q === 'dark' || q === 'light') localStorage.setItem('lc-theme', q)
+          pref = localStorage.getItem('lc-theme')
+        } catch (e) {}
+        var mq = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null
+        var follow = DARK_ON_WEB || location.protocol === 'capacitor:'
+        function apply() {
+          var dark = pref === 'dark' || (pref !== 'light' && follow && !!mq && mq.matches)
+          root.classList.toggle('theme-dark', dark)
+          var meta = document.querySelector('meta[name="theme-color"]')
+          if (meta) meta.setAttribute('content', dark ? '#070D1F' : '#F7F4EF')
+        }
+        apply()
+        if (mq && mq.addEventListener) mq.addEventListener('change', apply)
+      })()
     </script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
