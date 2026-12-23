@@ -3,14 +3,22 @@ import UIKit
 import WebKit
 import Capacitor
 
-// The app's root: Apple's tab bar (Cities, Threads, About) around the one web
-// view that runs Layered City. On iPhone the bar sits at the bottom; on iPad it
-// floats at the top. The web view is shared by all three tabs and moves into
+// The app's root. On iPhone: Apple's tab bar (Cities, Threads, About) at the
+// bottom, around the one web view that runs Layered City. On iPad: the web
+// view alone, with the site's own tabs. The web view is shared by all three tabs and moves into
 // whichever tab is showing; React owns everything inside it. The TabBar plugin
 // below keeps the bar and React in step.
 public struct CapacitorView: UIViewControllerRepresentable {
     public func makeUIViewController(context: Context) -> UIViewController {
-        LCTabBarController()
+        // iPad keeps the web layout's own tabs, right above the lists they
+        // switch; Apple's floating bar sat too far from them. Without the
+        // TabBar plugin the web page shows its tabs by itself.
+        if UIDevice.current.userInterfaceIdiom == .pad {
+            let bridge = LCBridgeViewController()
+            bridge.usesNativeTabs = false
+            return bridge
+        }
+        return LCTabBarController()
     }
 
     public func updateUIViewController(_ vc: UIViewController, context: Context) {}
@@ -19,9 +27,12 @@ public struct CapacitorView: UIViewControllerRepresentable {
 /// The Capacitor view controller, with the TabBar plugin registered.
 final class LCBridgeViewController: CAPBridgeViewController {
     let tabBarPlugin = TabBarPlugin()
+    var usesNativeTabs = true
 
     override func capacitorDidLoad() {
-        bridge?.registerPluginInstance(tabBarPlugin)
+        if usesNativeTabs {
+            bridge?.registerPluginInstance(tabBarPlugin)
+        }
         // Swipe in from the left edge to go back, as in other iPhone apps.
         // The site keeps its screens in the browser history, so this steps
         // back through them.
