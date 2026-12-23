@@ -133,8 +133,14 @@ final class LCTabBarController: UITabBarController, UITabBarControllerDelegate {
         viewControllers = hosts
         hosts[0].loadViewIfNeeded()
         hosts[0].adopt(bridgeVC)
-        // Layered City red for the selected tab.
-        tabBar.tintColor = UIColor(red: 0.937, green: 0.282, blue: 0.325, alpha: 1)
+        // Layered City red for the selected tab, a shade darker than the
+        // brand red in light mode (#C8323D) so it reads on the glass; the
+        // brand red (#EF4853) in dark mode.
+        tabBar.tintColor = UIColor { traits in
+            traits.userInterfaceStyle == .dark
+                ? UIColor(red: 0.937, green: 0.282, blue: 0.325, alpha: 1)
+                : UIColor(red: 0.784, green: 0.196, blue: 0.239, alpha: 1)
+        }
     }
 
     func hostWillAppear(_ host: WebHostViewController) {
