@@ -19,13 +19,14 @@ for (const f of readdirSync('public/content/stories')) {
   }
 }
 console.log(`${isbns.size} ISBNs`)
-// Known answers first, to be sure the image server still works this way.
-for (const [isbn, want] of [['9781250081568', 200], ['9781844089185', 404]]) {
+// Probe: how the image server answers for a book Bookshop sells and one it doesn't.
+import { createHash } from 'node:crypto'
+for (const isbn of ['9781250081568', '9781844089185', '9780099520740', '9780000000002', '9781611457896']) {
   const r = await fetch(`https://images-us.bookshop.org/ingram/${isbn}.jpg?height=100`)
-  console.log(`check ${isbn}: ${r.status} (want ${want})`)
-  if (r.status !== want) { console.log('The image server answers differently than expected; not writing.'); process.exit(1) }
+  const b = Buffer.from(await r.arrayBuffer())
+  console.log(`probe ${isbn}: ${r.status} ${r.headers.get('content-type')} ${b.length} ${createHash('md5').update(b).digest('hex')} ${r.url}`)
 }
-
+process.exit(1)
 const missing = [], unknown = []
 const sleep = ms => new Promise(r => setTimeout(r, ms))
 for (const [isbn, title] of isbns) {
