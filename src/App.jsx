@@ -16,6 +16,7 @@ import ThreadView from './components/ThreadView'
 import THREADS_DATA from './data/threads.json'
 import { smartQuotes } from './utils/smartQuotes'
 import THREAD_PHOTOS from './utils/threadPhotos'
+import BOOKSHOP_MISSING_JSON from './data/bookshop-missing.json'
 import { IS_NATIVE, remote } from './utils/remote'
 import STORY_ARTWORKS from './data/story-artworks.json'
 import HERO_CREDITS from './data/hero-credits.json'
@@ -1227,6 +1228,7 @@ function musicLinks(story) {
 // Precise Goodreads / Bookshop links built from the ISBN. To earn affiliate
 // commission later, set BOOKSHOP_AFFILIATE to your Bookshop.org affiliate id.
 const BOOKSHOP_AFFILIATE = '126157'
+const BOOKSHOP_MISSING = new Set(BOOKSHOP_MISSING_JSON.missing)
 function bookLinks(story) {
   const isbn = story.isbn ? String(story.isbn).replace(/[^0-9Xx]/g, '') : null
   return {
@@ -1237,11 +1239,16 @@ function bookLinks(story) {
     goodreads: isbn
       ? `https://www.goodreads.com/search?q=${isbn}`
       : (story.mediaUrl || null),
-    bookshop: isbn
+    // Bookshop.org doesn't carry every edition; ISBNs the monthly check found
+    // missing (src/data/bookshop-missing.json) get a search by title and
+    // author instead of a 404.
+    bookshop: isbn && !BOOKSHOP_MISSING.has(isbn)
       ? (BOOKSHOP_AFFILIATE
           ? `https://bookshop.org/a/${BOOKSHOP_AFFILIATE}/${isbn}`
           : `https://bookshop.org/book/${isbn}`)
-      : (story.secondaryUrl || null),
+      : isbn
+        ? `https://bookshop.org/search?keywords=${encodeURIComponent([story.title, story.creatorName].filter(Boolean).join(' '))}`
+        : (story.secondaryUrl || null),
   }
 }
 
