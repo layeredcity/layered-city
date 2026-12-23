@@ -1037,7 +1037,10 @@
    "places": [
     "Széchenyi Chain Bridge"
    ],
-   "description": "The first permanent bridge across the Danube in Budapest, opened in 1849, joining Pest to Buda below Castle Hill."
+   "description": "The first permanent bridge across the Danube in Budapest, opened in 1849, joining Pest to Buda below Castle Hill.",
+   "take": {
+    "text": "My favorite bridge in Europe. Walk across it to get an up-close look at the pair of stone lions on either end of the bridge."
+   }
   },
   {
    "id": "dohany-synagogue",
@@ -1091,7 +1094,10 @@
    "places": [
     "Shoes on the Danube Bank memorial"
    ],
-   "description": "Sixty pairs of iron shoes on the river bank, a memorial to the Jews shot into the Danube by Arrow Cross militiamen in 1944–45."
+   "description": "Sixty pairs of iron shoes on the river bank, a memorial to the Jews shot into the Danube by Arrow Cross militiamen in 1944–45.",
+   "take": {
+    "text": "One of the most moving and memorable Holocaust memorials in Europe, and a good reminder that many countries had their own far-right, Nazi-like movements, like Hungary’s Arrow Cross."
+   }
   },
   {
    "id": "state-opera",
@@ -1181,7 +1187,10 @@
     "City Hall (Rådhuset)",
     "City Hall Square (Rådhuspladsen)"
    ],
-   "description": "The red-brick city hall and the big square in front, next to Tivoli. Inside is an astronomical clock, and the tower can be climbed."
+   "description": "The red-brick city hall and the big square in front, next to Tivoli. Inside is an astronomical clock, and the tower can be climbed.",
+   "take": {
+    "text": "Every weekday, the city offers a worthwhile and inexpensive 30-minute English-language tour."
+   }
   },
   {
    "id": "hojbro-plads",
@@ -1218,7 +1227,10 @@
     "Little Mermaid statue"
    ],
    "description": "A small bronze statue of the fairy-tale mermaid, sitting on a rock by the harbour at Langelinie since 1913.",
-   "photoSearch": true
+   "photoSearch": true,
+   "take": {
+    "text": "This is consistently ranked as one of the most overrated things to see in all of Europe, so don’t expect much. Very skippable if you have limited time in Copenhagen."
+   }
   },
   {
    "id": "royal-hotel",
@@ -1254,7 +1266,10 @@
    "places": [
     "Nyhavn harbour"
    ],
-   "description": "A 17th-century canal lined with colourful old townhouses, wooden ships and outdoor cafés, running from Kongens Nytorv to the harbour."
+   "description": "A 17th-century canal lined with colourful old townhouses, wooden ships and outdoor cafés, running from Kongens Nytorv to the harbour.",
+   "take": {
+    "text": "Ridiculously beautiful, but probably the most touristy part of Copenhagen. Visit during off-peak hours if you can."
+   }
   },
   {
    "id": "copenhill",
@@ -1273,7 +1288,10 @@
     "Freetown Christiania"
    ],
    "description": "A former army base in Christianshavn taken over by squatters in 1971 and run as a self-governing community ever since.",
-   "wikipedia": "Freetown Christiania"
+   "wikipedia": "Freetown Christiania",
+   "take": {
+    "text": "Can feel touristy and seedy, but it’s worth a daytime visit anyway. Remember that this is a real neighborhood for nearly 1,000 locals, so explore it thoughtfully and respectfully."
+   }
   }
  ],
  "Dublin": [
@@ -1309,7 +1327,10 @@
    "places": [
     "The Spire, O’Connell Street"
    ],
-   "description": "A 120-metre stainless-steel needle in the middle of O’Connell Street, put up in 2003 where Nelson’s Pillar once stood."
+   "description": "A 120-metre stainless-steel needle in the middle of O’Connell Street, put up in 2003 where Nelson’s Pillar once stood.",
+   "take": {
+    "text": "Especially up close, The Spire is a peculiar optical illusion that looks like a never-ending pole into the sky. Some locals despise it, calling it the “Stiffy on the Liffey.”"
+   }
   },
   {
    "id": "gpo",
