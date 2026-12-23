@@ -863,6 +863,8 @@ img.city-hero__img.is-loaded { opacity: 1; }
   html, body, #root { height: 100lvh; }
   .app { height: 100lvh; }
   html.is-standalone { --bar-gap: 0px; }
+  /* The iOS app has no Safari toolbar either. */
+  html.is-native { --bar-gap: 0px; }
 }
 
 /* Safari on iOS 26 tints the status-bar strip and the area behind its toolbar
@@ -1516,3 +1518,22 @@ a.artwork-viewer__credit:hover { text-decoration: underline; }
 .has-native-tabs .tab-bar,
 .has-native-tabs .left-tabs { display: none; }
 .has-native-tabs { --tab-bar-space: 0px; }
+
+/* Phones: inside a section (Podcasts, Music…), the top of the screen is Layered
+   City blue, with the back link and the section title in white. */
+@media (max-width: 768px) {
+  .mobile-back--section { background: #153B8F; }
+  .nav-slide-track--stories .stories-header { background: #153B8F; border-bottom-color: #153B8F; }
+  .nav-slide-track--stories .stories-header__title,
+  .nav-slide-track--stories .events-updated-note { color: #fff; }
+  .nav-slide-track--stories .sort-toggle { background: rgba(255,255,255,0.14); border-color: rgba(255,255,255,0.25); }
+  .nav-slide-track--stories .sort-toggle__opt { color: rgba(255,255,255,0.85); }
+  .nav-slide-track--stories .sort-toggle__opt.is-active { background: #fff; color: #153B8F; }
+}
+
+/* iOS app, iPad and wider: keep the top of the layout clear of the status bar
+   (and of the floating tab bar, which the safe area includes). Taps in the
+   status bar area go to iOS, so the "All categories" link there didn't work. */
+@media (min-width: 769px) {
+  html.is-native .app { box-sizing: border-box; padding-top: env(safe-area-inset-top); }
+}

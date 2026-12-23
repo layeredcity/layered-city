@@ -16,6 +16,10 @@
       if (window.navigator.standalone === true || (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches)) {
         document.documentElement.classList.add('is-standalone')
       }
+      // The iOS app (see .is-native in App.css).
+      if (location.protocol === 'capacitor:') {
+        document.documentElement.classList.add('is-native')
+      }
     </script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

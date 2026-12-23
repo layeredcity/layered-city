@@ -2634,7 +2634,7 @@ export default function App() {
 
       <section className={"panel-detail" + (selectedCity ? ' panel-detail--open' : '')}>
         {mobileView === 'detail' && selectedCity && (
-          <div className="mobile-back" onClick={() => {
+          <div className={'mobile-back' + (detailView === 'stories' ? ' mobile-back--section' : '')} onClick={() => {
             if (detailView === 'stories') { closeSection() }
             else goHome()
           }}>

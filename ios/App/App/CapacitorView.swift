@@ -1,5 +1,6 @@
 import SwiftUI
 import UIKit
+import WebKit
 import Capacitor
 
 // The app's root: Apple's tab bar (Cities, Threads, About) around the one web
@@ -21,6 +22,38 @@ final class LCBridgeViewController: CAPBridgeViewController {
 
     override func capacitorDidLoad() {
         bridge?.registerPluginInstance(tabBarPlugin)
+        // Swipe in from the left edge to go back, as in other iPhone apps.
+        // The site keeps its screens in the browser history, so this steps
+        // back through them.
+        webView?.allowsBackForwardNavigationGestures = true
+        // Follow the text size set in Settings › Display & Brightness.
+        webView?.configuration.userContentController.addUserScript(
+            WKUserScript(source: Self.textSizeScript(), injectionTime: .atDocumentStart, forMainFrameOnly: true))
+        NotificationCenter.default.addObserver(
+            self, selector: #selector(textSizeChanged),
+            name: UIContentSizeCategory.didChangeNotification, object: nil)
+    }
+
+    @objc private func textSizeChanged() {
+        webView?.evaluateJavaScript(Self.textSizeScript(), completionHandler: nil)
+    }
+
+    /// Scales the page's text with -webkit-text-size-adjust, from about 85%
+    /// at the smallest setting to 135% at the largest (capped there so the
+    /// layout holds together).
+    static func textSizeScript() -> String {
+        let percent: Int
+        switch UIApplication.shared.preferredContentSizeCategory {
+        case .extraSmall: percent = 85
+        case .small: percent = 90
+        case .medium: percent = 95
+        case .large: percent = 100
+        case .extraLarge: percent = 110
+        case .extraExtraLarge: percent = 120
+        case .extraExtraExtraLarge: percent = 128
+        default: percent = UIApplication.shared.preferredContentSizeCategory.isAccessibilityCategory ? 135 : 100
+        }
+        return "document.documentElement.style.webkitTextSizeAdjust = '\(percent)%';"
     }
 }
 
