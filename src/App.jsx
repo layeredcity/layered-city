@@ -2527,7 +2527,7 @@ export default function App() {
           <div className="logo" onClick={goHome} style={{cursor:'pointer'}}>
             <img className="logo__img" src="/logo.png" alt="Layered City" />
             <div className="logo__text-block">
-              <div className="logo__title">The guidebook companion for curious travelers in Europe</div>
+              <div className="logo__title">The guidebook companion for<br />curious travelers in Europe</div>
               <div className="logo__sub">Curated by Ryan Nee</div>
             </div>
           </div>
