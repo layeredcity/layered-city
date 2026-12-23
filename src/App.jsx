@@ -470,7 +470,7 @@ function WordsPanel({ city, words }) {
   )
 }
 
-const LANDMARK_TYPE_LABEL = { museum: 'Museum', church: 'Church', palace: 'Palace', music: 'Music venue', cafe: 'Café', cemetery: 'Cemetery', building: 'Landmark building', landmark: 'Landmark' }
+const LANDMARK_TYPE_LABEL = { museum: 'Museum', church: 'Church', palace: 'Palace', music: 'Music venue', cafe: 'Café', cemetery: 'Cemetery', building: 'Building', landmark: 'Landmark' }
 
 function LandmarkBadge({ type, large }) {
   return <div className={'landmark-badge' + (large ? ' landmark-badge--large' : '')}>{LANDMARK_ICONS[type] || LANDMARK_ICONS.landmark}</div>
@@ -482,7 +482,7 @@ function LandmarkItem({ story, onSelect }) {
     <div className="landmark-item" onClick={() => onSelect(story)}>
       {lm.photo ? <img className="landmark-item__photo" src={lm.photo.src} alt="" loading="lazy" /> : <LandmarkBadge type={lm.type} />}
       <div className="landmark-item__body">
-        <div className="landmark-item__type">{LANDMARK_TYPE_LABEL[lm.type] || 'Landmark'}</div>
+        <div className="landmark-item__type">{lm.label || LANDMARK_TYPE_LABEL[lm.type] || 'Landmark'}</div>
         <div className="landmark-item__name">{lm.name}</div>
         <div className="landmark-item__count">{landmarkSummary(lm)}</div>
       </div>
@@ -704,7 +704,7 @@ function LandmarkDetail({ story, onOpenStory, omdbCache, bookCache }) {
           {/* Type and name stacked left above the description, so the photo
               stays clear. No story count: the stories are listed right below. */}
           <div className="landmark-top__heading">
-            <div className="landmark-hero__type">{LANDMARK_TYPE_LABEL[lm.type] || 'Landmark'}</div>
+            <div className="landmark-hero__type">{lm.label || LANDMARK_TYPE_LABEL[lm.type] || 'Landmark'}</div>
             <div className="landmark-hero__name">{lm.name}</div>
           </div>
           <p className="landmark-top__desc">{lm.description}</p>
@@ -723,7 +723,7 @@ function LandmarkDetail({ story, onOpenStory, omdbCache, bookCache }) {
       <div className="story-modal__header">
         <LandmarkBadge type={lm.type} large />
         <div className="story-modal__header-text">
-          <div className="story-modal__type">{LANDMARK_TYPE_LABEL[lm.type] || 'Landmark'}</div>
+          <div className="story-modal__type">{lm.label || LANDMARK_TYPE_LABEL[lm.type] || 'Landmark'}</div>
         </div>
       </div>
       <h2 className="story-modal__title">{lm.name}</h2>

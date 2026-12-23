@@ -16,6 +16,7 @@
    "id": "st-stephens",
    "name": "St. Stephen’s Cathedral",
    "type": "church",
+   "label": "Cathedral",
    "places": [
     "St Stephen’s Cathedral",
     "Stephansplatz"
@@ -131,6 +132,7 @@
    "id": "kapuzinergruft",
    "name": "Imperial Crypt",
    "type": "church",
+   "label": "Crypt",
    "places": [
     "Imperial Crypt (Kapuzinergruft)"
    ],
@@ -151,6 +153,7 @@
    "id": "riesenrad",
    "name": "Giant Ferris Wheel",
    "type": "landmark",
+   "label": "Ferris wheel",
    "places": [
     "Giant Ferris Wheel (Riesenrad), Prater"
    ],
@@ -181,6 +184,7 @@
    "id": "karl-marx-hof",
    "name": "Karl-Marx-Hof",
    "type": "building",
+   "label": "Housing estate",
    "places": [
     "Karl-Marx-Hof housing estate",
     "Karl-Marx-Hof housing project"
@@ -192,6 +196,7 @@
    "id": "kahlenberg",
    "name": "Kahlenberg",
    "type": "landmark",
+   "label": "Hill",
    "places": [
     "Kahlenberg hill and church"
    ],
@@ -216,6 +221,7 @@
    "id": "centraal-station",
    "name": "Amsterdam Centraal",
    "type": "building",
+   "label": "Station",
    "places": [
     "Amsterdam Centraal station"
    ],
@@ -228,6 +234,7 @@
    "id": "dam-square",
    "name": "Dam Square",
    "type": "landmark",
+   "label": "Square",
    "places": [
     "Dam Square"
    ],
@@ -279,6 +286,7 @@
    "id": "bloemenmarkt",
    "name": "Flower Market",
    "type": "landmark",
+   "label": "Market",
    "places": [
     "Bloemenmarkt flower market"
    ],
@@ -297,6 +305,7 @@
    "id": "vondelpark",
    "name": "Vondelpark",
    "type": "landmark",
+   "label": "Park",
    "places": [
     "Vondelpark",
     "Vondelpark main entrance, Stadhouderskade"
@@ -323,6 +332,7 @@
    "id": "leidseplein",
    "name": "Leidseplein",
    "type": "landmark",
+   "label": "Square",
    "places": [
     "Leidseplein"
    ],
@@ -344,6 +354,7 @@
    "id": "acropolis",
    "name": "Acropolis",
    "type": "landmark",
+   "label": "Ancient site",
    "places": [
     "Parthenon, Acropolis",
     "Acropolis",
@@ -357,6 +368,7 @@
    "id": "syntagma-square",
    "name": "Syntagma Square",
    "type": "landmark",
+   "label": "Square",
    "places": [
     "Syntagma Square",
     "Tomb of the Unknown Soldier, Syntagma Square"
@@ -385,6 +397,7 @@
    "id": "ancient-agora",
    "name": "Ancient Agora",
    "type": "landmark",
+   "label": "Ancient site",
    "places": [
     "Ancient Agora"
    ],
@@ -394,6 +407,7 @@
    "id": "kerameikos",
    "name": "Kerameikos",
    "type": "landmark",
+   "label": "Ancient site",
    "places": [
     "Kerameikos archaeological site",
     "Street of Tombs, Kerameikos"
@@ -404,6 +418,7 @@
    "id": "pnyx",
    "name": "Pnyx",
    "type": "landmark",
+   "label": "Ancient site",
    "places": [
     "Pnyx hill"
    ],
@@ -413,6 +428,7 @@
    "id": "omonia-square",
    "name": "Omonia Square",
    "type": "landmark",
+   "label": "Square",
    "places": [
     "Omonia Square"
    ],
@@ -423,6 +439,7 @@
    "id": "exarchia-square",
    "name": "Exarchia Square",
    "type": "landmark",
+   "label": "Square",
    "places": [
     "Exarchia Square"
    ],
@@ -432,6 +449,7 @@
    "id": "polytechnic",
    "name": "Athens Polytechnic",
    "type": "building",
+   "label": "University",
    "places": [
     "Polytechnic gate, Patission Street"
    ],
@@ -455,6 +473,7 @@
    "id": "placa-de-catalunya",
    "name": "Plaça de Catalunya",
    "type": "landmark",
+   "label": "Square",
    "places": [
     "Plaça de Catalunya"
    ],
@@ -464,6 +483,7 @@
    "id": "placa-sant-jaume",
    "name": "Plaça de Sant Jaume",
    "type": "landmark",
+   "label": "Square",
    "places": [
     "Plaça de Sant Jaume"
    ],
@@ -473,6 +493,7 @@
    "id": "camp-nou",
    "name": "Camp Nou",
    "type": "building",
+   "label": "Stadium",
    "places": [
     "Camp Nou stadium"
    ],
@@ -509,6 +530,7 @@
    "id": "estadi-olimpic",
    "name": "Olympic Stadium",
    "type": "building",
+   "label": "Stadium",
    "places": [
     "Olympic Stadium (Estadi Olímpic Lluís Companys)"
    ],
@@ -518,6 +540,7 @@
    "id": "la-model",
    "name": "La Model prison",
    "type": "building",
+   "label": "Prison",
    "places": [
     "La Model prison memorial"
    ],
@@ -527,6 +550,7 @@
    "id": "park-guell",
    "name": "Park Güell",
    "type": "landmark",
+   "label": "Park",
    "places": [
     "Park Güell",
     "Park Güell main entrance"
@@ -586,6 +610,7 @@
    "id": "montjuic-castle",
    "name": "Montjuïc Castle",
    "type": "building",
+   "label": "Castle",
    "places": [
     "Montjuïc Castle"
    ],
@@ -598,6 +623,7 @@
    "id": "national-assembly",
    "name": "National Assembly",
    "type": "building",
+   "label": "Parliament",
    "places": [
     "National Assembly (parliament building)"
    ],
@@ -607,6 +633,7 @@
    "id": "kalemegdan",
    "name": "Belgrade Fortress (Kalemegdan)",
    "type": "landmark",
+   "label": "Fortress",
    "places": [
     "Kalemegdan Fortress"
    ],
@@ -616,6 +643,7 @@
    "id": "house-of-flowers",
    "name": "House of Flowers",
    "type": "landmark",
+   "label": "Mausoleum",
    "places": [
     "House of Flowers (Tito’s mausoleum)"
    ],
@@ -625,6 +653,7 @@
    "id": "slavija-square",
    "name": "Slavija Square",
    "type": "landmark",
+   "label": "Square",
    "places": [
     "Slavija Square"
    ],
@@ -634,6 +663,7 @@
    "id": "genex-tower",
    "name": "Western City Gate (Genex Tower)",
    "type": "building",
+   "label": "Tower",
    "places": [
     "Western City Gate (Genex Tower)"
    ],
@@ -643,6 +673,7 @@
    "id": "chinese-embassy-site",
    "name": "Former Chinese embassy site",
    "type": "building",
+   "label": "Site",
    "places": [
     "Chinese Cultural Centre (site of 1999 embassy bombing)"
    ],
@@ -663,6 +694,7 @@
    "id": "marakana",
    "name": "Red Star Stadium",
    "type": "building",
+   "label": "Stadium",
    "places": [
     "Red Star Stadium (Marakana)"
    ],
@@ -672,6 +704,7 @@
    "id": "skadarlija",
    "name": "Skadarlija",
    "type": "landmark",
+   "label": "Street",
    "places": [
     "Skadarlija street"
    ],
@@ -727,6 +760,7 @@
    "id": "lustgarten",
    "name": "Lustgarten",
    "type": "landmark",
+   "label": "Park",
    "places": [
     "Lustgarten park"
    ],
@@ -736,6 +770,7 @@
    "id": "brandenburg-gate",
    "name": "Brandenburg Gate",
    "type": "landmark",
+   "label": "Monument",
    "places": [
     "Brandenburg Gate"
    ],
@@ -748,6 +783,7 @@
    "id": "reichstag",
    "name": "Reichstag",
    "type": "building",
+   "label": "Parliament",
    "places": [
     "Reichstag building"
    ],
@@ -760,6 +796,7 @@
    "id": "alexanderplatz",
    "name": "Alexanderplatz",
    "type": "landmark",
+   "label": "Square",
    "places": [
     "Alexanderplatz"
    ],
@@ -770,6 +807,7 @@
    "id": "potsdamer-platz",
    "name": "Potsdamer Platz",
    "type": "landmark",
+   "label": "Square",
    "places": [
     "Potsdamer Platz"
    ],
@@ -782,6 +820,7 @@
    "id": "checkpoint-charlie",
    "name": "Checkpoint Charlie",
    "type": "landmark",
+   "label": "Border crossing",
    "places": [
     "Checkpoint Charlie"
    ],
@@ -794,6 +833,7 @@
    "id": "berghain",
    "name": "Berghain",
    "type": "music",
+   "label": "Club",
    "places": [
     "Berghain club"
    ],
@@ -803,6 +843,7 @@
    "id": "berlin-wall-memorial",
    "name": "Berlin Wall Memorial",
    "type": "landmark",
+   "label": "Memorial",
    "places": [
     "Berlin Wall Memorial, Bernauer Straße"
    ],
@@ -824,6 +865,7 @@
    "id": "victory-column",
    "name": "Victory Column",
    "type": "landmark",
+   "label": "Monument",
    "places": [
     "Victory Column (Siegessäule)"
    ],
@@ -833,6 +875,7 @@
    "id": "olympiastadion",
    "name": "Olympic Stadium",
    "type": "building",
+   "label": "Stadium",
    "places": [
     "Olympic Stadium (Olympiastadion)"
    ],
@@ -842,6 +885,7 @@
    "id": "so36",
    "name": "SO36",
    "type": "music",
+   "label": "Club",
    "places": [
     "SO36 club"
    ],
@@ -863,6 +907,7 @@
    "id": "holocaust-memorial",
    "name": "Memorial to the Murdered Jews of Europe",
    "type": "landmark",
+   "label": "Memorial",
    "places": [
     "Memorial to the Murdered Jews of Europe"
    ],
@@ -873,6 +918,7 @@
    "id": "tv-tower",
    "name": "TV Tower",
    "type": "landmark",
+   "label": "Tower",
    "places": [
     "TV Tower (Fernsehturm)"
    ],
@@ -885,6 +931,7 @@
    "id": "grand-place",
    "name": "Grand-Place",
    "type": "landmark",
+   "label": "Square",
    "places": [
     "Grand-Place"
    ],
@@ -906,6 +953,7 @@
    "id": "atomium",
    "name": "Atomium",
    "type": "building",
+   "label": "Monument",
    "places": [
     "Atomium"
    ],
@@ -933,6 +981,7 @@
    "id": "tir-national",
    "name": "Tir National memorial",
    "type": "landmark",
+   "label": "Memorial",
    "places": [
     "Tir National memorial (Edith Cavell execution site)"
    ],
@@ -957,6 +1006,7 @@
    "id": "revolution-square",
    "name": "Revolution Square",
    "type": "landmark",
+   "label": "Square",
    "places": [
     "Revolution Square (Piața Revoluției)"
    ],
@@ -966,6 +1016,7 @@
    "id": "palace-of-the-parliament",
    "name": "Palace of the Parliament",
    "type": "building",
+   "label": "Parliament",
    "places": [
     "Palace of the Parliament"
    ],
@@ -988,6 +1039,7 @@
    "id": "university-square",
    "name": "University Square",
    "type": "landmark",
+   "label": "Square",
    "places": [
     "University Square (Piața Universității)"
    ],
@@ -999,6 +1051,7 @@
    "id": "parliament",
    "name": "Hungarian Parliament",
    "type": "building",
+   "label": "Parliament",
    "places": [
     "Hungarian Parliament Building",
     "Kossuth Square (Kossuth Lajos tér)",
@@ -1013,6 +1066,7 @@
    "id": "heroes-square",
    "name": "Heroes’ Square",
    "type": "landmark",
+   "label": "Square",
    "places": [
     "Heroes’ Square"
    ],
@@ -1034,6 +1088,7 @@
    "id": "chain-bridge",
    "name": "Széchenyi Chain Bridge",
    "type": "building",
+   "label": "Bridge",
    "places": [
     "Széchenyi Chain Bridge"
    ],
@@ -1046,6 +1101,7 @@
    "id": "dohany-synagogue",
    "name": "Dohány Street Synagogue",
    "type": "church",
+   "label": "Synagogue",
    "places": [
     "Dohány Street Synagogue",
     "Hungarian Jewish Museum (site of Herzl’s birthplace)"
@@ -1059,6 +1115,7 @@
    "id": "great-market-hall",
    "name": "Great Market Hall",
    "type": "landmark",
+   "label": "Market",
    "places": [
     "Great Market Hall"
    ],
@@ -1071,6 +1128,7 @@
    "id": "liberty-bridge",
    "name": "Liberty Bridge",
    "type": "building",
+   "label": "Bridge",
    "places": [
     "Liberty Bridge",
     "Kermit the Frog statue, Liberty Bridge"
@@ -1091,6 +1149,7 @@
    "id": "shoes-danube",
    "name": "Shoes on the Danube Bank",
    "type": "landmark",
+   "label": "Memorial",
    "places": [
     "Shoes on the Danube Bank memorial"
    ],
@@ -1143,6 +1202,7 @@
    "id": "puskas-arena",
    "name": "Puskás Aréna",
    "type": "building",
+   "label": "Stadium",
    "places": [
     "Puskás Aréna stadium"
    ],
@@ -1152,6 +1212,7 @@
    "id": "columbo-statue",
    "name": "Columbo statue",
    "type": "landmark",
+   "label": "Statue",
    "places": [
     "Columbo statue, Falk Miksa Street"
    ],
@@ -1161,6 +1222,7 @@
    "id": "corvin-passage",
    "name": "Corvin Passage",
    "type": "landmark",
+   "label": "Passageway",
    "places": [
     "Corvin Passage (Corvin köz)"
    ],
@@ -1171,6 +1233,7 @@
    "id": "szimpla-kert",
    "name": "Szimpla Kert",
    "type": "cafe",
+   "label": "Ruin bar",
    "places": [
     "Szimpla Kert ruin bar"
    ],
@@ -1183,6 +1246,7 @@
    "id": "city-hall",
    "name": "Copenhagen City Hall",
    "type": "building",
+   "label": "City hall",
    "places": [
     "City Hall (Rådhuset)",
     "City Hall Square (Rådhuspladsen)"
@@ -1196,6 +1260,7 @@
    "id": "hojbro-plads",
    "name": "Højbro Plads",
    "type": "landmark",
+   "label": "Square",
    "places": [
     "Højbro Plads square"
    ],
@@ -1205,6 +1270,7 @@
    "id": "kongens-nytorv",
    "name": "Kongens Nytorv",
    "type": "landmark",
+   "label": "Square",
    "places": [
     "Kongens Nytorv square"
    ],
@@ -1223,6 +1289,7 @@
    "id": "little-mermaid",
    "name": "Little Mermaid",
    "type": "landmark",
+   "label": "Statue",
    "places": [
     "Little Mermaid statue"
    ],
@@ -1236,6 +1303,7 @@
    "id": "royal-hotel",
    "name": "Radisson Collection Royal Hotel",
    "type": "building",
+   "label": "Hotel",
    "places": [
     "Radisson Collection Royal Hotel (SAS Royal)"
    ],
@@ -1263,6 +1331,7 @@
    "id": "nyhavn",
    "name": "Nyhavn",
    "type": "landmark",
+   "label": "Canal",
    "places": [
     "Nyhavn harbour"
    ],
@@ -1284,6 +1353,7 @@
    "id": "christiania",
    "name": "Freetown Christiania",
    "type": "landmark",
+   "label": "Neighborhood",
    "places": [
     "Freetown Christiania"
    ],
@@ -1311,6 +1381,7 @@
    "id": "trinity-college",
    "name": "Trinity College",
    "type": "building",
+   "label": "University",
    "places": [
     "Book of Kells, Old Library, Trinity College",
     "Trinity College"
@@ -1324,6 +1395,7 @@
    "id": "spire",
    "name": "The Spire",
    "type": "building",
+   "label": "Monument",
    "places": [
     "The Spire, O’Connell Street"
    ],
@@ -1357,6 +1429,7 @@
    "id": "cobblestone",
    "name": "The Cobblestone",
    "type": "music",
+   "label": "Pub",
    "places": [
     "The Cobblestone pub, Smithfield"
    ],
@@ -1369,6 +1442,7 @@
    "id": "st-stephens-green",
    "name": "St. Stephen’s Green",
    "type": "landmark",
+   "label": "Park",
    "places": [
     "St Stephen’s Green park"
    ],
@@ -1378,6 +1452,7 @@
    "id": "dublin-castle",
    "name": "Dublin Castle",
    "type": "palace",
+   "label": "Castle",
    "places": [
     "Upper Yard, Dublin Castle",
     "Bedford Tower, Dublin Castle",
@@ -1389,6 +1464,7 @@
    "id": "st-patricks-cathedral",
    "name": "St. Patrick’s Cathedral",
    "type": "church",
+   "label": "Cathedral",
    "places": [
     "St. Patrick’s Cathedral"
    ],
@@ -1399,6 +1475,7 @@
    "id": "grafton-street",
    "name": "Grafton Street",
    "type": "landmark",
+   "label": "Street",
    "places": [
     "Grafton Street"
    ],
@@ -1420,6 +1497,7 @@
    "id": "edinburgh-castle",
    "name": "Edinburgh Castle",
    "type": "palace",
+   "label": "Castle",
    "places": [
     "Edinburgh Castle",
     "Castle Esplanade",
@@ -1450,6 +1528,7 @@
    "id": "st-giles",
    "name": "St. Giles’ Cathedral",
    "type": "church",
+   "label": "Cathedral",
    "places": [
     "St Giles’ Cathedral",
     "Heart of Midlothian mosaic (site of the Old Tolbooth)"
@@ -1470,6 +1549,7 @@
    "id": "princes-street-gardens",
    "name": "Princes Street Gardens",
    "type": "landmark",
+   "label": "Park",
    "places": [
     "Princes Street Gardens",
     "Scott Monument"
@@ -1489,6 +1569,7 @@
    "id": "scottish-parliament",
    "name": "Scottish Parliament",
    "type": "building",
+   "label": "Parliament",
    "places": [
     "Scottish Parliament Building"
    ],
@@ -1499,6 +1580,7 @@
    "id": "scottish-national-gallery",
    "name": "Scottish National Gallery",
    "type": "museum",
+   "label": "Gallery",
    "places": [
     "Scottish National Gallery"
    ],
@@ -1508,6 +1590,7 @@
    "id": "old-college",
    "name": "Old College",
    "type": "building",
+   "label": "University",
    "places": [
     "Old College, University of Edinburgh",
     "Site of Kirk o’ Field, Old College"
@@ -1518,6 +1601,7 @@
    "id": "royal-mile",
    "name": "Royal Mile",
    "type": "landmark",
+   "label": "Street",
    "places": [
     "Royal Mile"
    ],
@@ -1530,6 +1614,7 @@
    "id": "uffizi",
    "name": "Uffizi Gallery",
    "type": "museum",
+   "label": "Gallery",
    "places": [
     "Uffizi Gallery",
     "Uffizi Gallery entrance"
@@ -1549,6 +1634,7 @@
    "id": "duomo",
    "name": "Florence Cathedral",
    "type": "church",
+   "label": "Cathedral",
    "places": [
     "Duomo cathedral (Santa Maria del Fiore)",
     "Piazza del Duomo",
@@ -1570,6 +1656,7 @@
    "id": "piazza-della-signoria",
    "name": "Piazza della Signoria",
    "type": "landmark",
+   "label": "Square",
    "places": [
     "Piazza della Signoria",
     "Loggia dei Lanzi, Piazza della Signoria"
@@ -1590,6 +1677,7 @@
    "id": "piazza-della-repubblica",
    "name": "Piazza della Repubblica",
    "type": "landmark",
+   "label": "Square",
    "places": [
     "Piazza della Repubblica"
    ],
@@ -1627,6 +1715,7 @@
    "id": "laurentian-library",
    "name": "Laurentian Library",
    "type": "building",
+   "label": "Library",
    "places": [
     "Laurentian Library (Biblioteca Medicea Laurenziana)"
    ],
@@ -1666,6 +1755,7 @@
    "id": "ponte-vecchio",
    "name": "Ponte Vecchio",
    "type": "building",
+   "label": "Bridge",
    "places": [
     "Ponte Vecchio bridge",
     "Ponte Vecchio bridge (south end)",
@@ -1677,6 +1767,7 @@
    "id": "piazzale-michelangelo",
    "name": "Piazzale Michelangelo",
    "type": "landmark",
+   "label": "Square",
    "places": [
     "Piazzale Michelangelo"
    ],
@@ -1686,6 +1777,7 @@
    "id": "accademia",
    "name": "Accademia Gallery",
    "type": "museum",
+   "label": "Gallery",
    "places": [
     "Accademia Gallery (Galleria dell’Accademia)"
    ],
@@ -1715,6 +1807,7 @@
    "id": "brancacci-chapel",
    "name": "Brancacci Chapel",
    "type": "church",
+   "label": "Chapel",
    "places": [
     "Brancacci Chapel, Santa Maria del Carmine"
    ],
@@ -1735,6 +1828,7 @@
    "id": "senate-square",
    "name": "Senate Square",
    "type": "landmark",
+   "label": "Square",
    "places": [
     "Senate Square",
     "Helsinki Cathedral"
@@ -1745,6 +1839,7 @@
    "id": "olympic-stadium",
    "name": "Olympic Stadium",
    "type": "building",
+   "label": "Stadium",
    "places": [
     "Olympic Stadium"
    ],
@@ -1754,6 +1849,7 @@
    "id": "oodi",
    "name": "Oodi Central Library",
    "type": "building",
+   "label": "Library",
    "places": [
     "Oodi Central Library"
    ],
@@ -1772,6 +1868,7 @@
    "id": "sibelius-monument",
    "name": "Sibelius Monument",
    "type": "landmark",
+   "label": "Monument",
    "places": [
     "Sibelius Monument, Sibelius Park"
    ],
@@ -1782,6 +1879,7 @@
    "id": "suomenlinna",
    "name": "Suomenlinna",
    "type": "landmark",
+   "label": "Fortress",
    "places": [
     "Suomenlinna sea fortress"
    ],
@@ -1791,6 +1889,7 @@
    "id": "hakaniemi-market",
    "name": "Hakaniemi Market",
    "type": "landmark",
+   "label": "Market",
    "places": [
     "Hakaniemi Market Square",
     "Hakaniemi Market Hall"
@@ -1803,6 +1902,7 @@
    "id": "hagia-sophia",
    "name": "Hagia Sophia",
    "type": "church",
+   "label": "Mosque",
    "places": [
     "Hagia Sophia"
    ],
@@ -1821,6 +1921,7 @@
    "id": "hippodrome",
    "name": "Hippodrome",
    "type": "landmark",
+   "label": "Ancient site",
    "places": [
     "Hippodrome (Sultanahmet Square)"
    ],
@@ -1830,6 +1931,7 @@
    "id": "suleymaniye",
    "name": "Süleymaniye Mosque",
    "type": "church",
+   "label": "Mosque",
    "places": [
     "Süleymaniye Mosque"
    ],
@@ -1839,6 +1941,7 @@
    "id": "cemberlitas-hamam",
    "name": "Çemberlitaş Hamam",
    "type": "building",
+   "label": "Bathhouse",
    "places": [
     "Çemberlitaş Hamam"
    ],
@@ -1848,6 +1951,7 @@
    "id": "galata-bridge",
    "name": "Galata Bridge",
    "type": "building",
+   "label": "Bridge",
    "places": [
     "Galata Bridge"
    ],
@@ -1857,6 +1961,7 @@
    "id": "rumeli-fortress",
    "name": "Rumeli Fortress",
    "type": "palace",
+   "label": "Fortress",
    "places": [
     "Rumeli Fortress (Rumeli Hisarı)"
    ],
@@ -1866,6 +1971,7 @@
    "id": "galata-tower",
    "name": "Galata Tower",
    "type": "building",
+   "label": "Tower",
    "places": [
     "Galata Tower"
    ],
@@ -1885,6 +1991,7 @@
    "id": "theodosian-walls",
    "name": "Theodosian Walls",
    "type": "landmark",
+   "label": "City walls",
    "places": [
     "Theodosian Land Walls, Topkapı Gate"
    ],
@@ -1894,6 +2001,7 @@
    "id": "grand-bazaar",
    "name": "Grand Bazaar",
    "type": "landmark",
+   "label": "Market",
    "places": [
     "Grand Bazaar"
    ],
@@ -1903,6 +2011,7 @@
    "id": "pera-palace",
    "name": "Pera Palace Hotel",
    "type": "building",
+   "label": "Hotel",
    "places": [
     "Pera Palace Hotel"
    ],
@@ -1913,6 +2022,7 @@
    "id": "istiklal",
    "name": "İstiklal Avenue",
    "type": "landmark",
+   "label": "Street",
    "places": [
     "İstiklal Avenue"
    ],
@@ -1925,6 +2035,7 @@
    "id": "main-market-square",
    "name": "Main Market Square",
    "type": "landmark",
+   "label": "Square",
    "places": [
     "Main Market Square (Rynek Główny)",
     "Cloth Hall (Sukiennice)",
@@ -1937,6 +2048,7 @@
    "id": "st-marys-basilica",
    "name": "St. Mary’s Basilica",
    "type": "church",
+   "label": "Basilica",
    "places": [
     "St Mary’s Basilica"
    ],
@@ -1946,6 +2058,7 @@
    "id": "nowa-huta-central-square",
    "name": "Central Square, Nowa Huta",
    "type": "landmark",
+   "label": "Square",
    "places": [
     "Central Square (Plac Centralny), Nowa Huta"
    ],
@@ -1964,6 +2077,7 @@
    "id": "piwnica-pod-baranami",
    "name": "Piwnica pod Baranami",
    "type": "music",
+   "label": "Cabaret",
    "places": [
     "Piwnica pod Baranami cabaret"
    ],
@@ -1982,6 +2096,7 @@
    "id": "plaszow",
    "name": "Płaszów camp memorial",
    "type": "landmark",
+   "label": "Memorial",
    "places": [
     "Former Płaszów camp memorial site"
    ],
@@ -1991,6 +2106,7 @@
    "id": "wieliczka",
    "name": "Wieliczka Salt Mine",
    "type": "landmark",
+   "label": "Mine",
    "places": [
     "Wieliczka Salt Mine, Wieliczka"
    ],
@@ -2000,6 +2116,7 @@
    "id": "wawel-cathedral",
    "name": "Wawel Cathedral",
    "type": "church",
+   "label": "Cathedral",
    "places": [
     "Wawel Cathedral",
     "Sigismund Tower, Wawel Cathedral"
@@ -2010,6 +2127,7 @@
    "id": "ghetto-heroes-square",
    "name": "Ghetto Heroes Square",
    "type": "landmark",
+   "label": "Square",
    "places": [
     "Ghetto Heroes Square (Plac Bohaterów Getta)",
     "Under the Eagle Pharmacy museum, Ghetto Heroes Square"
@@ -2021,6 +2139,7 @@
    "id": "szeroka-street",
    "name": "Szeroka Street",
    "type": "landmark",
+   "label": "Street",
    "places": [
     "Szeroka Street"
    ],
@@ -2033,6 +2152,7 @@
    "id": "largo-do-carmo",
    "name": "Largo do Carmo",
    "type": "landmark",
+   "label": "Square",
    "places": [
     "Largo do Carmo square",
     "Carmo Convent ruins"
@@ -2043,6 +2163,7 @@
    "id": "praca-do-comercio",
    "name": "Praça do Comércio",
    "type": "landmark",
+   "label": "Square",
    "places": [
     "Praça do Comércio (Commerce Square)",
     "Rua Augusta Arch"
@@ -2053,6 +2174,7 @@
    "id": "restauradores",
    "name": "Praça dos Restauradores",
    "type": "landmark",
+   "label": "Square",
    "places": [
     "Praça dos Restauradores"
    ],
@@ -2062,6 +2184,7 @@
    "id": "sao-jorge-castle",
    "name": "São Jorge Castle",
    "type": "palace",
+   "label": "Castle",
    "places": [
     "São Jorge Castle (Castelo de São Jorge)"
    ],
@@ -2071,6 +2194,7 @@
    "id": "rossio",
    "name": "Rossio",
    "type": "landmark",
+   "label": "Square",
    "places": [
     "Rossio square"
    ],
@@ -2090,6 +2214,7 @@
    "id": "praca-camoes",
    "name": "Praça Luís de Camões",
    "type": "landmark",
+   "label": "Square",
    "places": [
     "Praça Luís de Camões"
    ],
@@ -2128,6 +2253,7 @@
    "id": "santa-luzia",
    "name": "Santa Luzia viewpoint",
    "type": "landmark",
+   "label": "Viewpoint",
    "places": [
     "Santa Luzia viewpoint"
    ],
@@ -2137,6 +2263,7 @@
    "id": "25-de-abril-bridge",
    "name": "25 de Abril Bridge",
    "type": "building",
+   "label": "Bridge",
    "places": [
     "25 de Abril Bridge"
    ],
@@ -2146,6 +2273,7 @@
    "id": "mercado-da-ribeira",
    "name": "Mercado da Ribeira",
    "type": "landmark",
+   "label": "Market",
    "places": [
     "Mercado da Ribeira (Time Out Market)",
     "Pap’Açorda restaurant, Mercado da Ribeira"
@@ -2156,6 +2284,7 @@
    "id": "jeronimos",
    "name": "Jerónimos Monastery",
    "type": "church",
+   "label": "Monastery",
    "places": [
     "Jerónimos Monastery"
    ],
@@ -2165,6 +2294,7 @@
    "id": "discoveries-monument",
    "name": "Monument to the Discoveries",
    "type": "landmark",
+   "label": "Monument",
    "places": [
     "Monument to the Discoveries"
    ],
@@ -2196,6 +2326,7 @@
    "id": "national-gallery",
    "name": "National Gallery",
    "type": "museum",
+   "label": "Gallery",
    "places": [
     "National Gallery"
    ],
@@ -2205,6 +2336,7 @@
    "id": "trafalgar-square",
    "name": "Trafalgar Square",
    "type": "landmark",
+   "label": "Square",
    "places": [
     "Trafalgar Square",
     "Imperial measures plaques, Trafalgar Square",
@@ -2234,6 +2366,7 @@
    "id": "courtauld",
    "name": "Courtauld Gallery",
    "type": "museum",
+   "label": "Gallery",
    "places": [
     "Courtauld Gallery, Somerset House"
    ],
@@ -2243,6 +2376,7 @@
    "id": "monument",
    "name": "Monument to the Great Fire",
    "type": "landmark",
+   "label": "Monument",
    "places": [
     "Monument to the Great Fire of London"
    ],
@@ -2261,6 +2395,7 @@
    "id": "parliament-square",
    "name": "Parliament Square",
    "type": "landmark",
+   "label": "Square",
    "places": [
     "Parliament Square"
    ],
@@ -2270,6 +2405,7 @@
    "id": "st-pauls",
    "name": "St. Paul’s Cathedral",
    "type": "church",
+   "label": "Cathedral",
    "places": [
     "St Paul’s Cathedral"
    ],
@@ -2288,6 +2424,7 @@
    "id": "tower-of-london",
    "name": "Tower of London",
    "type": "palace",
+   "label": "Castle",
    "places": [
     "Tower of London",
     "Yeoman Warders’ Club, Tower of London"
@@ -2298,6 +2435,7 @@
    "id": "covent-garden-market",
    "name": "Covent Garden Market",
    "type": "landmark",
+   "label": "Market",
    "places": [
     "Covent Garden Market"
    ],
@@ -2317,6 +2455,7 @@
    "id": "430-kings-road",
    "name": "430 King’s Road",
    "type": "building",
+   "label": "Shop",
    "places": [
     "430 King’s Road (McLaren and Westwood’s shop)"
    ],
@@ -2326,6 +2465,7 @@
    "id": "gays-the-word",
    "name": "Gay’s the Word",
    "type": "landmark",
+   "label": "Bookshop",
    "places": [
     "Gay’s the Word bookshop"
    ],
@@ -2345,6 +2485,7 @@
    "id": "roman-wall",
    "name": "Roman wall at Tower Hill",
    "type": "landmark",
+   "label": "City walls",
    "places": [
     "Roman wall, Tower Hill"
    ],
@@ -2373,6 +2514,7 @@
    "id": "british-library",
    "name": "British Library",
    "type": "building",
+   "label": "Library",
    "places": [
     "British Library"
    ],
@@ -2382,6 +2524,7 @@
    "id": "beigel-bake",
    "name": "Beigel Bake",
    "type": "cafe",
+   "label": "Bakery",
    "places": [
     "Beigel Bake bakery, Brick Lane"
    ],
@@ -2402,6 +2545,7 @@
    "id": "thames-barrier",
    "name": "Thames Barrier",
    "type": "building",
+   "label": "Flood barrier",
    "places": [
     "Thames Barrier"
    ],
@@ -2411,6 +2555,7 @@
    "id": "dulwich-picture-gallery",
    "name": "Dulwich Picture Gallery",
    "type": "museum",
+   "label": "Gallery",
    "places": [
     "Dulwich Picture Gallery"
    ],
@@ -2420,6 +2565,7 @@
    "id": "westminster-abbey",
    "name": "Westminster Abbey",
    "type": "church",
+   "label": "Abbey",
    "places": [
     "Westminster Abbey",
     "Henry VII Lady Chapel, Westminster Abbey"
@@ -2492,6 +2638,7 @@
    "id": "puerta-del-sol",
    "name": "Puerta del Sol",
    "type": "landmark",
+   "label": "Square",
    "places": [
     "Puerta del Sol square"
    ],
@@ -2501,6 +2648,7 @@
    "id": "plaza-mayor",
    "name": "Plaza Mayor",
    "type": "landmark",
+   "label": "Square",
    "places": [
     "Plaza Mayor"
    ],
@@ -2510,6 +2658,7 @@
    "id": "las-ventas",
    "name": "Las Ventas bullring",
    "type": "building",
+   "label": "Bullring",
    "places": [
     "Las Ventas bullring"
    ],
@@ -2519,6 +2668,7 @@
    "id": "congress-of-deputies",
    "name": "Congress of Deputies",
    "type": "building",
+   "label": "Parliament",
    "places": [
     "Congress of Deputies (parliament)"
    ],
@@ -2529,6 +2679,7 @@
    "id": "bernabeu",
    "name": "Santiago Bernabéu Stadium",
    "type": "building",
+   "label": "Stadium",
    "places": [
     "Santiago Bernabéu Stadium"
    ],
@@ -2539,6 +2690,7 @@
    "id": "atocha",
    "name": "Atocha station",
    "type": "building",
+   "label": "Station",
    "places": [
     "Atocha station"
    ],
@@ -2548,6 +2700,7 @@
    "id": "valley-of-the-fallen",
    "name": "Valley of the Fallen",
    "type": "landmark",
+   "label": "Monument",
    "places": [
     "Valley of the Fallen (Cuelgamuros)"
    ],
@@ -2576,6 +2729,7 @@
    "id": "plaza-de-santa-ana",
    "name": "Plaza de Santa Ana",
    "type": "landmark",
+   "label": "Square",
    "places": [
     "Plaza de Santa Ana",
     "Lorca statue, Plaza de Santa Ana"
@@ -2596,6 +2750,7 @@
    "id": "gran-via",
    "name": "Gran Vía",
    "type": "landmark",
+   "label": "Street",
    "places": [
     "Gran Vía avenue"
    ],
@@ -2608,6 +2763,7 @@
    "id": "hacienda",
    "name": "The Haçienda (site)",
    "type": "music",
+   "label": "Club",
    "places": [
     "Site of the Haçienda club, Whitworth Street West"
    ],
@@ -2626,6 +2782,7 @@
    "id": "old-trafford",
    "name": "Old Trafford",
    "type": "building",
+   "label": "Stadium",
    "places": [
     "Old Trafford stadium"
    ],
@@ -2635,6 +2792,7 @@
    "id": "central-library",
    "name": "Manchester Central Library",
    "type": "building",
+   "label": "Library",
    "places": [
     "Manchester Central Library"
    ],
@@ -2644,6 +2802,7 @@
    "id": "chethams-library",
    "name": "Chetham’s Library",
    "type": "building",
+   "label": "Library",
    "places": [
     "Chetham’s Library"
    ],
@@ -2662,6 +2821,7 @@
    "id": "salford-lads-club",
    "name": "Salford Lads Club",
    "type": "building",
+   "label": "Club",
    "places": [
     "Salford Lads Club"
    ],
@@ -2671,6 +2831,7 @@
    "id": "st-peters-square",
    "name": "St. Peter’s Square",
    "type": "landmark",
+   "label": "Square",
    "places": [
     "St Peter’s Square (Peterloo Massacre site)"
    ],
@@ -2680,6 +2841,7 @@
    "id": "town-hall",
    "name": "Manchester Town Hall",
    "type": "building",
+   "label": "Town hall",
    "places": [
     "Manchester Town Hall"
    ],
@@ -2691,6 +2853,7 @@
    "id": "vieux-port",
    "name": "Old Port",
    "type": "landmark",
+   "label": "Harbor",
    "places": [
     "Old Port (Vieux-Port)"
    ],
@@ -2700,6 +2863,7 @@
    "id": "chateau-d-if",
    "name": "Château d’If",
    "type": "palace",
+   "label": "Fortress",
    "places": [
     "Château d’If island fortress"
    ],
@@ -2719,6 +2883,7 @@
    "id": "la-canebiere",
    "name": "La Canebière",
    "type": "landmark",
+   "label": "Street",
    "places": [
     "La Canebière avenue",
     "La Canebière at the Palais de la Bourse"
@@ -2732,6 +2897,7 @@
    "id": "marienplatz",
    "name": "Marienplatz",
    "type": "landmark",
+   "label": "Square",
    "places": [
     "Marienplatz"
    ],
@@ -2741,6 +2907,7 @@
    "id": "lmu",
    "name": "Ludwig Maximilian University",
    "type": "building",
+   "label": "University",
    "places": [
     "Ludwig Maximilian University main building",
     "Ludwig Maximilian University atrium"
@@ -2771,6 +2938,7 @@
    "id": "olympic-stadium",
    "name": "Olympic Stadium",
    "type": "building",
+   "label": "Stadium",
    "places": [
     "Olympic Stadium, Olympiapark",
     "Olympic Stadium"
@@ -2801,6 +2969,7 @@
    "id": "odeonsplatz",
    "name": "Odeonsplatz",
    "type": "landmark",
+   "label": "Square",
    "places": [
     "Odeonsplatz"
    ],
@@ -2810,6 +2979,7 @@
    "id": "hofbraeuhaus",
    "name": "Hofbräuhaus",
    "type": "cafe",
+   "label": "Beer hall",
    "places": [
     "Hofbräuhaus beer hall"
    ],
@@ -2819,6 +2989,7 @@
    "id": "isartor",
    "name": "Isartor",
    "type": "building",
+   "label": "City gate",
    "places": [
     "Isartor city gate"
    ],
@@ -2859,6 +3030,7 @@
    "id": "state-library",
    "name": "Bavarian State Library",
    "type": "building",
+   "label": "Library",
    "places": [
     "Bavarian State Library, Ludwigstraße",
     "Bavarian State Library"
@@ -2869,6 +3041,7 @@
    "id": "musicland-studios",
    "name": "Musicland Studios",
    "type": "music",
+   "label": "Recording studio",
    "places": [
     "Musicland Studios, Arabella high-rise, Bogenhausen",
     "Arabellahaus, former Musicland Studios",
@@ -2880,6 +3053,7 @@
    "id": "kurt-eisner-memorial",
    "name": "Kurt Eisner memorial",
    "type": "landmark",
+   "label": "Memorial",
    "places": [
     "Kurt Eisner memorial, Kardinal-Faulhaber-Straße",
     "Kurt Eisner memorial, Kardinal-Faulhaber-Strasse"
@@ -2891,6 +3065,7 @@
    "id": "hofgarten-arcades",
    "name": "Hofgarten arcades",
    "type": "landmark",
+   "label": "Park",
    "places": [
     "Hofgarten arcades, site of the 1937 Degenerate Art show",
     "Hofgarten arcades, Galeriestraße"
@@ -2901,6 +3076,7 @@
    "id": "allianz-arena",
    "name": "Allianz Arena",
    "type": "building",
+   "label": "Stadium",
    "places": [
     "Allianz Arena stadium",
     "FC Bayern Museum, Allianz Arena"
@@ -2922,6 +3098,7 @@
    "id": "stadio-maradona",
    "name": "Stadio Diego Armando Maradona",
    "type": "building",
+   "label": "Stadium",
    "places": [
     "Stadio Diego Armando Maradona"
    ],
@@ -2931,6 +3108,7 @@
    "id": "vele-di-scampia",
    "name": "Vele di Scampia",
    "type": "building",
+   "label": "Housing estate",
    "places": [
     "Vele di Scampia housing blocks"
    ],
@@ -2940,6 +3118,7 @@
    "id": "pompeii",
    "name": "Pompeii",
    "type": "landmark",
+   "label": "Ancient site",
    "places": [
     "Porta Marina gate, Pompeii",
     "Pompeii archaeological site",
@@ -2952,6 +3131,7 @@
    "id": "piazza-del-mercato",
    "name": "Piazza del Mercato",
    "type": "landmark",
+   "label": "Square",
    "places": [
     "Piazza del Mercato"
    ],
@@ -2970,6 +3150,7 @@
    "id": "pizzeria-brandi",
    "name": "Pizzeria Brandi",
    "type": "cafe",
+   "label": "Restaurant",
    "places": [
     "Pizzeria Brandi"
    ],
@@ -2979,6 +3160,7 @@
    "id": "vesuvius",
    "name": "Mount Vesuvius",
    "type": "landmark",
+   "label": "Volcano",
    "places": [
     "Mount Vesuvius"
    ],
@@ -2988,6 +3170,7 @@
    "id": "castel-nuovo",
    "name": "Castel Nuovo",
    "type": "palace",
+   "label": "Castle",
    "places": [
     "Castel Nuovo (Maschio Angioino)"
    ],
@@ -2997,6 +3180,7 @@
    "id": "spaccanapoli",
    "name": "Spaccanapoli",
    "type": "landmark",
+   "label": "Street",
    "places": [
     "Spaccanapoli street"
    ],
@@ -3038,6 +3222,7 @@
    "id": "city-hall",
    "name": "Oslo City Hall",
    "type": "building",
+   "label": "City hall",
    "places": [
     "City Hall (Rådhuset)"
    ],
@@ -3056,6 +3241,7 @@
    "id": "helvete",
    "name": "Helvete record shop (former)",
    "type": "music",
+   "label": "Record shop",
    "places": [
     "Former Helvete record shop, Schweigaards gate"
    ],
@@ -3087,6 +3273,7 @@
    "id": "akershus",
    "name": "Akershus Fortress",
    "type": "palace",
+   "label": "Fortress",
    "places": [
     "Akershus Fortress",
     "Akershus Fortress waterfront"
@@ -3097,6 +3284,7 @@
    "id": "karl-johans-gate",
    "name": "Karl Johans gate",
    "type": "landmark",
+   "label": "Street",
    "places": [
     "Karl Johans gate (main street)",
     "Grand Café, Karl Johans gate",
@@ -3143,6 +3331,7 @@
    "id": "notre-dame",
    "name": "Notre-Dame Cathedral",
    "type": "church",
+   "label": "Cathedral",
    "places": [
     "Notre-Dame Cathedral",
     "Point Zéro, Notre-Dame square"
@@ -3153,6 +3342,7 @@
    "id": "eiffel-tower",
    "name": "Eiffel Tower",
    "type": "building",
+   "label": "Tower",
    "places": [
     "Eiffel Tower"
    ],
@@ -3189,6 +3379,7 @@
    "id": "le-meurice",
    "name": "Le Meurice",
    "type": "building",
+   "label": "Hotel",
    "places": [
     "Le Meurice hotel, Rue de Rivoli"
    ],
@@ -3210,6 +3401,7 @@
    "id": "place-de-la-concorde",
    "name": "Place de la Concorde",
    "type": "landmark",
+   "label": "Square",
    "places": [
     "Place de la Concorde",
     "Luxor Obelisk, Place de la Concorde"
@@ -3220,6 +3412,7 @@
    "id": "place-de-la-bastille",
    "name": "Place de la Bastille",
    "type": "landmark",
+   "label": "Square",
    "places": [
     "Place de la Bastille",
     "Bastille Métro station (fortress remains)"
@@ -3230,6 +3423,7 @@
    "id": "trocadero",
    "name": "Place du Trocadéro",
    "type": "landmark",
+   "label": "Square",
    "places": [
     "Place du Trocadéro"
    ],
@@ -3239,6 +3433,7 @@
    "id": "shakespeare-and-company",
    "name": "Shakespeare and Company",
    "type": "landmark",
+   "label": "Bookshop",
    "places": [
     "Shakespeare and Company bookshop"
    ],
@@ -3248,6 +3443,7 @@
    "id": "pont-des-arts",
    "name": "Pont des Arts",
    "type": "building",
+   "label": "Bridge",
    "places": [
     "Pont des Arts bridge"
    ],
@@ -3257,6 +3453,7 @@
    "id": "pont-neuf",
    "name": "Pont Neuf",
    "type": "building",
+   "label": "Bridge",
    "places": [
     "Pont Neuf bridge"
    ],
@@ -3275,6 +3472,7 @@
    "id": "folies-bergere",
    "name": "Folies Bergère",
    "type": "music",
+   "label": "Cabaret",
    "places": [
     "Folies Bergère music hall"
    ],
@@ -3295,6 +3493,7 @@
    "id": "hotel-de-ville",
    "name": "Hôtel de Ville",
    "type": "building",
+   "label": "City hall",
    "places": [
     "Hôtel de Ville (City Hall)",
     "Place de l’Hôtel de Ville"
@@ -3307,6 +3506,7 @@
    "id": "prague-castle",
    "name": "Prague Castle",
    "type": "palace",
+   "label": "Castle",
    "places": [
     "Prague Castle",
     "Old Royal Palace, Prague Castle"
@@ -3317,6 +3517,7 @@
    "id": "st-vitus",
    "name": "St. Vitus Cathedral",
    "type": "church",
+   "label": "Cathedral",
    "places": [
     "St Vitus Cathedral, Prague Castle"
    ],
@@ -3326,6 +3527,7 @@
    "id": "astronomical-clock",
    "name": "Old Town Hall and Astronomical Clock",
    "type": "building",
+   "label": "Town hall",
    "places": [
     "Astronomical Clock, Old Town Hall"
    ],
@@ -3335,6 +3537,7 @@
    "id": "old-town-square",
    "name": "Old Town Square",
    "type": "landmark",
+   "label": "Square",
    "places": [
     "Old Town Square"
    ],
@@ -3344,6 +3547,7 @@
    "id": "wenceslas-square",
    "name": "Wenceslas Square",
    "type": "landmark",
+   "label": "Square",
    "places": [
     "Wenceslas Square",
     "Wenceslas Square (area)",
@@ -3373,6 +3577,7 @@
    "id": "new-city-hall",
    "name": "New City Hall",
    "type": "building",
+   "label": "City hall",
    "places": [
     "New City Hall, Mariánské Square"
    ],
@@ -3400,6 +3605,7 @@
    "id": "old-new-synagogue",
    "name": "Old-New Synagogue",
    "type": "church",
+   "label": "Synagogue",
    "places": [
     "Old-New Synagogue"
    ],
@@ -3418,6 +3624,7 @@
    "id": "charles-bridge",
    "name": "Charles Bridge",
    "type": "building",
+   "label": "Bridge",
    "places": [
     "Charles Bridge"
    ],
@@ -3429,6 +3636,7 @@
    "id": "austurvollur",
    "name": "Austurvöllur",
    "type": "landmark",
+   "label": "Square",
    "places": [
     "Austurvöllur square"
    ],
@@ -3448,6 +3656,7 @@
    "id": "laekjartorg",
    "name": "Lækjartorg",
    "type": "landmark",
+   "label": "Square",
    "places": [
     "Lækjartorg square"
    ],
@@ -3467,6 +3676,7 @@
    "id": "university-of-iceland",
    "name": "University of Iceland",
    "type": "building",
+   "label": "University",
    "places": [
     "University of Iceland"
    ],
@@ -3477,6 +3687,7 @@
    "id": "kaffibarinn",
    "name": "Kaffibarinn",
    "type": "cafe",
+   "label": "Bar",
    "places": [
     "Kaffibarinn bar"
    ],
@@ -3496,6 +3707,7 @@
    "id": "laugardalsholl",
    "name": "Laugardalshöll",
    "type": "building",
+   "label": "Arena",
    "places": [
     "Laugardalshöll sports hall"
    ],
@@ -3515,6 +3727,7 @@
    "id": "laugavegur",
    "name": "Laugavegur",
    "type": "landmark",
+   "label": "Street",
    "places": [
     "Laugavegur street"
    ],
@@ -3525,6 +3738,7 @@
    "id": "tjornin",
    "name": "Tjörnin",
    "type": "landmark",
+   "label": "Lake",
    "places": [
     "Tjörnin pond",
     "City Hall (Ráðhús), by Tjörnin"
@@ -3549,6 +3763,7 @@
    "id": "st-peters",
    "name": "St. Peter’s Basilica",
    "type": "church",
+   "label": "Basilica",
    "places": [
     "St Peter’s Basilica",
     "St Peter’s Square",
@@ -3565,6 +3780,7 @@
    "id": "sistine-chapel",
    "name": "Sistine Chapel",
    "type": "church",
+   "label": "Chapel",
    "places": [
     "Sistine Chapel"
    ],
@@ -3590,6 +3806,7 @@
    "id": "borghese-gallery",
    "name": "Borghese Gallery",
    "type": "museum",
+   "label": "Gallery",
    "places": [
     "Borghese Gallery"
    ],
@@ -3599,6 +3816,7 @@
    "id": "colosseum",
    "name": "Colosseum",
    "type": "landmark",
+   "label": "Ancient site",
    "places": [
     "Colosseum"
    ],
@@ -3608,6 +3826,7 @@
    "id": "trevi-fountain",
    "name": "Trevi Fountain",
    "type": "landmark",
+   "label": "Fountain",
    "places": [
     "Trevi Fountain"
    ],
@@ -3617,6 +3836,7 @@
    "id": "roman-forum",
    "name": "Roman Forum",
    "type": "landmark",
+   "label": "Ancient site",
    "places": [
     "Roman Forum",
     "Arch of Titus, Roman Forum",
@@ -3632,6 +3852,7 @@
    "id": "castel-sant-angelo",
    "name": "Castel Sant’Angelo",
    "type": "palace",
+   "label": "Castle",
    "places": [
     "Castel Sant’Angelo"
    ],
@@ -3641,6 +3862,7 @@
    "id": "ponte-sant-angelo",
    "name": "Ponte Sant’Angelo",
    "type": "building",
+   "label": "Bridge",
    "places": [
     "Ponte Sant’Angelo bridge"
    ],
@@ -3650,6 +3872,7 @@
    "id": "pantheon",
    "name": "Pantheon",
    "type": "building",
+   "label": "Ancient temple",
    "places": [
     "Pantheon"
    ],
@@ -3659,6 +3882,7 @@
    "id": "arch-of-constantine",
    "name": "Arch of Constantine",
    "type": "landmark",
+   "label": "Monument",
    "places": [
     "Arch of Constantine"
    ],
@@ -3668,6 +3892,7 @@
    "id": "largo-argentina",
    "name": "Largo di Torre Argentina",
    "type": "landmark",
+   "label": "Ancient site",
    "places": [
     "Largo di Torre Argentina"
    ],
@@ -3677,6 +3902,7 @@
    "id": "piazza-navona",
    "name": "Piazza Navona",
    "type": "landmark",
+   "label": "Square",
    "places": [
     "Piazza Navona",
     "Fountain of the Moor, Piazza Navona"
@@ -3687,6 +3913,7 @@
    "id": "testaccio-market",
    "name": "Testaccio Market",
    "type": "landmark",
+   "label": "Market",
    "places": [
     "Testaccio Market"
    ],
@@ -3706,6 +3933,7 @@
    "id": "acqua-paola",
    "name": "Acqua Paola Fountain",
    "type": "landmark",
+   "label": "Fountain",
    "places": [
     "Acqua Paola Fountain (Fontanone), Janiculum"
    ],
@@ -3725,6 +3953,7 @@
    "id": "baths-of-caracalla",
    "name": "Baths of Caracalla",
    "type": "landmark",
+   "label": "Ancient site",
    "places": [
     "Baths of Caracalla"
    ],
@@ -3744,6 +3973,7 @@
    "id": "circus-maximus",
    "name": "Circus Maximus",
    "type": "landmark",
+   "label": "Ancient site",
    "places": [
     "Circus Maximus"
    ],
@@ -3753,6 +3983,7 @@
    "id": "trajans-forum",
    "name": "Trajan’s Forum and Column",
    "type": "landmark",
+   "label": "Ancient site",
    "places": [
     "Trajan’s Column",
     "Trajan’s Forum",
@@ -3830,6 +4061,7 @@
    "id": "via-veneto",
    "name": "Via Veneto",
    "type": "landmark",
+   "label": "Street",
    "places": [
     "Via Veneto"
    ],
@@ -3840,6 +4072,7 @@
    "id": "jewish-ghetto",
    "name": "Jewish Ghetto",
    "type": "landmark",
+   "label": "Neighborhood",
    "places": [
     "Jewish Ghetto, Via del Portico d’Ottavia",
     "Jewish Ghetto (area)"
@@ -3851,6 +4084,7 @@
    "id": "doria-pamphilj",
    "name": "Doria Pamphilj Gallery",
    "type": "museum",
+   "label": "Gallery",
    "places": [
     "Doria Pamphilj Gallery"
    ],
@@ -3863,6 +4097,7 @@
    "id": "seville-cathedral",
    "name": "Seville Cathedral",
    "type": "church",
+   "label": "Cathedral",
    "places": [
     "Seville Cathedral",
     "Giralda bell tower, Seville Cathedral",
@@ -3874,6 +4109,7 @@
    "id": "archivo-de-indias",
    "name": "Archive of the Indies",
    "type": "building",
+   "label": "Archive",
    "places": [
     "General Archive of the Indies (Archivo de Indias)"
    ],
@@ -3892,6 +4128,7 @@
    "id": "plaza-nueva",
    "name": "Plaza Nueva",
    "type": "landmark",
+   "label": "Square",
    "places": [
     "Plaza Nueva"
    ],
@@ -3901,6 +4138,7 @@
    "id": "alameda-de-hercules",
    "name": "Alameda de Hércules",
    "type": "landmark",
+   "label": "Square",
    "places": [
     "Alameda de Hércules square"
    ],
@@ -3910,6 +4148,7 @@
    "id": "torre-del-oro",
    "name": "Torre del Oro",
    "type": "building",
+   "label": "Tower",
    "places": [
     "Torre del Oro tower"
    ],
@@ -3919,6 +4158,7 @@
    "id": "maestranza",
    "name": "Maestranza bullring",
    "type": "landmark",
+   "label": "Bullring",
    "places": [
     "Maestranza bullring"
    ],
@@ -3928,6 +4168,7 @@
    "id": "triana-bridge",
    "name": "Triana Bridge",
    "type": "building",
+   "label": "Bridge",
    "places": [
     "Triana Bridge (Puente de Isabel II)"
    ],
@@ -3966,6 +4207,7 @@
    "id": "stortorget",
    "name": "Stortorget",
    "type": "landmark",
+   "label": "Square",
    "places": [
     "Stortorget square, Gamla stan"
    ],
@@ -3975,6 +4217,7 @@
    "id": "sergels-torg",
    "name": "Sergels torg",
    "type": "landmark",
+   "label": "Square",
    "places": [
     "Sergels torg square"
    ],
@@ -3984,6 +4227,7 @@
    "id": "palme-murder-site",
    "name": "Olof Palme murder site",
    "type": "landmark",
+   "label": "Memorial",
    "places": [
     "Olof Palme murder site, Sveavägen"
    ],
@@ -3993,6 +4237,7 @@
    "id": "norrmalmstorg",
    "name": "Norrmalmstorg",
    "type": "landmark",
+   "label": "Square",
    "places": [
     "Norrmalmstorg square"
    ],
@@ -4012,6 +4257,7 @@
    "id": "kungstradgarden",
    "name": "Kungsträdgården",
    "type": "landmark",
+   "label": "Park",
    "places": [
     "Kungsträdgården park"
    ],
@@ -4021,6 +4267,7 @@
    "id": "riksdag",
    "name": "Parliament House",
    "type": "building",
+   "label": "Parliament",
    "places": [
     "Parliament House (Riksdagshuset)"
    ],
@@ -4030,6 +4277,7 @@
    "id": "raoul-wallenbergs-torg",
    "name": "Raoul Wallenbergs torg",
    "type": "landmark",
+   "label": "Square",
    "places": [
     "Raoul Wallenbergs torg square"
    ],
@@ -4050,6 +4298,7 @@
    "id": "st-marks",
    "name": "St. Mark’s Basilica",
    "type": "church",
+   "label": "Basilica",
    "places": [
     "St Mark’s Square",
     "St Mark’s Basilica",
@@ -4076,6 +4325,7 @@
    "id": "rialto-bridge",
    "name": "Rialto Bridge",
    "type": "building",
+   "label": "Bridge",
    "places": [
     "Rialto Bridge"
    ],
@@ -4094,6 +4344,7 @@
    "id": "hotel-des-bains",
    "name": "Grand Hotel des Bains",
    "type": "building",
+   "label": "Hotel",
    "places": [
     "Grand Hotel des Bains, Lido di Venezia",
     "Grand Hotel des Bains, Lido"
@@ -4104,6 +4355,7 @@
    "id": "jewish-ghetto",
    "name": "Jewish Ghetto",
    "type": "landmark",
+   "label": "Neighborhood",
    "places": [
     "Campo del Ghetto Nuovo, Jewish Ghetto",
     "Jewish Ghetto, Campo del Ghetto Nuovo",
@@ -4116,6 +4368,7 @@
    "id": "corte-del-milion",
    "name": "Corte del Milion",
    "type": "landmark",
+   "label": "Courtyard",
    "places": [
     "Corte del Milion, Marco Polo’s family home"
    ],
@@ -4194,6 +4447,7 @@
    "id": "arsenale-gate",
    "name": "Arsenal gate",
    "type": "building",
+   "label": "Gate",
    "places": [
     "Arsenale shipyard gate (Porta Magna)",
     "Porta Magna, Venetian Arsenal"
@@ -4204,6 +4458,7 @@
    "id": "torcello-cathedral",
    "name": "Torcello Cathedral",
    "type": "church",
+   "label": "Cathedral",
    "places": [
     "Torcello Cathedral, Santa Maria Assunta",
     "Santa Maria Assunta cathedral, Torcello"
@@ -4216,6 +4471,7 @@
    "id": "paradeplatz",
    "name": "Paradeplatz",
    "type": "landmark",
+   "label": "Square",
    "places": [
     "Paradeplatz"
    ],
@@ -4225,6 +4481,7 @@
    "id": "cabaret-voltaire",
    "name": "Cabaret Voltaire",
    "type": "landmark",
+   "label": "Arts venue",
    "places": [
     "Cabaret Voltaire"
    ],
@@ -4252,6 +4509,7 @@
    "id": "burkliplatz",
    "name": "Bürkliplatz",
    "type": "landmark",
+   "label": "Square",
    "places": [
     "Bürkliplatz lakefront"
    ],
@@ -4261,6 +4519,7 @@
    "id": "sechselautenplatz",
    "name": "Sechseläutenplatz",
    "type": "landmark",
+   "label": "Square",
    "places": [
     "Sechseläutenplatz square"
    ],
@@ -4281,6 +4540,7 @@
    "id": "milan-cathedral",
    "name": "Milan Cathedral",
    "type": "church",
+   "label": "Cathedral",
    "places": [
     "Duomo cathedral",
     "Duomo cathedral rooftop",
@@ -4295,6 +4555,7 @@
    "id": "san-siro",
    "name": "San Siro",
    "type": "building",
+   "label": "Stadium",
    "places": [
     "San Siro stadium"
    ],
@@ -4313,6 +4574,7 @@
    "id": "sant-ambrogio",
    "name": "Basilica of Sant’Ambrogio",
    "type": "church",
+   "label": "Basilica",
    "places": [
     "Basilica of Sant’Ambrogio"
    ],
@@ -4343,6 +4605,7 @@
    "id": "milano-centrale",
    "name": "Milano Centrale",
    "type": "building",
+   "label": "Station",
    "places": [
     "Milano Centrale railway station"
    ],
@@ -4352,6 +4615,7 @@
    "id": "castello-sforzesco",
    "name": "Castello Sforzesco",
    "type": "palace",
+   "label": "Castle",
    "places": [
     "Castello Sforzesco",
     "Sala delle Asse, Castello Sforzesco"
@@ -4383,6 +4647,7 @@
    "id": "royal-castle",
    "name": "Royal Castle",
    "type": "palace",
+   "label": "Castle",
    "places": [
     "Royal Castle, Castle Square",
     "Royal Castle main entrance",
@@ -4396,6 +4661,7 @@
    "id": "old-town-market-square",
    "name": "Old Town Market Square",
    "type": "landmark",
+   "label": "Square",
    "places": [
     "Old Town Market Square"
    ],
@@ -4433,6 +4699,7 @@
    "id": "constitution-square",
    "name": "Constitution Square",
    "type": "landmark",
+   "label": "Square",
    "places": [
     "Constitution Square, MDM district"
    ],
@@ -4442,6 +4709,7 @@
    "id": "mila-18",
    "name": "Miła 18",
    "type": "landmark",
+   "label": "Memorial",
    "places": [
     "Miła 18 bunker memorial mound"
    ],
@@ -4452,6 +4720,7 @@
    "id": "ghetto-wall-sienna",
    "name": "Warsaw Ghetto wall fragment",
    "type": "landmark",
+   "label": "Historic site",
    "places": [
     "Ghetto wall fragment, Sienna Street"
    ],
@@ -4461,6 +4730,7 @@
    "id": "warsaw-zoo",
    "name": "Warsaw Zoo",
    "type": "landmark",
+   "label": "Zoo",
    "places": [
     "Warsaw Zoo",
     "Żabiński villa, Warsaw Zoo"
@@ -4484,6 +4754,7 @@
    "id": "city-hall",
    "name": "Belfast City Hall",
    "type": "building",
+   "label": "City hall",
    "places": [
     "Belfast City Hall",
     "Belfast City Hall, Donegall Square"
@@ -4494,6 +4765,7 @@
    "id": "crown-liquor-saloon",
    "name": "Crown Liquor Saloon",
    "type": "cafe",
+   "label": "Pub",
    "places": [
     "Crown Liquor Saloon, Great Victoria Street"
    ],
@@ -4527,6 +4799,7 @@
    "id": "divis-tower",
    "name": "Divis Tower",
    "type": "building",
+   "label": "Tower",
    "places": [
     "Divis Tower",
     "Divis Tower, Divis Street",
@@ -4538,6 +4811,7 @@
    "id": "cupar-way-peace-wall",
    "name": "Cupar Way peace wall",
    "type": "landmark",
+   "label": "Peace wall",
    "places": [
     "Cupar Way peace wall",
     "Peace wall, Cupar Way"
@@ -4551,6 +4825,7 @@
    "id": "stormont",
    "name": "Parliament Buildings, Stormont",
    "type": "building",
+   "label": "Parliament",
    "places": [
     "Parliament Buildings, Stormont"
    ],
@@ -4560,6 +4835,7 @@
    "id": "europa-hotel",
    "name": "Europa Hotel",
    "type": "building",
+   "label": "Hotel",
    "places": [
     "Europa Hotel",
     "Europa Hotel, Great Victoria Street"
@@ -4570,6 +4846,7 @@
    "id": "culturlann",
    "name": "Cultúrlann McAdam Ó Fiaich",
    "type": "building",
+   "label": "Arts center",
    "places": [
     "Cultúrlann McAdam Ó Fiaich, Falls Road"
    ],
@@ -4579,6 +4856,7 @@
    "id": "queens-university",
    "name": "Queen’s University Belfast",
    "type": "building",
+   "label": "University",
    "places": [
     "Queen’s University Belfast, Lanyon Building",
     "Queen’s University Students’ Union"
@@ -4592,6 +4870,7 @@
    "id": "cavern-club",
    "name": "Cavern Club",
    "type": "music",
+   "label": "Club",
    "places": [
     "Cavern Club, Mathew Street"
    ],
@@ -4610,6 +4889,7 @@
    "id": "royal-albert-dock",
    "name": "Royal Albert Dock",
    "type": "landmark",
+   "label": "Docks",
    "places": [
     "Royal Albert Dock",
     "International Slavery Museum, Royal Albert Dock"
@@ -4620,6 +4900,7 @@
    "id": "anfield",
    "name": "Anfield",
    "type": "building",
+   "label": "Stadium",
    "places": [
     "Hillsborough memorial, Anfield stadium",
     "The Kop stand, Anfield",
@@ -4632,6 +4913,7 @@
    "id": "liverpool-town-hall",
    "name": "Liverpool Town Hall",
    "type": "building",
+   "label": "Town hall",
    "places": [
     "Liverpool Town Hall",
     "Liverpool Town Hall, Exchange Flags",
@@ -4643,6 +4925,7 @@
    "id": "liverpool-cathedral",
    "name": "Liverpool Cathedral",
    "type": "church",
+   "label": "Cathedral",
    "places": [
     "Liverpool Cathedral, St James’s Mount"
    ],
@@ -4652,6 +4935,7 @@
    "id": "metropolitan-cathedral",
    "name": "Metropolitan Cathedral",
    "type": "church",
+   "label": "Cathedral",
    "places": [
     "Metropolitan Cathedral of Christ the King",
     "Lutyens Crypt, Metropolitan Cathedral"
@@ -4690,6 +4974,7 @@
    "id": "mersey-ferries",
    "name": "Mersey Ferries terminal",
    "type": "landmark",
+   "label": "Ferry terminal",
    "places": [
     "Mersey Ferries terminal, Pier Head"
    ],
@@ -4699,6 +4984,7 @@
    "id": "walker-art-gallery",
    "name": "Walker Art Gallery",
    "type": "museum",
+   "label": "Gallery",
    "places": [
     "Walker Art Gallery"
    ],
@@ -4711,6 +4997,7 @@
    "id": "glasgow-cathedral",
    "name": "Glasgow Cathedral",
    "type": "church",
+   "label": "Cathedral",
    "places": [
     "Glasgow Cathedral"
    ],
@@ -4721,6 +5008,7 @@
    "id": "george-square",
    "name": "George Square",
    "type": "landmark",
+   "label": "Square",
    "places": [
     "George Square"
    ],
@@ -4749,6 +5037,7 @@
    "id": "university-of-glasgow",
    "name": "University of Glasgow",
    "type": "building",
+   "label": "University",
    "places": [
     "University of Glasgow main building"
    ],
@@ -4759,6 +5048,7 @@
    "id": "barrowland",
    "name": "Barrowland Ballroom",
    "type": "music",
+   "label": "Ballroom",
    "places": [
     "Barrowland Ballroom"
    ],
@@ -4768,6 +5058,7 @@
    "id": "celtic-park",
    "name": "Celtic Park",
    "type": "building",
+   "label": "Stadium",
    "places": [
     "Celtic Park",
     "Celtic Park football stadium"
@@ -4778,6 +5069,7 @@
    "id": "willow-tea-rooms",
    "name": "Willow Tea Rooms",
    "type": "cafe",
+   "label": "Tea room",
    "places": [
     "Mackintosh at the Willow, Sauchiehall Street",
     "Willow Tea Rooms building, Sauchiehall Street"
@@ -4788,6 +5080,7 @@
    "id": "goma",
    "name": "Gallery of Modern Art",
    "type": "museum",
+   "label": "Gallery",
    "places": [
     "Gallery of Modern Art, Royal Exchange Square",
     "Duke of Wellington statue, Royal Exchange Square"
@@ -4798,6 +5091,7 @@
    "id": "mary-barbour",
    "name": "Mary Barbour statue",
    "type": "landmark",
+   "label": "Statue",
    "places": [
     "Mary Barbour statue, Govan Cross"
    ],
@@ -4842,6 +5136,7 @@
    "id": "porto-cathedral",
    "name": "Porto Cathedral",
    "type": "church",
+   "label": "Cathedral",
    "places": [
     "Porto Cathedral"
    ],
@@ -4852,6 +5147,7 @@
    "id": "avenida-dos-aliados",
    "name": "Avenida dos Aliados",
    "type": "landmark",
+   "label": "Street",
    "places": [
     "Avenida dos Aliados"
    ],
@@ -4863,6 +5159,7 @@
    "id": "port-wine-lodges",
    "name": "Port wine lodges",
    "type": "building",
+   "label": "Wine cellars",
    "places": [
     "Port wine lodges, Cais de Gaia"
    ],
@@ -4873,6 +5170,7 @@
    "id": "luis-i-bridge",
    "name": "Luís I Bridge",
    "type": "building",
+   "label": "Bridge",
    "places": [
     "Luís I Bridge"
    ],
@@ -4883,6 +5181,7 @@
    "id": "estadio-do-dragao",
    "name": "Estádio do Dragão",
    "type": "building",
+   "label": "Stadium",
    "places": [
     "Estádio do Dragão"
    ],
@@ -4916,6 +5215,7 @@
    "id": "city-walls",
    "name": "City Walls and Pile Gate",
    "type": "building",
+   "label": "City walls",
    "places": [
     "Pile Gate",
     "City walls entrance, Pile Gate",
@@ -4931,6 +5231,7 @@
    "id": "old-port",
    "name": "Old Port",
    "type": "landmark",
+   "label": "Harbor",
    "places": [
     "Old Port"
    ],
@@ -4951,6 +5252,7 @@
    "id": "fort-imperial",
    "name": "Fort Imperial",
    "type": "building",
+   "label": "Fortress",
    "places": [
     "Fort Imperial, Mount Srđ"
    ],
@@ -4966,6 +5268,7 @@
    "id": "fort-lovrijenac",
    "name": "Fort Lovrijenac",
    "type": "building",
+   "label": "Fortress",
    "places": [
     "Fort Lovrijenac"
    ],
@@ -4976,6 +5279,7 @@
    "id": "stradun",
    "name": "Stradun",
    "type": "landmark",
+   "label": "Street",
    "places": [
     "Stradun"
    ],
@@ -4998,6 +5302,7 @@
    "id": "mirabell-gardens",
    "name": "Mirabell Gardens",
    "type": "landmark",
+   "label": "Park",
    "places": [
     "Mirabell Gardens"
    ],
@@ -5029,6 +5334,7 @@
    "id": "salzburg-cathedral",
    "name": "Salzburg Cathedral",
    "type": "church",
+   "label": "Cathedral",
    "places": [
     "Salzburg Cathedral",
     "Domplatz"
@@ -5050,6 +5356,7 @@
    "id": "silent-night-chapel",
    "name": "Silent Night Chapel",
    "type": "church",
+   "label": "Chapel",
    "places": [
     "Silent Night Chapel, Oberndorf"
    ],
@@ -5060,6 +5367,7 @@
    "id": "nonnberg-abbey",
    "name": "Nonnberg Abbey",
    "type": "church",
+   "label": "Abbey",
    "places": [
     "Nonnberg Abbey"
    ],
@@ -5081,6 +5389,7 @@
    "id": "villa-trapp",
    "name": "Villa Trapp",
    "type": "building",
+   "label": "Villa",
    "places": [
     "Villa Trapp, Aigen"
    ],
@@ -5092,6 +5401,7 @@
    "id": "monchsberg",
    "name": "Mönchsberg",
    "type": "landmark",
+   "label": "Hill",
    "places": [
     "Mönchsberg"
    ],
@@ -5114,6 +5424,7 @@
    "id": "place-massena",
    "name": "Place Masséna",
    "type": "landmark",
+   "label": "Square",
    "places": [
     "Place Masséna"
    ],
@@ -5124,6 +5435,7 @@
    "id": "jardin-de-la-pinede",
    "name": "Jardin de la Pinède",
    "type": "landmark",
+   "label": "Park",
    "places": [
     "Jardin de la Pinède, Juan-les-Pins"
    ],
@@ -5134,6 +5446,7 @@
    "id": "cours-saleya",
    "name": "Cours Saleya",
    "type": "landmark",
+   "label": "Market",
    "places": [
     "Cours Saleya"
    ],
@@ -5145,6 +5458,7 @@
    "id": "villa-nellcote",
    "name": "Villa Nellcôte",
    "type": "building",
+   "label": "Villa",
    "places": [
     "Villa Nellcôte, Villefranche-sur-Mer"
    ],
@@ -5165,6 +5479,7 @@
    "id": "villa-isola-bella",
    "name": "Villa Isola Bella",
    "type": "building",
+   "label": "Villa",
    "places": [
     "Villa Isola Bella, Menton"
    ],
@@ -5175,6 +5490,7 @@
    "id": "casino-de-monte-carlo",
    "name": "Casino de Monte-Carlo",
    "type": "building",
+   "label": "Casino",
    "places": [
     "Casino de Monte-Carlo",
     "Opéra de Monte-Carlo"
@@ -5207,6 +5523,7 @@
    "id": "hotel-belles-rives",
    "name": "Hôtel Belles Rives",
    "type": "building",
+   "label": "Hotel",
    "places": [
     "Hôtel Belles Rives, Juan-les-Pins"
    ],
@@ -5216,6 +5533,7 @@
    "id": "studios-de-la-victorine",
    "name": "Studios de la Victorine",
    "type": "building",
+   "label": "Film studio",
    "places": [
     "Studios de la Victorine",
     "Studios de la Victorine, Nice"
@@ -5247,6 +5565,7 @@
    "id": "promenade-des-anglais",
    "name": "Promenade des Anglais",
    "type": "landmark",
+   "label": "Street",
    "places": [
     "Promenade des Anglais"
    ],
@@ -5267,6 +5586,7 @@
    "id": "negresco",
    "name": "Le Negresco",
    "type": "building",
+   "label": "Hotel",
    "places": [
     "Le Negresco"
    ],
@@ -5279,6 +5599,7 @@
    "id": "song-festival-grounds",
    "name": "Tallinn Song Festival Grounds",
    "type": "music",
+   "label": "Festival grounds",
    "places": [
     "Tallinn Song Festival Grounds"
    ],
@@ -5289,6 +5610,7 @@
    "id": "toompea-castle",
    "name": "Toompea Castle",
    "type": "palace",
+   "label": "Castle",
    "places": [
     "Toompea Castle"
    ],
@@ -5299,6 +5621,7 @@
    "id": "hotel-viru",
    "name": "Hotel Viru",
    "type": "building",
+   "label": "Hotel",
    "places": [
     "Hotel Viru"
    ],
@@ -5309,6 +5632,7 @@
    "id": "fat-margaret",
    "name": "Fat Margaret",
    "type": "building",
+   "label": "Tower",
    "places": [
     "Fat Margaret tower"
    ],
@@ -5330,6 +5654,7 @@
    "id": "tallinn-town-hall",
    "name": "Tallinn Town Hall",
    "type": "building",
+   "label": "Town hall",
    "places": [
     "Tallinn Town Hall"
    ],
@@ -5340,6 +5665,7 @@
    "id": "linnahall",
    "name": "Linnahall",
    "type": "building",
+   "label": "Arena",
    "places": [
     "Linnahall"
    ],
@@ -5353,6 +5679,7 @@
    "id": "st-johns-co-cathedral",
    "name": "St. John’s Co-Cathedral",
    "type": "church",
+   "label": "Cathedral",
    "places": [
     "St. John’s Co-Cathedral"
    ],
@@ -5363,6 +5690,7 @@
    "id": "fort-st-elmo",
    "name": "Fort St. Elmo",
    "type": "building",
+   "label": "Fortress",
    "places": [
     "Fort St. Elmo",
     "Fort St. Elmo and National War Museum"
@@ -5374,6 +5702,7 @@
    "id": "fort-st-angelo",
    "name": "Fort St. Angelo",
    "type": "building",
+   "label": "Fortress",
    "places": [
     "Fort St. Angelo, Birgu"
    ],
@@ -5395,6 +5724,7 @@
    "id": "great-siege-monument",
    "name": "Great Siege Monument",
    "type": "landmark",
+   "label": "Monument",
    "places": [
     "Great Siege Monument"
    ],
@@ -5404,6 +5734,7 @@
    "id": "triton-fountain",
    "name": "Triton Fountain",
    "type": "landmark",
+   "label": "Fountain",
    "places": [
     "Triton Fountain"
    ],
@@ -5424,6 +5755,7 @@
    "id": "parliament-house",
    "name": "Parliament House",
    "type": "building",
+   "label": "Parliament",
    "places": [
     "Parliament House"
    ],
@@ -5434,6 +5766,7 @@
    "id": "city-gate",
    "name": "City Gate",
    "type": "building",
+   "label": "City gate",
    "places": [
     "City Gate"
    ],
@@ -5444,6 +5777,7 @@
    "id": "upper-barrakka",
    "name": "Upper Barrakka Gardens",
    "type": "landmark",
+   "label": "Park",
    "places": [
     "Upper Barrakka Gardens"
    ],
@@ -5464,6 +5798,7 @@
    "id": "strait-street",
    "name": "Strait Street",
    "type": "landmark",
+   "label": "Street",
    "places": [
     "Strait Street, Valletta"
    ],
@@ -5512,6 +5847,7 @@
    "id": "lorca-park-alfacar",
    "name": "Federico García Lorca Park",
    "type": "landmark",
+   "label": "Park",
    "places": [
     "Federico García Lorca Park, Alfacar"
    ],
@@ -5522,6 +5858,7 @@
    "id": "mirador-de-san-nicolas",
    "name": "Mirador de San Nicolás",
    "type": "landmark",
+   "label": "Viewpoint",
    "places": [
     "Mirador de San Nicolás"
    ],
@@ -5534,6 +5871,7 @@
    "id": "plaza-larga",
    "name": "Plaza Larga",
    "type": "landmark",
+   "label": "Square",
    "places": [
     "Plaza Larga, Albaicín"
    ],
@@ -5544,6 +5882,7 @@
    "id": "royal-chapel",
    "name": "Royal Chapel of Granada",
    "type": "church",
+   "label": "Chapel",
    "places": [
     "Royal Chapel of Granada"
    ],
@@ -5556,6 +5895,7 @@
    "id": "belfry",
    "name": "Belfry of Bruges",
    "type": "building",
+   "label": "Tower",
    "places": [
     "Belfry of Bruges"
    ],
@@ -5566,6 +5906,7 @@
    "id": "markt",
    "name": "Markt",
    "type": "landmark",
+   "label": "Square",
    "places": [
     "Markt",
     "Statue of Jan Breydel and Pieter de Coninck, Markt",
@@ -5581,6 +5922,7 @@
    "id": "burg",
    "name": "Burg",
    "type": "landmark",
+   "label": "Square",
    "places": [
     "Burg",
     "Basilica of the Holy Blood",
@@ -5604,6 +5946,7 @@
    "id": "rozenhoedkaai",
    "name": "Rozenhoedkaai",
    "type": "landmark",
+   "label": "Canal",
    "places": [
     "Rozenhoedkaai"
    ],
@@ -5623,6 +5966,7 @@
    "id": "begijnhof",
    "name": "Begijnhof",
    "type": "landmark",
+   "label": "Beguinage",
    "places": [
     "Begijnhof"
    ],
@@ -5659,6 +6003,7 @@
    "id": "hotel-holiday",
    "name": "Hotel Holiday",
    "type": "building",
+   "label": "Hotel",
    "places": [
     "Hotel Holiday (former Holiday Inn)"
    ],
@@ -5680,6 +6025,7 @@
    "id": "bascarsija",
    "name": "Baščaršija",
    "type": "landmark",
+   "label": "Old bazaar",
    "places": [
     "Baščaršija",
     "Sebilj, Baščaršija"
@@ -5691,6 +6037,7 @@
    "id": "zetra-olympic-hall",
    "name": "Zetra Olympic Hall",
    "type": "building",
+   "label": "Arena",
    "places": [
     "Zetra Olympic Hall"
    ],
@@ -5711,6 +6058,7 @@
    "id": "latin-bridge",
    "name": "Latin Bridge",
    "type": "building",
+   "label": "Bridge",
    "places": [
     "Latin Bridge",
     "Museum Sarajevo 1878–1918, Latin Bridge"
@@ -5722,6 +6070,7 @@
    "id": "bridge-of-suada-and-olga",
    "name": "Bridge of Suada and Olga",
    "type": "building",
+   "label": "Bridge",
    "places": [
     "Bridge of Suada and Olga"
    ],
@@ -5731,6 +6080,7 @@
    "id": "ferhadija",
    "name": "Ferhadija Street",
    "type": "landmark",
+   "label": "Street",
    "places": [
     "Ferhadija Street",
     "Eternal Flame, Ferhadija",
@@ -5743,6 +6093,7 @@
    "id": "srebrenica-memorial",
    "name": "Srebrenica Memorial",
    "type": "landmark",
+   "label": "Memorial",
    "places": [
     "Srebrenica Memorial Center, Potočari"
    ],
@@ -5753,6 +6104,7 @@
    "id": "gazi-husrev-beg",
    "name": "Gazi Husrev-beg Mosque",
    "type": "church",
+   "label": "Mosque",
    "places": [
     "Gazi Husrev-beg Mosque"
    ],
@@ -5765,6 +6117,7 @@
    "id": "preseren-square",
    "name": "Prešeren Square",
    "type": "landmark",
+   "label": "Square",
    "places": [
     "Prešeren Square",
     "France Prešeren Monument"
@@ -5776,6 +6129,7 @@
    "id": "congress-square",
    "name": "Congress Square",
    "type": "landmark",
+   "label": "Square",
    "places": [
     "Congress Square"
    ],
@@ -5786,6 +6140,7 @@
    "id": "metelkova",
    "name": "Metelkova",
    "type": "landmark",
+   "label": "Arts center",
    "places": [
     "Metelkova"
    ],
@@ -5796,6 +6151,7 @@
    "id": "ljubljana-castle",
    "name": "Ljubljana Castle",
    "type": "palace",
+   "label": "Castle",
    "places": [
     "Ljubljana Castle"
    ],
@@ -5816,6 +6172,7 @@
    "id": "faculty-of-arts",
    "name": "Faculty of Arts",
    "type": "building",
+   "label": "University",
    "places": [
     "Faculty of Arts, University of Ljubljana"
    ],
@@ -5827,6 +6184,7 @@
    "id": "republic-square",
    "name": "Republic Square",
    "type": "landmark",
+   "label": "Square",
    "places": [
     "Republic Square"
    ],
@@ -5849,6 +6207,7 @@
    "id": "freedom-monument",
    "name": "Freedom Monument",
    "type": "landmark",
+   "label": "Monument",
    "places": [
     "Freedom Monument"
    ],
@@ -5859,6 +6218,7 @@
    "id": "bastejkalns",
    "name": "Bastejkalns",
    "type": "landmark",
+   "label": "Park",
    "places": [
     "Bastejkalns Park"
    ],
@@ -5871,6 +6231,7 @@
    "id": "dome-square",
    "name": "Dome Square",
    "type": "landmark",
+   "label": "Square",
    "places": [
     "Dome Square"
    ],
@@ -5882,6 +6243,7 @@
    "id": "mezaparks-great-stage",
    "name": "Mežaparks Great Stage",
    "type": "music",
+   "label": "Open-air stage",
    "places": [
     "Mežaparks Great Stage"
    ],
@@ -5925,6 +6287,7 @@
    "id": "vilnius-university",
    "name": "Vilnius University",
    "type": "building",
+   "label": "University",
    "places": [
     "Vilnius University",
     "Vilnius Yiddish Institute"
@@ -5936,6 +6299,7 @@
    "id": "romain-gary-monument",
    "name": "Monument to Romain Gary",
    "type": "landmark",
+   "label": "Monument",
    "places": [
     "Monument to Romain Gary"
    ],
@@ -5946,6 +6310,7 @@
    "id": "vilnius-tv-tower",
    "name": "Vilnius TV Tower",
    "type": "building",
+   "label": "Tower",
    "places": [
     "Vilnius TV Tower"
    ],
@@ -5958,6 +6323,7 @@
    "id": "vilna-gaon-monument",
    "name": "Vilna Gaon monument",
    "type": "landmark",
+   "label": "Monument",
    "places": [
     "Vilna Gaon monument, Žydų gatvė"
    ],
@@ -5968,6 +6334,7 @@
    "id": "vilnius-cathedral",
    "name": "Vilnius Cathedral",
    "type": "church",
+   "label": "Cathedral",
    "places": [
     "Vilnius Cathedral",
     "Cathedral Square"
@@ -5979,6 +6346,7 @@
    "id": "gediminas-tower",
    "name": "Gediminas Tower",
    "type": "building",
+   "label": "Tower",
    "places": [
     "Gediminas Castle Tower"
    ],
@@ -5989,6 +6357,7 @@
    "id": "uzupis",
    "name": "Užupis",
    "type": "landmark",
+   "label": "Neighborhood",
    "places": [
     "Constitution of the Republic of Užupis"
    ],
@@ -6001,6 +6370,7 @@
    "id": "palais-de-justice",
    "name": "Palais de Justice historique",
    "type": "building",
+   "label": "Courthouse",
    "places": [
     "Palais de Justice historique"
    ],
@@ -6011,6 +6381,7 @@
    "id": "jean-moulin-memorial",
    "name": "Jean Moulin Memorial",
    "type": "museum",
+   "label": "Memorial",
    "places": [
     "Jean Moulin Memorial, Caluire"
    ],
@@ -6043,6 +6414,7 @@
    "id": "longue-traboule",
    "name": "La Longue Traboule",
    "type": "landmark",
+   "label": "Passageway",
    "places": [
     "La Longue Traboule"
    ],
@@ -6055,6 +6427,7 @@
    "id": "roman-theaters",
    "name": "Roman theaters of Fourvière",
    "type": "landmark",
+   "label": "Ancient site",
    "places": [
     "Roman theater of Fourvière",
     "Lugdunum museum and Roman theaters"
@@ -6078,6 +6451,7 @@
    "id": "sveta-nedelya",
    "name": "Sveta Nedelya Cathedral",
    "type": "church",
+   "label": "Cathedral",
    "places": [
     "Sveta Nedelya Cathedral",
     "Sveta Nedelya Square"
@@ -6099,6 +6473,7 @@
    "id": "serdica",
    "name": "Ancient Serdica",
    "type": "landmark",
+   "label": "Ancient site",
    "places": [
     "Ancient Serdica Cultural Complex"
    ],
@@ -6109,6 +6484,7 @@
    "id": "old-national-assembly",
    "name": "National Assembly building",
    "type": "building",
+   "label": "Parliament",
    "places": [
     "Old National Assembly"
    ],
@@ -6129,6 +6505,7 @@
    "id": "vitosha-boulevard",
    "name": "Vitosha Boulevard",
    "type": "landmark",
+   "label": "Street",
    "places": [
     "Vitosha Boulevard"
    ],
@@ -6139,6 +6516,7 @@
    "id": "alexander-nevsky",
    "name": "Alexander Nevsky Cathedral",
    "type": "church",
+   "label": "Cathedral",
    "places": [
     "Alexander Nevsky Cathedral",
     "Alexander Nevsky Square"
@@ -6162,6 +6540,7 @@
    "id": "cathedrale-saint-andre",
    "name": "Bordeaux Cathedral",
    "type": "church",
+   "label": "Cathedral",
    "places": [
     "Cathédrale Saint-André",
     "Place Pey Berland"
@@ -6173,6 +6552,7 @@
    "id": "palais-de-justice",
    "name": "Palais de Justice",
    "type": "building",
+   "label": "Courthouse",
    "places": [
     "Palais de Justice"
    ],
@@ -6205,6 +6585,7 @@
    "id": "place-des-quinconces",
    "name": "Place des Quinconces",
    "type": "landmark",
+   "label": "Square",
    "places": [
     "Monument aux Girondins",
     "Rostral columns, Place des Quinconces",
@@ -6218,6 +6599,7 @@
    "id": "sousa-mendes-statue",
    "name": "Statue of Aristides de Sousa Mendes",
    "type": "landmark",
+   "label": "Statue",
    "places": [
     "Statue of Aristides de Sousa Mendes"
    ],
@@ -6228,6 +6610,7 @@
    "id": "place-de-la-bourse",
    "name": "Place de la Bourse",
    "type": "landmark",
+   "label": "Square",
    "places": [
     "Place de la Bourse",
     "Miroir d’eau"
