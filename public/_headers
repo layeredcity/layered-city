@@ -1,0 +1,6 @@
+# The iOS app loads these from inside the app (capacitor://localhost), so
+# they need to allow requests from another origin.
+/content/*
+  Access-Control-Allow-Origin: *
+/audio/*
+  Access-Control-Allow-Origin: *

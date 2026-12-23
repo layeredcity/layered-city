@@ -15,7 +15,8 @@ import MiniMap from './components/MiniMap'
 import ThreadView from './components/ThreadView'
 import THREADS_DATA from './data/threads.json'
 import { smartQuotes } from './utils/smartQuotes'
-import THREAD_PHOTOS from './data/thread-photos.json'
+import THREAD_PHOTOS from './utils/threadPhotos'
+import { IS_NATIVE, remote } from './utils/remote'
 import STORY_ARTWORKS from './data/story-artworks.json'
 import HERO_CREDITS from './data/hero-credits.json'
 import { creditName } from './utils/credit'
@@ -1679,8 +1680,10 @@ function ReportProblem({ story = null, label = 'Report a problem with this story
       email,
     })
     try {
-      const r = await fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: body.toString() })
-      setState(r.ok ? 'sent' : 'error')
+      // From the iOS app the form goes to the website; the browser can't read
+      // that response, so a sent request counts as sent.
+      const r = await fetch(remote('/'), { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: body.toString(), ...(IS_NATIVE ? { mode: 'no-cors' } : {}) })
+      setState(IS_NATIVE || r.ok ? 'sent' : 'error')
     } catch { setState('error') }
   }
   return (

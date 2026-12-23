@@ -10,7 +10,8 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { mainMap } from '../utils/mainMap'
 import mapboxgl from 'mapbox-gl'
 import { fetchStoriesByIds } from '../utils/contentful'
-import PHOTOS from '../data/thread-photos.json'
+import PHOTOS from '../utils/threadPhotos'
+import { remote } from '../utils/remote'
 import { creditName } from '../utils/credit'
 import LABELS from '../data/thread-photo-labels.json'
 import { sentences } from '../utils/sentences'
@@ -103,7 +104,7 @@ export default function ThreadView({ thread, onClose, backLabel = null, renderSt
   useEffect(() => {
     let live = true
     setNarration(null)
-    const load = dir => fetch(`/audio/${dir}/index.json`).then(r => r.ok ? r.json().catch(() => null) : null).catch(() => null).then(d => d?.segments?.length ? { ...d, dir } : null)
+    const load = dir => fetch(remote(`/audio/${dir}/index.json`)).then(r => r.ok ? r.json().catch(() => null) : null).catch(() => null).then(d => d?.segments?.length ? { ...d, dir } : null)
     ;(trial ? load(`${thread.slug}--trial`).then(d => d || load(thread.slug)) : load(thread.slug)).then(d => { if (live && d) setNarration(d) }).catch(() => {})
     return () => { live = false }
   }, [thread.slug, trial])
@@ -119,7 +120,7 @@ export default function ThreadView({ thread, onClose, backLabel = null, renderSt
   const playChime = (a, then) => {
     a.ontimeupdate = null
     a.onended = then
-    a.src = '/audio/chime.mp3'
+    a.src = remote('/audio/chime.mp3')
     a.volume = 0.7
     a.play().catch(() => then())
   }
@@ -143,7 +144,7 @@ export default function ThreadView({ thread, onClose, backLabel = null, renderSt
     const sg = narration.segments[n]
     const mixed = opening && sg.chimed
     const lead = mixed ? sg.chimed.lead || 0 : 0
-    const src = `/audio/${audioDir}/${mixed ? sg.chimed.file : sg.file}`
+    const src = remote(`/audio/${audioDir}/${mixed ? sg.chimed.file : sg.file}`)
     const start = () => {
       a.volume = 1
       a.src = src

@@ -1,6 +1,7 @@
 import { createClient } from 'contentful'
 import { smartenEntries, smartQuotes } from './smartQuotes'
 import { slugify } from './slugify'
+import { IS_NATIVE, SITE } from './remote'
 import { repoImage, repoFoodImage, repoWordAudio, repoFoodAudio } from './covers'
 
 const rawClient = createClient({
@@ -21,10 +22,15 @@ const client = {
 const copies = {}
 function fromCopy(path) {
   if (!(path in copies)) {
-    copies[path] = fetch(`/content/${path}`)
+    const load = url => fetch(url)
       .then(r => (r.ok ? r.json() : null))
       .then(j => (j && Array.isArray(j.items) ? smartenEntries(j) : null))
       .catch(() => null) // a missing file comes back as the app's HTML page
+    // The iOS app asks the website first, so new stories appear without an app
+    // update, and falls back to the copy it shipped with when offline.
+    copies[path] = IS_NATIVE
+      ? load(`${SITE}/content/${path}`).then(j => j || load(`/content/${path}`))
+      : load(`/content/${path}`)
   }
   return copies[path]
 }

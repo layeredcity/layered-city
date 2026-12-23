@@ -14,7 +14,8 @@
     "fix:covers": "node scripts/fix-covers.mjs",
     "import:tours": "node scripts/import-tours.mjs",
     "import:food": "node scripts/import-food.mjs",
-    "sync:covers": "node scripts/sync-covers.mjs"
+    "sync:covers": "node scripts/sync-covers.mjs",
+    "build:native": "node scripts/build-native.mjs"
   },
   "dependencies": {
     "@capacitor/core": "^9.2.1",

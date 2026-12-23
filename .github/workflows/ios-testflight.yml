@@ -16,6 +16,8 @@ jobs:
       ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
       ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
       ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+      NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
+      NETLIFY_SITE_ID: ${{ secrets.NETLIFY_SITE_ID }}
     steps:
       - uses: actions/checkout@v4
       - uses: maxim-lobanov/setup-xcode@v1
@@ -24,6 +26,11 @@ jobs:
         with: { node-version: 24, cache: npm }
       - run: xcodebuild -version
       - run: npm ci
+      - name: Read build settings from Netlify
+        run: |
+          npx -y netlify-cli env:list --plain --context production > .env.production
+          grep -c '^VITE_' .env.production
+      - run: npm run build:native
       - run: npx cap sync ios
       - name: Check App Store Connect
         id: asc

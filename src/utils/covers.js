@@ -6,12 +6,13 @@
 import map from '../data/covers.json'
 import foodMap from '../data/food-images.json'
 import { slugify } from './slugify'
+import { remote } from './remote'
 import wordAudioMap from '../data/word-audio.json'
 import foodAudioMap from '../data/food-audio.json'
 
 export function repoImage(kind, id) {
   const hash = id && map[kind]?.[id]
-  return hash ? `/covers/${kind}/${id}-${hash}.webp` : null
+  return hash ? remote(`/covers/${kind}/${id}-${hash}.webp`) : null
 }
 
 // Dish images live in the repo too (scripts/add-food-images.mjs), matched by

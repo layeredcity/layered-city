@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['ios/**', 'capacitor.config.json', 'app-shell/**', 'package.json', '.github/workflows/ios-check.yml']
+    paths: ['ios/**', 'scripts/build-native.mjs', 'src/utils/remote.js', 'capacitor.config.json', 'app-shell/**', 'package.json', '.github/workflows/ios-check.yml']
 concurrency: { group: ios-check, cancel-in-progress: true }
 jobs:
   build:
@@ -19,6 +19,7 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 24, cache: npm }
       - run: npm ci
+      - run: npm run build:native
       - run: npx cap sync ios
       - run: |
           xcodebuild build -project ios/App/App.xcodeproj -scheme App -configuration Debug \
