@@ -10,7 +10,7 @@ on:
 concurrency: { group: ios-testflight, cancel-in-progress: false }
 jobs:
   build:
-    runs-on: macos-15
+    runs-on: macos-15-intel
     timeout-minutes: 60
     env:
       ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
