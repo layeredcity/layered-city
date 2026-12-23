@@ -1606,3 +1606,20 @@ html.theme-dark .tab-bar__tab.is-active { background: rgba(242,100,90,0.16); col
 html.theme-dark .panel-map,
 html.theme-dark .mapbox-map,
 html.theme-dark .thread__map { background: #0B1430; }
+
+/* Phones: the Map button sits at the top right, on the same line as the back
+   link ("All cities", or the city's name inside a section), instead of just
+   above the tab bar. Glass, so it reads on the photo and on the blue header.
+   The city's photo is 30px taller to give the top of the page more room. */
+@media (max-width: 768px) {
+  .city-hero { height: 330px; }
+  html body .panel-detail > .mobile-map-btn {
+    top: calc(max(14px, env(safe-area-inset-top)) - 6px); bottom: auto; right: 14px; left: auto; transform: none; z-index: 11;
+    gap: 6px; padding: 6px 14px; font-size: 14px; color: #fff;
+    background: rgba(255,255,255,0.18); border: 1px solid rgba(255,255,255,0.3);
+    -webkit-backdrop-filter: blur(12px) saturate(160%); backdrop-filter: blur(12px) saturate(160%);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.18);
+  }
+  html.is-standalone body .panel-detail > .mobile-map-btn { top: calc(env(safe-area-inset-top) + 38px); }
+  html body .panel-detail > .mobile-map-btn svg { width: 16px; height: 16px; }
+}
