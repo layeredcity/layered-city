@@ -1229,6 +1229,8 @@ function musicLinks(story) {
 // commission later, set BOOKSHOP_AFFILIATE to your Bookshop.org affiliate id.
 const BOOKSHOP_AFFILIATE = '126157'
 const BOOKSHOP_MISSING = new Set(BOOKSHOP_MISSING_JSON.missing)
+const BOOKSHOP_SWAP = BOOKSHOP_MISSING_JSON.swap || {}
+const bookshopBook = isbn => (BOOKSHOP_AFFILIATE ? `https://bookshop.org/a/${BOOKSHOP_AFFILIATE}/${isbn}` : `https://bookshop.org/book/${isbn}`)
 function bookLinks(story) {
   const isbn = story.isbn ? String(story.isbn).replace(/[^0-9Xx]/g, '') : null
   return {
@@ -1239,14 +1241,15 @@ function bookLinks(story) {
     goodreads: isbn
       ? `https://www.goodreads.com/search?q=${isbn}`
       : (story.mediaUrl || null),
-    // Bookshop.org doesn't carry every edition; ISBNs the monthly check found
-    // missing (src/data/bookshop-missing.json) get a search by title and
-    // author instead of a 404.
+    // Bookshop.org (US) doesn't carry every edition. src/data/bookshop-missing.json
+    // lists the ISBNs it has no page for (checked December 23, 2026): those
+    // link to the edition Bookshop does sell when one was found, otherwise to
+    // a search by title and author, instead of a 404.
     bookshop: isbn && !BOOKSHOP_MISSING.has(isbn)
-      ? (BOOKSHOP_AFFILIATE
-          ? `https://bookshop.org/a/${BOOKSHOP_AFFILIATE}/${isbn}`
-          : `https://bookshop.org/book/${isbn}`)
-      : isbn
+      ? bookshopBook(isbn)
+      : isbn && BOOKSHOP_SWAP[isbn]
+        ? bookshopBook(BOOKSHOP_SWAP[isbn])
+        : isbn
         ? `https://bookshop.org/search?keywords=${encodeURIComponent([story.title, story.creatorName].filter(Boolean).join(' '))}`
         : (story.secondaryUrl || null),
   }
