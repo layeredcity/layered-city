@@ -1,10 +1,145 @@
 import SwiftUI
+import UIKit
 import Capacitor
 
+// The app's root: Apple's tab bar (Cities, Threads, About) around the one web
+// view that runs Layered City. On iPhone the bar sits at the bottom; on iPad it
+// floats at the top. The web view is shared by all three tabs and moves into
+// whichever tab is showing; React owns everything inside it. The TabBar plugin
+// below keeps the bar and React in step.
 public struct CapacitorView: UIViewControllerRepresentable {
-    public func makeUIViewController(context: Context) -> CAPBridgeViewController {
-        CAPBridgeViewController()
+    public func makeUIViewController(context: Context) -> UIViewController {
+        LCTabBarController()
     }
 
-    public func updateUIViewController(_ vc: CAPBridgeViewController, context: Context) {}
+    public func updateUIViewController(_ vc: UIViewController, context: Context) {}
+}
+
+/// The Capacitor view controller, with the TabBar plugin registered.
+final class LCBridgeViewController: CAPBridgeViewController {
+    let tabBarPlugin = TabBarPlugin()
+
+    override func capacitorDidLoad() {
+        bridge?.registerPluginInstance(tabBarPlugin)
+    }
+}
+
+/// One per tab. Holds the shared web view while its tab is showing.
+final class WebHostViewController: UIViewController {
+    let tabKey: String
+
+    init(tabKey: String) {
+        self.tabKey = tabKey
+        super.init(nibName: nil, bundle: nil)
+    }
+
+    required init?(coder: NSCoder) {
+        fatalError("init(coder:) is not used")
+    }
+
+    override func viewDidLoad() {
+        super.viewDidLoad()
+        view.backgroundColor = UIColor(red: 0.969, green: 0.957, blue: 0.937, alpha: 1)
+    }
+
+    override func viewWillAppear(_ animated: Bool) {
+        super.viewWillAppear(animated)
+        (tabBarController as? LCTabBarController)?.hostWillAppear(self)
+    }
+
+    func adopt(_ child: UIViewController) {
+        guard child.parent !== self else { return }
+        if child.parent != nil {
+            child.willMove(toParent: nil)
+            child.view.removeFromSuperview()
+            child.removeFromParent()
+        }
+        addChild(child)
+        child.view.frame = view.bounds
+        child.view.autoresizingMask = [.flexibleWidth, .flexibleHeight]
+        view.addSubview(child.view)
+        child.didMove(toParent: self)
+    }
+}
+
+final class LCTabBarController: UITabBarController, UITabBarControllerDelegate {
+    static let keys = ["cities", "threads", "about"]
+    let bridgeVC = LCBridgeViewController()
+    private var hosts: [WebHostViewController] = []
+
+    override func viewDidLoad() {
+        super.viewDidLoad()
+        delegate = self
+        bridgeVC.tabBarPlugin.controller = self
+        let items: [(String, String, String)] = [
+            ("cities", "Cities", "building.2"),
+            ("threads", "Threads", "point.topleft.down.to.point.bottomright.curvepath"),
+            ("about", "About", "person.crop.circle"),
+        ]
+        hosts = items.map { key, title, symbol in
+            let host = WebHostViewController(tabKey: key)
+            host.tabBarItem = UITabBarItem(title: title, image: UIImage(systemName: symbol), tag: 0)
+            return host
+        }
+        viewControllers = hosts
+        hosts[0].loadViewIfNeeded()
+        hosts[0].adopt(bridgeVC)
+        // Layered City red for the selected tab.
+        tabBar.tintColor = UIColor(red: 0.937, green: 0.282, blue: 0.325, alpha: 1)
+    }
+
+    func hostWillAppear(_ host: WebHostViewController) {
+        host.adopt(bridgeVC)
+    }
+
+    // Called for every tap, including on the tab already showing, which React
+    // uses to go back to the list (as tapping the current tab does in iOS apps).
+    func tabBarController(_ tabBarController: UITabBarController, didSelect viewController: UIViewController) {
+        guard let host = viewController as? WebHostViewController else { return }
+        bridgeVC.tabBarPlugin.notifyListeners("tabSelected", data: ["tab": host.tabKey])
+    }
+
+    /// Show a tab chosen in the web view (a link to a thread, say). Setting
+    /// selectedIndex doesn't call the delegate, so React isn't told twice.
+    func select(_ key: String) {
+        guard let index = Self.keys.firstIndex(of: key), selectedIndex != index else { return }
+        selectedIndex = index
+    }
+
+    func setBarHidden(_ hidden: Bool) {
+        if #available(iOS 18.0, *) {
+            setTabBarHidden(hidden, animated: true)
+        } else {
+            tabBar.isHidden = hidden
+        }
+    }
+}
+
+/// window.Capacitor.Plugins.TabBar: select({ tab }), setHidden({ hidden }),
+/// and a "tabSelected" event with { tab } when someone taps the bar.
+@objc(TabBarPlugin)
+public class TabBarPlugin: CAPPlugin, CAPBridgedPlugin {
+    public let identifier = "TabBarPlugin"
+    public let jsName = "TabBar"
+    public let pluginMethods: [CAPPluginMethod] = [
+        CAPPluginMethod(name: "select", returnType: CAPPluginReturnPromise),
+        CAPPluginMethod(name: "setHidden", returnType: CAPPluginReturnPromise),
+    ]
+    weak var controller: LCTabBarController?
+
+    @objc func select(_ call: CAPPluginCall) {
+        let tab = call.getString("tab") ?? "cities"
+        DispatchQueue.main.async {
+            self.controller?.select(tab)
+            call.resolve()
+        }
+    }
+
+    @objc func setHidden(_ call: CAPPluginCall) {
+        let hidden = call.getBool("hidden") ?? false
+        DispatchQueue.main.async {
+            self.controller?.setBarHidden(hidden)
+            call.resolve()
+        }
+    }
 }

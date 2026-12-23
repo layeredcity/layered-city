@@ -2217,6 +2217,36 @@ export default function App() {
     selectTab(k)
   }, [leftTab, selectTab, goHome])
 
+  // In the iOS app, Apple's own tab bar replaces the web one (see
+  // ios/App/App/CapacitorView.swift). It tells us when a tab is tapped; we tell
+  // it which tab is showing and when to hide (threads, the full-screen map, an
+  // open story). Without the plugin (the website, older app builds) nothing
+  // happens here and the web tab bar stays.
+  const nativeTabsRef = useRef(null)
+  const selectBarTabRef = useRef(selectBarTab)
+  selectBarTabRef.current = selectBarTab
+  const leftTabRef = useRef(leftTab)
+  leftTabRef.current = leftTab
+  const barHidden = !!(openThreadData || mobileMapOpen || selectedStory)
+  const barHiddenRef = useRef(barHidden)
+  barHiddenRef.current = barHidden
+  useEffect(() => {
+    if (!IS_NATIVE) return
+    let live = true, handle = null
+    import('@capacitor/core').then(({ Capacitor, registerPlugin }) => {
+      if (!live || !Capacitor.isPluginAvailable('TabBar')) return
+      const tb = registerPlugin('TabBar')
+      nativeTabsRef.current = tb
+      document.documentElement.classList.add('has-native-tabs')
+      Promise.resolve(tb.addListener('tabSelected', e => selectBarTabRef.current(e.tab))).then(h => { if (live) handle = h; else h?.remove?.() })
+      tb.select({ tab: leftTabRef.current }).catch(() => {})
+      tb.setHidden({ hidden: barHiddenRef.current }).catch(() => {})
+    }).catch(() => {})
+    return () => { live = false; handle?.remove?.() }
+  }, [])
+  useEffect(() => { nativeTabsRef.current?.select({ tab: leftTab }).catch(() => {}) }, [leftTab])
+  useEffect(() => { nativeTabsRef.current?.setHidden({ hidden: barHidden }).catch(() => {}) }, [barHidden])
+
   // URL is /{city} at the overview and /{city}/{section} once a section is open.
   const selectedCityRef = useRef(null)
   selectedCityRef.current = selectedCity

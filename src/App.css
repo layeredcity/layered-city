@@ -1509,3 +1509,10 @@ a.artwork-viewer__credit:hover { text-decoration: underline; }
   .panel-cities__scroll, .stories-scroll, .city-overview, .panel-story__scroll { padding-bottom: calc(env(safe-area-inset-bottom) + var(--bar-gap) + var(--tab-bar-space)); }
   .mobile-map-btn { bottom: calc(22px + env(safe-area-inset-bottom) + var(--bar-gap) + var(--tab-bar-space)); }
 }
+
+/* In the iOS app, Apple's tab bar takes over (bottom on iPhone, floating at the
+   top on iPad), so the web tabs hide. The web view's safe area already makes
+   room for the native bar, so the web bar's extra space goes too. */
+.has-native-tabs .tab-bar,
+.has-native-tabs .left-tabs { display: none; }
+.has-native-tabs { --tab-bar-space: 0px; }

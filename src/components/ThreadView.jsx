@@ -168,11 +168,18 @@ export default function ThreadView({ thread, onClose, backLabel = null, renderSt
       start()
     }
     if ('mediaSession' in navigator) {
+      // Lock screen and Control Center: chapter title, the thread's photo, and
+      // play, pause, previous, and next chapter.
       try {
         navigator.mediaSession.setActionHandler('previoustrack', () => skip(-1))
         navigator.mediaSession.setActionHandler('nexttrack', () => skip(1))
+        navigator.mediaSession.setActionHandler('play', () => { audioRef.current?.play().catch(() => {}); setPaused(false) })
+        navigator.mediaSession.setActionHandler('pause', () => { audioRef.current?.pause(); setPaused(true) })
       } catch { /* not supported */ }
-      try { navigator.mediaSession.metadata = new window.MediaMetadata({ title: n === 0 ? thread.title : thread.chapters[n - 1].heading, artist: 'Layered City', album: thread.title }) } catch { /* not supported */ }
+      try {
+        const art = hero ? [{ src: new URL(hero.src, window.location.href).href, sizes: `${hero.w || 1200}x${hero.h || 1200}`, type: 'image/webp' }] : []
+        navigator.mediaSession.metadata = new window.MediaMetadata({ title: n === 0 ? thread.title : thread.chapters[n - 1].heading, artist: 'Layered City', album: thread.title, artwork: art })
+      } catch { /* not supported */ }
     }
   }
   // Previous / next chapter. "Previous" first restarts the current chapter
