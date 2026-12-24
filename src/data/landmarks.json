@@ -1619,7 +1619,10 @@
     "Uffizi Gallery",
     "Uffizi Gallery entrance"
    ],
-   "description": "The great collection of Italian Renaissance painting, in the Medici’s former offices by the Arno: Botticelli, Leonardo, Michelangelo and more."
+   "description": "The great collection of Italian Renaissance painting, in the Medici’s former offices by the Arno: Botticelli, Leonardo, Michelangelo and more.",
+   "take": {
+    "text": "One of my favorite museums in Europe. Don’t miss the early Renaissance works by Giotto, Judith Slaying Holofernes by Gentileschi, and take time to savor every Botticelli you encounter. Buy a timed ticket in advance. Even if you don’t eat there, take a peek at the view from the restaurant’s outdoor patio."
+   }
   },
   {
    "id": "museo-galileo",
@@ -1632,7 +1635,7 @@
   },
   {
    "id": "duomo",
-   "name": "Florence Cathedral",
+   "name": "Duomo (Florence Cathedral)",
    "type": "church",
    "label": "Cathedral",
    "places": [
@@ -1641,7 +1644,10 @@
     "Duomo central doorway, facing the Baptistery",
     "Baptistery of San Giovanni"
    ],
-   "description": "The cathedral with Brunelleschi’s dome, its bell tower and the octagonal Baptistery, around the square at the heart of the city."
+   "description": "The cathedral with Brunelleschi’s dome, its bell tower and the octagonal Baptistery, around the square at the heart of the city.",
+   "take": {
+    "text": "Consider climbing the less-popular Giotto’s tower for a terrific view of the Duomo. The inside of the cathedral is skippable if your time in Florence is short."
+   }
   },
   {
    "id": "opera-del-duomo",
@@ -1650,7 +1656,10 @@
    "places": [
     "Museo dell’Opera del Duomo (cathedral museum)"
    ],
-   "description": "The cathedral museum, holding the original Baptistery doors, sculpture from the cathedral and Michelangelo’s late Pietà."
+   "description": "The cathedral museum, holding the original Baptistery doors, sculpture from the cathedral and Michelangelo’s late Pietà.",
+   "take": {
+    "text": "Florence’s other museums are much more famous, so I was surprised how great this museum was. Underrated."
+   }
   },
   {
    "id": "piazza-della-signoria",
@@ -1661,7 +1670,10 @@
     "Piazza della Signoria",
     "Loggia dei Lanzi, Piazza della Signoria"
    ],
-   "description": "Florence’s main civic square, with the Neptune fountain, a copy of Michelangelo’s David, and statues in the open-air Loggia dei Lanzi."
+   "description": "Florence’s main civic square, with the Neptune fountain, a copy of Michelangelo’s David, and statues in the open-air Loggia dei Lanzi.",
+   "take": {
+    "text": "Don’t miss the free-to-enter gallery of statues under the loggia arches, including the spectacular spiraling “Rape of the Sabine Women” by Giambologna, which recounts the myth of Rome’s founding in the 8th century BC."
+   }
   },
   {
    "id": "palazzo-vecchio",
@@ -1681,7 +1693,10 @@
    "places": [
     "Piazza della Repubblica"
    ],
-   "description": "A big 19th-century square on the site of the Roman forum, with a carousel, a triumphal arch and old cafés."
+   "description": "A big 19th-century square on the site of the Roman forum, with a carousel, a triumphal arch and old cafés.",
+   "take": {
+    "text": "If you like bookstores, the Feltrinelli to the right of the triumphal arch is a good one."
+   }
   },
   {
    "id": "palazzo-medici-riccardi",
@@ -1690,7 +1705,10 @@
    "places": [
     "Palazzo Medici Riccardi"
    ],
-   "description": "The Medici family’s 15th-century palace, with a small chapel covered in frescoes of the procession of the Magi."
+   "description": "The Medici family’s 15th-century palace, with a small chapel covered in frescoes of the procession of the Magi.",
+   "take": {
+    "text": "On their own, the stunning frescoes in the tiny Magi Chapel make visiting the Medici Palace worthwhile."
+   }
   },
   {
    "id": "orsanmichele",
@@ -1699,7 +1717,10 @@
    "places": [
     "Orsanmichele church"
    ],
-   "description": "A former grain market turned church, with statues of patron saints in niches on its outside walls, made for the city’s guilds."
+   "description": "A former grain market turned church, with statues of patron saints in niches on its outside walls, made for the city’s guilds.",
+   "take": {
+    "text": "Even if you don’t go inside, take a quick loop around the building to see the world-class sculptures in this small cathedral’s niches. Stand close enough to eavesdrop on someone else’s guided tour if you can."
+   }
   },
   {
    "id": "san-lorenzo",
@@ -1709,7 +1730,10 @@
     "San Lorenzo basilica",
     "Old Sacristy, San Lorenzo basilica"
    ],
-   "description": "The Medici family’s parish church, designed by Brunelleschi, with a bare unfinished facade and the Old Sacristy inside."
+   "description": "The Medici family’s parish church, designed by Brunelleschi, with a bare unfinished facade and the Old Sacristy inside.",
+   "take": {
+    "text": "I call this the “Faux-mo” because it looks a little bit like an underwhelming version of the Duomo on the outside."
+   }
   },
   {
    "id": "laurentian-library",
@@ -1740,7 +1764,10 @@
     "Piazza Santa Croce",
     "Pazzi Chapel, Santa Croce"
    ],
-   "description": "A large Franciscan church with the tombs of Michelangelo, Galileo and Machiavelli, the Pazzi Chapel, and a square in front."
+   "description": "A large Franciscan church with the tombs of Michelangelo, Galileo and Machiavelli, the Pazzi Chapel, and a square in front.",
+   "take": {
+    "text": "Even though this is only a few blocks from the main tourist zone, the part of Florence near Santa Croce is much more calm and quiet."
+   }
   },
   {
    "id": "bargello",
@@ -1749,7 +1776,10 @@
    "places": [
     "Bargello Museum"
    ],
-   "description": "A medieval palace and former prison, now Florence’s museum of Renaissance sculpture, with works by Donatello and Michelangelo."
+   "description": "A medieval palace and former prison, now Florence’s museum of Renaissance sculpture, with works by Donatello and Michelangelo.",
+   "take": {
+    "text": "Excellent sculpture museum. The spacious room with Donatello’s David is the highlight."
+   }
   },
   {
    "id": "ponte-vecchio",
@@ -1761,7 +1791,10 @@
     "Ponte Vecchio bridge (south end)",
     "Vasari Corridor, Ponte Vecchio"
    ],
-   "description": "A medieval bridge over the Arno lined with jewellers’ shops, with the Vasari Corridor, a private Medici passage, running along the top."
+   "description": "A medieval bridge over the Arno lined with jewellers’ shops, with the Vasari Corridor, a private Medici passage, running along the top.",
+   "take": {
+    "text": "Consider visiting at off-peak hours to see it less jammed with tourists."
+   }
   },
   {
    "id": "piazzale-michelangelo",
@@ -1771,7 +1804,10 @@
    "places": [
     "Piazzale Michelangelo"
    ],
-   "description": "A hilltop square across the Arno with a wide view over the city and a bronze copy of David."
+   "description": "A hilltop square across the Arno with a wide view over the city and a bronze copy of David.",
+   "take": {
+    "text": "An iconic view of Florence that’s worth the short hike. Swarming with tourists at sunset, but justifiably so."
+   }
   },
   {
    "id": "accademia",
@@ -1781,7 +1817,10 @@
    "places": [
     "Accademia Gallery (Galleria dell’Accademia)"
    ],
-   "description": "The museum that holds Michelangelo’s David, along with his unfinished Prisoners and Florentine paintings."
+   "description": "The museum that holds Michelangelo’s David, along with his unfinished Prisoners and Florentine paintings.",
+   "take": {
+    "text": "The Accademia is an uneven museum — it has a few truly spectacular Michelangelos surrounded by a large quantity of skippable medieval crucifixion paintings. I try to give myself permission to breeze through any unremarkable rooms to save time and energy."
+   }
   },
   {
    "id": "palazzo-pitti",
@@ -1801,7 +1840,10 @@
     "Santa Maria Novella basilica",
     "Piazza Santa Maria Novella"
    ],
-   "description": "A Dominican church near the station with a striped marble facade, frescoes and Masaccio’s Trinity, facing its own square."
+   "description": "A Dominican church near the station with a striped marble facade, frescoes and Masaccio’s Trinity, facing its own square.",
+   "take": {
+    "text": "Worth a short detour if you’re coming or going from the train station."
+   }
   },
   {
    "id": "brancacci-chapel",
@@ -5236,7 +5278,10 @@
     "Old Port"
    ],
    "description": "The small harbor on the east side of the walled town, where the merchant ships of the old republic once docked.",
-   "photoSearch": true
+   "photoSearch": true,
+   "take": {
+    "text": "Just outside the city walls, this can be a good place to get away from the crowds if you’re in town on a busy day."
+   }
   },
   {
    "id": "sponza-palace",
