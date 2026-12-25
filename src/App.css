@@ -1636,21 +1636,10 @@ html.theme-dark .thread__map { background: #0B1430; }
   .panel-map--mobile-open { background: var(--cream); }
 }
 
-/* Phones, threads and histories: the map is a card at the bottom of the
-   screen, sitting on the reading pane. The pane runs underneath it, so text
-   scrolls up from under the card's rounded top. The back link becomes a solid
-   bar at the top, since it now sits over the reading pane, not the map. */
+/* Phones, threads and histories: the map is a card above the reading pane.
+   The pane runs under it, starting 24px up so the top of the photo is tucked
+   beneath the map's rounded bottom corners, and scrolls up under the map. */
 @media (max-width: 768px) {
-  .thread { grid-template-rows: 1fr 34vh; }
-  .thread__map { grid-row: 2; z-index: 2; border-radius: 20px 20px 0 0; overflow: hidden; box-shadow: 0 -6px 18px rgba(5,16,43,0.28); background: #E9EEF5; }
-  .thread__scroll { grid-row: 1 / 3; z-index: 1; padding-bottom: calc(34vh + 24px); }
-  /* Room for the back bar only when there is one; otherwise the photo starts
-     at the very top, under the status bar. */
-  .thread:has(.thread-back) .thread__scroll { padding-top: calc(max(14px, env(safe-area-inset-top)) + 34px); }
-  html.is-standalone .thread:has(.thread-back) .thread__scroll { padding-top: calc(env(safe-area-inset-top) + 78px); }
-  .thread-back, .thread-back:hover { background: #05102B; padding-bottom: 14px; }
-  .thread-player { bottom: calc(34vh + 12px); }
-  .thread__close { width: 32px; height: 32px; top: calc(max(14px, env(safe-area-inset-top)) - 6px); right: 12px; }
-  .thread__close svg { width: 16px; height: 16px; }
-  html.is-standalone .thread__close { top: calc(env(safe-area-inset-top) + 38px); }
+  .thread__map { z-index: 2; border-radius: 0 0 20px 20px; overflow: hidden; box-shadow: 0 6px 18px rgba(5,16,43,0.28); background: #E9EEF5; }
+  .thread__scroll { grid-row: 1 / 3; z-index: 1; padding-top: calc(34vh - 24px); }
 }
