@@ -75,6 +75,7 @@ export function AccountProvider({ children }) {
   const [saved, setSaved] = useState({})
   const [sheet, setSheet] = useState(null) // null | { pending?: item }
   const [error, setError] = useState('')
+  const [lastSaved, setLastSaved] = useState(null) // key of the last thing saved here
   const pendingRef = useRef(null)
 
   // Start Firebase when the page loads only for someone who has signed in
@@ -131,12 +132,13 @@ export function AccountProvider({ children }) {
     else await f.updateDoc(ref, new f.FieldPath('saved', item.key), f.deleteField())
   }, [])
   useEffect(() => {
-    if (user && pendingRef.current) { const it = pendingRef.current; pendingRef.current = null; write(user, it, true).catch(() => {}) }
+    if (user && pendingRef.current) { const it = pendingRef.current; pendingRef.current = null; setLastSaved(it.key); write(user, it, true).catch(() => {}) }
   }, [user, write])
 
   const toggle = useCallback(item => {
     if (!user) { pendingRef.current = item; setError(''); setSheet({ pending: item }); return }
     const on = !saved[item.key]
+    if (on) setLastSaved(item.key)
     setSaved(prev => { const n = { ...prev }; if (on) n[item.key] = { ...item, savedAt: Date.now() }; else delete n[item.key]; return n })
     write(user, item, on).catch(() => {})
   }, [user, saved, write])
@@ -201,11 +203,11 @@ export function AccountProvider({ children }) {
   }, [])
 
   const value = useMemo(() => ({
-    on: ACCOUNTS_ON, ready, user, saved, error, sheet,
+    on: ACCOUNTS_ON, ready, user, saved, error, sheet, lastSaved,
     isSaved: key => !!saved[key],
     toggle, openSignIn: () => { setError(''); setSheet({}) }, closeSignIn: () => { pendingRef.current = null; setSheet(null) },
     signInWith, sendEmailLink, signOut, deleteAccount,
-  }), [ready, user, saved, error, sheet, toggle, signInWith, sendEmailLink, signOut, deleteAccount])
+  }), [ready, user, saved, error, sheet, lastSaved, toggle, signInWith, sendEmailLink, signOut, deleteAccount])
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>
 }
 

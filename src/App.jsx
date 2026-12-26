@@ -2113,19 +2113,14 @@ export default function App() {
   // in the Saved group, and briefly highlights it there.
   const cityListRef = useRef(null)
   const [justSavedCity, setJustSavedCity] = useState(null)
-  const prevSavedCitiesRef = useRef(null)
   useEffect(() => {
-    const ids = savedCities.map(c => c.id)
-    const prev = prevSavedCitiesRef.current
-    prevSavedCitiesRef.current = ids
-    if (!prev) return
-    const added = ids.find(id => !prev.includes(id))
-    if (!added) return
+    const key = account?.lastSaved
+    if (!key?.startsWith('city:')) return
     cityListRef.current?.scrollTo({ top: 0, behavior: 'smooth' })
-    setJustSavedCity(added)
+    setJustSavedCity(key.slice(5))
     const t = setTimeout(() => setJustSavedCity(null), 1800)
     return () => clearTimeout(t)
-  }, [savedCities.map(c => c.id).join()])
+  }, [account?.lastSaved])
   const threadCtx = useMemo(() => ({ open: openThread, current: openThreadSlug }), [openThread, openThreadSlug])
   const [mediaStory, setMediaStory] = useState(null)
   // Weekly OMDb snapshot (scripts/snapshot-omdb.mjs); only ids it lacks are
