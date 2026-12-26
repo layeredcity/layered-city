@@ -1,7 +1,7 @@
 // What gets stored when someone saves a city, thread, story, or landmark: an
 // id to open it again, plus a title, a short subtitle, and a picture so the
 // Account tab can list it without loading anything.
-import PHOTOS from './threadPhotos'
+import { threadThumb } from './threadPhotos'
 
 export const cityItem = city => city && ({
   key: 'city:' + city.id, type: 'city', id: city.id, title: city.name, sub: city.country || '',
@@ -10,7 +10,7 @@ export const cityItem = city => city && ({
 
 export const threadItem = t => t && ({
   key: 'thread:' + t.slug, type: 'thread', id: t.slug, title: t.title,
-  sub: t.kind === 'City' ? 'Short history' : 'Thread', img: PHOTOS[t.image]?.src || '',
+  sub: t.kind === 'City' ? 'Short history' : 'Thread', img: threadThumb(t.image),
 })
 
 export function storyItem(s, city, typeLabel) {

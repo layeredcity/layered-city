@@ -16,6 +16,7 @@ import ThreadView from './components/ThreadView'
 import THREADS_DATA from './data/threads.json'
 import { smartQuotes } from './utils/smartQuotes'
 import THREAD_PHOTOS from './utils/threadPhotos'
+import { threadThumb } from './utils/threadPhotos'
 import BOOKSHOP_MISSING_JSON from './data/bookshop-missing.json'
 import GOODREADS_MISSING_JSON from './data/goodreads-missing.json'
 import { IS_NATIVE, remote } from './utils/remote'
@@ -999,7 +1000,7 @@ function CityThreadItem({ t, chs, onOpen }) {
     <div className="story-item city-thread" role="link" tabIndex={0} onClick={() => onOpen(t.slug)} onKeyDown={e => { if (e.key === 'Enter') onOpen(t.slug) }}>
       <span className="story-item__icon-viz">
         {THREAD_PHOTOS[t.image]
-          ? <img className="story-item__icon-podcast city-thread__thumb" src={THREAD_PHOTOS[t.image].src} alt="" loading="lazy" style={t.imagePos ? { objectPosition: t.imagePos } : undefined} />
+          ? <img className="story-item__icon-podcast city-thread__thumb" src={threadThumb(t.image)} alt="" style={t.imagePos ? { objectPosition: t.imagePos } : undefined} />
           : <span className="story-item__icon-podcast city-thread__thumb" />}
       </span>
       <div className="story-item__body">
@@ -1050,7 +1051,7 @@ function CityStoryCard({ t, onOpen }) {
   const photo = THREAD_PHOTOS[t.image]
   return (
     <div className="city-story" role="link" tabIndex={0} onClick={() => onOpen(t.slug)} onKeyDown={e => { if (e.key === 'Enter') onOpen(t.slug) }}>
-      {photo && <img className="city-story__img" src={photo.src} alt="" style={t.imagePos ? { objectPosition: t.imagePos } : undefined} />}
+      {photo && <img className="city-story__img" src={threadThumb(t.image)} alt="" style={t.imagePos ? { objectPosition: t.imagePos } : undefined} />}
       <div className="city-story__body">
         <div className="city-story__title">
           {/^A short history of /.test(t.title)
@@ -2684,7 +2685,7 @@ export default function App() {
               onMouseEnter={canHover ? () => previewThread(t) : undefined} onMouseLeave={canHover ? () => previewThread(null) : undefined}>
               <div className="city-item__thumb-wrap">
                 {THREAD_PHOTOS[t.image]
-                  ? <img className="city-item__thumb" src={THREAD_PHOTOS[t.image].src} alt="" loading="lazy" style={t.imagePos ? { objectPosition: t.imagePos } : undefined} />
+                  ? <img className="city-item__thumb" src={threadThumb(t.image)} alt="" style={t.imagePos ? { objectPosition: t.imagePos } : undefined} />
                   : <div className="city-item__thumb city-item__thumb--placeholder" />}
               </div>
               <div className="city-item__info">

@@ -11,6 +11,7 @@ import { mainMap } from '../utils/mainMap'
 import mapboxgl from 'mapbox-gl'
 import { fetchStoriesByIds } from '../utils/contentful'
 import PHOTOS from '../utils/threadPhotos'
+import { threadThumb } from '../utils/threadPhotos'
 import { remote } from '../utils/remote'
 import { mapStyle } from '../utils/theme'
 import { creditName } from '../utils/credit'
@@ -470,7 +471,7 @@ export default function ThreadView({ thread, onClose, backLabel = null, renderSt
               light type, then the photo credit. The chapters stay on white. */}
           <div className="thread-top">
             {hero && (
-              <div className="thread-top__hero">
+              <div className="thread-top__hero" style={{ backgroundImage: `url(${threadThumb(thread.image)})`, backgroundSize: 'cover', backgroundPosition: thread.imagePos || 'center' }}>
                 <img src={hero.src} alt="" width={hero.w} height={hero.h} style={thread.imagePos ? { objectPosition: thread.imagePos } : undefined} />
                 <div className="thread-top__overlay" />
               </div>
@@ -557,7 +558,7 @@ export default function ThreadView({ thread, onClose, backLabel = null, renderSt
                         <div key={t.slug} className="story-item" role="link" tabIndex={0} onClick={() => onOpenThread(t.slug)} onKeyDown={e => { if (e.key === 'Enter') onOpenThread(t.slug) }}>
                           <span className="story-item__icon-viz">
                             {PHOTOS[t.image]
-                              ? <img className="story-item__icon-podcast thread-end__thumb" src={PHOTOS[t.image].src} alt="" loading="lazy" style={t.imagePos ? { objectPosition: t.imagePos } : undefined} />
+                              ? <img className="story-item__icon-podcast thread-end__thumb" src={threadThumb(t.image)} alt="" style={t.imagePos ? { objectPosition: t.imagePos } : undefined} />
                               : <span className="story-item__icon-podcast thread-end__thumb" />}
                           </span>
                           <div className="story-item__body">

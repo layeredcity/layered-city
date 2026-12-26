@@ -16,8 +16,9 @@ jobs:
         with: { node-version: 22 }
       - run: npm install --no-save --no-package-lock sharp@0.33.5
       - run: node scripts/fetch-thread-photos.mjs
+      - run: node scripts/thread-thumbs.mjs
       - run: |
-          git add public/threads src/data/thread-photos.json
+          git add public/threads public/thread-thumbs src/data/thread-photos.json src/data/thread-thumbs.json
           git diff --cached --quiet && exit 0
           git config user.name "Layered City thread photos"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
