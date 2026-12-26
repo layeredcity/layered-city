@@ -22,5 +22,5 @@ export function storyItem(s, city, typeLabel) {
       sub: s.landmark?.label || 'Landmark', img: s.landmark?.photo?.src || '' }
   }
   return { ...base, key: 'story:' + s.id, type: 'story', id: s.id, mediaType: (s.mediaType || '').toLowerCase(), title: s.title, sub: s.creatorName || typeLabel || '',
-    img: s.artworkImage || s.coverAsset || s.bookCoverUrl || s.coverImageUrl || '' }
+    img: s.coverAsset || s.artworkImage || s.coverImageUrl || s.bookCoverUrl || s.channelIcon || '' }
 }

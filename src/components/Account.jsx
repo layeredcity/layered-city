@@ -1,6 +1,8 @@
 // The Account tab, the sign-in sheet, and the Save button.
 import { useState } from 'react'
 import { useAccount } from '../utils/account'
+import { repoImage } from '../utils/covers'
+import { remote } from '../utils/remote'
 
 // Sign in with Apple is set up in Firebase (Services ID com.LayeredCity.web).
 const APPLE_ON = true
@@ -87,6 +89,18 @@ export function SignInSheet() {
 }
 
 // Saved lists, in the order the city page lists its sections.
+// The picture for a saved item. Covers and posters copied into the site are
+// looked up fresh by ID, and a site path saved on the website gets the full
+// address, so the same saved list shows its pictures in the app too.
+function thumbOf(it) {
+  if (it.type === 'story') {
+    const own = repoImage('story', it.id) || repoImage('artwork', it.id)
+    if (own) return own
+  }
+  if (!it.img) return ''
+  return it.img.startsWith('/') ? remote(it.img) : it.img
+}
+
 const GROUPS = [
   ['city', 'Cities'], ['thread', 'Threads'], ['landmark', 'Landmarks'],
   ['book', 'Books'], ['movie', 'Movies'], ['tv', 'TV'], ['music', 'Music'], ['podcast', 'Podcasts'],
@@ -134,7 +148,7 @@ export function AccountPage({ onOpen }) {
             <h3 className="account__group-heading">{heading}</h3>
             {list.map(it => (
               <div key={it.key} className="account__item" role="link" tabIndex={0} onClick={() => onOpen(it)} onKeyDown={e => { if (e.key === 'Enter') onOpen(it) }}>
-                {it.img ? <img className="account__thumb" src={it.img} alt="" loading="lazy" /> : <span className="account__thumb account__thumb--blank" />}
+                {thumbOf(it) ? <img className="account__thumb" src={thumbOf(it)} alt="" loading="lazy" onError={e => { e.currentTarget.style.visibility = 'hidden' }} /> : <span className="account__thumb account__thumb--blank" />}
                 <div className="account__item-text">
                   <div className="account__item-title">{it.title}</div>
                   {(it.sub || it.cityName) && <div className="account__item-sub">{[it.sub, it.type !== 'city' && it.cityName].filter(Boolean).join(' · ')}</div>}
