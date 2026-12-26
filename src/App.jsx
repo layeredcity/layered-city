@@ -2110,6 +2110,13 @@ export default function App() {
   const account = useAccount()
   const savedCities = account?.user ? cities.filter(c => account.saved['city:' + c.id]).sort((a, b) => a.name.localeCompare(b.name)) : []
   const savedThreads = account?.user ? threadGroups.flatMap(([, l]) => l).filter(t => account.saved['thread:' + t.slug]) : []
+  // Offline: a quiet note, since maps, photos, and audio come from the web.
+  const [online, setOnline] = useState(() => typeof navigator === 'undefined' || navigator.onLine !== false)
+  useEffect(() => {
+    const on = () => setOnline(true), off = () => setOnline(false)
+    window.addEventListener('online', on); window.addEventListener('offline', off)
+    return () => { window.removeEventListener('online', on); window.removeEventListener('offline', off) }
+  }, [])
   // Saving a city scrolls the city list back to the top, where it now sits
   // in the Saved group, and briefly highlights it there.
   const cityListRef = useRef(null)
@@ -2699,7 +2706,9 @@ export default function App() {
           {leftTab === 'account' && <AccountPage onOpen={openSaved} />}
           {leftTab === 'about' && (
             <div className="about">
-              {TIP_URL && (
+              {/* No tip jar in the iOS app: Apple wants tips for a digital
+                  product to go through in-app purchase. */}
+              {TIP_URL && !IS_NATIVE && (
                 <div className="about__tipbox">
                   <p>{TIP_TEXT}</p>
                   <a className="about__tip" href={TIP_URL} target="_blank" rel="noopener noreferrer">Leave a tip</a>
@@ -2737,6 +2746,11 @@ export default function App() {
                     ))}
                 </ul>
               </section>
+              <p className="about__legal">
+                <a href="https://layeredcity.com/privacy" target="_blank" rel="noopener noreferrer">Privacy policy</a>
+                <span aria-hidden="true"> · </span>
+                <a href="https://layeredcity.com/support" target="_blank" rel="noopener noreferrer">Support</a>
+              </p>
             </div>
           )}
         </div>
@@ -3130,6 +3144,7 @@ export default function App() {
       </div>
       {!openThreadData && !mobileMapOpen && !selectedStory && <TabBar active={leftTab} onSelect={selectBarTab} />}
       <SignInSheet />
+      {!online && <div className="offline-note" role="status">You’re offline. Cities, threads, and stories still open, but maps, photos, and audio need a connection.</div>}
       {openThreadData && (
         <ThreadView
           key={openThreadData.slug}

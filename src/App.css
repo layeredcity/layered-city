@@ -1749,3 +1749,7 @@ html.theme-dark .signin__btn--apple { background: #fff; color: #000; border-colo
 /* A city just saved, in the Saved group at the top of the list. */
 .city-item--just-saved { animation: just-saved 1.8s ease; }
 @keyframes just-saved { 0%, 40% { background-color: rgba(239, 72, 83, 0.14); } 100% { background-color: transparent; } }
+.about__legal { margin: 28px 0 8px; font-size: 14px; color: var(--ink-light); }
+.about__legal a { color: var(--ink-light); }
+/* Shown while the device is offline. */
+.offline-note { position: fixed; left: 50%; transform: translateX(-50%); top: calc(env(safe-area-inset-top) + 10px); z-index: 1500; width: min(calc(100% - 32px), 420px); padding: 10px 14px; border-radius: 12px; background: rgba(13,24,48,0.92); color: #fff; font-size: 13px; line-height: 1.45; text-align: center; box-shadow: 0 6px 20px rgba(0,0,0,0.25); pointer-events: none; }

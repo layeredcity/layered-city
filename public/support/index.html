@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Support | Layered City</title>
+<meta name="description" content="Get help with Layered City, report a problem, or ask a question.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/legal.css">
+</head>
+<body>
+<main class="legal">
+  <a class="legal__home" href="/"><img src="/favicon.svg" alt="" width="40" height="40">Layered City</a>
+  <h1>Support</h1>
+
+  <h2>Common questions</h2>
+  <p><strong>Do I need an account?</strong> No. Everything in Layered City works without one. An account lets you save cities, threads, places, and stories, and see them on both the website and the app.</p>
+  <p><strong>How do I delete my account?</strong> Open the Account section and choose “Delete account.” Your account and saved list are deleted right away.</p>
+  <p><strong>A link is broken, or something is wrong.</strong> Please tell me with the form below, or with the “Report a problem” link under any story.</p>
+  <p><strong>Narration stops when I lock my phone.</strong> Make sure the app is up to date. Narration keeps playing with the screen locked, and you can pause it from the lock screen.</p>
+
+  <h2>Send a message</h2>
+  <p>I read every message. Include your email address if you’d like a reply.</p>
+  <form class="legal__form" name="support" method="POST" action="/support/thanks/" data-netlify="true" netlify-honeypot="bot-field">
+    <input type="hidden" name="form-name" value="support">
+    <p hidden><label>Leave this empty <input name="bot-field"></label></p>
+    <label>Your email (optional)<input type="email" name="email" autocomplete="email"></label>
+    <label>Message<textarea name="message" rows="6" required></textarea></label>
+    <button type="submit">Send</button>
+  </form>
+
+  <p class="legal__fine">Layered City is made by Ryan Nee and published by Layered City LLC. See the <a href="/privacy">privacy policy</a>.</p>
+</main>
+</body>
+</html>

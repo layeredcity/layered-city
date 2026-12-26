@@ -22,7 +22,8 @@ const client = {
 const copies = {}
 function fromCopy(path) {
   if (!(path in copies)) {
-    const load = url => fetch(url)
+    // A slow or captive network shouldn't hold up the copy shipped in the app.
+    const load = url => fetch(url, IS_NATIVE && url.startsWith(SITE) && AbortSignal.timeout ? { signal: AbortSignal.timeout(6000) } : undefined)
       .then(r => (r.ok ? r.json() : null))
       .then(j => (j && Array.isArray(j.items) ? smartenEntries(j) : null))
       .catch(() => null) // a missing file comes back as the app's HTML page
