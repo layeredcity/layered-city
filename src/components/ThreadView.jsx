@@ -220,6 +220,13 @@ export default function ThreadView({ thread, onClose, backLabel = null, renderSt
     const link = e.target.closest?.('a[href]')
     if (link && link.target === '_blank') pauseNarration()
   }
+  // On phones the map card sits over the top of the text column, which runs
+  // underneath it. Scrolling treats the column as starting below the map.
+  const mapInset = (root, box) => {
+    const m = root.parentElement?.querySelector('.thread__map')?.getBoundingClientRect()
+    if (!m || m.right <= box.left || m.left >= box.right || m.top > box.top + 1 || m.bottom <= box.top) return 0
+    return m.bottom - box.top
+  }
   // Follow the sentence being read, gently. Scroll only when it is about to
   // pass behind the player bar (or has gone off the top), and then only as far
   // as needed to put it a little past halfway down. While the chapter's photo
@@ -232,9 +239,11 @@ export default function ThreadView({ thread, onClose, backLabel = null, renderSt
     const el = root.querySelector(`[data-rk="${readingKey}"]`)
     if (!el) return
     const box = root.getBoundingClientRect()
+    const inset = mapInset(root, box)
     const r = el.getBoundingClientRect()
-    const top = r.top - box.top, bottom = r.bottom - box.top
-    const vis = root.clientHeight
+    // Positions measured from the top of the visible part of the column.
+    const top = r.top - box.top - inset, bottom = r.bottom - box.top - inset
+    const vis = root.clientHeight - inset
     const floor = vis - 110 // clear of the player bar
     if (top >= vis * 0.08 && bottom <= floor) return
     let target
@@ -245,7 +254,7 @@ export default function ThreadView({ thread, onClose, backLabel = null, renderSt
       target = Math.max(need, root.scrollTop + top - vis * 0.55)
       const photo = el.closest('.thread-ch')?.querySelector('.thread-img')
       if (photo) {
-        const photoTop = root.scrollTop + photo.getBoundingClientRect().top - box.top - 12
+        const photoTop = root.scrollTop + photo.getBoundingClientRect().top - box.top - inset - 12
         if (photoTop > root.scrollTop) target = Math.max(need, Math.min(target, photoTop))
       }
     }
@@ -339,7 +348,8 @@ export default function ThreadView({ thread, onClose, backLabel = null, renderSt
     const root = scrollRef.current, el = endRef.current
     if (!atEnd || !root || !el) return
     setActive(-1)
-    const top = root.scrollTop + el.getBoundingClientRect().top - root.getBoundingClientRect().top
+    const box = root.getBoundingClientRect()
+    const top = root.scrollTop + el.getBoundingClientRect().top - box.top - mapInset(root, box)
     root.scrollTo({ top, behavior: 'smooth' })
   }, [atEnd])
 
@@ -352,19 +362,20 @@ export default function ThreadView({ thread, onClose, backLabel = null, renderSt
     const root = scrollRef.current
     if (!root || seg < 0) return
     const box = root.getBoundingClientRect()
+    const inset = mapInset(root, box)
     if (seg === 0) {
       const head = root.querySelector('.thread__head')
       const intro = root.querySelector('.thread__intro') || root.querySelector('.thread__dek')
       if (!head || !intro) return
-      const headTop = head.getBoundingClientRect().top - box.top
-      const introBottom = intro.getBoundingClientRect().bottom - box.top
-      if (headTop >= 0 && introBottom <= root.clientHeight - 110) return
+      const headTop = head.getBoundingClientRect().top - box.top - inset
+      const introBottom = intro.getBoundingClientRect().bottom - box.top - inset
+      if (headTop >= 0 && introBottom <= root.clientHeight - inset - 110) return
       root.scrollTo({ top: Math.max(0, root.scrollTop + headTop - 64), behavior: 'smooth' })
       return
     }
     const el = sectionRefs.current[seg - 1]
     if (!el) return
-    const top = root.scrollTop + el.getBoundingClientRect().top - box.top
+    const top = root.scrollTop + el.getBoundingClientRect().top - box.top - inset
     root.scrollTo({ top, behavior: 'smooth' })
   }, [seg])
 
@@ -374,7 +385,9 @@ export default function ThreadView({ thread, onClose, backLabel = null, renderSt
     const root = scrollRef.current
     const onScroll = () => {
       if (narratingRef.current) return
-      const line = root.getBoundingClientRect().top + root.clientHeight * 0.35
+      const box = root.getBoundingClientRect()
+      const inset = mapInset(root, box)
+      const line = box.top + inset + (root.clientHeight - inset) * 0.35
       let idx = -1
       sectionRefs.current.forEach((el, i) => { if (el && el.getBoundingClientRect().top <= line) idx = i })
       // At the very bottom the last chapter counts as read, even if it's too
