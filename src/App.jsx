@@ -17,6 +17,7 @@ import THREADS_DATA from './data/threads.json'
 import { smartQuotes } from './utils/smartQuotes'
 import THREAD_PHOTOS from './utils/threadPhotos'
 import BOOKSHOP_MISSING_JSON from './data/bookshop-missing.json'
+import GOODREADS_MISSING_JSON from './data/goodreads-missing.json'
 import { IS_NATIVE, remote } from './utils/remote'
 import STORY_ARTWORKS from './data/story-artworks.json'
 import HERO_CREDITS from './data/hero-credits.json'
@@ -1241,6 +1242,7 @@ function musicLinks(story) {
 const BOOKSHOP_AFFILIATE = '126157'
 const BOOKSHOP_MISSING = new Set(BOOKSHOP_MISSING_JSON.missing)
 const BOOKSHOP_SWAP = BOOKSHOP_MISSING_JSON.swap || {}
+const GOODREADS_MISSING = new Set(GOODREADS_MISSING_JSON.missing)
 const bookshopBook = isbn => (BOOKSHOP_AFFILIATE ? `https://bookshop.org/a/${BOOKSHOP_AFFILIATE}/${isbn}` : `https://bookshop.org/book/${isbn}`)
 function bookLinks(story) {
   const isbn = story.isbn ? String(story.isbn).replace(/[^0-9Xx]/g, '') : null
@@ -1249,9 +1251,13 @@ function bookLinks(story) {
     // affiliate code. Some titles have no ISBN — fall back to the curated
     // search links stored on the entry (Goodreads = mediaUrl, Bookshop =
     // secondaryUrl) so their buttons still appear instead of vanishing.
-    goodreads: isbn
+    // A few editions aren't on Goodreads (src/data/goodreads-missing.json,
+    // checked December 25, 2026); those search by title and author instead.
+    goodreads: isbn && !GOODREADS_MISSING.has(isbn)
       ? `https://www.goodreads.com/search?q=${isbn}`
-      : (story.mediaUrl || null),
+      : isbn
+        ? `https://www.goodreads.com/search?q=${encodeURIComponent([story.title, story.creatorName].filter(Boolean).join(' '))}`
+        : (story.mediaUrl || null),
     // Bookshop.org (US) doesn't carry every edition. src/data/bookshop-missing.json
     // lists the ISBNs it has no page for (checked December 23, 2026): those
     // link to the edition Bookshop does sell when one was found, otherwise to
