@@ -22,7 +22,7 @@ const CONFIG = {
 }
 // Preview: accounts show only for visitors who open the site once with
 // ?accounts=1 (?accounts=0 turns it off again), until ACCOUNTS_LIVE is true.
-const ACCOUNTS_LIVE = false
+const ACCOUNTS_LIVE = true
 const PREVIEW = (() => {
   try {
     const q = new URLSearchParams(window.location.search).get('accounts')
