@@ -31,14 +31,17 @@ const PREVIEW = (() => {
     return localStorage.getItem('lc-accounts') === '1'
   } catch { return false }
 })()
-// In the iOS app, sign-in goes through Apple's and Google's own sign-in
-// screens (a native plugin), which isn't in the app yet. Until it is, the
-// account features stay off there.
-const NATIVE_READY = false
+// In the iOS app, Google sign-in uses Google's own sign-in screen through the
+// FirebaseAuthentication plugin, which hands back a credential that the
+// JavaScript SDK signs in with (skipNativeAuth in capacitor.config.json).
+const NATIVE_READY = true
 export const ACCOUNTS_ON = (ACCOUNTS_LIVE || PREVIEW) && (!IS_NATIVE || NATIVE_READY)
 
 const EMAIL_KEY = 'lc-signin-email'
 const LINK_RETURN = 'https://layeredcity.com/account'
+// From the app, the emailed link opens layeredcity.com/app-signin, which hands
+// it to the app as layeredcity://signin?… (see AppSigninPage in App.jsx).
+const APP_LINK_RETURN = 'https://layeredcity.com/app-signin'
 
 let fb = null
 let userListener = null // set by AccountProvider
@@ -52,7 +55,7 @@ async function firebase() {
   // view, and this names the storage and popup handling explicitly.
   const auth = authMod.initializeAuth(app, {
     persistence: [authMod.indexedDBLocalPersistence, authMod.browserLocalPersistence],
-    popupRedirectResolver: authMod.browserPopupRedirectResolver,
+    ...(IS_NATIVE ? {} : { popupRedirectResolver: authMod.browserPopupRedirectResolver }),
   })
   const db = fsMod.getFirestore(app)
   fb = { auth, db, a: authMod, f: fsMod }
@@ -86,20 +89,27 @@ export function AccountProvider({ children }) {
     let hadSession = false
     try { hadSession = localStorage.getItem('lc-signed-in') === '1' } catch { /* private mode */ }
     if (!hadSession && !finishing) { setReady(true); return }
-    firebase().then(async ({ auth, a }) => {
-      if (finishing && a.isSignInWithEmailLink(auth, window.location.href)) {
-        let email = ''
-        try { email = localStorage.getItem(EMAIL_KEY) || '' } catch { /* */ }
-        if (!email) email = window.prompt('To finish signing in, enter the email address you used.') || ''
-        if (email) {
-          try { await a.signInWithEmailLink(auth, email, window.location.href) } catch (e) { setError(friendly(e)) }
-          try { localStorage.removeItem(EMAIL_KEY) } catch { /* */ }
-        }
+    firebase().then(async ({ auth }) => {
+      if (finishing) {
+        const err = await finishEmailLink(window.location.href)
+        if (err) setError(err)
         window.history.replaceState({}, '', window.location.pathname)
       }
       await auth.authStateReady()
       setReady(true)
     }).catch(() => setReady(true))
+  }, [])
+
+  // In the app, an emailed sign-in link comes back as layeredcity://signin?…
+  useEffect(() => {
+    if (!ACCOUNTS_ON || !IS_NATIVE) return
+    let handle
+    import('@capacitor/app').then(({ App }) => App.addListener('appUrlOpen', async ({ url }) => {
+      if (!/^layeredcity:\/\/signin/.test(url)) return
+      const err = await finishEmailLink(APP_LINK_RETURN + url.slice(url.indexOf('?')))
+      setError(err || '')
+    })).then(h => { handle = h }).catch(() => {})
+    return () => { handle?.remove?.() }
   }, [])
 
   // Signed in: follow the person's saved list.
@@ -136,23 +146,35 @@ export function AccountProvider({ children }) {
     setError('')
     try {
       const { auth, a } = await firebase()
+      if (IS_NATIVE) {
+        // Google's own sign-in screen; it returns tokens, and the JavaScript
+        // SDK signs in with them so Firestore sees the same account.
+        const { FirebaseAuthentication } = await import('@capacitor-firebase/authentication')
+        const r = await FirebaseAuthentication.signInWithGoogle({ skipNativeAuth: true })
+        const cred = a.GoogleAuthProvider.credential(r.credential?.idToken, r.credential?.accessToken)
+        await a.signInWithCredential(auth, cred)
+        afterSignIn()
+        return
+      }
       const provider = which === 'apple' ? new a.OAuthProvider('apple.com') : new a.GoogleAuthProvider()
       if (which === 'apple') { provider.addScope('email'); provider.addScope('name') }
       await a.signInWithPopup(auth, provider)
       afterSignIn()
     } catch (e) {
-      if (e?.code !== 'auth/popup-closed-by-user' && e?.code !== 'auth/cancelled-popup-request') setError(friendly(e))
+      const msg = String(e?.message || e || '')
+      if (e?.code !== 'auth/popup-closed-by-user' && e?.code !== 'auth/cancelled-popup-request' && !/cancel/i.test(msg)) setError(friendly(e))
     }
   }, [])
   const sendEmailLink = useCallback(async email => {
     setError('')
     const { auth, a } = await firebase()
-    await a.sendSignInLinkToEmail(auth, email, { url: LINK_RETURN, handleCodeInApp: true })
+    await a.sendSignInLinkToEmail(auth, email, { url: IS_NATIVE ? APP_LINK_RETURN : LINK_RETURN, handleCodeInApp: true })
     try { localStorage.setItem(EMAIL_KEY, email) } catch { /* */ }
   }, [])
   const signOut = useCallback(async () => {
     const { auth, a } = await firebase()
     await a.signOut(auth)
+    if (IS_NATIVE) import('@capacitor-firebase/authentication').then(({ FirebaseAuthentication }) => FirebaseAuthentication.signOut()).catch(() => {})
     try { localStorage.removeItem('lc-signed-in') } catch { /* */ }
   }, [])
   // Deleting the account removes the saved list first, then the account.
@@ -179,6 +201,21 @@ export function AccountProvider({ children }) {
     signInWith, sendEmailLink, signOut, deleteAccount,
   }), [ready, user, saved, error, sheet, toggle, signInWith, sendEmailLink, signOut, deleteAccount])
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>
+}
+
+// Completes a sign-in from an emailed link. Returns an error message, or ''.
+async function finishEmailLink(href) {
+  const { auth, a } = await firebase()
+  if (!a.isSignInWithEmailLink(auth, href)) return ''
+  let email = ''
+  try { email = localStorage.getItem(EMAIL_KEY) || '' } catch { /* */ }
+  if (!email) email = window.prompt('To finish signing in, enter the email address you used.') || ''
+  if (!email) return ''
+  try {
+    await a.signInWithEmailLink(auth, email, href)
+    try { localStorage.removeItem(EMAIL_KEY) } catch { /* */ }
+    return ''
+  } catch (e) { return friendly(e) }
 }
 
 function friendly(e) {

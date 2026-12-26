@@ -1721,3 +1721,11 @@ html.theme-dark .signin__btn--apple { background: #fff; color: #000; border-colo
 .left-tabs__tab--icon { flex: 0 0 auto; width: 42px; display: inline-flex; align-items: center; justify-content: center; }
 .left-tabs__tab--icon svg { width: 20px; height: 20px; }
 .left-tabs__tab--first-icon { margin-left: auto; }
+
+/* layeredcity.com/app-signin: hands an emailed sign-in link to the iOS app. */
+.app-signin { min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 24px; background: var(--cream); color: var(--ink); font-family: var(--font-body); }
+.app-signin h1 { font: 400 28px var(--font-display); margin: 18px 0 8px; }
+.app-signin p { font-size: 15px; line-height: 1.5; color: var(--ink-light); max-width: 320px; margin: 0 0 18px; }
+.app-signin__btn { display: inline-block; padding: 12px 22px; border-radius: 999px; background: var(--accent); color: #fff; font-weight: 600; text-decoration: none; margin-bottom: 18px; }
+.app-signin__fine { font-size: 13px !important; }
+.app-signin__fine a { color: var(--ink); }

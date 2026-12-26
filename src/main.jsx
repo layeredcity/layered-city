@@ -16,10 +16,29 @@ new MutationObserver(records => {
   }
 }).observe(document.documentElement, { childList: true, subtree: true })
 
+// layeredcity.com/app-signin: an emailed sign-in link requested from the iOS
+// app lands here and is handed to the app (layeredcity://signin?…). Someone
+// without the app can request a new link on the website instead.
+function AppSignin() {
+  const appUrl = 'layeredcity://signin' + window.location.search
+  React.useEffect(() => { window.location.href = appUrl }, [appUrl])
+  return (
+    <div className="app-signin">
+      <img src="/favicon.svg" alt="" width="56" height="56" />
+      <h1>Opening Layered City…</h1>
+      <p>If the app doesn’t open, tap the button below on the iPhone where you asked for the link.</p>
+      <a className="app-signin__btn" href={appUrl}>Open the app</a>
+      <p className="app-signin__fine">Not using the app? <a href="/account">Sign in on the website</a> to get a new link.</p>
+    </div>
+  )
+}
+
 ReactDOM.createRoot(document.getElementById('root')).render(
   <React.StrictMode>
-    <AccountProvider>
-      <App />
-    </AccountProvider>
+    {window.location.pathname === '/app-signin' ? <AppSignin /> : (
+      <AccountProvider>
+        <App />
+      </AccountProvider>
+    )}
   </React.StrictMode>
 )

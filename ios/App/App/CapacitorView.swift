@@ -112,7 +112,7 @@ final class WebHostViewController: UIViewController {
 }
 
 final class LCTabBarController: UITabBarController, UITabBarControllerDelegate {
-    static let keys = ["cities", "threads", "about"]
+    static let keys = ["cities", "threads", "about", "account"]
     let bridgeVC = LCBridgeViewController()
     private var hosts: [WebHostViewController] = []
 
@@ -123,7 +123,8 @@ final class LCTabBarController: UITabBarController, UITabBarControllerDelegate {
         let items: [(String, String, String)] = [
             ("cities", "Cities", "building.2"),
             ("threads", "Threads", "point.topleft.down.to.point.bottomright.curvepath"),
-            ("about", "About", "person.crop.circle"),
+            ("about", "About", "info.circle"),
+            ("account", "Account", "person.crop.circle"),
         ]
         hosts = items.map { key, title, symbol in
             let host = WebHostViewController(tabKey: key)
