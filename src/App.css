@@ -1729,3 +1729,20 @@ html.theme-dark .signin__btn--apple { background: #fff; color: #000; border-colo
 .app-signin__btn { display: inline-block; padding: 12px 22px; border-radius: 999px; background: var(--accent); color: #fff; font-weight: 600; text-decoration: none; margin-bottom: 18px; }
 .app-signin__fine { font-size: 13px !important; }
 .app-signin__fine a { color: var(--ink); }
+
+/* Account view on the map: saved cities keep their photo circles; saved
+   stories, landmarks, and threads (at their first chapter) get small photo
+   pins with a red ring. */
+.city-marker-wrap.is-saved-mode .city-marker__hit { display: none; }
+.city-marker-wrap.is-thread-mode.is-saved { pointer-events: auto; cursor: pointer; z-index: 5; }
+.city-marker-wrap.is-thread-mode.is-saved .city-marker { transform: scale(0.85); }
+.city-marker-wrap.is-thread-mode.is-saved .city-marker__overlay { opacity: 0; }
+.city-marker-wrap.is-thread-mode.is-saved .city-marker:hover .city-marker__overlay { opacity: 1; }
+.city-marker-wrap.is-thread-mode.is-saved .city-marker__name { visibility: visible; }
+.saved-pin-wrap { z-index: 20; }
+.saved-pin-wrap:hover { z-index: 25; }
+.saved-pin { position: relative; display: block; width: 34px; height: 34px; padding: 0; border-radius: 9px; border: 2.5px solid #fff; background: #153B8F center / cover no-repeat; box-shadow: 0 0 0 2px #EF4853, 0 4px 12px rgba(0,0,0,0.3); cursor: pointer; animation: saved-pin-in 0.45s cubic-bezier(0.34, 1.56, 0.64, 1) backwards; }
+.saved-pin--thread { border-radius: 50%; }
+.saved-pin__label { position: absolute; left: 50%; bottom: calc(100% + 8px); transform: translateX(-50%); white-space: nowrap; max-width: 220px; overflow: hidden; text-overflow: ellipsis; padding: 4px 9px; border-radius: 6px; background: rgba(13,24,48,0.88); color: #fff; font: 600 12px var(--font-body); opacity: 0; pointer-events: none; transition: opacity 0.15s ease; }
+.saved-pin:hover .saved-pin__label, .saved-pin:focus-visible .saved-pin__label { opacity: 1; }
+@keyframes saved-pin-in { from { transform: scale(0); } }

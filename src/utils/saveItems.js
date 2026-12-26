@@ -15,7 +15,8 @@ export const threadItem = t => t && ({
 
 export function storyItem(s, city, typeLabel) {
   if (!s || !city || s.mediaType === 'event') return null
-  const base = { cityId: city.id, cityName: city.name }
+  const loc = s.location?.lat != null ? { lat: s.location.lat, lon: s.location.lon } : {}
+  const base = { cityId: city.id, cityName: city.name, ...loc }
   if (s.mediaType === 'landmark') {
     return { ...base, key: `landmark:${city.id}/${s.id}`, type: 'landmark', id: s.id, title: s.landmark?.name || s.title,
       sub: s.landmark?.label || 'Landmark', img: s.landmark?.photo?.src || '' }

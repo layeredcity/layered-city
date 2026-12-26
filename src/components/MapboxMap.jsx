@@ -56,7 +56,7 @@ const LANDMARK_PIN_SVGS = {
   landmark: LP('M12 1a8 8 0 0 1 8 8c0 5.5-6.2 12.4-7.3 13.6a1 1 0 0 1-1.4 0C10.2 21.4 4 14.5 4 9a8 8 0 0 1 8-8Zm0 4.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7Z'),
 }
 
-export default function MapboxMap({ city, cities, allStories, stories, omdbCache, bookCache, focusStory, onStoryPin, onStoryClick, onCityClick, shownKey, onReady, threadPreview, threadMode, threadCounts, threadCity, threadWeb, onThreadCityHover, onThreadCityClick, aboutPhotos }) {
+export default function MapboxMap({ city, cities, allStories, stories, omdbCache, bookCache, focusStory, onStoryPin, onStoryClick, onCityClick, shownKey, onReady, threadPreview, threadMode, threadCounts, threadCity, threadWeb, onThreadCityHover, onThreadCityClick, aboutPhotos, saved, onSavedClick }) {
   const containerRef = useRef(null)
   const mapRef = useRef(null)
   const markersRef = useRef([])
@@ -71,7 +71,14 @@ export default function MapboxMap({ city, cities, allStories, stories, omdbCache
   threadModeRef.current = threadMode
   // The city circles shrink to dots in both Threads and About.
   const dotModeRef = useRef(false)
-  dotModeRef.current = !!threadMode || !!aboutPhotos
+  dotModeRef.current = !!threadMode || !!aboutPhotos || !!saved
+  // Account view: saved cities keep their photo circles, saved stories and
+  // landmarks get pins, and saved threads draw their routes.
+  const savedRef = useRef(null)
+  savedRef.current = saved
+  const savedMarkersRef = useRef([])
+  const savedCbRef = useRef(null)
+  savedCbRef.current = onSavedClick
   const aboutOnRef = useRef(false)
   aboutOnRef.current = !!aboutPhotos
   const aboutMarkersRef = useRef([])
@@ -286,7 +293,9 @@ export default function MapboxMap({ city, cities, allStories, stories, omdbCache
         hit.addEventListener('mouseleave', () => { wrapper.classList.remove('is-hover'); threadCbRef.current.hover?.(null) })
         hit.addEventListener('click', e => { e.stopPropagation(); threadCbRef.current.click?.(c.name) })
         cityElsRef.current.push({ name: c.name, wrapper, inner, tlabel, lon: c.coordinates.lon })
-        wrapper.addEventListener('click', () => { if (!dotModeRef.current) onCityClick?.(c) })
+        wrapper.addEventListener('click', () => {
+          if (!dotModeRef.current || savedRef.current?.cityNames.has(c.name)) onCityClick?.(c)
+        })
 
         const marker = new mapboxgl.Marker(wrapper)
           .setLngLat([c.coordinates.lon, c.coordinates.lat])
@@ -312,7 +321,11 @@ export default function MapboxMap({ city, cities, allStories, stories, omdbCache
   const SPRING_OFFSETS = [0, 0.42, 0.66, 0.84, 1]
   const applyThreadMode = () => {
     const on = dotModeRef.current
-    cityElsRef.current.forEach(({ wrapper }) => wrapper.classList.toggle('is-about', aboutOnRef.current))
+    cityElsRef.current.forEach(({ name, wrapper }) => {
+      wrapper.classList.toggle('is-about', aboutOnRef.current)
+      wrapper.classList.toggle('is-saved-mode', !!savedRef.current)
+      wrapper.classList.toggle('is-saved', !!savedRef.current?.cityNames.has(name))
+    })
     const els = cityElsRef.current.filter(({ wrapper }) => wrapper.classList.contains('is-thread-mode') !== on)
     if (!els.length) return
     const lons = els.map(e => e.lon)
@@ -337,7 +350,53 @@ export default function MapboxMap({ city, cities, allStories, stories, omdbCache
         { duration: 300, delay: delay + (on ? 120 : 0), easing: 'ease', fill: 'backwards' })
     })
   }
-  useEffect(applyThreadMode, [threadMode, !!aboutPhotos])
+  useEffect(applyThreadMode, [threadMode, !!aboutPhotos, saved])
+
+  // Account view: pins for saved stories and landmarks, routes for saved
+  // threads, and the map fits everything saved.
+  useEffect(() => {
+    const map = mapRef.current
+    if (!map) return
+    savedMarkersRef.current.forEach(m => m.remove())
+    savedMarkersRef.current = []
+    const clearRoutes = () => {
+      if (map.getLayer('saved-routes')) map.removeLayer('saved-routes')
+      if (map.getSource('saved-routes')) map.removeSource('saved-routes')
+    }
+    if (!saved) { if (styleReadyRef.current || map.loaded()) clearRoutes(); return }
+    const draw = () => {
+      clearRoutes()
+      map.addSource('saved-routes', { type: 'geojson', data: { type: 'FeatureCollection', features: saved.routes.map(r => ({ type: 'Feature', properties: {}, geometry: { type: 'LineString', coordinates: r.coords } })) } })
+      map.addLayer({ id: 'saved-routes', type: 'line', source: 'saved-routes', layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': '#EF4853', 'line-width': 2.5, 'line-opacity': 0.75 } })
+    }
+    if (styleReadyRef.current || map.loaded()) draw()
+    else map.once('load', draw)
+    const pins = [...saved.items, ...saved.routes.map(r => ({ ...r.item, lon: r.coords[0][0], lat: r.coords[0][1] }))]
+    pins.forEach((it, i) => {
+      if (it.lat == null) return
+      const wrap = document.createElement('div')
+      wrap.className = 'saved-pin-wrap'
+      const pin = document.createElement('button')
+      pin.type = 'button'
+      pin.className = 'saved-pin' + (it.type === 'thread' ? ' saved-pin--thread' : '')
+      pin.style.animationDelay = (150 + i * 50) + 'ms'
+      pin.setAttribute('aria-label', it.title)
+      if (it.img) pin.style.backgroundImage = `url("${it.img}")`
+      const label = document.createElement('span')
+      label.className = 'saved-pin__label'
+      label.textContent = it.title
+      pin.appendChild(label)
+      pin.addEventListener('click', e => { e.stopPropagation(); savedCbRef.current?.(it) })
+      wrap.appendChild(pin)
+      savedMarkersRef.current.push(new mapboxgl.Marker({ element: wrap }).setLngLat([it.lon, it.lat]).addTo(map))
+    })
+    const pts = [...pins.filter(p => p.lat != null).map(p => [p.lon, p.lat]), ...saved.routes.flatMap(r => r.coords), ...saved.cityCoords]
+    if (pts.length) {
+      const b = pts.reduce((bb, c) => bb.extend(c), new mapboxgl.LngLatBounds(pts[0], pts[0]))
+      map.fitBounds(b, { padding: 90, maxZoom: 6, duration: 900 })
+    }
+    return () => map.off('load', draw)
+  }, [saved])
 
   // About: photos of Ryan pinned where they were taken, like prints dropped
   // on the map, each a little crooked, in a white frame with a shadow.

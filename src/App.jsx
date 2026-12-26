@@ -2255,6 +2255,25 @@ export default function App() {
 
   // Opens something from the Account tab's saved list. A story or landmark
   // opens its city first, then the item.
+  // Account view on the map: what's saved, with places for each.
+  const savedMap = useMemo(() => {
+    if (!account?.user) return null
+    const all = Object.values(account.saved)
+    if (!all.length) return null
+    const cityById = Object.fromEntries(cities.map(c => [c.id, c]))
+    const savedCityList = all.filter(it => it.type === 'city').map(it => cityById[it.id]).filter(c => c?.coordinates)
+    const items = all.filter(it => it.type === 'story' || it.type === 'landmark').map(it => {
+      if (it.lat != null) return it
+      const c = cityById[it.cityId]?.coordinates
+      return c ? { ...it, lat: c.lat, lon: c.lon } : it
+    })
+    const routes = all.filter(it => it.type === 'thread').map(it => {
+      const t = ALL_THREADS.find(x => x.slug === it.id)
+      const coords = (t?.chapters || []).filter(ch => ch.lat != null).map(ch => [ch.lon, ch.lat])
+      return coords.length ? { item: it, coords } : null
+    }).filter(Boolean)
+    return { cityNames: new Set(savedCityList.map(c => c.name)), cityCoords: savedCityList.map(c => [c.coordinates.lon, c.coordinates.lat]), items, routes }
+  }, [account?.user, account?.saved, cities])
   const selectedSaveItem = selectedStory ? storyItem(selectedStory, selectedCity, mediaTypeLabel(selectedStory.mediaType)) : null
   const openSaved = useCallback(async it => {
     if (it.type === 'thread') { openThread(it.id); return }
@@ -2855,6 +2874,8 @@ export default function App() {
           onCityClick={selectCity}
           threadMode={threadsMapMode}
           aboutPhotos={leftTab === 'about' && !openThreadSlug ? ABOUT_PHOTOS : null}
+          saved={leftTab === 'account' && !openThreadSlug && !selectedCity ? savedMap : null}
+          onSavedClick={openSaved}
           threadCounts={THREAD_CITY_COUNTS}
           threadCity={threadCity}
           threadWeb={threadsMapMode ? threadWeb : null}
