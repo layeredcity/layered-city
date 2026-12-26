@@ -2114,7 +2114,7 @@ export default function App() {
   const cityListRef = useRef(null)
   const [justSavedCity, setJustSavedCity] = useState(null)
   useEffect(() => {
-    const key = account?.lastSaved
+    const key = account?.lastSaved?.key
     if (!key?.startsWith('city:')) return
     cityListRef.current?.scrollTo({ top: 0, behavior: 'smooth' })
     setJustSavedCity(key.slice(5))

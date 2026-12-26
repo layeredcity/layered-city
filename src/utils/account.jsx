@@ -75,7 +75,7 @@ export function AccountProvider({ children }) {
   const [saved, setSaved] = useState({})
   const [sheet, setSheet] = useState(null) // null | { pending?: item }
   const [error, setError] = useState('')
-  const [lastSaved, setLastSaved] = useState(null) // key of the last thing saved here
+  const [lastSaved, setLastSaved] = useState(null) // { key, at } of the last thing saved here
   const pendingRef = useRef(null)
 
   // Start Firebase when the page loads only for someone who has signed in
@@ -132,13 +132,13 @@ export function AccountProvider({ children }) {
     else await f.updateDoc(ref, new f.FieldPath('saved', item.key), f.deleteField())
   }, [])
   useEffect(() => {
-    if (user && pendingRef.current) { const it = pendingRef.current; pendingRef.current = null; setLastSaved(it.key); write(user, it, true).catch(() => {}) }
+    if (user && pendingRef.current) { const it = pendingRef.current; pendingRef.current = null; setLastSaved({ key: it.key, at: Date.now() }); write(user, it, true).catch(() => {}) }
   }, [user, write])
 
   const toggle = useCallback(item => {
     if (!user) { pendingRef.current = item; setError(''); setSheet({ pending: item }); return }
     const on = !saved[item.key]
-    if (on) setLastSaved(item.key)
+    if (on) setLastSaved({ key: item.key, at: Date.now() })
     setSaved(prev => { const n = { ...prev }; if (on) n[item.key] = { ...item, savedAt: Date.now() }; else delete n[item.key]; return n })
     write(user, item, on).catch(() => {})
   }, [user, saved, write])
