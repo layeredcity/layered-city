@@ -2,6 +2,9 @@
 import { useState } from 'react'
 import { useAccount } from '../utils/account'
 
+// Sign in with Apple shows once it's set up in Firebase (VITE_FIREBASE_APPLE=1).
+const APPLE_ON = import.meta.env.VITE_FIREBASE_APPLE === '1'
+
 const Bookmark = ({ filled }) => (
   <svg viewBox="0 0 24 24" fill={filled ? 'currentColor' : 'none'} stroke="currentColor" strokeWidth="1.9" strokeLinejoin="round"><path d="M6.5 3.5h11a1 1 0 0 1 1 1v16l-6.5-4.4-6.5 4.4v-16a1 1 0 0 1 1-1z" /></svg>
 )
@@ -48,7 +51,7 @@ function SignInOptions({ compact }) {
   )
   return (
     <div className={'signin__options' + (compact ? ' signin__options--compact' : '')}>
-      <button type="button" className="signin__btn signin__btn--apple" onClick={() => acct.signInWith('apple')}><AppleLogo />Continue with Apple</button>
+      {APPLE_ON && <button type="button" className="signin__btn signin__btn--apple" onClick={() => acct.signInWith('apple')}><AppleLogo />Continue with Apple</button>}
       <button type="button" className="signin__btn signin__btn--google" onClick={() => acct.signInWith('google')}><GoogleLogo />Continue with Google</button>
       {emailOpen ? (
         <form className="signin__email" onSubmit={send}>
