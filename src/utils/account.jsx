@@ -31,7 +31,7 @@ const PREVIEW = (() => {
     return localStorage.getItem('lc-accounts') === '1'
   } catch { return false }
 })()
-// In the iOS app, Google sign-in uses Google's own sign-in screen through the
+// In the iOS app, Apple and Google sign-in use their own sign-in screens through the
 // FirebaseAuthentication plugin, which hands back a credential that the
 // JavaScript SDK signs in with (skipNativeAuth in capacitor.config.json).
 const NATIVE_READY = true
@@ -150,8 +150,14 @@ export function AccountProvider({ children }) {
         // Google's own sign-in screen; it returns tokens, and the JavaScript
         // SDK signs in with them so Firestore sees the same account.
         const { FirebaseAuthentication } = await import('@capacitor-firebase/authentication')
-        const r = await FirebaseAuthentication.signInWithGoogle({ skipNativeAuth: true })
-        const cred = a.GoogleAuthProvider.credential(r.credential?.idToken, r.credential?.accessToken)
+        let cred
+        if (which === 'apple') {
+          const r = await FirebaseAuthentication.signInWithApple({ skipNativeAuth: true })
+          cred = new a.OAuthProvider('apple.com').credential({ idToken: r.credential?.idToken, rawNonce: r.credential?.nonce })
+        } else {
+          const r = await FirebaseAuthentication.signInWithGoogle({ skipNativeAuth: true })
+          cred = a.GoogleAuthProvider.credential(r.credential?.idToken, r.credential?.accessToken)
+        }
         await a.signInWithCredential(auth, cred)
         afterSignIn()
         return

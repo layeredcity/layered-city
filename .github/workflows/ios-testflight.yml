@@ -51,14 +51,22 @@ jobs:
             DEVELOPMENT_TEAM=${{ steps.asc.outputs.team }} \
             CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" \
             MARKETING_VERSION=$VERSION CURRENT_PROJECT_VERSION=${{ github.run_number }}
-      - name: Export and upload to TestFlight
+      # An unsigned archive carries no entitlements, and the export signs only
+      # with what the archive has. Sign the archived app ad hoc with
+      # App.entitlements first, so the App Store signature keeps them (Sign in
+      # with Apple needs com.apple.developer.applesignin).
+      - name: Add entitlements to the archived app
+        run: |
+          codesign -f -s - --entitlements ios/App/App/App.entitlements $RUNNER_TEMP/App.xcarchive/Products/Applications/App.app
+          codesign -d --entitlements :- $RUNNER_TEMP/App.xcarchive/Products/Applications/App.app
+      - name: Export (signed for the App Store)
         run: |
           cat > $RUNNER_TEMP/export.plist <<PLIST
           <?xml version="1.0" encoding="UTF-8"?>
           <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
           <plist version="1.0"><dict>
             <key>method</key><string>app-store-connect</string>
-            <key>destination</key><string>upload</string>
+            <key>destination</key><string>export</string>
             <key>teamID</key><string>${{ steps.asc.outputs.team }}</string>
             <key>signingStyle</key><string>automatic</string>
           </dict></plist>
@@ -68,5 +76,12 @@ jobs:
             -allowProvisioningUpdates \
             -authenticationKeyPath ~/private_keys/AuthKey_${ASC_KEY_ID}.p8 \
             -authenticationKeyID "$ASC_KEY_ID" -authenticationKeyIssuerID "$ASC_ISSUER_ID"
+      - name: Check the signed app's entitlements
+        run: |
+          cd $RUNNER_TEMP/export && unzip -oq *.ipa -d ipa
+          codesign -d --entitlements :- ipa/Payload/*.app | tee ent.txt
+          grep -q com.apple.developer.applesignin ent.txt
+      - name: Upload to TestFlight
+        run: xcrun altool --upload-app --type ios -f $RUNNER_TEMP/export/*.ipa --apiKey "$ASC_KEY_ID" --apiIssuer "$ASC_ISSUER_ID"
       - if: always()
         run: rm -f ~/private_keys/*.p8

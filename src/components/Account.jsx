@@ -2,8 +2,8 @@
 import { useState } from 'react'
 import { useAccount } from '../utils/account'
 
-// Sign in with Apple shows once it's set up in Firebase (VITE_FIREBASE_APPLE=1).
-const APPLE_ON = import.meta.env.VITE_FIREBASE_APPLE === '1'
+// Sign in with Apple is set up in Firebase (Services ID com.LayeredCity.web).
+const APPLE_ON = true
 
 const Bookmark = ({ filled }) => (
   <svg viewBox="0 0 24 24" fill={filled ? 'currentColor' : 'none'} stroke="currentColor" strokeWidth="1.9" strokeLinejoin="round"><path d="M6.5 3.5h11a1 1 0 0 1 1 1v16l-6.5-4.4-6.5 4.4v-16a1 1 0 0 1 1-1z" /></svg>
