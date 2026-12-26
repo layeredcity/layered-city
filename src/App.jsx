@@ -1025,6 +1025,7 @@ const TAB_ICONS = {
     : <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="8" r="3.6" /><path d="M4.5 20.5c1.2-3.8 4.2-5.6 7.5-5.6s6.3 1.8 7.5 5.6" /></svg>,
   account: <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="8" r="3.6" /><path d="M4.5 20.5c1.2-3.8 4.2-5.6 7.5-5.6s6.3 1.8 7.5 5.6" /></svg>,
 }
+const INFO_ICON = <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="8.6" /><path d="M12 11v5.2" /><circle cx="12" cy="7.8" r=".4" fill="currentColor" /></svg>
 const TABS = [['cities', 'Cities'], ['threads', 'Threads'], ['about', 'About'], ...(ACCOUNTS_ON ? [['account', 'Account']] : [])]
 const TAB_PATHS = { about: '/about', threads: '/threads', account: '/account' }
 
@@ -2588,9 +2589,17 @@ export default function App() {
           </div>
         </div>
         <div className="left-tabs" role="tablist">
-          {TABS.map(([k, label]) => (
-            <button key={k} type="button" role="tab" aria-selected={leftTab === k} className={'left-tabs__tab' + (leftTab === k ? ' is-active' : '')} onClick={() => selectTab(k)}>{label}</button>
-          ))}
+          {/* Cities and Threads are the main sections, with labels; About and
+              Account are icons at the right. */}
+          {TABS.map(([k, label]) => {
+            const main = k === 'cities' || k === 'threads'
+            return (
+              <button key={k} type="button" role="tab" aria-selected={leftTab === k} aria-label={main ? undefined : label} title={main ? undefined : label}
+                className={'left-tabs__tab' + (main ? ' left-tabs__tab--main' : ' left-tabs__tab--icon') + (k === 'about' ? ' left-tabs__tab--first-icon' : '') + (leftTab === k ? ' is-active' : '')} onClick={() => selectTab(k)}>
+                {main ? <>{TAB_ICONS[k]}<span>{label}</span></> : (k === 'about' ? INFO_ICON : TAB_ICONS[k])}
+              </button>
+            )
+          })}
         </div>
         <div className="panel-cities__scroll" key={leftTab}>
           {leftTab === 'cities' && (<>

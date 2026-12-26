@@ -1713,3 +1713,11 @@ html.theme-dark .signin__btn--apple { background: #fff; color: #000; border-colo
   .city-hero__save svg { width: 15px; height: 15px; }
 }
 .city-group-heading--saved { color: var(--accent); }
+
+/* Section tabs above the city list: Cities and Threads with icons and labels,
+   About and Account as icons at the right. */
+.left-tabs__tab--main { flex: 0 0 auto; display: inline-flex; align-items: center; gap: 7px; padding-left: 10px; padding-right: 10px; }
+.left-tabs__tab--main svg { width: 17px; height: 17px; flex-shrink: 0; }
+.left-tabs__tab--icon { flex: 0 0 auto; width: 42px; display: inline-flex; align-items: center; justify-content: center; }
+.left-tabs__tab--icon svg { width: 20px; height: 20px; }
+.left-tabs__tab--first-icon { margin-left: auto; }
