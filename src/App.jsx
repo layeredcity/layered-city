@@ -2023,8 +2023,8 @@ function CityHero({ city }) {
       <div className="city-hero__text">
         <div className="city-hero__name">{city.name}</div>
         <div className="city-hero__country">{city.country}</div>
-        <SaveButton item={cityItem(city)} variant="pill" className="city-hero__save" />
       </div>
+      <SaveButton item={cityItem(city)} variant="glass" className="city-hero__save" />
     </div>
   )
 }

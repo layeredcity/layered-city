@@ -86,11 +86,19 @@ export function SignInSheet() {
   )
 }
 
+// Saved lists, in the order the city page lists its sections.
 const GROUPS = [
-  ['city', 'Cities'],
-  ['thread', 'Threads'],
-  ['item', 'Places and stories'],
+  ['city', 'Cities'], ['thread', 'Threads'], ['landmark', 'Landmarks'],
+  ['book', 'Books'], ['movie', 'Movies'], ['tv', 'TV'], ['music', 'Music'], ['podcast', 'Podcasts'],
+  ['video', 'Videos'], ['audiotour', 'Tours'], ['other', 'Other'],
 ]
+// Items saved before mediaType was stored carry only a label in `sub`.
+const LABEL_TYPE = { Book: 'book', Movie: 'movie', TV: 'tv', Song: 'music', Podcast: 'podcast', Video: 'video', 'Audio tour': 'audiotour' }
+const groupOf = it => {
+  if (it.type !== 'story') return it.type
+  const t = it.mediaType || LABEL_TYPE[it.sub]
+  return GROUPS.some(([g]) => g === t) ? t : 'other'
+}
 
 // The Account tab: sign-in options, or the saved list with sign out and
 // delete. `onOpen(item)` opens a saved thing.
@@ -108,7 +116,6 @@ export function AccountPage({ onOpen }) {
     </div>
   )
   const items = Object.values(acct.saved).sort((a, b) => (b.savedAt || 0) - (a.savedAt || 0))
-  const groupOf = it => (it.type === 'city' || it.type === 'thread' ? it.type : 'item')
   const u = acct.user
   return (
     <div className="account">

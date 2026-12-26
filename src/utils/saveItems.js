@@ -20,6 +20,6 @@ export function storyItem(s, city, typeLabel) {
     return { ...base, key: `landmark:${city.id}/${s.id}`, type: 'landmark', id: s.id, title: s.landmark?.name || s.title,
       sub: s.landmark?.label || 'Landmark', img: s.landmark?.photo?.src || '' }
   }
-  return { ...base, key: 'story:' + s.id, type: 'story', id: s.id, title: s.title, sub: typeLabel || '',
+  return { ...base, key: 'story:' + s.id, type: 'story', id: s.id, mediaType: (s.mediaType || '').toLowerCase(), title: s.title, sub: s.creatorName || typeLabel || '',
     img: s.artworkImage || s.coverAsset || s.bookCoverUrl || s.coverImageUrl || '' }
 }
