@@ -12,17 +12,30 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from 'react'
 import { IS_NATIVE } from './remote'
 
+// Firebase's web settings. These are public by design (they're in every
+// visitor's browser); access is controlled by firestore.rules.
 const CONFIG = {
-  apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
-  authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN,
-  projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID,
-  appId: import.meta.env.VITE_FIREBASE_APP_ID,
+  apiKey: import.meta.env.VITE_FIREBASE_API_KEY || 'AIzaSyAfDu9J7ykD4delw7M8TPVMlY310Kdy0QU',
+  authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN || 'layered-city-23c8f.firebaseapp.com',
+  projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID || 'layered-city-23c8f',
+  appId: import.meta.env.VITE_FIREBASE_APP_ID || '1:315238947012:web:5ce0c148a4ab8598475191',
 }
+// Preview: accounts show only for visitors who open the site once with
+// ?accounts=1 (?accounts=0 turns it off again), until ACCOUNTS_LIVE is true.
+const ACCOUNTS_LIVE = false
+const PREVIEW = (() => {
+  try {
+    const q = new URLSearchParams(window.location.search).get('accounts')
+    if (q === '1') localStorage.setItem('lc-accounts', '1')
+    if (q === '0') localStorage.removeItem('lc-accounts')
+    return localStorage.getItem('lc-accounts') === '1'
+  } catch { return false }
+})()
 // In the iOS app, sign-in goes through Apple's and Google's own sign-in
 // screens (a native plugin), which isn't in the app yet. Until it is, the
 // account features stay off there.
 const NATIVE_READY = false
-export const ACCOUNTS_ON = !!(CONFIG.apiKey && CONFIG.projectId) && (!IS_NATIVE || NATIVE_READY)
+export const ACCOUNTS_ON = (ACCOUNTS_LIVE || PREVIEW) && (!IS_NATIVE || NATIVE_READY)
 
 const EMAIL_KEY = 'lc-signin-email'
 const LINK_RETURN = 'https://layeredcity.com/account'
