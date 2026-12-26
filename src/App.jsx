@@ -1,4 +1,4 @@
-import { useState, useEffect, useCallback, useMemo, useRef, cloneElement, Fragment, createContext, useContext } from 'react'
+import { useState, useEffect, useLayoutEffect, useCallback, useMemo, useRef, cloneElement, Fragment, createContext, useContext } from 'react'
 import { flushSync, createPortal } from 'react-dom'
 import MediaModal, { getYouTubeEmbedUrl } from './components/MediaModal'
 import './App.css'
@@ -2342,6 +2342,10 @@ export default function App() {
   const selectedCityRef = useRef(null)
   selectedCityRef.current = selectedCity
   const sectionFilterBySlug = slug => slug ? FILTERS.slice(1).find(f => slugify(f.label) === slug) : null
+  // Each section (and each city) opens scrolled to the top, not where the
+  // last section was left.
+  const storiesScrollRef = useRef(null)
+  useLayoutEffect(() => { if (storiesScrollRef.current) storiesScrollRef.current.scrollTop = 0 }, [activeFilter, selectedCity?.id])
   const openSection = (label) => {
     setActiveFilter(label)
     setDetailView('stories')
@@ -2804,7 +2808,7 @@ export default function App() {
                     </a>
                   )}
                 </div>
-                <div className="stories-scroll">
+                <div className="stories-scroll" ref={storiesScrollRef}>
                   {currentFilter.words ? (
                     wordsLoading ? (
                       <div style={{padding:'40px',textAlign:'center',color:'var(--ink-light)',fontStyle:'italic',fontFamily:'var(--font-display)',fontSize:'17px'}}>Loading words...</div>
