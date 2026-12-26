@@ -2166,7 +2166,16 @@ export default function App() {
       modalAnchorRef.current.style.transition = 'opacity 0.2s ease'
       modalAnchorRef.current.style.opacity = '0'
     }
-    setTimeout(() => setSelectedStory(null), 200)
+    clearTimeout(fadeTimerRef.current)
+    fadeTimerRef.current = setTimeout(() => setSelectedStory(null), 200)
+  }, [])
+  // Opens a story straight after a city switch: cancels the switch's pending
+  // fade-out, which would otherwise close it again (or leave it invisible).
+  const fadeTimerRef = useRef(null)
+  const openStoryNow = useCallback(s => {
+    clearTimeout(fadeTimerRef.current)
+    if (modalAnchorRef.current) { modalAnchorRef.current.style.transition = ''; modalAnchorRef.current.style.opacity = '' }
+    setSelectedStory(s)
   }, [])
 
   const selectCity = useCallback(async (city, pushUrl = true) => {
@@ -2296,8 +2305,8 @@ export default function App() {
     const found = it.type === 'landmark'
       ? cityLandmarks(city.name, data).find(l => l.id === it.id)
       : data.find(s => s.id === it.id)
-    if (found) setSelectedStory(found)
-  }, [cities, selectCity, openThread])
+    if (found) openStoryNow(found)
+  }, [cities, selectCity, openThread, openStoryNow])
 
   // In the iOS app, Apple's own tab bar replaces the web one (see
   // ios/App/App/CapacitorView.swift). It tells us when a tab is tapped; we tell
