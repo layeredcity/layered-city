@@ -28,7 +28,7 @@ import { trackPageview } from './utils/analytics'
 import { MUSIC_GLYPH_PATH, MUSIC_GLYPH_VIEWBOX } from './mediaGlyphs'
 import { sizedAsset, squareAsset } from './utils/images'
 import { cityLandmarks, landmarkSummary } from './utils/landmarks'
-import { ACCOUNTS_ON } from './utils/account'
+import { ACCOUNTS_ON, useAccount } from './utils/account'
 import { AccountPage, SaveButton, SignInSheet } from './components/Account'
 import { cityItem, storyItem } from './utils/saveItems'
 import { upcomingEvents, eventsUpdated, groupEvents, eventDateBadge, eventDateText, eventStories, EVENT_GROUPS, eventGroupOf } from './utils/events'
@@ -2103,6 +2103,11 @@ export default function App() {
   const threadGroups = threadCity
     ? THREAD_GROUPS.map(([k, list]) => [k, list.filter(t => THREAD_CITIES[t.slug].has(threadCity))]).filter(([, l]) => l.length)
     : THREAD_GROUPS
+  // Signed in: saved cities and threads also appear in a Saved group at the
+  // top of their lists, in the lists' own order.
+  const account = useAccount()
+  const savedCities = account?.user ? cities.filter(c => account.saved['city:' + c.id]).sort((a, b) => a.name.localeCompare(b.name)) : []
+  const savedThreads = account?.user ? threadGroups.flatMap(([, l]) => l).filter(t => account.saved['thread:' + t.slug]) : []
   const threadCtx = useMemo(() => ({ open: openThread, current: openThreadSlug }), [openThread, openThreadSlug])
   const [mediaStory, setMediaStory] = useState(null)
   // Weekly OMDb snapshot (scripts/snapshot-omdb.mjs); only ids it lacks are
@@ -2589,8 +2594,8 @@ export default function App() {
         </div>
         <div className="panel-cities__scroll" key={leftTab}>
           {leftTab === 'cities' && (<>
-          {cityGroups.map(group => (<Fragment key={group.country || 'all'}>
-          {group.country && <div className="city-group-heading">{group.country}</div>}
+          {[...(savedCities.length ? [{ country: 'Saved', cities: savedCities, saved: true }] : []), ...cityGroups.map(g => (savedCities.length && !g.country ? { ...g, country: 'All cities' } : g))].map(group => (<Fragment key={group.saved ? 'saved' : group.country || 'all'}>
+          {group.country && <div className={'city-group-heading' + (group.saved ? ' city-group-heading--saved' : '')}>{group.country}</div>}
           {group.cities.map(city => (
             <div
               key={city.id}
@@ -2619,7 +2624,7 @@ export default function App() {
               </span>
             </div>
           )}
-          {threadGroups.map(([kind, list]) => (<Fragment key={kind}>
+          {[...(savedThreads.length ? [['Saved', savedThreads]] : []), ...threadGroups].map(([kind, list], gi) => (<Fragment key={gi + kind}>
           <div className="story-group-heading">{kind}</div>
           {list.map(t => (
             <div key={t.slug} className={'city-item city-item--thread' + (openThreadSlug === t.slug ? ' city-item--active' : '') + (hoverCity && !THREAD_CITIES[t.slug].has(hoverCity) ? ' city-item--dimmed' : '')} onClick={() => { previewThread(null); openThread(t.slug) }}

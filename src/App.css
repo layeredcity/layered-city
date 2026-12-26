@@ -1712,3 +1712,4 @@ html.theme-dark .signin__btn--apple { background: #fff; color: #000; border-colo
   html.is-standalone .city-hero__save { top: calc(env(safe-area-inset-top) + 38px); }
   .city-hero__save svg { width: 15px; height: 15px; }
 }
+.city-group-heading--saved { color: var(--accent); }
