@@ -16,6 +16,8 @@ import { mapStyle } from '../utils/theme'
 import { creditName } from '../utils/credit'
 import LABELS from '../data/thread-photo-labels.json'
 import { sentences } from '../utils/sentences'
+import { SaveButton } from './Account'
+import { threadItem } from '../utils/saveItems'
 
 mapboxgl.accessToken = import.meta.env.VITE_MAPBOX_TOKEN
 
@@ -460,6 +462,7 @@ export default function ThreadView({ thread, onClose, backLabel = null, renderSt
               return m ? <>{m[1]}<br />{m[2]}</> : thread.title
             })()}</h1>
             <div className="thread__dates">{thread.dates}</div>
+            <div className="thread__actions">
             {narration && (
               <button type="button" className="thread-listen" onClick={() => (seg < 0 ? playSegment(0) : togglePause())}>
                 {seg >= 0 && !paused
@@ -468,6 +471,8 @@ export default function ThreadView({ thread, onClose, backLabel = null, renderSt
                 {seg < 0 ? `Listen · ${totalMin} min` : paused ? 'Resume' : 'Pause'}
               </button>
             )}
+              <SaveButton item={threadItem(thread)} variant="pill" className="thread__save" />
+            </div>
             {/* The intro's first sentence is the lead, set larger; the rest of
                 the intro runs on as one paragraph. */}
             {(() => {

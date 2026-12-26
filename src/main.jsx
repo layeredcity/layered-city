@@ -1,6 +1,7 @@
 import React from 'react'
 import ReactDOM from 'react-dom/client'
 import App from './App.jsx'
+import { AccountProvider } from './utils/account'
 
 // Images fade in once loaded (see the img rules at the end of App.css).
 // load and error don't bubble, so listen in the capture phase. Images that
@@ -17,6 +18,8 @@ new MutationObserver(records => {
 
 ReactDOM.createRoot(document.getElementById('root')).render(
   <React.StrictMode>
-    <App />
+    <AccountProvider>
+      <App />
+    </AccountProvider>
   </React.StrictMode>
 )

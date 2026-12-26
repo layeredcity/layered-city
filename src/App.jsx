@@ -27,6 +27,9 @@ import { trackPageview } from './utils/analytics'
 import { MUSIC_GLYPH_PATH, MUSIC_GLYPH_VIEWBOX } from './mediaGlyphs'
 import { sizedAsset, squareAsset } from './utils/images'
 import { cityLandmarks, landmarkSummary } from './utils/landmarks'
+import { ACCOUNTS_ON } from './utils/account'
+import { AccountPage, SaveButton, SignInSheet } from './components/Account'
+import { cityItem, storyItem } from './utils/saveItems'
 import { upcomingEvents, eventsUpdated, groupEvents, eventDateBadge, eventDateText, eventStories, EVENT_GROUPS, eventGroupOf } from './utils/events'
 import { currencyForCountry, fetchUsdRates, BASE_CURRENCIES, BASE_NOTES, BASE_LABEL } from './utils/currency'
 
@@ -686,7 +689,7 @@ function RyanTake({ take, onDark }) {
   )
 }
 
-function LandmarkDetail({ story, onOpenStory, omdbCache, bookCache }) {
+function LandmarkDetail({ story, onOpenStory, omdbCache, bookCache, saveItem }) {
   const lm = story.landmark
   if (lm.photo) {
     // Photo header, like the city page: the place's photo, darkened, with its
@@ -701,6 +704,7 @@ function LandmarkDetail({ story, onOpenStory, omdbCache, bookCache }) {
             <img className="landmark-hero__img" src={lm.photo.src} alt={lm.name} />
             <div className="landmark-hero__overlay" />
           </div>
+          <SaveButton item={saveItem} variant="pill" className="landmark-top__save" />
           {/* Type and name stacked left above the description, so the photo
               stays clear. No story count: the stories are listed right below. */}
           <div className="landmark-top__heading">
@@ -721,6 +725,7 @@ function LandmarkDetail({ story, onOpenStory, omdbCache, bookCache }) {
   return (
     <>
       <div className="story-modal__header">
+        <SaveButton item={saveItem} className="story-modal__save" />
         <LandmarkBadge type={lm.type} large />
         <div className="story-modal__header-text">
           <div className="story-modal__type">{lm.label || LANDMARK_TYPE_LABEL[lm.type] || 'Landmark'}</div>
@@ -1014,12 +1019,18 @@ function CityThreadItem({ t, chs, onOpen }) {
 const TAB_ICONS = {
   cities: <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d="M3 21h18" /><path d="M5 21V8l5-3v16" /><path d="M10 21V3l9 4v14" /><path d="M13.5 9h2M13.5 12.5h2M13.5 16h2M6.8 11h1M6.8 14.5h1" /></svg>,
   threads: <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><circle cx="5" cy="18" r="2.2" /><circle cx="12" cy="7" r="2.2" /><circle cx="19" cy="15" r="2.2" /><path d="M6.4 16.3 10.6 8.8M13.6 8.6l4 4.6" /></svg>,
-  about: <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="8" r="3.6" /><path d="M4.5 20.5c1.2-3.8 4.2-5.6 7.5-5.6s6.3 1.8 7.5 5.6" /></svg>,
+  about: ACCOUNTS_ON
+    ? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="8.6" /><path d="M12 11v5.2" /><circle cx="12" cy="7.8" r=".4" fill="currentColor" /></svg>
+    : <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="8" r="3.6" /><path d="M4.5 20.5c1.2-3.8 4.2-5.6 7.5-5.6s6.3 1.8 7.5 5.6" /></svg>,
+  account: <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="8" r="3.6" /><path d="M4.5 20.5c1.2-3.8 4.2-5.6 7.5-5.6s6.3 1.8 7.5 5.6" /></svg>,
 }
+const TABS = [['cities', 'Cities'], ['threads', 'Threads'], ['about', 'About'], ...(ACCOUNTS_ON ? [['account', 'Account']] : [])]
+const TAB_PATHS = { about: '/about', threads: '/threads', account: '/account' }
+
 function TabBar({ active, onSelect }) {
   return (
-    <nav className="tab-bar" aria-label="Sections">
-      {[['cities', 'Cities'], ['threads', 'Threads'], ['about', 'About']].map(([k, label]) => (
+    <nav className={'tab-bar' + (TABS.length > 3 ? ' tab-bar--four' : '')} aria-label="Sections">
+      {TABS.map(([k, label]) => (
         <button key={k} type="button" className={'tab-bar__tab' + (active === k ? ' is-active' : '')} aria-current={active === k ? 'page' : undefined} onClick={() => onSelect(k)}>
           {TAB_ICONS[k]}
           <span>{label}</span>
@@ -1584,7 +1595,7 @@ function StoryIcon({ story, omdbData, bookData }) {
   return placeholder
 }
 
-function StoryModal({ story, onClose, onOpenMedia, omdbData, bookData, onOpenStory, omdbCache, bookCache }) {
+function StoryModal({ story, onClose, onOpenMedia, omdbData, bookData, onOpenStory, omdbCache, bookCache, saveItem }) {
   if (!story) return null
   if (story.mediaType === 'landmark') {
     return (
@@ -1595,7 +1606,7 @@ function StoryModal({ story, onClose, onOpenMedia, omdbData, bookData, onOpenSto
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M18 6L6 18M6 6l12 12" strokeLinecap="round"/></svg>
             </button>
           </div>
-          <LandmarkDetail story={story} onOpenStory={onOpenStory} omdbCache={omdbCache} bookCache={bookCache} />
+          <LandmarkDetail story={story} onOpenStory={onOpenStory} omdbCache={omdbCache} bookCache={bookCache} saveItem={saveItem} />
         </div>
       </div>
     )
@@ -1637,6 +1648,7 @@ function StoryModal({ story, onClose, onOpenMedia, omdbData, bookData, onOpenSto
         </div>
         <BackToLandmark story={story} onOpen={onOpenStory} />
         <div className="story-modal__header">
+          <SaveButton item={saveItem} className="story-modal__save" />
           <StoryIcon story={story} omdbData={omdbData} bookData={bookData} />
           <div className="story-modal__header-text">
             <div className="story-modal__type">
@@ -2005,6 +2017,7 @@ function CityHero({ city }) {
       <div className="city-hero__text">
         <div className="city-hero__name">{city.name}</div>
         <div className="city-hero__country">{city.country}</div>
+        <SaveButton item={cityItem(city)} variant="pill" className="city-hero__save" />
       </div>
     </div>
   )
@@ -2038,7 +2051,7 @@ export default function App() {
   const threadReturnPath = useRef('/')
   const [threadStart, setThreadStart] = useState(null)
   // Left column: the list of cities or the list of threads.
-  const [leftTab, setLeftTab] = useState(() => /^\/threads(\/|$)/.test(window.location.pathname) ? 'threads' : window.location.pathname === '/about' ? 'about' : 'cities')
+  const [leftTab, setLeftTab] = useState(() => /^\/threads(\/|$)/.test(window.location.pathname) ? 'threads' : window.location.pathname === '/about' ? 'about' : (ACCOUNTS_ON && window.location.pathname === '/account') ? 'account' : 'cities')
   const openThread = useCallback((slug, chapter = null) => {
     if (!window.location.pathname.startsWith('/threads/')) threadReturnPath.current = window.location.pathname
     if (!ALL_THREADS.some(t => t.slug === slug && t.kind === 'City')) setLeftTab('threads')
@@ -2178,6 +2191,7 @@ export default function App() {
           if (book) setBookCache(prev => ({ ...prev, [s.isbn]: book }))
         })
       })
+      return data
     } catch (err) {
       console.error('Failed to fetch stories:', err)
       if (current()) setStories([])
@@ -2207,9 +2221,9 @@ export default function App() {
     if (k === 'cities') {
       // From Threads or About (or an open thread) back to the home URL; a city
       // that's already open stays open.
-      if (/^\/(threads|about)(\/|$)/.test(path)) { goHome(); setMediaStory(null) }
+      if (/^\/(threads|about|account)(\/|$)/.test(path)) { goHome(); setMediaStory(null) }
     } else {
-      const url = k === 'about' ? '/about' : '/threads'
+      const url = TAB_PATHS[k]
       if (path !== url) {
         // goHome pushes '/'; swap that entry for the tab's URL so Back returns
         // to wherever you were before.
@@ -2226,6 +2240,21 @@ export default function App() {
     if (k === 'cities' && leftTab === 'cities' && selectedCityRef.current) { goHome(); setMediaStory(null); return }
     selectTab(k)
   }, [leftTab, selectTab, goHome])
+
+  // Opens something from the Account tab's saved list. A story or landmark
+  // opens its city first, then the item.
+  const selectedSaveItem = selectedStory ? storyItem(selectedStory, selectedCity, mediaTypeLabel(selectedStory.mediaType)) : null
+  const openSaved = useCallback(async it => {
+    if (it.type === 'thread') { openThread(it.id); return }
+    const city = cities.find(c => c.id === (it.type === 'city' ? it.id : it.cityId))
+    if (!city) return
+    const data = await selectCity(city)
+    if (it.type === 'city' || !data) return
+    const found = it.type === 'landmark'
+      ? cityLandmarks(city.name, data).find(l => l.id === it.id)
+      : data.find(s => s.id === it.id)
+    if (found) setSelectedStory(found)
+  }, [cities, selectCity, openThread])
 
   // In the iOS app, Apple's own tab bar replaces the web one (see
   // ios/App/App/CapacitorView.swift). It tells us when a tab is tapped; we tell
@@ -2306,6 +2335,10 @@ export default function App() {
       const applySection = () => {
         if (f) { setActiveFilter(f.label); setDetailView('stories') }
         else { setActiveFilter('All'); setDetailView('overview') }
+      }
+      if (citySlug === 'account' && ACCOUNTS_ON) {
+        closeStoryWithFade(); setSelectedCity(null); setStories([]); setFoods([]); setWords([])
+        setDetailView('overview'); setActiveFilter('All'); setMobileView('list'); setLeftTab('account'); return
       }
       if (citySlug === 'about') {
         closeStoryWithFade(); setSelectedCity(null); setStories([]); setFoods([]); setWords([])
@@ -2409,6 +2442,7 @@ export default function App() {
     document.title = t ? `${t.title} | ${base}`
       : selectedCity ? `${activeFilter && activeFilter !== 'All' ? activeFilter + ' in ' : ''}${selectedCity.name} | ${base}`
       : leftTab === 'about' ? `About | ${base}`
+      : leftTab === 'account' ? `Account | ${base}`
       : leftTab === 'threads' ? `Threads | ${base}`
       : `${base} | The guidebook companion for curious travelers in Europe`
     trackPageview()
@@ -2543,7 +2577,7 @@ export default function App() {
           </div>
         </div>
         <div className="left-tabs" role="tablist">
-          {[['cities', 'Cities'], ['threads', 'Threads'], ['about', 'About']].map(([k, label]) => (
+          {TABS.map(([k, label]) => (
             <button key={k} type="button" role="tab" aria-selected={leftTab === k} className={'left-tabs__tab' + (leftTab === k ? ' is-active' : '')} onClick={() => selectTab(k)}>{label}</button>
           ))}
         </div>
@@ -2597,6 +2631,7 @@ export default function App() {
           ))}
           </Fragment>))}
           </>)}
+          {leftTab === 'account' && <AccountPage onOpen={openSaved} />}
           {leftTab === 'about' && (
             <div className="about">
               {TIP_URL && (
@@ -2821,7 +2856,7 @@ export default function App() {
         />
         {selectedStory && (
           <div ref={modalAnchorRef} className={'story-modal-anchor' + (selectedStory.location ? '' : ' story-modal-anchor--center')}>
-            <StoryModal key={selectedStory.id} story={selectedStory} onClose={() => setSelectedStory(null)} onOpenMedia={setMediaStory} omdbData={omdbData} bookData={bookData} onOpenStory={setSelectedStory} omdbCache={omdbCache} bookCache={bookCache} />
+            <StoryModal key={selectedStory.id} story={selectedStory} onClose={() => setSelectedStory(null)} onOpenMedia={setMediaStory} omdbData={omdbData} bookData={bookData} onOpenStory={setSelectedStory} omdbCache={omdbCache} bookCache={bookCache} saveItem={selectedSaveItem} />
             {selectedStory.location && <div className="story-modal-arrow" />}
           </div>
         )}
@@ -2879,7 +2914,7 @@ export default function App() {
             </div>
             <div className="panel-story__scroll" key={selectedStory.id}>
               <div className="panel-story__content panel-story__content--landmark">
-                <LandmarkDetail story={selectedStory} onOpenStory={setSelectedStory} omdbCache={omdbCache} bookCache={bookCache} />
+                <LandmarkDetail story={selectedStory} onOpenStory={setSelectedStory} omdbCache={omdbCache} bookCache={bookCache} saveItem={selectedSaveItem} />
               </div>
             </div>
           </>
@@ -2907,6 +2942,7 @@ export default function App() {
               <div className="panel-story__scroll" key={selectedStory.id}>
                 <div className="panel-story__content">
                   <div className="story-modal__header">
+                    <SaveButton item={selectedSaveItem} className="story-modal__save" />
                     <StoryIcon story={s} omdbData={omdbData} bookData={bookData} />
                     <div className="story-modal__header-text">
                       <div className="story-modal__type">
@@ -3026,6 +3062,7 @@ export default function App() {
         })()}
       </div>
       {!openThreadData && !mobileMapOpen && !selectedStory && <TabBar active={leftTab} onSelect={selectBarTab} />}
+      <SignInSheet />
       {openThreadData && (
         <ThreadView
           key={openThreadData.slug}
