@@ -2109,6 +2109,23 @@ export default function App() {
   const account = useAccount()
   const savedCities = account?.user ? cities.filter(c => account.saved['city:' + c.id]).sort((a, b) => a.name.localeCompare(b.name)) : []
   const savedThreads = account?.user ? threadGroups.flatMap(([, l]) => l).filter(t => account.saved['thread:' + t.slug]) : []
+  // Saving a city scrolls the city list back to the top, where it now sits
+  // in the Saved group, and briefly highlights it there.
+  const cityListRef = useRef(null)
+  const [justSavedCity, setJustSavedCity] = useState(null)
+  const prevSavedCitiesRef = useRef(null)
+  useEffect(() => {
+    const ids = savedCities.map(c => c.id)
+    const prev = prevSavedCitiesRef.current
+    prevSavedCitiesRef.current = ids
+    if (!prev) return
+    const added = ids.find(id => !prev.includes(id))
+    if (!added) return
+    cityListRef.current?.scrollTo({ top: 0, behavior: 'smooth' })
+    setJustSavedCity(added)
+    const t = setTimeout(() => setJustSavedCity(null), 1800)
+    return () => clearTimeout(t)
+  }, [savedCities.map(c => c.id).join()])
   const threadCtx = useMemo(() => ({ open: openThread, current: openThreadSlug }), [openThread, openThreadSlug])
   const [mediaStory, setMediaStory] = useState(null)
   // Weekly OMDb snapshot (scripts/snapshot-omdb.mjs); only ids it lacks are
@@ -2620,14 +2637,14 @@ export default function App() {
             )
           })}
         </div>
-        <div className="panel-cities__scroll" key={leftTab}>
+        <div className="panel-cities__scroll" key={leftTab} ref={cityListRef}>
           {leftTab === 'cities' && (<>
           {[...(savedCities.length ? [{ country: 'Saved', cities: savedCities, saved: true }] : []), ...cityGroups.map(g => (savedCities.length && !g.country ? { ...g, country: 'All cities' } : g))].map(group => (<Fragment key={group.saved ? 'saved' : group.country || 'all'}>
           {group.country && <div className={'city-group-heading' + (group.saved ? ' city-group-heading--saved' : '')}>{group.country}</div>}
           {group.cities.map(city => (
             <div
               key={city.id}
-              className={"city-item" + (selectedCity && selectedCity.id === city.id ? ' city-item--active' : '')}
+              className={"city-item" + (selectedCity && selectedCity.id === city.id ? ' city-item--active' : '') + (group.saved && justSavedCity === city.id ? ' city-item--just-saved' : '')}
               onClick={() => selectCity(city)}
             >
               <div className="city-item__thumb-wrap">

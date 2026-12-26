@@ -1746,3 +1746,6 @@ html.theme-dark .signin__btn--apple { background: #fff; color: #000; border-colo
 .saved-pin__label { position: absolute; left: 50%; bottom: calc(100% + 8px); transform: translateX(-50%); white-space: nowrap; max-width: 220px; overflow: hidden; text-overflow: ellipsis; padding: 4px 9px; border-radius: 6px; background: rgba(13,24,48,0.88); color: #fff; font: 600 12px var(--font-body); opacity: 0; pointer-events: none; transition: opacity 0.15s ease; }
 .saved-pin:hover .saved-pin__label, .saved-pin:focus-visible .saved-pin__label { opacity: 1; }
 @keyframes saved-pin-in { from { transform: scale(0); } }
+/* A city just saved, in the Saved group at the top of the list. */
+.city-item--just-saved { animation: just-saved 1.8s ease; }
+@keyframes just-saved { 0%, 40% { background-color: rgba(239, 72, 83, 0.14); } 100% { background-color: transparent; } }
