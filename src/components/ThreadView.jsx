@@ -17,6 +17,7 @@ import { creditName } from '../utils/credit'
 import LABELS from '../data/thread-photo-labels.json'
 import { sentences } from '../utils/sentences'
 import { SaveButton } from './Account'
+import AUDIO_MINUTES from 'virtual:audio-minutes'
 import { threadItem } from '../utils/saveItems'
 
 mapboxgl.accessToken = import.meta.env.VITE_MAPBOX_TOKEN
@@ -251,7 +252,14 @@ export default function ThreadView({ thread, onClose, backLabel = null, renderSt
     root.scrollTo({ top: target, behavior: 'smooth' })
   }, [readingKey])
   const rd = k => 'rd' + (readingKey === k ? ' is-reading' : '')
-  const totalMin = narration ? Math.round(narration.segments.reduce((t, x) => t + (x.dur || 0), 0) / 60) : 0
+  // The Listen button shows right away for a narrated thread, from the minutes
+  // counted at build time (vite.config.js), instead of after index.json loads.
+  const knownMin = trial ? 0 : AUDIO_MINUTES[thread.slug] || 0
+  const totalMin = narration ? Math.max(1, Math.round(narration.segments.reduce((t, x) => t + (x.dur || 0), 0) / 60)) : knownMin
+  // A tap on Listen before index.json has loaded plays as soon as it has.
+  const [listenQueued, setListenQueued] = useState(false)
+  useEffect(() => { setListenQueued(false) }, [thread.slug])
+  useEffect(() => { if (listenQueued && narration) { setListenQueued(false); playSegment(0) } }, [listenQueued, narration])
 
   const hero = thread.image && PHOTOS[thread.image]
 
@@ -463,8 +471,8 @@ export default function ThreadView({ thread, onClose, backLabel = null, renderSt
             })()}</h1>
             <div className="thread__dates">{thread.dates}</div>
             <div className="thread__actions">
-            {narration && (
-              <button type="button" className="thread-listen" onClick={() => (seg < 0 ? playSegment(0) : togglePause())}>
+            {(narration || knownMin > 0) && (
+              <button type="button" className="thread-listen" onClick={() => (!narration ? setListenQueued(true) : seg < 0 ? playSegment(0) : togglePause())}>
                 {seg >= 0 && !paused
                   ? <svg viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="5" width="4" height="14" rx="1" /><rect x="14" y="5" width="4" height="14" rx="1" /></svg>
                   : <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z" /></svg>}
