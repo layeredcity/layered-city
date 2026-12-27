@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-21T06:10:18.824Z",
+ "fetched": "2026-12-27T10:24:11.648Z",
  "status": {
   "quefaire": {
    "url": "https://quefaire.paris.fr/",
@@ -19,8 +19,8 @@
    "failStreak": 0,
    "final": "https://www.sortiraparis.com/en/",
    "http": 200,
-   "chars": 103252,
-   "dates": 38,
+   "chars": 102520,
+   "dates": 34,
    "structuredEvents": 0
   },
   "opera-de-paris": {
@@ -31,7 +31,7 @@
    "critical": true,
    "final": "https://www.operadeparis.fr/en",
    "http": 200,
-   "chars": 35017,
+   "chars": 34243,
    "dates": 45,
    "structuredEvents": 0
   },
@@ -76,7 +76,7 @@
    "failStreak": 0,
    "final": "https://www.chatelet.com/en/home/",
    "http": 200,
-   "chars": 5917,
+   "chars": 5946,
    "dates": 17,
    "structuredEvents": 0
   },
@@ -87,7 +87,7 @@
    "failStreak": 0,
    "final": "https://www.maisondelaradioetdelamusique.fr/agenda",
    "http": 200,
-   "chars": 21651,
+   "chars": 21611,
    "dates": 7,
    "structuredEvents": 0
   },
@@ -98,8 +98,8 @@
    "failStreak": 0,
    "final": "https://www.theatredelaville-paris.com/en",
    "http": 200,
-   "chars": 14418,
-   "dates": 44,
+   "chars": 14280,
+   "dates": 46,
    "structuredEvents": 0
   },
   "cinematheque": {
@@ -109,7 +109,7 @@
    "failStreak": 0,
    "final": "https://www.cinematheque.fr/calendrier",
    "http": 200,
-   "chars": 54321,
+   "chars": 52453,
    "dates": 32,
    "structuredEvents": 0
   },
@@ -121,8 +121,8 @@
    "critical": true,
    "final": "https://www.louvre.fr/en/what-s-on",
    "http": 200,
-   "chars": 7889,
-   "dates": 20,
+   "chars": 8165,
+   "dates": 21,
    "structuredEvents": 0
   },
   "grand-palais": {
@@ -132,7 +132,7 @@
    "failStreak": 0,
    "final": "https://www.grandpalais.fr/en",
    "http": 200,
-   "chars": 19921,
+   "chars": 19941,
    "dates": 31,
    "structuredEvents": 0
   },
@@ -154,20 +154,16 @@
    "failStreak": 0,
    "final": "https://www.pinaultcollection.com/en/boursedecommerce",
    "http": 200,
-   "chars": 14218,
-   "dates": 13,
+   "chars": 14199,
+   "dates": 14,
    "structuredEvents": 1
   },
   "palais-de-tokyo": {
    "url": "https://palaisdetokyo.com/en/",
-   "via": "browser",
-   "ok": true,
-   "failStreak": 0,
-   "final": "https://palaisdetokyo.com/en/",
-   "http": 200,
-   "chars": 10228,
-   "dates": 19,
-   "structuredEvents": 0
+   "via": "fetch",
+   "ok": null,
+   "failStreak": 1,
+   "error": "fetch failed; browser: page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://palaisdetokyo.com/en/\", waiting until \"domcontentloaded\"\n"
   },
   "jeu-de-paume": {
    "url": "https://jeudepaume.org/en/",
@@ -176,8 +172,8 @@
    "failStreak": 0,
    "final": "https://jeudepaume.org/en/",
    "http": 200,
-   "chars": 5501,
-   "dates": 12,
+   "chars": 5959,
+   "dates": 15,
    "structuredEvents": 0
   },
   "mad": {
@@ -187,8 +183,8 @@
    "failStreak": 0,
    "final": "https://madparis.fr/en",
    "http": 200,
-   "chars": 9739,
-   "dates": 56,
+   "chars": 8568,
+   "dates": 42,
    "structuredEvents": 0
   },
   "quai-branly": {
@@ -209,9 +205,9 @@
    "failStreak": 0,
    "final": "https://www.newmorning.com/",
    "http": 200,
-   "chars": 28388,
-   "dates": 281,
-   "structuredEvents": 72
+   "chars": 29427,
+   "dates": 293,
+   "structuredEvents": 75
   },
   "duc-des-lombards": {
    "url": "https://www.ducdeslombards.com/",
@@ -220,8 +216,8 @@
    "failStreak": 0,
    "final": "https://ducdeslombards.com/",
    "http": 200,
-   "chars": 5974,
-   "dates": 22,
+   "chars": 6025,
+   "dates": 18,
    "structuredEvents": 0
   },
   "sunset-sunside": {
@@ -231,8 +227,8 @@
    "failStreak": 0,
    "final": "https://www.sunset-sunside.com/",
    "http": 200,
-   "chars": 7558,
-   "dates": 13,
+   "chars": 7801,
+   "dates": 18,
    "structuredEvents": 0
   },
   "reg-puces-saint-ouen": {
@@ -242,7 +238,7 @@
    "failStreak": 0,
    "final": "https://www.pucesdeparissaintouen.com/en/",
    "http": 200,
-   "chars": 15665,
+   "chars": 15536,
    "dates": 11,
    "structuredEvents": 0
   },
@@ -253,8 +249,8 @@
    "failStreak": 0,
    "final": "https://www.paris.fr/pages/les-marches-parisiens-2428",
    "http": 200,
-   "chars": 39673,
-   "dates": 17,
+   "chars": 39616,
+   "dates": 16,
    "structuredEvents": 0
   },
   "sortiraparis-weekend": {
@@ -262,10 +258,10 @@
    "via": "fetch",
    "ok": true,
    "failStreak": 0,
-   "final": "https://www.sortiraparis.com/en/news/in-paris/guides/121534-the-best-deals-in-paris-this-week-december-21-27-2026",
+   "final": "https://www.sortiraparis.com/en/news/in-paris/guides/121534-things-to-do-this-week-december-28-2026-to-january-3-2027-in-paris-and-the-ile-de-france-region",
    "http": 200,
    "chars": 200000,
-   "dates": 328,
+   "dates": 327,
    "structuredEvents": 0
   },
   "sortiraparis-christmas": {
@@ -275,8 +271,8 @@
    "failStreak": 0,
    "final": "https://www.sortiraparis.com/en/news/christmas-and-holidays",
    "http": 200,
-   "chars": 148358,
-   "dates": 268,
+   "chars": 147950,
+   "dates": 275,
    "structuredEvents": 0
   },
   "sortiraparis-exhibitions": {
@@ -287,20 +283,16 @@
    "critical": true,
    "final": "https://www.sortiraparis.com/en/what-to-visit-in-paris/exhibit-museum",
    "http": 200,
-   "chars": 150299,
-   "dates": 299,
+   "chars": 154624,
+   "dates": 282,
    "structuredEvents": 0
   },
   "comedie-francaise-calendar": {
    "url": "https://www.comedie-francaise.fr/calendrier-2026-2027",
-   "via": "browser",
-   "ok": true,
-   "failStreak": 0,
-   "final": "https://www.comedie-francaise.fr/calendrier-2026-2027",
-   "http": 200,
-   "chars": 31361,
-   "dates": 0,
-   "structuredEvents": 0
+   "via": "fetch",
+   "ok": null,
+   "failStreak": 1,
+   "error": "browser: page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.comedie-francaise.fr/calendrier-2026-2027\", waiting until \"domcontentloaded\"\n"
   },
   "chatelet-shows": {
    "url": "https://www.chatelet.com/en/season/26-27/all",

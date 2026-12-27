@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-21T06:10:14.957Z",
+ "fetched": "2026-12-27T10:23:38.720Z",
  "status": {
   "turismoroma-events": {
    "url": "https://www.turismoroma.it/en/romalive",
@@ -9,8 +9,8 @@
    "critical": true,
    "final": "https://www.turismoroma.it/en/romalive",
    "http": 200,
-   "chars": 25199,
-   "dates": 21,
+   "chars": 30444,
+   "dates": 27,
    "structuredEvents": 0
   },
   "romeing": {
@@ -20,7 +20,7 @@
    "failStreak": 0,
    "final": "https://www.romeing.it/category/events-in-rome/",
    "http": 200,
-   "chars": 44641,
+   "chars": 44608,
    "dates": 32,
    "structuredEvents": 0
   },
@@ -31,8 +31,8 @@
    "failStreak": 0,
    "final": "https://culture.roma.it/",
    "http": 200,
-   "chars": 7560,
-   "dates": 17,
+   "chars": 10753,
+   "dates": 24,
    "structuredEvents": 0
   },
   "opera-roma": {
@@ -43,7 +43,7 @@
    "critical": true,
    "final": "https://www.operaroma.it/en/",
    "http": 200,
-   "chars": 41324,
+   "chars": 40178,
    "dates": 17,
    "structuredEvents": 0
   },
@@ -55,7 +55,7 @@
    "critical": true,
    "final": "https://santacecilia.it/en/",
    "http": 200,
-   "chars": 29778,
+   "chars": 29952,
    "dates": 7,
    "structuredEvents": 0
   },
@@ -67,7 +67,7 @@
    "critical": true,
    "final": "https://www.auditorium.com/en/",
    "http": 200,
-   "chars": 9922,
+   "chars": 10394,
    "dates": 25,
    "structuredEvents": 0
   },
@@ -78,8 +78,8 @@
    "failStreak": 0,
    "final": "https://www.teatrodiroma.net/",
    "http": 200,
-   "chars": 13079,
-   "dates": 32,
+   "chars": 13417,
+   "dates": 37,
    "structuredEvents": 0
   },
   "filarmonica-romana": {
@@ -100,8 +100,8 @@
    "failStreak": 0,
    "final": "https://www.alexanderplatzjazz.com/",
    "http": 200,
-   "chars": 5111,
-   "dates": 14,
+   "chars": 5569,
+   "dates": 18,
    "structuredEvents": 0
   },
   "casa-del-jazz": {
@@ -111,7 +111,7 @@
    "failStreak": 0,
    "final": "https://www.casadeljazz.com/",
    "http": 200,
-   "chars": 7855,
+   "chars": 7751,
    "dates": 15,
    "structuredEvents": 0
   },
@@ -123,8 +123,8 @@
    "critical": true,
    "final": "https://www.museiincomuneroma.it/en/mostre_ed_eventi/mostre",
    "http": 200,
-   "chars": 37408,
-   "dates": 122,
+   "chars": 38454,
+   "dates": 126,
    "structuredEvents": 0
   },
   "scuderie": {
@@ -156,20 +156,16 @@
    "failStreak": 0,
    "final": "https://www.maxxi.art/en/",
    "http": 200,
-   "chars": 32873,
-   "dates": 149,
+   "chars": 30817,
+   "dates": 123,
    "structuredEvents": 0
   },
   "palazzo-esposizioni": {
    "url": "https://www.palazzoesposizioni.it/",
    "via": "fetch",
-   "ok": true,
-   "failStreak": 0,
-   "final": "https://www.palazzoesposizioniroma.it/",
-   "http": 200,
-   "chars": 22976,
-   "dates": 43,
-   "structuredEvents": 0
+   "ok": null,
+   "failStreak": 1,
+   "error": "fetch failed; browser: page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://www.palazzoesposizioni.it/\nCall log:\n  - navigating to \"https://www.palazzoesposizioni.it/\", waiting until \"domcontentloaded\"\n"
   },
   "chiostro-bramante": {
    "url": "https://www.chiostrodelbramante.it/",
@@ -178,20 +174,16 @@
    "failStreak": 0,
    "final": "https://www.chiostrodelbramante.it/",
    "http": 200,
-   "chars": 11263,
+   "chars": 11928,
    "dates": 2,
    "structuredEvents": 0
   },
   "barberini-corsini": {
    "url": "https://www.barberinicorsini.org/en/",
    "via": "fetch",
-   "ok": true,
-   "failStreak": 0,
-   "final": "https://barberinicorsini.org/en/",
-   "http": 200,
-   "chars": 7088,
-   "dates": 5,
-   "structuredEvents": 0
+   "ok": null,
+   "failStreak": 1,
+   "error": "fetch failed; browser: page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.barberinicorsini.org/en/\", waiting until \"domcontentloaded\"\n"
   },
   "galleria-borghese": {
    "url": "https://galleriaborghese.cultura.gov.it/en/",
@@ -200,7 +192,7 @@
    "failStreak": 0,
    "final": "https://galleriaborghese.cultura.gov.it/en/",
    "http": 200,
-   "chars": 13660,
+   "chars": 13648,
    "dates": 1,
    "structuredEvents": 0
   },
@@ -233,8 +225,8 @@
    "failStreak": 0,
    "final": "https://www.museiincomuneroma.it/en/mostre_ed_eventi/eventi",
    "http": 200,
-   "chars": 24306,
-   "dates": 57,
+   "chars": 26096,
+   "dates": 62,
    "structuredEvents": 0
   },
   "romeing-month": {
@@ -244,7 +236,7 @@
    "failStreak": 0,
    "final": "https://www.romeing.it/best-events-in-december-rome/",
    "http": 200,
-   "chars": 57528,
+   "chars": 57426,
    "dates": 65,
    "structuredEvents": 1
   },
@@ -255,7 +247,7 @@
    "failStreak": 0,
    "final": "https://www.romeing.it/exhibitions-in-rome/",
    "http": 200,
-   "chars": 45306,
+   "chars": 45274,
    "dates": 48,
    "structuredEvents": 0
   },
@@ -266,7 +258,7 @@
    "failStreak": 0,
    "final": "https://www.auditorium.com/it/festival/natale-auditorium-2026-2027/",
    "http": 200,
-   "chars": 4205,
+   "chars": 4320,
    "dates": 4,
    "structuredEvents": 0
   },
@@ -277,7 +269,7 @@
    "failStreak": 0,
    "final": "https://www.vatican.va/content/vatican/en.html",
    "http": 200,
-   "chars": 33504,
+   "chars": 33389,
    "dates": 3,
    "structuredEvents": 0
   },
@@ -288,8 +280,8 @@
    "failStreak": 0,
    "final": "https://www.romeing.it/best-events-in-january-rome/",
    "http": 200,
-   "chars": 52121,
-   "dates": 52,
+   "chars": 53277,
+   "dates": 57,
    "structuredEvents": 1
   },
   "romeing-concerts-january": {
@@ -299,7 +291,7 @@
    "failStreak": 0,
    "final": "https://www.romeing.it/rome-live-music-concerts-in-january/",
    "http": 200,
-   "chars": 42500,
+   "chars": 42398,
    "dates": 24,
    "structuredEvents": 1
   }

@@ -1,45 +1,113 @@
 {
- "generated": "2026-12-21T06:11:11.998Z",
+ "generated": "2026-12-27T10:25:24.335Z",
  "cities": {
   "berlin": {
-   "fetched": "2026-12-21T06:11:04.142Z",
+   "fetched": "2026-12-27T10:23:35.529Z",
    "sources": 43,
-   "ok": 43,
+   "ok": 42,
    "criticalFailing": [],
    "repeatedFailing": [],
-   "failing": []
+   "failing": [
+    {
+     "source": "exberliner",
+     "url": "https://www.the-berliner.com/events/whats-on-this-week-daily-tips-berlin/",
+     "failStreak": 1,
+     "critical": false,
+     "why": "HTTP 200, 73 chars, 0 dates"
+    }
+   ]
   },
   "london": {
-   "fetched": "2026-12-21T06:10:33.085Z",
+   "fetched": "2026-12-27T10:22:51.071Z",
    "sources": 36,
-   "ok": 36,
+   "ok": 35,
    "criticalFailing": [],
    "repeatedFailing": [],
-   "failing": []
+   "failing": [
+    {
+     "source": "reg-columbia-road",
+     "url": "https://www.columbiaroad.info/",
+     "failStreak": 1,
+     "critical": false,
+     "why": "HTTP 200, 73 chars, 0 dates"
+    }
+   ]
   },
   "paris": {
-   "fetched": "2026-12-21T06:10:18.824Z",
+   "fetched": "2026-12-27T10:24:11.648Z",
    "sources": 28,
-   "ok": 28,
+   "ok": 26,
    "criticalFailing": [],
    "repeatedFailing": [],
-   "failing": []
+   "failing": [
+    {
+     "source": "palais-de-tokyo",
+     "url": "https://palaisdetokyo.com/en/",
+     "failStreak": 1,
+     "critical": false,
+     "why": "fetch failed; browser: page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://palaisdetokyo.com/en/\", waiting until \"domcontentloaded\"\n"
+    },
+    {
+     "source": "comedie-francaise-calendar",
+     "url": "https://www.comedie-francaise.fr/calendrier-2026-2027",
+     "failStreak": 1,
+     "critical": false,
+     "why": "browser: page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.comedie-francaise.fr/calendrier-2026-2027\", waiting until \"domcontentloaded\"\n"
+    }
+   ]
   },
   "rome": {
-   "fetched": "2026-12-21T06:10:14.957Z",
+   "fetched": "2026-12-27T10:23:38.720Z",
    "sources": 27,
-   "ok": 27,
+   "ok": 25,
    "criticalFailing": [],
    "repeatedFailing": [],
-   "failing": []
+   "failing": [
+    {
+     "source": "palazzo-esposizioni",
+     "url": "https://www.palazzoesposizioni.it/",
+     "failStreak": 1,
+     "critical": false,
+     "why": "fetch failed; browser: page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://www.palazzoesposizioni.it/\nCall log:\n  - navigating to \"https://www.palazzoesposizioni.it/\", waiting until \"domcontentloaded\"\n"
+    },
+    {
+     "source": "barberini-corsini",
+     "url": "https://www.barberinicorsini.org/en/",
+     "failStreak": 1,
+     "critical": false,
+     "why": "fetch failed; browser: page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.barberinicorsini.org/en/\", waiting until \"domcontentloaded\"\n"
+    }
+   ]
   },
   "vienna": {
-   "fetched": "2026-12-21T06:11:11.952Z",
+   "fetched": "2026-12-27T10:25:24.301Z",
    "sources": 63,
-   "ok": 63,
+   "ok": 60,
    "criticalFailing": [],
    "repeatedFailing": [],
-   "failing": []
+   "failing": [
+    {
+     "source": "theater-an-der-wien",
+     "url": "https://www.theater-wien.at/en/calendar",
+     "failStreak": 1,
+     "critical": false,
+     "why": "fetch failed; browser: page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.theater-wien.at/en/calendar\", waiting until \"domcontentloaded\"\n"
+    },
+    {
+     "source": "belvedere",
+     "url": "https://www.belvedere.at/en/exhibitions",
+     "failStreak": 1,
+     "critical": false,
+     "why": "HTTP 403, 454 chars, 0 dates"
+    },
+    {
+     "source": "reg-muth-friday",
+     "url": "https://muth.at/programm/friday-afternoon-2026-11-13/",
+     "failStreak": 1,
+     "critical": false,
+     "why": "fetch failed; browser: page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://muth.at/programm/friday-afternoon-2026-11-13/\", waiting until \"domcontentloaded\"\n"
+    }
+   ]
   }
  }
 }

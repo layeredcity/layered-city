@@ -29,55 +29,6 @@
   "@type": "Event",
   "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
   "eventStatus": "https://schema.org/EventScheduled",
-  "name": "No Mess ! The James Brown Tribute",
-  "startDate": "2026-12-26T20:30:00+01:00",
-  "endDate": "2026-12-26T23:30:00+01:00",
-  "doorTime": "2026-12-26T19:30:00+01:00",
-  "url": "https://www.newmorning.com/20261226-7812-no-mess-the-james-brown-tribute.html",
-  "location": {
-   "@type": "Place",
-   "name": "New Morning",
-   "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "7-9, Rue des Petites Ecuries",
-    "postalCode": "75010",
-    "addressCountry": "FR",
-    "addressLocality": "Paris"
-   },
-   "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 48.87306825765204,
-    "longitude": 2.3533229065468597
-   }
-  },
-  "offers": {
-   "@type": "Offer",
-   "url": "https://www.newmorning.com/20261226-7812-no-mess-the-james-brown-tribute.html",
-   "category": "primary",
-   "price": "21.00",
-   "priceCurrency": "EUR",
-   "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-21T00:02:46+01:00"
-  },
-  "performer": [
-   {
-    "@type": "MusicGroup",
-    "name": "No Mess ! The James Brown Tribute"
-   }
-  ],
-  "organizer": {
-   "@type": "Organization",
-   "name": "New Morning",
-   "url": "https://www.newmorning.com/"
-  },
-  "description": "No Mess ! The James Brown Tribute : À l'occasion du 20ème anniversaire de la disparition de JAMES BROWN, parti le 25 décembre 2006, le New Morning prend les couleurs de l'Apollo Theater d'Harlem avec un tribute explosif à Mr Dynamite par Driss Farrio & the Soulbrothaz ! Un hommage qui célébrera toute la musique du Godfather of Soul, ou s'enchaîneront aussi à une cadence infernale les hits des JB's et de ses Funky People (Fred Wesley, Maceo Parker, Pee Wee Ellis, Lyn Collins, Marva Whitney, Martha High).",
-  "image": "https://www.newmorning.com/photos/evenements/formations/800/8520.jpg"
- },
- {
-  "@context": "https://schema.org",
-  "@type": "Event",
-  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-  "eventStatus": "https://schema.org/EventScheduled",
   "name": "Le Grand Réveillon du Nouvel An",
   "startDate": "2026-12-31T21:00:00+01:00",
   "endDate": "2026-12-31T23:30:00+01:00",
@@ -106,7 +57,7 @@
    "price": "0.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-21T00:02:46+01:00"
+   "validFrom": "2026-12-27T00:00:11+01:00"
   },
   "performer": [
    {
@@ -155,7 +106,7 @@
    "price": "27.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-21T00:02:46+01:00"
+   "validFrom": "2026-12-27T00:00:11+01:00"
   },
   "performer": [
    {
@@ -204,7 +155,7 @@
    "price": "0.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-21T00:02:46+01:00"
+   "validFrom": "2026-12-27T00:00:11+01:00"
   },
   "performer": [
    {
@@ -253,7 +204,7 @@
    "price": "20.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-21T00:02:46+01:00"
+   "validFrom": "2026-12-27T00:00:11+01:00"
   },
   "performer": [
    {
@@ -306,7 +257,7 @@
    "price": "21.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-21T00:02:46+01:00"
+   "validFrom": "2026-12-27T00:00:11+01:00"
   },
   "performer": [
    {
@@ -355,7 +306,7 @@
    "price": "0.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-21T00:02:46+01:00"
+   "validFrom": "2026-12-27T00:00:11+01:00"
   },
   "performer": [
    {
@@ -404,7 +355,7 @@
    "price": "0.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-21T00:02:46+01:00"
+   "validFrom": "2026-12-27T00:00:11+01:00"
   },
   "performer": [
    {
@@ -453,7 +404,7 @@
    "price": "0.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-21T00:02:46+01:00"
+   "validFrom": "2026-12-27T00:00:11+01:00"
   },
   "performer": [
    {
@@ -502,7 +453,7 @@
    "price": "20.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-21T00:02:46+01:00"
+   "validFrom": "2026-12-27T00:00:11+01:00"
   },
   "performer": [
    {
@@ -551,7 +502,7 @@
    "price": "0.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-21T00:02:46+01:00"
+   "validFrom": "2026-12-27T00:00:11+01:00"
   },
   "performer": [
    {
@@ -600,7 +551,7 @@
    "price": "24.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-21T00:02:46+01:00"
+   "validFrom": "2026-12-27T00:00:11+01:00"
   },
   "performer": [
    {
@@ -649,7 +600,7 @@
    "price": "0.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-21T00:02:46+01:00"
+   "validFrom": "2026-12-27T00:00:11+01:00"
   },
   "performer": [
    {
@@ -698,7 +649,7 @@
    "price": "20.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-21T00:02:46+01:00"
+   "validFrom": "2026-12-27T00:00:11+01:00"
   },
   "performer": [
    {
@@ -747,7 +698,7 @@
    "price": "27.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-21T00:02:46+01:00"
+   "validFrom": "2026-12-27T00:00:11+01:00"
   },
   "performer": [
    {
@@ -796,7 +747,7 @@
    "price": "25.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-21T00:02:46+01:00"
+   "validFrom": "2026-12-27T00:00:11+01:00"
   },
   "performer": [
    {
@@ -845,7 +796,7 @@
    "price": "30.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-21T00:02:46+01:00"
+   "validFrom": "2026-12-27T00:00:11+01:00"
   },
   "performer": [
    {
@@ -894,7 +845,7 @@
    "price": "26.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-21T00:02:46+01:00"
+   "validFrom": "2026-12-27T00:00:11+01:00"
   },
   "performer": [
    {
@@ -943,7 +894,7 @@
    "price": "23.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-21T00:02:46+01:00"
+   "validFrom": "2026-12-27T00:00:11+01:00"
   },
   "performer": [
    {
@@ -992,7 +943,7 @@
    "price": "27.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-21T00:02:46+01:00"
+   "validFrom": "2026-12-27T00:00:11+01:00"
   },
   "performer": [
    {
@@ -1041,7 +992,7 @@
    "price": "27.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-21T00:02:46+01:00"
+   "validFrom": "2026-12-27T00:00:11+01:00"
   },
   "performer": [
    {
@@ -1056,6 +1007,55 @@
   },
   "description": "Oded Tzur Quartet : Ce septième disque installe Oded Tzur encore un peu plus au-dessus de la mêlée, et place sa musique sur orbite. Tant d'années de pratique nourries d'influences multiples et à ce point maîtrisées font désormais de ce grand musicien une influence à son tour, d'un nouveau genre, ce qui doit être à peu près aussi rare que l'apparition d'une étoile hypervéloce dans le nôtre, d'univers.",
   "image": "https://www.newmorning.com/photos/evenements/formations/800/8733.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "Tom Browne",
+  "startDate": "2027-02-17T20:30:00+01:00",
+  "endDate": "2027-02-17T23:30:00+01:00",
+  "doorTime": "2027-02-17T19:30:00+01:00",
+  "url": "https://www.newmorning.com/20270217-8075-tom-browne.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270217-8075-tom-browne.html",
+   "category": "primary",
+   "price": "27.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-27T00:00:11+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "Tom Browne"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "Tom Browne : Le trompettiste Tom Browne est un monument du jazz funk, figure de proue du mythique label GRP dans les années 70/80, qui nous fait l'honneur d'une rare apparition en France. L'occasion de fêter ses 50 ans de carrière au son d'un répertoire qui n'a pas perdu un groove et notamment son tube intemporel et interplanétaire Funkin' For Jamaica\". Pour l'occasion, Tom Browne sera exceptionnellement accompagné de la meilleure formation jazz funk hexagonale, Aldorande !",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8787.jpg"
  },
  {
   "@context": "https://schema.org",
@@ -1090,7 +1090,7 @@
    "price": "24.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-21T00:02:46+01:00"
+   "validFrom": "2026-12-27T00:00:11+01:00"
   },
   "performer": [
    {
@@ -1139,7 +1139,7 @@
    "price": "0.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-21T00:02:46+01:00"
+   "validFrom": "2026-12-27T00:00:11+01:00"
   },
   "performer": [
    {
@@ -1188,7 +1188,7 @@
    "price": "30.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-21T00:02:46+01:00"
+   "validFrom": "2026-12-27T00:00:11+01:00"
   },
   "performer": [
    {
@@ -1237,7 +1237,7 @@
    "price": "0.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-21T00:02:46+01:00"
+   "validFrom": "2026-12-27T00:00:11+01:00"
   },
   "performer": [
    {
@@ -1286,7 +1286,7 @@
    "price": "29.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-21T00:02:46+01:00"
+   "validFrom": "2026-12-27T00:00:11+01:00"
   },
   "performer": [
    {
@@ -1335,7 +1335,7 @@
    "price": "30.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-21T00:02:46+01:00"
+   "validFrom": "2026-12-27T00:00:11+01:00"
   },
   "performer": [
    {
@@ -1384,7 +1384,7 @@
    "price": "0.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-21T00:02:46+01:00"
+   "validFrom": "2026-12-27T00:00:11+01:00"
   },
   "performer": [
    {
@@ -1433,7 +1433,7 @@
    "price": "21.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-21T00:02:46+01:00"
+   "validFrom": "2026-12-27T00:00:11+01:00"
   },
   "performer": [
    {
@@ -1486,7 +1486,7 @@
    "price": "0.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-21T00:02:46+01:00"
+   "validFrom": "2026-12-27T00:00:11+01:00"
   },
   "performer": [
    {
@@ -1535,7 +1535,7 @@
    "price": "27.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-21T00:02:46+01:00"
+   "validFrom": "2026-12-27T00:00:11+01:00"
   },
   "performer": [
    {
@@ -1584,7 +1584,7 @@
    "price": "21.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-21T00:02:46+01:00"
+   "validFrom": "2026-12-27T00:00:11+01:00"
   },
   "performer": [
    {
@@ -1725,7 +1725,7 @@
    "price": "22.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-21T00:02:46+01:00"
+   "validFrom": "2026-12-27T00:00:11+01:00"
   },
   "performer": [
    {
@@ -1774,7 +1774,7 @@
    "price": "28.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-21T00:02:46+01:00"
+   "validFrom": "2026-12-27T00:00:11+01:00"
   },
   "performer": [
    {
@@ -1823,7 +1823,7 @@
    "price": "28.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-21T00:02:46+01:00"
+   "validFrom": "2026-12-27T00:00:11+01:00"
   },
   "performer": [
    {
@@ -1872,7 +1872,7 @@
    "price": "27.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-21T00:02:46+01:00"
+   "validFrom": "2026-12-27T00:00:11+01:00"
   },
   "performer": [
    {
@@ -1921,7 +1921,7 @@
    "price": "33.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-21T00:02:46+01:00"
+   "validFrom": "2026-12-27T00:00:11+01:00"
   },
   "performer": [
    {
@@ -1970,7 +1970,7 @@
    "price": "33.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-21T00:02:46+01:00"
+   "validFrom": "2026-12-27T00:00:11+01:00"
   },
   "performer": [
    {
@@ -2019,7 +2019,7 @@
    "price": "0.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-21T00:02:46+01:00"
+   "validFrom": "2026-12-27T00:00:11+01:00"
   },
   "performer": [
    {
@@ -2068,7 +2068,7 @@
    "price": "0.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-21T00:02:46+01:00"
+   "validFrom": "2026-12-27T00:00:11+01:00"
   },
   "performer": [
    {
@@ -2117,7 +2117,7 @@
    "price": "29.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-21T00:02:46+01:00"
+   "validFrom": "2026-12-27T00:00:11+01:00"
   },
   "performer": [
    {
@@ -2166,7 +2166,7 @@
    "price": "30.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-21T00:02:46+01:00"
+   "validFrom": "2026-12-27T00:00:11+01:00"
   },
   "performer": [
    {
@@ -2215,7 +2215,7 @@
    "price": "29.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-21T00:02:46+01:00"
+   "validFrom": "2026-12-27T00:00:11+01:00"
   },
   "performer": [
    {
@@ -2264,7 +2264,7 @@
    "price": "23.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-21T00:02:46+01:00"
+   "validFrom": "2026-12-27T00:00:11+01:00"
   },
   "performer": [
    {
@@ -2313,7 +2313,7 @@
    "price": "24.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-21T00:02:46+01:00"
+   "validFrom": "2026-12-27T00:00:11+01:00"
   },
   "performer": [
    {
@@ -2328,6 +2328,55 @@
   },
   "description": "Eddie 9V : Des bars d'Atlanta aux scènes de festivals du monde entier, Eddie 9V s'est forgé une réputation comme l'une des voix les plus électrisantes du rock sudiste, du blues et de la soul modernes. Son jeu de guitare brut, sa voix puissante et ses compositions intemporelles puisent leur inspiration auprès de légendes telles que Howlin' Wolf, Al Green, Freddie King et The Allman Brothers, tout en façonnant un son qui lui est résolument propre.",
   "image": "https://www.newmorning.com/photos/evenements/formations/800/8523.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "Arshid Azarine Trio",
+  "startDate": "2027-04-01T20:30:00+02:00",
+  "endDate": "2027-04-01T23:30:00+02:00",
+  "doorTime": "2027-04-01T19:30:00+02:00",
+  "url": "https://www.newmorning.com/20270401-8076-arshid-azarine-trio.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270401-8076-arshid-azarine-trio.html",
+   "category": "primary",
+   "price": "32.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-27T00:00:11+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "Arshid Azarine Trio"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "Arshid Azarine Trio : A l'occasion de Norouz, le Nouvel An persan, Arshid Azarine invite le public du New Morning à fêter le printemps en musique. Au rendez-vous : improvisations, grooves puissants et mélodies chargées d'émotion, dans un esprit de liberté et de dialogue entre humains venus d'horizons différentes.",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8788.jpg"
  },
  {
   "@context": "https://schema.org",
@@ -2362,7 +2411,7 @@
    "price": "29.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-21T00:02:46+01:00"
+   "validFrom": "2026-12-27T00:00:11+01:00"
   },
   "performer": [
    {
@@ -2411,7 +2460,7 @@
    "price": "29.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-21T00:02:46+01:00"
+   "validFrom": "2026-12-27T00:00:11+01:00"
   },
   "performer": [
    {
@@ -2460,7 +2509,7 @@
    "price": "0.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-21T00:02:46+01:00"
+   "validFrom": "2026-12-27T00:00:11+01:00"
   },
   "performer": [
    {
@@ -2475,6 +2524,55 @@
   },
   "description": "Aaron Parks : Après une soirée avec un énorme succès en mai 2026, Aaron Parks et son trio reviennent pour une soirée à ne pas louper !",
   "image": "https://www.newmorning.com/photos/evenements/formations/800/8494.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "Dora Morelenbaum",
+  "startDate": "2027-04-08T20:30:00+02:00",
+  "endDate": "2027-04-08T23:30:00+02:00",
+  "doorTime": "2027-04-08T19:30:00+02:00",
+  "url": "https://www.newmorning.com/20270408-8078-dora-morelenbaum.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270408-8078-dora-morelenbaum.html",
+   "category": "primary",
+   "price": "25.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-27T00:00:11+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "Dora Morelenbaum"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "Dora Morelenbaum : La chanteuse et compositrice Dora Morenlenbaum est une voix étonnante de l'excitante nouvelle vague brésilienne. Elle fait partie du jeune quartet Bala Desejo, de Rio de Janeiro, déjà lauréat d'un Latin Grammy Award. Un flamboiement qui ouvre la porte brésilienne à un tout nouveau public loin de ses frontières, dans la lignée de Gal Costa et Maria Bethânia, figures emblématiques des musiques populaires brésiliennes.",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8790.jpg"
  },
  {
   "@context": "https://schema.org",
@@ -2509,7 +2607,7 @@
    "price": "28.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-21T00:02:46+01:00"
+   "validFrom": "2026-12-27T00:00:11+01:00"
   },
   "performer": [
    {
@@ -2558,7 +2656,7 @@
    "price": "0.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-21T00:02:46+01:00"
+   "validFrom": "2026-12-27T00:00:11+01:00"
   },
   "performer": [
    {
@@ -2607,7 +2705,7 @@
    "price": "27.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-21T00:02:46+01:00"
+   "validFrom": "2026-12-27T00:00:11+01:00"
   },
   "performer": [
    {
@@ -2656,7 +2754,7 @@
    "price": "33.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-21T00:02:46+01:00"
+   "validFrom": "2026-12-27T00:00:11+01:00"
   },
   "performer": [
    {
@@ -2705,7 +2803,7 @@
    "price": "27.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-21T00:02:46+01:00"
+   "validFrom": "2026-12-27T00:00:11+01:00"
   },
   "performer": [
    {
@@ -2754,7 +2852,7 @@
    "price": "26.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-21T00:02:46+01:00"
+   "validFrom": "2026-12-27T00:00:11+01:00"
   },
   "performer": [
    {
@@ -2803,7 +2901,7 @@
    "price": "32.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-21T00:02:46+01:00"
+   "validFrom": "2026-12-27T00:00:11+01:00"
   },
   "performer": [
    {
@@ -2852,7 +2950,7 @@
    "price": "0.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-21T00:02:46+01:00"
+   "validFrom": "2026-12-27T00:00:11+01:00"
   },
   "performer": [
    {
@@ -2901,7 +2999,7 @@
    "price": "0.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-21T00:02:46+01:00"
+   "validFrom": "2026-12-27T00:00:11+01:00"
   },
   "performer": [
    {
@@ -2916,6 +3014,55 @@
   },
   "description": "Cigarillos En El Shtruddle : A l'occasion de leur 21ème et 22ème concerts au New Morning, les Cigarillos en el Shtruddle reviennent pour pour non pas 1 mais 2 soirées JewSalsa déjantées, ou le Klezmer, la Salsa, le Gospel et la Rumba repenseront follement les traditions de Pessa'h !",
   "image": "https://www.newmorning.com/photos/evenements/formations/800/8773.jpg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "name": "Nik Bärtsch",
+  "startDate": "2027-04-27T20:30:00+02:00",
+  "endDate": "2027-04-27T23:30:00+02:00",
+  "doorTime": "2027-04-27T19:30:00+02:00",
+  "url": "https://www.newmorning.com/20270427-8077-nik-bartsch.html",
+  "location": {
+   "@type": "Place",
+   "name": "New Morning",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7-9, Rue des Petites Ecuries",
+    "postalCode": "75010",
+    "addressCountry": "FR",
+    "addressLocality": "Paris"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.87306825765204,
+    "longitude": 2.3533229065468597
+   }
+  },
+  "offers": {
+   "@type": "Offer",
+   "url": "https://www.newmorning.com/20270427-8077-nik-bartsch.html",
+   "category": "primary",
+   "price": "26.00",
+   "priceCurrency": "EUR",
+   "availability": "https://schema.org/InStock",
+   "validFrom": "2026-12-27T00:00:11+01:00"
+  },
+  "performer": [
+   {
+    "@type": "MusicGroup",
+    "name": "Nik Bärtsch"
+   }
+  ],
+  "organizer": {
+   "@type": "Organization",
+   "name": "New Morning",
+   "url": "https://www.newmorning.com/"
+  },
+  "description": "Nik Bärtsch : Révélé par le prestigieux label ECM, le pianiste suisse Nik Bärtsch est l'une des personnalités les plus singulières à avoir émergé sur la scène jazz des deux dernières décennies et l'un des musiciens les plus créatifs de jazz actuel.",
+  "image": "https://www.newmorning.com/photos/evenements/formations/800/8789.jpg"
  },
  {
   "@context": "https://schema.org",
@@ -2950,7 +3097,7 @@
    "price": "31.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-21T00:02:46+01:00"
+   "validFrom": "2026-12-27T00:00:11+01:00"
   },
   "performer": [
    {
@@ -2999,7 +3146,7 @@
    "price": "34.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-21T00:02:46+01:00"
+   "validFrom": "2026-12-27T00:00:11+01:00"
   },
   "performer": [
    {
@@ -3048,7 +3195,7 @@
    "price": "0.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-21T00:02:46+01:00"
+   "validFrom": "2026-12-27T00:00:11+01:00"
   },
   "performer": [
    {
@@ -3097,7 +3244,7 @@
    "price": "32.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-21T00:02:46+01:00"
+   "validFrom": "2026-12-27T00:00:11+01:00"
   },
   "performer": [
    {
@@ -3146,7 +3293,7 @@
    "price": "33.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-21T00:02:46+01:00"
+   "validFrom": "2026-12-27T00:00:11+01:00"
   },
   "performer": [
    {
@@ -3195,7 +3342,7 @@
    "price": "33.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-21T00:02:46+01:00"
+   "validFrom": "2026-12-27T00:00:11+01:00"
   },
   "performer": [
    {
@@ -3244,7 +3391,7 @@
    "price": "0.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-21T00:02:46+01:00"
+   "validFrom": "2026-12-27T00:00:11+01:00"
   },
   "performer": [
    {
@@ -3293,7 +3440,7 @@
    "price": "24.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-21T00:02:46+01:00"
+   "validFrom": "2026-12-27T00:00:11+01:00"
   },
   "performer": [
    {
@@ -3342,7 +3489,7 @@
    "price": "26.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-21T00:02:46+01:00"
+   "validFrom": "2026-12-27T00:00:11+01:00"
   },
   "performer": [
    {
@@ -3391,7 +3538,7 @@
    "price": "34.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-21T00:02:46+01:00"
+   "validFrom": "2026-12-27T00:00:11+01:00"
   },
   "performer": [
    {
@@ -3440,7 +3587,7 @@
    "price": "28.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-21T00:02:46+01:00"
+   "validFrom": "2026-12-27T00:00:11+01:00"
   },
   "performer": [
    {
@@ -3489,7 +3636,7 @@
    "price": "24.00",
    "priceCurrency": "EUR",
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-21T00:02:46+01:00"
+   "validFrom": "2026-12-27T00:00:11+01:00"
   },
   "performer": [
    {

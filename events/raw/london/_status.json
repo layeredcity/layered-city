@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-21T06:10:33.085Z",
+ "fetched": "2026-12-27T10:22:51.071Z",
  "status": {
   "timeout-weekend": {
    "url": "https://www.timeout.com/london/things-to-do-in-london-this-weekend",
@@ -9,8 +9,8 @@
    "critical": true,
    "final": "https://www.timeout.com/london/things-to-do-in-london-this-weekend",
    "http": 200,
-   "chars": 45121,
-   "dates": 18,
+   "chars": 38285,
+   "dates": 11,
    "structuredEvents": 0
   },
   "timeout-christmas": {
@@ -20,7 +20,7 @@
    "failStreak": 0,
    "final": "https://www.timeout.com/london/christmas",
    "http": 200,
-   "chars": 19833,
+   "chars": 19905,
    "dates": 6,
    "structuredEvents": 0
   },
@@ -32,7 +32,7 @@
    "critical": true,
    "final": "https://www.rbo.org.uk/tickets-and-events",
    "http": 200,
-   "chars": 3848,
+   "chars": 3814,
    "dates": 18,
    "structuredEvents": 0
   },
@@ -43,8 +43,8 @@
    "failStreak": 0,
    "final": "https://www.eno.org/whats-on/",
    "http": 200,
-   "chars": 6858,
-   "dates": 29,
+   "chars": 7582,
+   "dates": 32,
    "structuredEvents": 0
   },
   "barbican": {
@@ -55,7 +55,7 @@
    "critical": true,
    "final": "https://www.barbican.org.uk/whats-on",
    "http": 200,
-   "chars": 21695,
+   "chars": 21379,
    "dates": 3,
    "structuredEvents": 0
   },
@@ -66,8 +66,8 @@
    "failStreak": 0,
    "final": "https://www.wigmore-hall.org.uk/whats-on",
    "http": 200,
-   "chars": 6450,
-   "dates": 9,
+   "chars": 6211,
+   "dates": 7,
    "structuredEvents": 0
   },
   "st-martins": {
@@ -77,8 +77,8 @@
    "failStreak": 0,
    "final": "https://www.stmartin-in-the-fields.org/whats-on/",
    "http": 200,
-   "chars": 83167,
-   "dates": 131,
+   "chars": 80751,
+   "dates": 127,
    "structuredEvents": 0
   },
   "national-theatre": {
@@ -100,7 +100,7 @@
    "failStreak": 0,
    "final": "https://www.shakespearesglobe.com/whats-on/",
    "http": 200,
-   "chars": 22375,
+   "chars": 22374,
    "dates": 62,
    "structuredEvents": 0
   },
@@ -122,8 +122,8 @@
    "failStreak": 0,
    "final": "https://almeida.co.uk/whats-on/",
    "http": 200,
-   "chars": 5665,
-   "dates": 15,
+   "chars": 5544,
+   "dates": 14,
    "structuredEvents": 0
   },
   "royal-court": {
@@ -144,7 +144,7 @@
    "failStreak": 0,
    "final": "https://www.sadlerswells.com/whats-on/",
    "http": 200,
-   "chars": 14766,
+   "chars": 14874,
    "dates": 29,
    "structuredEvents": 0
   },
@@ -155,7 +155,7 @@
    "failStreak": 0,
    "final": "https://www.pizzaexpresslive.com/whats-on",
    "http": 200,
-   "chars": 16340,
+   "chars": 16333,
    "dates": 30,
    "structuredEvents": 0
   },
@@ -167,8 +167,8 @@
    "critical": true,
    "final": "https://www.tate.org.uk/whats-on",
    "http": 200,
-   "chars": 23724,
-   "dates": 54,
+   "chars": 23848,
+   "dates": 59,
    "structuredEvents": 0
   },
   "national-gallery": {
@@ -190,8 +190,8 @@
    "failStreak": 0,
    "final": "https://www.vam.ac.uk/whatson",
    "http": 200,
-   "chars": 16660,
-   "dates": 60,
+   "chars": 17390,
+   "dates": 65,
    "structuredEvents": 0
   },
   "design-museum": {
@@ -201,8 +201,8 @@
    "failStreak": 0,
    "final": "https://designmuseum.org/exhibitions-and-displays",
    "http": 200,
-   "chars": 8749,
-   "dates": 6,
+   "chars": 8746,
+   "dates": 5,
    "structuredEvents": 0
   },
   "british-library": {
@@ -223,7 +223,7 @@
    "failStreak": 0,
    "final": "https://www.rigb.org/whats-on",
    "http": 200,
-   "chars": 8127,
+   "chars": 8445,
    "dates": 13,
    "structuredEvents": 0
   },
@@ -234,19 +234,19 @@
    "failStreak": 0,
    "final": "https://hydeparkwinterwonderland.com/",
    "http": 200,
-   "chars": 41465,
+   "chars": 41093,
    "dates": 18,
    "structuredEvents": 0
   },
   "reg-columbia-road": {
    "url": "https://www.columbiaroad.info/",
    "via": "fetch",
-   "ok": true,
-   "failStreak": 0,
-   "final": "https://columbiaroad.info/",
+   "ok": false,
+   "failStreak": 1,
+   "final": "https://www.columbiaroad.info/",
    "http": 200,
-   "chars": 6920,
-   "dates": 3,
+   "chars": 73,
+   "dates": 0,
    "structuredEvents": 0
   },
   "reg-portobello": {
@@ -278,8 +278,8 @@
    "failStreak": 0,
    "final": "https://www.westminster-abbey.org/worship-and-music/services-and-times/choral-services",
    "http": 200,
-   "chars": 40545,
-   "dates": 5,
+   "chars": 38991,
+   "dates": 6,
    "structuredEvents": 0
   },
   "reg-st-pauls-services": {
@@ -300,8 +300,8 @@
    "failStreak": 0,
    "final": "https://www.timeout.com/london/shopping/christmas-markets-and-fairs-in-london",
    "http": 200,
-   "chars": 26296,
-   "dates": 31,
+   "chars": 24949,
+   "dates": 28,
    "structuredEvents": 0
   },
   "timeout-carols": {
@@ -311,8 +311,8 @@
    "failStreak": 0,
    "final": "https://www.timeout.com/london/opera-classical/christmas-carol-concerts-in-london-choral",
    "http": 200,
-   "chars": 20831,
-   "dates": 14,
+   "chars": 16204,
+   "dates": 4,
    "structuredEvents": 0
   },
   "timeout-new-year": {
@@ -333,8 +333,8 @@
    "failStreak": 0,
    "final": "https://www.westminster-abbey.org/worship-and-music/services-and-times/advent-and-christmas",
    "http": 200,
-   "chars": 41414,
-   "dates": 9,
+   "chars": 39536,
+   "dates": 3,
    "structuredEvents": 0
   },
   "rbo-2": {
@@ -344,8 +344,8 @@
    "failStreak": 0,
    "final": "https://www.rbo.org.uk/tickets-and-events?page=2",
    "http": 200,
-   "chars": 3915,
-   "dates": 19,
+   "chars": 3835,
+   "dates": 18,
    "structuredEvents": 0
   },
   "rbo-3": {
@@ -355,7 +355,7 @@
    "failStreak": 0,
    "final": "https://www.rbo.org.uk/tickets-and-events?page=3",
    "http": 200,
-   "chars": 3954,
+   "chars": 4038,
    "dates": 17,
    "structuredEvents": 0
   },
@@ -366,7 +366,7 @@
    "failStreak": 0,
    "final": "https://www.barbican.org.uk/whats-on/classical-music",
    "http": 200,
-   "chars": 18562,
+   "chars": 18946,
    "dates": 16,
    "structuredEvents": 0
   },

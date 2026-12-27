@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-21T06:11:11.952Z",
+ "fetched": "2026-12-27T10:25:24.301Z",
  "status": {
   "wieninfo-now": {
    "url": "https://www.wien.info/en/now-on",
@@ -8,7 +8,7 @@
    "failStreak": 0,
    "final": "https://www.wien.info/en/now-on",
    "http": 200,
-   "chars": 15287,
+   "chars": 14834,
    "dates": 6,
    "structuredEvents": 0
   },
@@ -19,7 +19,7 @@
    "failStreak": 0,
    "final": "https://www.wien.info/en/now-on/event-search",
    "http": 200,
-   "chars": 11109,
+   "chars": 10994,
    "dates": 4,
    "structuredEvents": 0
   },
@@ -30,8 +30,8 @@
    "failStreak": 0,
    "final": "https://www.wiener-staatsoper.at/en/calendar/2026/december/",
    "http": 200,
-   "chars": 90298,
-   "dates": 217,
+   "chars": 91163,
+   "dates": 225,
    "structuredEvents": 0
   },
   "volksoper": {
@@ -41,20 +41,16 @@
    "failStreak": 0,
    "final": "https://www.volksoper.at/spielplan/",
    "http": 200,
-   "chars": 9826,
-   "dates": 27,
+   "chars": 6850,
+   "dates": 14,
    "structuredEvents": 0
   },
   "theater-an-der-wien": {
    "url": "https://www.theater-wien.at/en/calendar",
    "via": "fetch",
-   "ok": true,
-   "failStreak": 0,
-   "final": "https://www.theater-wien.at/en/calendar",
-   "http": 200,
-   "chars": 32788,
-   "dates": 266,
-   "structuredEvents": 0
+   "ok": null,
+   "failStreak": 1,
+   "error": "fetch failed; browser: page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.theater-wien.at/en/calendar\", waiting until \"domcontentloaded\"\n"
   },
   "musikverein": {
    "url": "https://spielplan.musikverein.at/spielplan?month=2026-12",
@@ -64,8 +60,8 @@
    "critical": true,
    "final": "https://spielplan.musikverein.at/spielplan?month=2026-12",
    "http": 200,
-   "chars": 8466,
-   "dates": 42,
+   "chars": 4860,
+   "dates": 27,
    "structuredEvents": 0
   },
   "konzerthaus": {
@@ -76,8 +72,8 @@
    "critical": true,
    "final": "https://konzerthaus.at/en/program-and-tickets",
    "http": 200,
-   "chars": 5077,
-   "dates": 11,
+   "chars": 5492,
+   "dates": 12,
    "structuredEvents": 0
   },
   "burgtheater": {
@@ -87,8 +83,8 @@
    "failStreak": 0,
    "final": "https://www.burgtheater.at/spielplan",
    "http": 200,
-   "chars": 14089,
-   "dates": 73,
+   "chars": 8876,
+   "dates": 33,
    "structuredEvents": 0
   },
   "viennale": {
@@ -131,8 +127,8 @@
    "failStreak": 0,
    "final": "https://www.filmmuseum.at/en",
    "http": 200,
-   "chars": 52627,
-   "dates": 217,
+   "chars": 51860,
+   "dates": 216,
    "structuredEvents": 0
   },
   "albertina": {
@@ -142,20 +138,20 @@
    "failStreak": 0,
    "final": "https://www.albertina.at/en/exhibitions/",
    "http": 200,
-   "chars": 5550,
-   "dates": 14,
+   "chars": 6736,
+   "dates": 21,
    "structuredEvents": 0
   },
   "belvedere": {
    "url": "https://www.belvedere.at/en/exhibitions",
-   "via": "fetch",
-   "ok": true,
-   "failStreak": 0,
-   "final": "https://www.belvedere.at/en/current-exhibitions",
-   "http": 200,
-   "chars": 13839,
-   "dates": 27,
-   "structuredEvents": 7
+   "via": "browser",
+   "ok": false,
+   "failStreak": 1,
+   "final": "https://www.belvedere.at/en/exhibitions",
+   "http": 403,
+   "chars": 454,
+   "dates": 0,
+   "structuredEvents": 0
   },
   "khm": {
    "url": "https://www.khm.at/en/exhibitions/",
@@ -164,8 +160,8 @@
    "failStreak": 0,
    "final": "https://www.khm.at/en/exhibitions",
    "http": 200,
-   "chars": 17411,
-   "dates": 11,
+   "chars": 20176,
+   "dates": 18,
    "structuredEvents": 0
   },
   "leopold": {
@@ -175,7 +171,7 @@
    "failStreak": 0,
    "final": "https://www.leopoldmuseum.org/en/exhibitions/current",
    "http": 200,
-   "chars": 7778,
+   "chars": 7792,
    "dates": 8,
    "structuredEvents": 0
   },
@@ -186,7 +182,7 @@
    "failStreak": 0,
    "final": "https://www.mak.at/en/exhibitions/current",
    "http": 200,
-   "chars": 6162,
+   "chars": 9034,
    "dates": 13,
    "structuredEvents": 0
   },
@@ -208,7 +204,7 @@
    "failStreak": 0,
    "final": "https://kunsthallewien.at/en/",
    "http": 200,
-   "chars": 5229,
+   "chars": 5223,
    "dates": 9,
    "structuredEvents": 0
   },
@@ -219,7 +215,7 @@
    "failStreak": 0,
    "final": "https://secession.at/en/",
    "http": 200,
-   "chars": 37119,
+   "chars": 37131,
    "dates": 82,
    "structuredEvents": 0
   },
@@ -230,7 +226,7 @@
    "failStreak": 0,
    "final": "https://www.kunsthauswien.com/en/",
    "http": 200,
-   "chars": 8059,
+   "chars": 8066,
    "dates": 14,
    "structuredEvents": 0
   },
@@ -241,8 +237,8 @@
    "failStreak": 0,
    "final": "https://www.mqw.at/en/program/events/",
    "http": 200,
-   "chars": 23571,
-   "dates": 32,
+   "chars": 22608,
+   "dates": 28,
    "structuredEvents": 0
   },
   "porgy": {
@@ -252,8 +248,8 @@
    "failStreak": 0,
    "final": "https://www.porgy.at/events/upcoming",
    "http": 200,
-   "chars": 37104,
-   "dates": 175,
+   "chars": 36641,
+   "dates": 173,
    "structuredEvents": 0
   },
   "arena": {
@@ -263,8 +259,8 @@
    "failStreak": 0,
    "final": "https://arena.wien/",
    "http": 200,
-   "chars": 5735,
-   "dates": 7,
+   "chars": 5535,
+   "dates": 6,
    "structuredEvents": 0
   },
   "wuk": {
@@ -274,8 +270,8 @@
    "failStreak": 0,
    "final": "https://www.wuk.at/en/",
    "http": 200,
-   "chars": 5375,
-   "dates": 15,
+   "chars": 4244,
+   "dates": 9,
    "structuredEvents": 0
   },
   "tqw": {
@@ -285,8 +281,8 @@
    "failStreak": 0,
    "final": "https://www.tqw.at/en/",
    "http": 200,
-   "chars": 10647,
-   "dates": 31,
+   "chars": 10672,
+   "dates": 32,
    "structuredEvents": 0
   },
   "mak-events": {
@@ -296,8 +292,8 @@
    "failStreak": 0,
    "final": "https://www.mak.at/en",
    "http": 200,
-   "chars": 12875,
-   "dates": 23,
+   "chars": 16113,
+   "dates": 24,
    "structuredEvents": 5
   },
   "wieninfo-autumn": {
@@ -307,7 +303,7 @@
    "failStreak": 0,
    "final": "https://www.wien.info/en/now-on/autumn-in-vienna",
    "http": 200,
-   "chars": 17777,
+   "chars": 17662,
    "dates": 4,
    "structuredEvents": 0
   },
@@ -318,7 +314,7 @@
    "failStreak": 0,
    "final": "https://www.wien.info/en/art-culture/museums-exhibitions/culture-in-vienna-in-fall-343868",
    "http": 200,
-   "chars": 25303,
+   "chars": 25188,
    "dates": 24,
    "structuredEvents": 0
   },
@@ -329,7 +325,7 @@
    "failStreak": 0,
    "final": "https://www.wien.info/en/art-culture/museums-exhibitions/art-on-display-in-vienna-339648",
    "http": 200,
-   "chars": 26676,
+   "chars": 26560,
    "dates": 8,
    "structuredEvents": 0
   },
@@ -341,7 +337,7 @@
    "critical": true,
    "final": "https://www.wien.info/en/now-on/christmas/christmas-markets-342664",
    "http": 200,
-   "chars": 25073,
+   "chars": 25019,
    "dates": 53,
    "structuredEvents": 0
   },
@@ -352,7 +348,7 @@
    "failStreak": 0,
    "final": "https://www.wien.info/en/now-on/autumn-in-vienna/design-fairs-autumn-344296",
    "http": 200,
-   "chars": 15918,
+   "chars": 15803,
    "dates": 7,
    "structuredEvents": 0
   },
@@ -363,7 +359,7 @@
    "failStreak": 0,
    "final": "https://konzerthaus.at/en/program-and-tickets?page=2",
    "http": 200,
-   "chars": 5583,
+   "chars": 5471,
    "dates": 13,
    "structuredEvents": 0
   },
@@ -374,8 +370,8 @@
    "failStreak": 0,
    "final": "https://konzerthaus.at/en/program-and-tickets?page=3",
    "http": 200,
-   "chars": 5186,
-   "dates": 12,
+   "chars": 4879,
+   "dates": 11,
    "structuredEvents": 0
   },
   "konzerthaus-4": {
@@ -385,7 +381,7 @@
    "failStreak": 0,
    "final": "https://konzerthaus.at/en/program-and-tickets?page=4",
    "http": 200,
-   "chars": 4594,
+   "chars": 4885,
    "dates": 11,
    "structuredEvents": 0
   },
@@ -396,7 +392,7 @@
    "failStreak": 0,
    "final": "https://konzerthaus.at/en/program-and-tickets?page=5",
    "http": 200,
-   "chars": 5173,
+   "chars": 5164,
    "dates": 11,
    "structuredEvents": 0
   },
@@ -407,7 +403,7 @@
    "failStreak": 0,
    "final": "https://konzerthaus.at/en/program-and-tickets?page=6",
    "http": 200,
-   "chars": 5384,
+   "chars": 5436,
    "dates": 11,
    "structuredEvents": 0
   },
@@ -418,8 +414,8 @@
    "failStreak": 0,
    "final": "https://www.khm.at/en/exhibitions/upcoming",
    "http": 200,
-   "chars": 8358,
-   "dates": 13,
+   "chars": 11138,
+   "dates": 20,
    "structuredEvents": 0
   },
   "reg-flohmarkt": {
@@ -462,8 +458,8 @@
    "failStreak": 0,
    "final": "https://www.hofmusikkapelle.gv.at/en/program/masses",
    "http": 200,
-   "chars": 14486,
-   "dates": 56,
+   "chars": 14127,
+   "dates": 54,
    "structuredEvents": 0
   },
   "reg-saengerknaben": {
@@ -473,8 +469,8 @@
    "failStreak": 0,
    "final": "https://www.wsk.at/konzerte-events/konzerte/",
    "http": 200,
-   "chars": 10783,
-   "dates": 10,
+   "chars": 10735,
+   "dates": 1,
    "structuredEvents": 0
   },
   "reg-naschmarkt": {
@@ -491,13 +487,9 @@
   "reg-muth-friday": {
    "url": "https://muth.at/programm/friday-afternoon-2026-11-13/",
    "via": "fetch",
-   "ok": true,
-   "failStreak": 0,
-   "final": "https://muth.at/programm/friday-afternoon-2026-11-13/",
-   "http": 200,
-   "chars": 5163,
-   "dates": 18,
-   "structuredEvents": 0
+   "ok": null,
+   "failStreak": 1,
+   "error": "fetch failed; browser: page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://muth.at/programm/friday-afternoon-2026-11-13/\", waiting until \"domcontentloaded\"\n"
   },
   "konzerthaus-7": {
    "url": "https://konzerthaus.at/en/program-and-tickets?page=7",
@@ -506,7 +498,7 @@
    "failStreak": 0,
    "final": "https://konzerthaus.at/en/program-and-tickets?page=7",
    "http": 200,
-   "chars": 5233,
+   "chars": 5160,
    "dates": 11,
    "structuredEvents": 0
   },
@@ -517,8 +509,8 @@
    "failStreak": 0,
    "final": "https://konzerthaus.at/en/program-and-tickets?page=8",
    "http": 200,
-   "chars": 5286,
-   "dates": 11,
+   "chars": 5451,
+   "dates": 12,
    "structuredEvents": 0
   },
   "konzerthaus-9": {
@@ -528,8 +520,8 @@
    "failStreak": 0,
    "final": "https://konzerthaus.at/en/program-and-tickets?page=9",
    "http": 200,
-   "chars": 5381,
-   "dates": 12,
+   "chars": 4914,
+   "dates": 11,
    "structuredEvents": 0
   },
   "konzerthaus-10": {
@@ -539,7 +531,7 @@
    "failStreak": 0,
    "final": "https://konzerthaus.at/en/program-and-tickets?page=10",
    "http": 200,
-   "chars": 5073,
+   "chars": 5546,
    "dates": 11,
    "structuredEvents": 0
   },
@@ -551,8 +543,8 @@
    "critical": true,
    "final": "https://www.wiener-staatsoper.at/en/calendar/2026/december/",
    "http": 200,
-   "chars": 90298,
-   "dates": 217,
+   "chars": 91163,
+   "dates": 225,
    "structuredEvents": 0
   },
   "burgtheater-dec": {
@@ -563,8 +555,8 @@
    "critical": true,
    "final": "https://www.burgtheater.at/spielplan?date=2026-12",
    "http": 200,
-   "chars": 14303,
-   "dates": 73,
+   "chars": 9006,
+   "dates": 33,
    "structuredEvents": 0
   },
   "albertina-home": {
@@ -586,8 +578,8 @@
    "critical": true,
    "final": "https://www.volksoper.at/spielplan/dezember-2026.de.html",
    "http": 200,
-   "chars": 9826,
-   "dates": 27,
+   "chars": 6850,
+   "dates": 14,
    "structuredEvents": 0
   },
   "wieninfo-winter-mq": {
@@ -597,7 +589,7 @@
    "failStreak": 0,
    "final": "https://www.wien.info/en/now-on/christmas/winter-im-mq-366126",
    "http": 200,
-   "chars": 15356,
+   "chars": 15322,
    "dates": 7,
    "structuredEvents": 0
   },
@@ -608,8 +600,8 @@
    "failStreak": 0,
    "final": "https://www.wien.info/en/now-on/events/bernini-painter-and-sculptor-1137564",
    "http": 200,
-   "chars": 15427,
-   "dates": 94,
+   "chars": 15137,
+   "dates": 89,
    "structuredEvents": 0
   },
   "musikverein-jan": {
@@ -620,8 +612,8 @@
    "critical": true,
    "final": "https://spielplan.musikverein.at/spielplan?month=2027-01",
    "http": 200,
-   "chars": 32155,
-   "dates": 149,
+   "chars": 32278,
+   "dates": 150,
    "structuredEvents": 0
   },
   "burgtheater-jan": {
@@ -632,8 +624,8 @@
    "critical": true,
    "final": "https://www.burgtheater.at/spielplan?date=2027-01",
    "http": 200,
-   "chars": 35105,
-   "dates": 254,
+   "chars": 35224,
+   "dates": 253,
    "structuredEvents": 0
   },
   "staatsoper-jan": {
@@ -644,7 +636,7 @@
    "critical": true,
    "final": "https://www.wiener-staatsoper.at/en/calendar/2027/january/",
    "http": 200,
-   "chars": 90163,
+   "chars": 90271,
    "dates": 405,
    "structuredEvents": 0
   },
@@ -655,7 +647,7 @@
    "failStreak": 0,
    "final": "https://www.wien.info/en/now-on/christmas/new-years-eve-354224",
    "http": 200,
-   "chars": 17736,
+   "chars": 17621,
    "dates": 9,
    "structuredEvents": 0
   },
@@ -667,7 +659,7 @@
    "critical": true,
    "final": "https://www.volksoper.at/spielplan/j%C3%A4nner-2027.de.html",
    "http": 200,
-   "chars": 18876,
+   "chars": 18936,
    "dates": 34,
    "structuredEvents": 0
   },
@@ -678,7 +670,7 @@
    "failStreak": 0,
    "final": "https://www.wien.info/en/art-culture/music-stage-shows/dance/ball-season-340214",
    "http": 200,
-   "chars": 20551,
+   "chars": 20462,
    "dates": 20,
    "structuredEvents": 0
   },
@@ -689,7 +681,7 @@
    "failStreak": 0,
    "final": "https://www.wien.info/en/now-on/winter-in-vienna/winter-in-vienna-413266",
    "http": 200,
-   "chars": 15473,
+   "chars": 15490,
    "dates": 5,
    "structuredEvents": 0
   },
@@ -700,7 +692,7 @@
    "failStreak": 0,
    "final": "https://www.wien.info/en/now-on/winter-in-vienna/ice-world-348598",
    "http": 200,
-   "chars": 15930,
+   "chars": 15865,
    "dates": 6,
    "structuredEvents": 0
   }

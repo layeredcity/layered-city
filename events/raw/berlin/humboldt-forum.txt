@@ -1,7 +1,7 @@
 SOURCE https://www.humboldtforum.org/en/programme-2/
-FETCHED 2026-12-21T06:10:19.654Z
+FETCHED 2026-12-27T10:22:53.073Z
 HTTP 200
-VIA fetch
+VIA browser
 
 Programme | Humboldt Forum
 Skip to main content
@@ -25,42 +25,184 @@ Collections Online ⟨https://sammlungenonline.humboldtforum.org/en⟩
 Tourist Info ⟨https://www.humboldtforum.org/en/tourist-info-at-the-humboldt-forum/⟩
 About ⟨https://www.humboldtforum.org/en/about/⟩
 Magazine ⟨https://www.humboldtforum.org/en/magazine/⟩
+Opens soon at 10:30
 Schlossplatz, 10178 Berlin Get directions ⟨https://www.google.de/maps/place/Berlin+Palace/@52.5168835,13.398503,17z/data=!4m12!1m6!3m5!1s0x47a851ab9b7336e5:0x4705d3ba2745cf2!2sBerliner+Schloss!8m2!3d52.5168835!4d13.4006917!3m4!1s0x0:0x7c1c9f9055789ad1!8m2!3d52.5172402!4d13.4016459⟩
-DE ⟨https://www.humboldtforum.org/de/programm/⟩
-EN ⟨https://www.humboldtforum.org/en/programme-2/⟩
-? Help ⟨https://www.humboldtforum.org/en/contact-us/⟩
-Search ⟨https://www.humboldtforum.org/en/search/⟩
-DE ⟨https://www.humboldtforum.org/de/programm/⟩
-EN ⟨https://www.humboldtforum.org/en/programme-2/⟩
-? Help ⟨https://www.humboldtforum.org/en/contact-us/⟩
+DE ⟨https://www.humboldtforum.org/de/programm/⟩ EN ⟨https://www.humboldtforum.org/en/programme-2/⟩ ? Help ⟨https://www.humboldtforum.org/en/contact-us/⟩ Search ⟨https://www.humboldtforum.org/en/search/⟩
 Search ⟨https://www.humboldtforum.org/en/search/⟩
 Programme
-Calendar
-Interests
-0">{{activeCount}}
-0 || dateRange }">
-{{dateStart | formatDateShort_en}}
-{{dateStart | formatDateShort_en}} – {{dateEnd | formatDateShort_en}}
+Calendar Interests
 Select interests
-deselect
-select
+Genre
+Art in Architecture (7)
+Celebration (0)
+Comedy (0)
+Concert (3)
+Conference/Symposium (1)
+Dance (1)
+Demonstration (1)
+Digital (13)
+Discourse (3)
+DJ Set (0)
+Drop-In (9)
+Education (0)
+Entertainment (0)
+Ethnology (1)
+Exhibition (22)
+Expert Talk (0)
+Fest (0)
+Festival (1)
+Film/Video (5)
+Food and Drink (2)
+Guided Tour (85)
+Installation (1)
+Literature (2)
+Market (1)
+Meetup (1)
+Music Theatre (0)
+Must see (5)
+Open Air (0)
+Opening (0)
+Opera (0)
+Other (1)
+Other (2)
+Party (0)
+Performance (1)
+Performance Art and Installations (0)
+Poetry (1)
+Press conference (0)
+Professional Development (2)
+Programme (1)
+Publication (28)
+Reading (16)
+Residency (0)
+Science and Humanities (2)
+Shopping (2)
+Sound installation (0)
+Storytelling (0)
+Talk (17)
+Theatre (20)
+Thema (3)
+Themed day (0)
+Topic (2)
+Video installation (0)
+Videoinstallation (0)
+Workshop (37)
+Suitable for
+Adults (90)
+Children and families (37)
+Groups (80)
+K–13 School Groups (44)
+School Groups (5)
+Schulklassen (5)
+Teenager (20)
+Language
+Afrikaans (0)
+Arabic (7)
+Belarusian (0)
+Chinese (3)
+Dioula (0)
+Dutch (0)
+Einfache Sprache – Deutsch (1)
+English (117)
+Farsi (1)
+French (16)
+German (174)
+German audio description (1)
+German Sign Language (13)
+German, other languages on request. (5)
+Greek (1)
+Hebrew (11)
+Hindi (4)
+Igbo (2)
+Italian (14)
+Japanese (6)
+Kinyarwanda (0)
+Korean (4)
+Kurdish (Kumanci) (2)
+Lingala (0)
+Live subtitles (0)
+Mooré (0)
+Nahuatl (0)
+No language skills required (8)
+Persian (3)
+Pidgin (2)
+Plain German (13)
+Polish (6)
+Portuguese (17)
+Russian (8)
+Simple German (3)
+Simultanübersetzung – Deutsch (0)
+Sinhala (0)
+Spanish (18)
+Suaheli (0)
+Swahili (0)
+Swedish (2)
+Thai (0)
+Turkish (9)
+Ukrainian (6)
+Vietnamese (4)
+Yakutian (0)
+Zulu (0)
+Digital
+App (1)
+Livestream (0)
+Podcast (6)
+Video (4)
+Virtuelle Tour (2)
+deselect select
 Select dates
-{{ format(dragValue ? dragValue.start : range.start, 'DD.MM.') }}
-–
-{{ format(dragValue ? dragValue.end : range.end, 'DD.MM.') }}
+December 2026
+S
+M
+T
+W
+T
+F
+S
+29
+30
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+1
+2
+3
+4
+5
+6
+7
+8
+9
 All events as of today
-deselect
-select
-{{shoeHeader.display_name}}
-{{shoeHeader.name}}
-{{shoeHeader.description}}
-{{items.length}} results
-No results
-{{count}} results
-Further results in the selected period
-{{$parent.dateStart | formatDateShort_en}} – {{$parent.dateEnd | formatDateShort_en}}
-Further results in the selected period
-{{$parent.dateStart | formatDateShort_en}} – {{$parent.dateEnd | formatDateShort_en}}
+deselect select
 All Visitor groups ⟨https://www.humboldtforum.org/en/offers/suitable-for/groups/⟩
 Children & Families ⟨https://www.humboldtforum.org/en/offers/suitable-for/children/⟩
 Guided tours ⟨https://www.humboldtforum.org/en/offers/genre/guided-tour/⟩
@@ -68,56 +210,22 @@ K–13 School Groups ⟨https://www.humboldtforum.org/en/offers/suitable-for/k-1
 Exhibition ⟨https://www.humboldtforum.org/en/offers/genre/exhibition/⟩
 exhibitions
 Show all (22) ⟨https://www.humboldtforum.org/en/offers/genre/exhibition/⟩
-Highlight View of the exhibition installation © Stiftung Humboldtforum im Berliner Schloss / Studio Gründer Kirfel, Foto: Michael Degener Histories of Tanzania ⟨https://www.humboldtforum.org/en/programm/dauerangebot/exhibition/geschichten-tansanias-137350/⟩
-Highlight © Stiftung Humboldt Forum im Berliner Schloss, Foto: Alexander Schippel Palace Cellar Descend to the historic wall remains of the Berlin Palace ⟨https://www.humboldtforum.org/en/programm/dauerangebot/exhibition/palace-cellar-16431/⟩
-Highlight Colossal figures at the Sculpture Hall Colossal figures at the Sculpture Hall © Stiftung Humboldt Forum im Berliner Schloss / David von Becker Sculpture Hall Up close: the sculptures of the Berlin Palace ⟨https://www.humboldtforum.org/en/programm/dauerangebot/exhibition/sculpture-hall-16445/⟩
-Open Space &ldquo;Time Machine Infinitum &ndash; Queer migrant Berlin&rdquo; in BERLIN GLOBAL at the Humboldt Forum © Noam Gorbat, Omar Nicolas, Sama Ahmadi | Stiftung Stadtmuseum Berlin, Design: Groupe Dejour Time Machine Infinitum – Queer migrant Berlin An Open Space by Noam Gorbat, Omar Nicolas and Sama Ahmadi in the exhibition BERLIN GLOBAL ⟨https://www.humboldtforum.org/en/programm/laufzeitangebot/exhibition/time-machine-infinitum-163252/⟩
-Signed Wang Fu (1362&thinsp;&ndash;&thinsp;1416), Filial love of Zou Wensheng, Qing dynasty (1644&thinsp;&ndash;&thinsp;1911), 18th c., detail of a handscroll © Staatliche Museen zu Berlin, Museum für Asiatische Kunst / Foto: Jörg von Bruchhausen Jinshixue: The Study of Ancient Artifacts and the Material Residues of the Past, Part 1 ⟨https://www.humboldtforum.org/en/programm/laufzeitangebot/exhibition/jinshixue-the-study-of-ancient-artifacts-and-the-material-residues-of-the-past-part-1-141294/⟩
-Highlight Key Visual Exhibition On Water. Wasserwissen in Berlin © Stiftung Humboldt Forum im Berliner Schloss, photo: AI generated, Observism On Water WasserWissen in Berlin ⟨https://www.humboldtforum.org/en/programm/laufzeitangebot/exhibition/on-water-waterknowledge-in-berlin-149246/⟩
-Tip Wang Yun (1652&ndash;1735), Landschaften nach alten Meistern, Detail, China, Qing-Dynastie (1644&thinsp;&ndash;&thinsp;1911), datiert 1715, Albumblatt © Staatliche Museen zu Berlin, Museum für Asiatische Kunst / Jörg von Bruchhausen In the Manner of … Inspiration, Study and Artistic Lineage ⟨https://www.humboldtforum.org/en/programm/dauerangebot/exhibition/in-der-art-von-inspiration-studium-und-kuenstlerische-genealogie-81266/⟩
-Open Space &ldquo;Dara T&ucirc;y&ecirc; &ndash; درخت توت &ndash; The Mulberry Tree&rdquo; in BERLIN GLOBAL at the Humboldt Forum © Flamingo e.V., Stadtmuseum Berlin | Gestaltung: Groupe Dejour Dara Tûyê – درخت توت – The Mulberry Tree Feminist Voices on War and Gardens ⟨https://www.humboldtforum.org/en/programm/laufzeitangebot/exhibition/dara-tuye-%d8%af%d8%b1%d8%ae%d8%aa-%d8%aa%d9%88%d8%aa-the-mulberry-tree-154664/⟩
-events
-Show all (43) ⟨https://www.humboldtforum.org/en/programme-2/?&genre=566,567,832,848,569,844,570,576,1079,1022,840,1300,830,846,826,803,574,1162,828,872,850,1028,834,1023,824,855,838⟩
-Make it and take it! MeetUp with sewing machines in the workrooms © Stiftung Humboldt Forum im Berliner Schloss, Foto: Carolin Sibilak Fabric for Change! Sewing Hub ⟨https://www.humboldtforum.org/en/programm/termin/drop-in-en/fabric-for-change-143593/⟩
-GSL Kathleen Rappolt and Jan Sell © Stiftung Humboldt Forum im Berliner Schloss, Photo: Ragnhild A. Mørch Story Theatre Strength A programme told in german sign language and german spoken language by Jan Sell and Kathelle Rappolt ⟨https://www.humboldtforum.org/en/programm/termin/theatre/strength-33540/⟩
-Tip 24 Stunden offen im Humboldt Forum im Berliner Schloss am 18.09.22. Drop-in Transformers in den Werkr&auml;umen. Foto: Stefanie Loos | Stiftung Humboldt Forum im Berliner Schloss Workshop "Transformers – baut Eure eigene wandelbare Maske!" im Rahmen der Ostfl&uuml;geler&ouml;ffnung © Stiftung Humboldt Forum im Berliner Schloss/ Foto: Stefanie Loos Ethnological Collections and Asian Art TRANSFORMERS Build your own convertible mask! ⟨https://www.humboldtforum.org/en/programm/termin/drop-in-en/transformers-48183/⟩
-Themed day "Endless Palace" © Stiftung Humboldt Forum im Berliner Schloss, Foto: Stefanie Loos History and Architecture of the Site Colourful Palaces Drop-In for Children & Families ⟨https://www.humboldtforum.org/en/programm/termin/drop-in-en/bunte-palaeste-38561/⟩
-Tip © Stiftung Humboldt Forum im Berliner Schloss / Foto: Rebekka Straub HUFO UFO Tape Art Drop In ⟨https://www.humboldtforum.org/en/programm/termin/drop-in-en/hufo-ufo-142217/⟩
-Yorleny Cardozo Pe&ntilde;a in front of her artistic intervention &lsquo;Die Stimme der Berge / La voz de la Monta&ntilde;a&rsquo; © Staatliche Museen zu Berlin, Foto: Pierre Adenis Protective beings. Superpowers of nature ⟨https://www.humboldtforum.org/en/programm/termin/drop-in-en/protective-beings-superpowers-of-nature-158308/⟩
-© 2010 by Michael Nicoll Yahgulanaas, Published by Greystone Books Ltd. (The little Hummingbird); Sophie Gholz und Kayla Harren, Zuckersüß Verlag (Der Junge der einen Wald pflanzte); © Laura Bednarski, Nader Etmenan Stiftung (Kleine (große) Heldin) Picture Book Cinema Little Heroes and Heroines A shared reading experience for children aged three and above ⟨https://www.humboldtforum.org/en/programm/termin/reading/little-heroes-and-heroines-32433/⟩
-DE © 2018 Friedrich Oetinger, Pija Lindenbaum Verlag (Pudel mit Pommes); © 2018 NordSüd Verlag AG (Alle sehen eine Katze); © 2013 A. Brière-Haquet und P. Paicheler, Klett Verlag (Alles Schweine, oder was?!) Picture Book Cinema Poodles, Pigs or Cats? Escape, tolerance and different perspectives ⟨https://www.humboldtforum.org/en/programm/termin/reading/poodles-dogs-or-cats-32418/⟩
-Book cover of over "Ada und die Knack-Zahlen-Maschine" by Rachel Katstaller und Zo&euml; Tucker © Nord Süd Verlag Picture Book Cinema Ida, Ada and Sibylla. Famous female researchers ⟨https://www.humboldtforum.org/en/programm/termin/reading/ida-ada-and-sibylla-128284/⟩
-Veranstaltung &bdquo;Mystische Dimensionen – Auf den Spuren ber&uuml;hmter Sufis" im Humboldt Forum © Michaela Weber Ethnological Collections and Asian Art Mystical dimensions Calls from the Gardens of the Hidden ⟨https://www.humboldtforum.org/en/programm/termin/literature/rumis-treasury-of-love-72782/⟩
-guided tours
-EN © Stiftung Stadtmuseum Berlin, Photo: Anne Preussel BERLIN GLOBAL BERLIN GLOBAL in 60 minutes Public tour in the Berlin Exhibition … ⟨https://www.humboldtforum.org/en/programm/termin/guided-tour/berlin-global-in-60-minutes-30694/⟩
-EN Guided tour in the exhibition "On Water – WasserWissen in Berlin" in the Humboldt Lab © Humboldt-Universität zu Berlin, Photo: Philipp Plum On Water – WasserWissen in Berlin Public Overview tour … ⟨https://www.humboldtforum.org/en/programm/termin/guided-tour/on-water-waterknowledge-in-berlin-2-152479/⟩
-EN Tour of the exhibition &lsquo;Histories of Tanzania&rsquo; with participating curators and artists © Stiftung Humboldt Forum im Berliner Schloss / Szenografie: APC Architectural Pioneering Consultants / Studio Gründer Kirfel, Foto: Frank Sperling Histories of Tanzania Histories of Tanzania Insights and Outlooks … ⟨https://www.humboldtforum.org/en/programm/termin/guided-tour/histories-of-tanzania-2-138876/⟩
-EN Exhibition view of the module "Art and Cult. Sacred Art in China and Japan" of the Museum f&uuml;r Asiatische Kunst in the Humboldt Forum. © Staatliche Museen zu Berlin / Stiftung Humboldt Forum im Berliner Schloss / Image: Alexander Schippel Ethnological Collections and Asian Art One Hour Museum für Asiatische Kunst Overview tour ⟨https://www.humboldtforum.org/en/programm/termin/guided-tour/one-hour-museum-fur-asiatische-kunst-32739/⟩
-EN Opening of the workrooms for the professional public. Guided tour in the Schl&uuml;terhof © Stiftung Humboldt Forum im Berliner Schloss / Photo: Frank Sperling The Humboldt Forum for Newbies Introductory tour … ⟨https://www.humboldtforum.org/en/programm/termin/guided-tour/the-humboldt-forum-for-newbies-30655/⟩
-EN Large outrigger boat from Luf Island (Bismarck Archipelago, Papua New Guinea) in the module Oceania: Man and the Sea. A Sea of Islands of the Ethnologisches Museum at the Humboldt Forum © Staatliche Museen zu Berlin, Ethnologisches Museum / Stiftung Humboldt Forum im Berliner Schloss, Image: Alexander Schippel One Hour Ethnologisches Museum Overview tour ⟨https://www.humboldtforum.org/en/programm/termin/guided-tour/one-hour-ethnologisches-museum-2-55074/⟩
-Left: Michiko Umemura (grandmother of Yuko Matsuyama), centre: Hans-Werner Klohe and Yuko Matsuyama, right: Frieda K&ouml;&szlig;ler (great-grandmother of Hans-Werner Klohe) © Staatliche Museen zu Berlin, Ethnologisches Museum / Photos: Yuko Matsuyama (left), Valerie von Stillfried (middle), Hans-Werner Klohe (right) Family Matters Dancing Generations Make wind in the museum! ⟨https://www.humboldtforum.org/en/programm/termin/guided-tour/dancing-generations-150732/⟩
-EN On the basis of selected stations and objects the guided tour offers an insight into the history of the place © Stiftung Humboldt Forum im Berliner Schloss / Image: Frank Sperling History and Architecture of the Site On the traces of history Guided tour of the history of the place ⟨https://www.humboldtforum.org/en/programm/termin/guided-tour/on-the-traces-of-history-2-41464/⟩
-EN Humboldt Forum – Schl&uuml;ter Courtyard, Gallery, Facade 05 © Stiftung Humboldt Forum im Berliner Schloss / Stephan Falk History and Architecture of the Site Just a facade? Architecture Tour ⟨https://www.humboldtforum.org/en/programm/termin/guided-tour/just-a-facade-30661/⟩
-Programme series
-© Stiftung Humboldt Forum im Berliner Schloss, Foto: Alexander Schippel SPÄTI ⟨https://www.humboldtforum.org/en/programm/event-reihe/other-en/spaeti-67476/⟩
-Neue Termine in 2027 © Stiftung Humboldt Forum im Berliner Schloss / Staatliche Museen zu Berlin, Ethnologisches Museum und Museum für Asiatische Kunst / Photo: Petra Kübert Guestroom Insights into Research and Practice ⟨https://www.humboldtforum.org/en/programm/event-reihe/talk/gaestezimmer-145209/⟩
-© Stiftung Humboldt Forum im Berliner Schloss / Collage: Museum für Asiatische Kunst, Ethnologisches Museum / Staatliche Museen zu Berlin 99 Questions ⟨https://www.humboldtforum.org/en/programm/event-reihe/discourse/99-questions-20100/⟩
-© Stiftung Humboldt Forum im Berliner Schloss, Foto: ELAR / Tsendee Yunger WeSearch Series of talks ⟨https://www.humboldtforum.org/en/programm/event-reihe/science-and-humanities/wesearch-20455/⟩
-© Stiftung Humboldt Forum im Berliner Schloss / © Staatliche Museen zu Berlin, gefördert durch BKM / Framegrabber Medien GmbH In Our Own Images Short films by children from Cameroon, Venezuela, Papua New Guinea and Peru ⟨https://www.humboldtforum.org/en/programm/event-reihe/film-video-en/in-our-own-images-119737/⟩
-© Stiftung Humboldt Forum im Berliner Schloss, Photo: Stefanie Loos Picture Book Cinema A shared reading experience for children aged three and above ⟨https://www.humboldtforum.org/en/programm/event-reihe/reading/bilderbuchkino-32405/⟩
-Tip © Stiftung Humboldt Forum im Berliner Schloss, Photo: Stefanie Loos Story Theatre Storytelling at the Humboldt Forum ⟨https://www.humboldtforum.org/en/programm/event-reihe/theatre/story-theatre-33853/⟩
-Highlight © Stiftung Humboldt Forum im Berliner Schloss / Frank Sperling Moving the Forum our bodies – our position – our dance ⟨https://www.humboldtforum.org/en/programm/event-reihe/dance/moving-the-forum-19249/⟩
-Palastskulpturen, 1994 © Christian von Steffelin SITE SPECIFICS Learn more about the history of the site ⟨https://www.humboldtforum.org/en/programm/event-reihe/discourse/sight-specifics-20432/⟩
-Highlight Objects Talk Back "Sharp as a Story" mit Cristina Rivera Garza, 2025 © Stiftung Humboldt Forum im Berliner Schloss, Foto: Johannes Berger Objects talk back International writers select an object to speak from-through-with ⟨https://www.humboldtforum.org/en/programm/event-reihe/literature/objekte-widersprechen-58696/⟩
-At the event "Intertwined Memory(s). Traces of the Shoah and colonialism in the Berlin Palace and the Ethnological Collections" © Staatliche Museen zu Berlin / Ethnologisches Museum, Foto: Frank Sperling The Particular View Curators guide through the Ethnological Collections and Asian Art ⟨https://www.humboldtforum.org/en/programm/event-reihe/guided-tour/the-particular-view-43442/⟩
-© Staatliche Museen zu Berlin / Ethnologisches Museum, Foto: Frank Sperling One Object, Many Questions Discourse series with changing topics and guests ⟨https://www.humboldtforum.org/en/programm/event-reihe/discourse/ein-objekt-viele-fragen-53820/⟩
-Korbinian Frenzel Studio 9. Der Tag mit … Deutschlandfunk Kultur broadcasts live from the Humboldt Forum ⟨https://www.humboldtforum.org/en/programm/event-reihe/talk/studio-9-der-tag-mit-57997/⟩
+Highlight Colossal figures at the Sculpture Hall Colossal figures at the Sculpture Hall © Stiftung Humboldt Forum im Berliner Schloss / David von Becker Exhibition Sculpture Hall Up close: the sculptures of the Berlin Palace permanent ⟨https://www.humboldtforum.org/en/programm/dauerangebot/exhibition/sculpture-hall-16445/⟩
+Highlight Mirae kh Rhee, The Artist and Her Books, 2022, Fotodruck auf Aludibond, These aren’t books…, 2022, Neonschrift, The Guardians (Scarlett Johansson, Tom Cruise), 2022, Blei- und Farbstifte auf Papier; Incheon Art Platform, 2022 © Mirae kh Rhee, Foto: Choi Chul Lim Exhibition Mirae kh Rhee Hand-Me-Down through Mon, 15 Feb 2027 ⟨https://www.humboldtforum.org/en/programm/laufzeitangebot/exhibition/mirae-kh-rhee-hand-me-down-165904/⟩
+Signed Wang Fu (1362 – 1416), Filial love of Zou Wensheng, Qing dynasty (1644 – 1911), 18th c., detail of a handscroll © Staatliche Museen zu Berlin, Museum für Asiatische Kunst / Foto: Jörg von Bruchhausen Exhibition Jinshixue: The Study of Ancient Artifacts and the Material Residues of the Past, Part 1 Wed, 18/09/2024 – Sat, 15/03/2025 ⟨https://www.humboldtforum.org/en/programm/laufzeitangebot/exhibition/jinshixue-the-study-of-ancient-artifacts-and-the-material-residues-of-the-past-part-1-141294/⟩
+Highlight View of the exhibition installation © Stiftung Humboldtforum im Berliner Schloss / Studio Gründer Kirfel, Foto: Michael Degener Exhibition, Programme Histories of Tanzania For the time being until 10.1.2028 ⟨https://www.humboldtforum.org/en/programm/dauerangebot/exhibition/geschichten-tansanias-137350/⟩
+Open Space “Dara Tûyê – درخت توت – The Mulberry Tree” in BERLIN GLOBAL at the Humboldt Forum © Flamingo e.V., Stadtmuseum Berlin | Gestaltung: Groupe Dejour Exhibition Dara Tûyê – درخت توت – The Mulberry Tree Feminist Voices on War and Gardens through Mon, 30 Aug 2027 ⟨https://www.humboldtforum.org/en/programm/laufzeitangebot/exhibition/dara-tuye-%d8%af%d8%b1%d8%ae%d8%aa-%d8%aa%d9%88%d8%aa-the-mulberry-tree-154664/⟩
+Highlight Sanchi Gate on the north facade of the Humboldt Forum © Stiftung Humboldt Forum im Berliner Schloss, Foto: Selina McKay Exhibition The gate of Sanchi The east gate of the Stupa of Sanchi permanent ⟨https://www.humboldtforum.org/en/programm/dauerangebot/exhibition/the-gate-of-sanchi-79434/⟩
+If I Were King or Queen … A Open Space by the Bürgerstiftung Neukölln © Stadtmuseum Berlin | Design: Groupe Dejour Exhibition If I Were King or Queen… Young Visions from Neukölln through Mon, 30 Aug 2027 ⟨https://www.humboldtforum.org/en/programm/laufzeitangebot/exhibition/if-i-were-king-or-queen-155680/⟩
+Highlight Power figure “mangaaka“ © Stiftung Humboldt Forum im Berliner Schloss / Staatliche Museen zu Berlin, Museum für Asiatische Kunst und Ethnologisches Museum / Fotos: Philipp Jester | Jens Blank Exhibition Ethnological Collections and Asian Art New presentation of the collections permanent ⟨https://www.humboldtforum.org/en/programm/dauerangebot/exhibition/ethnological-collection-and-asian-art-52038/⟩
 In the Humboldt Forum's foyer there is a 17 meter high media tower, called "cosmograph". It gives visitors comprehensive information about their visit and can transform into an art and light installation. © SHF / David von Becker Stay up to date. Subscribe to our newsletter Click here ⟨https://www.humboldtforum.org/en/newsletter-2/⟩
 © Stiftung Humboldt Forum im Berliner Schloss / Photo: kienzle | oberhammer Publications Books and catalogs accompany the programme and address current debates. More ⟨https://www.humboldtforum.org/en/offers/genre/publication/⟩
-Location
-Schlossplatz, 10178 Berlin ⟨https://www.google.com/maps/place/Humboldt+Forum+im+Berliner+Schloss/@52.5173088,13.3994219,17z/data=!3m1!4b1!4m13!1m7!3m6!1s0x47a851df211f490f:0x48b4534db53282f2!2sSchlo%C3%9Fpl.,+10178+Berlin!3b1!8m2!3d52.5179988!4d13.4004087!3m4!1s0x47a851df1aff53eb:0x7c1c9f9055789ad1!8m2!3d52.51724!4d13.4016456⟩
-Visitor services
-+49 30 99 211 89 89 ⟨tel:+49 30 99 211 89 89⟩ • Contact us ⟨https://www.humboldtforum.org/en/contact-us/⟩
+Opens soon at 10:30
+Opening hours
+Opens soon at 10:30
+Opening hours Mon, Wed, Thu, Fri, Sat, Sun: 10:30 – 18:30 Tue: closed
+Location Schlossplatz, 10178 Berlin ⟨https://www.google.com/maps/place/Humboldt+Forum+im+Berliner+Schloss/@52.5173088,13.3994219,17z/data=!3m1!4b1!4m13!1m7!3m6!1s0x47a851df211f490f:0x48b4534db53282f2!2sSchlo%C3%9Fpl.,+10178+Berlin!3b1!8m2!3d52.5179988!4d13.4004087!3m4!1s0x47a851df1aff53eb:0x7c1c9f9055789ad1!8m2!3d52.51724!4d13.4016456⟩
+Visitor services +49 30 99 211 89 89 ⟨tel:+49 30 99 211 89 89⟩ • Contact us ⟨https://www.humboldtforum.org/en/contact-us/⟩
 Newsletter ⟨https://www.humboldtforum.org/en/newsletter-2/⟩
 FAQ ⟨https://www.humboldtforum.org/en/faq/⟩
 Shop ⟨https://shop.humboldtforum.org/⟩

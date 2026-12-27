@@ -2,9 +2,9 @@
  {
   "@context": "https://schema.org",
   "@type": "Event",
-  "name": "short and sweet: THOMAS DEMAND",
-  "startDate": "2026-12-22T18:15",
-  "endDate": "T",
+  "name": "Free Mini MAK: Architectural construction zone",
+  "startDate": "2026-12-27T14:00",
+  "endDate": "2026-12-27T17:00",
   "location": {
    "@type": "Place",
    "name": "MAK – Museum of Applied Arts",
@@ -22,13 +22,13 @@
    "name": "Museum für Angewandte Kunst Wien"
   },
   "description": "",
-  "image": "https://mak.at/jart/prj3/mak-resp/images/cache/2dca2c2994ab9f58031708ecfec5786c/0x11F3861B69A021C5AB8111807A771280.jpeg"
+  "image": "https://mak.at/jart/prj3/mak-resp/images/cache/da2b1c31cad66a951c7b5e29805c890d/0x6AF1325812085D62003B80DF46509E8B.jpeg"
  },
  {
   "@context": "https://schema.org",
   "@type": "Event",
-  "name": "Guided Tour in English: VIENNA 1900—Everyday. A Total Work of Art",
-  "startDate": "2026-12-26T15:00",
+  "name": "Free Guided Tour: VIENNA 1900—Everyday. A Total Work of Art (in German)",
+  "startDate": "2026-12-27T15:00",
   "endDate": "T",
   "location": {
    "@type": "Place",
@@ -52,8 +52,8 @@
  {
   "@context": "https://schema.org",
   "@type": "Event",
-  "name": "Guided Tour in English: BEFORE DARK",
-  "startDate": "2026-12-26T16:00",
+  "name": "Free Guided Tour: BEFORE DARK",
+  "startDate": "2026-12-27T16:00",
   "endDate": "T",
   "location": {
    "@type": "Place",
@@ -72,38 +72,13 @@
    "name": "Museum für Angewandte Kunst Wien"
   },
   "description": "",
-  "image": "https://mak.at/jart/prj3/mak-resp/images/cache/9b4e3ba13f114d5e181df7cc0b5029ac/0xEFC00F13532D3769ED64EF01C37F8516.jpeg"
+  "image": "https://mak.at/jart/prj3/mak-resp/images/cache/6ec64e13ccaedc365bd396a85df12165/0xC894645E8D6F23088F1ABF50E9CF12AA.jpeg"
  },
  {
   "@context": "https://schema.org",
   "@type": "Event",
-  "name": "Free admission supported by Porsche Holding Salzburg ",
-  "startDate": "2026-12-27T10:00",
-  "endDate": "2026-12-27T18:00",
-  "location": {
-   "@type": "Place",
-   "name": "MAK – Museum of Applied Arts",
-   "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "",
-    "addressLocality": "",
-    "postalCode": "",
-    "addressRegion": "",
-    "addressCountry": ""
-   }
-  },
-  "organizer": {
-   "@type": "Organization",
-   "name": "Museum für Angewandte Kunst Wien"
-  },
-  "description": "",
-  "image": "https://mak.at/jart/prj3/mak-resp/images/cache/ebd1a6d0bb3b1df1e48cbd0df15e577f/0x9D362D99518ADF72D84B9B7CD12E4E75.jpeg"
- },
- {
-  "@context": "https://schema.org",
-  "@type": "Event",
-  "name": "Free MAK Tour: Treasures of the MAK (in German)",
-  "startDate": "2026-12-27T11:00",
+  "name": "short and sweet: ARCHITECTURAL CONSTRUCTION KITS 1890–1990",
+  "startDate": "2026-12-29T18:15",
   "endDate": "T",
   "location": {
    "@type": "Place",
@@ -122,6 +97,31 @@
    "name": "Museum für Angewandte Kunst Wien"
   },
   "description": "",
-  "image": "https://mak.at/jart/prj3/mak-resp/images/cache/83b1df81d37878d309abe217815117ef/0x2E7655930520FA0C4DC58F781B7FC2FC.jpeg"
+  "image": "https://mak.at/jart/prj3/mak-resp/images/cache/e069d43418a33e071c59d420fcea8a1f/0x969CD6E1D7F441F354ADBB1ED83B2B28.jpeg"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "Screening of the ORF New Year’s Concert 2027 at the MAK",
+  "startDate": "2027-01-01T11:15",
+  "endDate": "T",
+  "location": {
+   "@type": "Place",
+   "name": "MAK – Museum of Applied Arts",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "",
+    "addressLocality": "",
+    "postalCode": "",
+    "addressRegion": "",
+    "addressCountry": ""
+   }
+  },
+  "organizer": {
+   "@type": "Organization",
+   "name": "Museum für Angewandte Kunst Wien"
+  },
+  "description": "",
+  "image": "https://mak.at/jart/prj3/mak-resp/images/cache/9d816004a8c7f5284b6e9d6b4376bb51/0x255D8A47A58C72095D0217BE0F54F653.jpeg"
  }
 ]
