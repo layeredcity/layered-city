@@ -1,16 +1,18 @@
 {
  "mode": "import",
  "city": "Copenhagen",
- "started": "2026-12-27T01:38:47.367Z",
- "created": [],
+ "started": "2026-12-27T01:40:43.923Z",
+ "created": [
+  "video: Copenhagen’s Matisses"
+ ],
  "skipped": [
   "city: Copenhagen already exists"
  ],
- "channels": [],
+ "channels": [
+  "video: SMK – Statens Museum for Kunst"
+ ],
  "drafts": [],
  "warnings": [],
- "errors": [
-  "video \"Copenhagen’s Matisses\": new video channel \"SMK – Statens Museum for Kunst\" has no artwork to use as its icon"
- ],
- "finished": "2026-12-27T01:38:48.719Z"
+ "errors": [],
+ "finished": "2026-12-27T01:40:49.592Z"
 }
