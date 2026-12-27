@@ -1,0 +1,14 @@
+{
+  "set": "ipad",
+  "width": 1376,
+  "height": 1032,
+  "dpr": 2,
+  "shots": [
+    { "name": "city", "url": "/budapest", "wait": 6000 },
+    { "name": "map", "url": "/prague/podcasts", "wait": 6000, "steps": [["click_text", "astronomer with a metal nose"], ["wait", 3000]] },
+    { "name": "books", "url": "/florence/books", "wait": 7000 },
+    { "name": "listen", "url": "/threads/lisbon-history", "wait": 6000, "steps": [["click_role", "Listen from chapter 6"], ["wait", 9000], ["freeze", null], ["scroll_to", [".thread-ch", 5, 90]]] },
+    { "name": "thread", "url": "/threads/matisse", "wait": 6000 },
+    { "name": "threads", "url": "/threads", "wait": 6000 }
+  ]
+}

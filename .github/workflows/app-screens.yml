@@ -1,0 +1,26 @@
+# Captures app screens from the live site (data/screens/run.json) for App Store screenshots.
+name: App screens
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: [data/screens/run.json]
+permissions:
+  contents: write
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install playwright==1.49.1 && python -m playwright install --with-deps chromium
+      - run: python scripts/app-screens.py
+      - run: |
+          git add data/screens
+          git diff --cached --quiet && exit 0
+          git config user.name "Layered City app screens"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "App screens"
+          git pull --rebase origin main
+          git push origin HEAD:main
