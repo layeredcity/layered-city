@@ -1639,6 +1639,28 @@ html.theme-dark .thread__map { background: #0B1430; }
   .panel-map--mobile-open { background: var(--cream); }
 }
 
+/* Phones, map view: the content filter matches the List button: a dark
+   glass pill at the top left, on the same line. */
+@media (max-width: 768px) {
+  html body .panel-map--mobile-open .map-filter {
+    top: calc(max(14px, env(safe-area-inset-top)) - 6px); left: 14px; right: auto;
+    gap: 6px; padding: 0 12px 0 14px; height: 31px; box-sizing: border-box; border-radius: 999px;
+    background: rgba(13,24,52,0.78); border: 1px solid rgba(255,255,255,0.22);
+    -webkit-backdrop-filter: blur(12px) saturate(160%); backdrop-filter: blur(12px) saturate(160%);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.25);
+  }
+  html.is-standalone body .panel-map--mobile-open .map-filter { top: calc(env(safe-area-inset-top) + 38px); }
+  html body .panel-map--mobile-open .map-filter__label { font-size: 14px; color: rgba(255,255,255,0.7); }
+  html body .panel-map--mobile-open .map-filter__select { font-size: 14px; color: #fff; line-height: 20px; }
+  html body .panel-map--mobile-open .map-filter__select option { color: #000; }
+  html body .panel-map--mobile-open .map-filter__chevron { color: #fff; width: 15px; height: 15px; }
+  /* Dark mode: a light pill, like the List button. */
+  html.theme-dark body .panel-map--mobile-open .map-filter { background: #F1F2F6; border-color: #F1F2F6; }
+  html.theme-dark body .panel-map--mobile-open .map-filter__label { color: rgba(11,20,48,0.6); }
+  html.theme-dark body .panel-map--mobile-open .map-filter__select,
+  html.theme-dark body .panel-map--mobile-open .map-filter__chevron { color: #0B1430; }
+}
+
 /* Phones, threads and histories: the map is a card above the reading pane.
    The pane runs under it, starting 24px up so the top of the photo is tucked
    beneath the map's rounded bottom corners, and scrolls up under the map. */
