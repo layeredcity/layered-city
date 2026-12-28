@@ -1571,6 +1571,13 @@ html.theme-dark .about__tipbox,
 html.theme-dark .dig-deeper { background: var(--tint-strong); color: #C9D3EA; border-color: var(--tint-border); }
 html.theme-dark .thread,
 html.theme-dark .thread-overlay--slide .thread__scroll { background: var(--cream); }
+/* Section headings in dark mode: the app's red, lifted to read on navy, with
+   the same dark divider everywhere (the threads list had a light pink line). */
+html.theme-dark .story-group-heading,
+html.theme-dark .city-group-heading,
+html.theme-dark .landmark-group-heading,
+html.theme-dark .panel-cities .story-group-heading { color: var(--accent); border-bottom-color: var(--border); }
+html.theme-dark .panel-cities .story-group-heading { background: var(--tint); }
 html.theme-dark .currency-cheatsheet__select option { background: var(--white); }
 html.theme-dark .about__photo,
 html.theme-dark .about-photo__face img { background: #1A2440; }
