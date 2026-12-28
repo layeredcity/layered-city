@@ -86,7 +86,9 @@ img.city-hero__img.is-loaded { opacity: 1; }
 .stories-scroll { flex: 1; overflow-x: hidden; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: none; background: rgb(239 246 255); }
 .stories-scroll::-webkit-scrollbar { display: none; }
 
-.story-group-heading { padding: 10px 16px 8px; font-size: 10px; font-weight: 600; color: var(--ink-light); letter-spacing: 0.09em; text-transform: uppercase; background: rgb(239 246 255); border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 1; }
+.story-group-heading { padding: 11px 16px 8px; font-size: 10px; font-weight: 600; color: var(--ink-light); letter-spacing: 0.09em; text-transform: uppercase; background: rgb(239 246 255); border-bottom: 1px solid var(--border); position: sticky; top: -1px; z-index: 1; }
+/* Stuck one pixel above the scroller's edge (with a pixel more padding) so no
+   sliver of the list shows between the header and the heading on phones. */
 
 /* Words tier: the per-city phrasebook. Each category is two columns —
    illustration + title on the left, the stacked word text on the right. */
