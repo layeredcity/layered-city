@@ -124,11 +124,19 @@ export default function MapboxMap({ city, cities, allStories, stories, omdbCache
     map.addControl(new mapboxgl.NavigationControl({ showCompass: false }), 'top-right')
     // "Where am I?" — the blue dot, for finding what's around you when you're
     // out in the city. Asks for location only when tapped.
-    map.addControl(new mapboxgl.GeolocateControl({
+    const geolocate = new mapboxgl.GeolocateControl({
       positionOptions: { enableHighAccuracy: true },
       trackUserLocation: true,
       showUserHeading: true,
-    }), 'top-right')
+    })
+    // Share the position with the city list (its Near you group), on this
+    // device only, so it can use the real location instead of a rough guess.
+    geolocate.on('geolocate', e => {
+      const p = { lat: e.coords.latitude, lon: e.coords.longitude, t: Date.now() }
+      try { localStorage.setItem('lc-last-pos', JSON.stringify(p)) } catch {}
+      window.dispatchEvent(new CustomEvent('lc-position', { detail: p }))
+    })
+    map.addControl(geolocate, 'top-right')
     mapRef.current = map
     mainMap.current = map
     map.once('load', () => { styleReadyRef.current = true })

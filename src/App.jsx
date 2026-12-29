@@ -2435,6 +2435,16 @@ export default function App() {
   // so no permission prompt) and only counts
   // when a city is within NEAR_KM; someone in Minneapolis keeps the usual order.
   const [visitorGeo, setVisitorGeo] = useState(null)
+  // A real position, from the map's "where am I" button: kept for six hours
+  // and preferred over the rough guess. The list never asks for location.
+  const [devicePos, setDevicePos] = useState(() => {
+    try { const p = JSON.parse(localStorage.getItem('lc-last-pos') || 'null'); return p && Date.now() - p.t < 6 * 3600e3 ? p : null } catch { return null }
+  })
+  useEffect(() => {
+    const on = e => setDevicePos(e.detail)
+    window.addEventListener('lc-position', on)
+    return () => window.removeEventListener('lc-position', on)
+  }, [])
   useEffect(() => {
     // GeoJS: free IP-to-city lookup, no key, no permission prompt. Only the
     // rough coordinates are used, and only in the browser.
@@ -2443,18 +2453,15 @@ export default function App() {
       .then(g => { const lat = parseFloat(g?.latitude), lon = parseFloat(g?.longitude); if (!isNaN(lat) && !isNaN(lon)) setVisitorGeo({ lat, lon }) })
       .catch(() => {})
   }, [])
-  const nearestCityId = useMemo(() => {
-    if (!visitorGeo || !cities.length) return null
+  // Up to three cities within NEAR_KM, nearest first, for the Near you group.
+  const nearbyCities = useMemo(() => {
+    const here = devicePos || visitorGeo
+    if (!here || !cities.length) return []
     const NEAR_KM = 250
-    let best = null
-    for (const c of cities) {
-      const lat = c.coordinates?.lat, lon = c.coordinates?.lon
-      if (lat == null || lon == null) continue
-      const d = distanceKm(visitorGeo.lat, visitorGeo.lon, lat, lon)
-      if (!best || d < best.d) best = { id: c.id, d }
-    }
-    return best && best.d <= NEAR_KM ? best.id : null
-  }, [visitorGeo, cities])
+    return cities
+      .map(c => ({ c, d: c.coordinates?.lat == null ? Infinity : distanceKm(here.lat, here.lon, c.coordinates.lat, c.coordinates.lon) }))
+      .filter(x => x.d <= NEAR_KM).sort((a, b) => a.d - b.d).slice(0, 3).map(x => x.c)
+  }, [devicePos, visitorGeo, cities])
   // Strictly alphabetical; the nearest city is marked in place rather than
   // moved to the top (Ryan kept looking for it in its alphabetical spot).
   const orderedCities = useMemo(() => [...cities].sort((a, b) => a.name.localeCompare(b.name)), [cities])
@@ -2655,12 +2662,23 @@ export default function App() {
         </div>
         <div className="panel-cities__scroll" key={leftTab} ref={cityListRef}>
           {leftTab === 'cities' && (<>
-          {[...(savedCities.length ? [{ country: 'Saved', cities: savedCities, saved: true }] : []), ...cityGroups.map(g => (savedCities.length && !g.country ? { ...g, country: 'All cities' } : g))].map(group => (<Fragment key={group.saved ? 'saved' : group.country || 'all'}>
-          {group.country && <div className={'city-group-heading' + (group.saved ? ' city-group-heading--saved' : '')}>{group.country}</div>}
+          {(() => {
+            // Near you and Saved are shortcuts above the full list: a city is
+            // in at most one of them (Near you wins, with a bookmark if saved),
+            // and All cities always lists every city in its usual place.
+            const nearIds = new Set(nearbyCities.map(c => c.id))
+            const savedRest = savedCities.filter(c => !nearIds.has(c.id))
+            const top = [
+              ...(nearbyCities.length ? [{ country: 'Near you', cities: nearbyCities, top: true, key: 'near' }] : []),
+              ...(savedRest.length ? [{ country: 'Saved', cities: savedRest, top: true, key: 'saved' }] : []),
+            ]
+            return [...top, ...cityGroups.map(g => (top.length && !g.country ? { ...g, country: 'All cities' } : g))]
+          })().map(group => (<Fragment key={group.key || group.country || 'all'}>
+          {group.country && <div className={'city-group-heading' + (group.top ? ' city-group-heading--saved' : '')}>{group.country}</div>}
           {group.cities.map(city => (
             <div
               key={city.id}
-              className={"city-item" + (selectedCity && selectedCity.id === city.id ? ' city-item--active' : '') + (group.saved && justSavedCity === city.id ? ' city-item--just-saved' : '')}
+              className={"city-item" + (selectedCity && selectedCity.id === city.id ? ' city-item--active' : '') + (group.top && justSavedCity === city.id ? ' city-item--just-saved' : '')}
               onClick={() => selectCity(city)}
             >
               <div className="city-item__thumb-wrap">
@@ -2671,7 +2689,7 @@ export default function App() {
               </div>
               <div className="city-item__info">
                 <div className="city-item__name">{city.name}</div>
-                <div className="city-item__country">{city.country}{nearestCityId === city.id && <span className="city-item__near"> · <span className="city-item__near-dot" aria-hidden="true" />Near you</span>}</div>
+                <div className="city-item__country">{city.country}{group.key === 'near' && account?.saved?.['city:' + city.id] && <span className="city-item__saved-mark" aria-label="Saved"><svg viewBox="0 0 24 24" width="11" height="11" aria-hidden="true"><path d="M6 3h12v18l-6-4.5L6 21z" fill="currentColor" /></svg></span>}</div>
               </div>
             </div>
           ))}
