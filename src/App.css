@@ -1844,3 +1844,8 @@ html.theme-dark .swipe-save__row { background: var(--tint); }
 /* Each heading and its rows share a wrapper, so a sticky heading stays put
    until the end of its own group, where the next heading pushes it off. */
 .sticky-group { position: relative; }
+
+/* Dark mode: map labels in red get a dark glow rather than a white one, to
+   stand out on the dark map. */
+html.theme-dark .thread-marker__label,
+html.theme-dark .city-marker__tlabel { text-shadow: 0 0 2px #000, 0 0 2px #000, 0 0 4px #000, 0 0 6px #000; }
