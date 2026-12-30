@@ -1849,3 +1849,8 @@ html.theme-dark .swipe-save__row { background: var(--tint); }
    stand out on the dark map. */
 html.theme-dark .thread-marker__label,
 html.theme-dark .city-marker__tlabel { text-shadow: 0 0 2px #000, 0 0 2px #000, 0 0 4px #000, 0 0 6px #000; }
+
+/* Dark mode: unselected cities just fade. Multiply blending (used in light
+   mode) turned rows black on the dark list, and Safari applied it unevenly
+   while scrolling or switching cities, so some rows flashed dark. */
+html.theme-dark .app--city-selected .city-item:not(.city-item--active) { mix-blend-mode: normal; opacity: 0.7; }
