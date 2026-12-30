@@ -1,0 +1,27 @@
+# Searches for covers for data/cover-pass/gaps.json (no Contentful needed). See scripts/cover-search.mjs.
+name: Cover search
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: [data/cover-pass/gaps.json]
+permissions:
+  contents: write
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node scripts/cover-search.mjs
+      - if: always()
+        run: |
+          git add data/cover-pass || true
+          git diff --cached --quiet && exit 0
+          git config user.name "Layered City cover search"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Cover search results"
+          git pull --rebase origin main
+          git push origin HEAD:main
