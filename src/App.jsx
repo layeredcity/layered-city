@@ -32,6 +32,7 @@ import { cityLandmarks, landmarkSummary } from './utils/landmarks'
 import { ACCOUNTS_ON, useAccount } from './utils/account'
 import { AccountPage, SaveButton, SignInSheet } from './components/Account'
 import { cityItem, storyItem } from './utils/saveItems'
+import SwipeSave from './components/SwipeSave'
 import { upcomingEvents, eventsUpdated, groupEvents, eventDateBadge, eventDateText, eventStories, EVENT_GROUPS, eventGroupOf } from './utils/events'
 import { currencyForCountry, fetchUsdRates, BASE_CURRENCIES, BASE_NOTES, BASE_LABEL } from './utils/currency'
 
@@ -2882,7 +2883,7 @@ export default function App() {
                     </div>
                   ) : useFlatList ? (
                     filteredStories.map(story => (
-                      <StoryItem key={story.id} story={story} onSelect={setSelectedStory} omdbData={omdbCache[story.imdbId]} bookData={bookCache[story.isbn]} />
+                      <SwipeSave key={story.id} item={storyItem(story, selectedCity, mediaTypeLabel(story.mediaType))}><StoryItem story={story} onSelect={setSelectedStory} omdbData={omdbCache[story.imdbId]} bookData={bookCache[story.isbn]} /></SwipeSave>
                     ))
                   ) : (
                     (() => {
@@ -2896,7 +2897,7 @@ export default function App() {
                         const label = rating === 0 ? (hasRated ? 'Not rated' : null) : QUALITY_LABELS[rating]
                         return [
                           label ? <div key={'heading-' + rating} className="story-group-heading">{label}</div> : null,
-                          ...group.map(story => <StoryItem key={story.id} story={story} onSelect={setSelectedStory} omdbData={omdbCache[story.imdbId]} bookData={bookCache[story.isbn]} />)
+                          ...group.map(story => <SwipeSave key={story.id} item={storyItem(story, selectedCity, mediaTypeLabel(story.mediaType))}><StoryItem story={story} onSelect={setSelectedStory} omdbData={omdbCache[story.imdbId]} bookData={bookCache[story.isbn]} /></SwipeSave>)
                         ].filter(Boolean)
                       })
                     })()

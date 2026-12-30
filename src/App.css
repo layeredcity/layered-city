@@ -1796,3 +1796,17 @@ html.theme-dark .signin__btn--apple { background: #fff; color: #000; border-colo
 .about__legal a { color: var(--ink-light); }
 /* Shown while the device is offline. */
 .offline-note { position: fixed; left: 50%; transform: translateX(-50%); top: calc(env(safe-area-inset-top) + 10px); z-index: 1500; width: min(calc(100% - 32px), 420px); padding: 10px 14px; border-radius: 12px; background: rgba(13,24,48,0.92); color: #fff; font-size: 13px; line-height: 1.45; text-align: center; box-shadow: 0 6px 20px rgba(0,0,0,0.25); pointer-events: none; }
+
+/* Swipe a story row left to save it (components/SwipeSave.jsx). The red
+   action panel sits behind the row's right edge; saved rows get a small red
+   corner ribbon. */
+.swipe-save { position: relative; overflow: hidden; background: var(--accent); }
+.swipe-save__row { position: relative; z-index: 1; background: rgb(239 246 255); touch-action: pan-y; }
+html.theme-dark .swipe-save__row { background: var(--tint); }
+.swipe-save__row.is-settling { transition: transform 0.28s cubic-bezier(0.22, 0.61, 0.36, 1); }
+.swipe-save__action { position: absolute; top: 0; right: 0; bottom: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; overflow: hidden; color: #fff; font: 600 12px var(--font-body); background: #C9453C; transition: background 0.15s ease; }
+.swipe-save__action.is-armed { background: var(--accent); }
+.swipe-save__action svg { width: 22px; height: 22px; flex-shrink: 0; transition: transform 0.15s ease; }
+.swipe-save__action.is-armed svg { transform: scale(1.15); }
+.swipe-save__action span { white-space: nowrap; }
+.swipe-save__mark { position: absolute; top: 0; right: 14px; z-index: 2; width: 8px; height: 13px; background: var(--accent); clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 72%, 0 100%); pointer-events: none; }
