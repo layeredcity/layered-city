@@ -1,3 +1,7 @@
 /cities / 301
 /cities/ / 301
+# Firebase's sign-in pages, served from our own domain so Google and Apple
+# say "layeredcity.com" rather than the firebaseapp.com address.
+/__/auth/* https://layered-city-23c8f.firebaseapp.com/__/auth/:splat 200
+/__/firebase/* https://layered-city-23c8f.firebaseapp.com/__/firebase/:splat 200
 /* /index.html 200
