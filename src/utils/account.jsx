@@ -16,7 +16,11 @@ import { IS_NATIVE } from './remote'
 // visitor's browser); access is controlled by firestore.rules.
 const CONFIG = {
   apiKey: import.meta.env.VITE_FIREBASE_API_KEY || 'AIzaSyAfDu9J7ykD4delw7M8TPVMlY310Kdy0QU',
-  authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN || 'layered-city-23c8f.firebaseapp.com',
+  // On layeredcity.com, sign-in runs through our own domain (public/_redirects
+  // passes /__/auth/ through to Firebase), so Google and Apple name
+  // layeredcity.com instead of the firebaseapp.com address. Elsewhere
+  // (previews, the app) it uses Firebase's address directly.
+  authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN || (typeof location !== 'undefined' && location.hostname === 'layeredcity.com' ? 'layeredcity.com' : 'layered-city-23c8f.firebaseapp.com'),
   projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID || 'layered-city-23c8f',
   appId: import.meta.env.VITE_FIREBASE_APP_ID || '1:315238947012:web:5ce0c148a4ab8598475191',
 }
