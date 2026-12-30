@@ -1540,8 +1540,22 @@ a.artwork-viewer__credit:hover { text-decoration: underline; }
 /* iOS app, iPad and wider: keep the top of the layout clear of the status bar
    (and of the floating tab bar, which the safe area includes). Taps in the
    status bar area go to iOS, so the "All categories" link there didn't work. */
+/* iOS app, iPad: each column runs up under the status bar, as in most iPad
+   apps, so the strip above isn't a band of its own that changes color. Only
+   the controls in each column move down, clear of it: taps in the status bar
+   area go to iOS, so a link there wouldn't work. */
 @media (min-width: 769px) {
-  html.is-native .app { box-sizing: border-box; padding-top: env(safe-area-inset-top); }
+  html.is-native { --sat: env(safe-area-inset-top); }
+  html.is-native .panel-cities__header { padding-top: calc(16px + var(--sat)); }
+  html.is-native .city-hero { height: calc(280px + var(--sat)); }
+  html.is-native .city-hero__save { top: calc(16px + var(--sat)); }
+  html.is-native .city-hero__text { padding-top: calc(20px + var(--sat)); }
+  html.is-native .overview-back { padding-top: calc(10px + var(--sat)); }
+  html.is-native .map-filter { top: calc(10px + var(--sat)); }
+  html.is-native .panel-map .mapboxgl-ctrl-top-right { top: var(--sat); }
+  html.is-native .thread__close { top: calc(16px + var(--sat)); }
+  html.is-native .thread-back { padding-top: calc(10px + var(--sat)); }
+  html.is-native .thread__scroll > .thread__head:first-child { padding-top: calc(56px + var(--sat)); }
 }
 
 /* ---------- Dark mode ----------
