@@ -2979,7 +2979,7 @@ export default function App() {
             <div className="map-filter__select-wrap">
               <select
                 className="map-filter__select"
-                value={detailView === 'overview' ? 'All' : activeFilter}
+                value={detailView === 'overview' || currentFilter.words ? 'All' : activeFilter}
                 onChange={e => {
                   const v = e.target.value
                   closeStoryWithFade()
@@ -2988,8 +2988,9 @@ export default function App() {
                 }}
               >
                 <option value="All">All content</option>
-                {availableFilters.map(f => <option key={f.label} value={f.label}>{f.label}</option>)}
-                {detailView === 'stories' && activeFilter !== 'All' && !availableFilters.some(f => f.label === activeFilter) && (
+                {/* Words has nothing on the map, so it isn't offered here. */}
+                {availableFilters.filter(f => !f.words).map(f => <option key={f.label} value={f.label}>{f.label}</option>)}
+                {detailView === 'stories' && activeFilter !== 'All' && !currentFilter.words && !availableFilters.some(f => f.label === activeFilter) && (
                   <option value={activeFilter}>{activeFilter}</option>
                 )}
               </select>
