@@ -143,11 +143,20 @@ export function AccountProvider({ children }) {
     write(user, item, on).catch(() => {})
   }, [user, saved, write])
 
+  // Load Firebase as soon as a sign-in screen appears, so a tap on Google or
+  // Apple can open its pop-up immediately.
+  const warm = useCallback(() => { if (ACCOUNTS_ON) firebase().catch(() => {}) }, [])
+  useEffect(() => { if (sheet) warm() }, [sheet, warm])
+
   const afterSignIn = () => { setSheet(null); setError('') }
   const signInWith = useCallback(async which => {
     setError('')
     try {
-      const { auth, a } = await firebase()
+      // Safari only opens a pop-up straight from the tap. Waiting for Firebase
+      // to download first counts as "not from the tap", and Safari blocks the
+      // sign-in window. So Firebase is loaded ahead of time (see `warm`), and
+      // when it's ready the pop-up opens with nothing awaited before it.
+      const { auth, a } = fb || await firebase()
       if (IS_NATIVE) {
         // Google's own sign-in screen; it returns tokens, and the JavaScript
         // SDK signs in with them so Firestore sees the same account.
@@ -205,9 +214,9 @@ export function AccountProvider({ children }) {
   const value = useMemo(() => ({
     on: ACCOUNTS_ON, ready, user, saved, error, sheet, lastSaved,
     isSaved: key => !!saved[key],
-    toggle, openSignIn: () => { setError(''); setSheet({}) }, closeSignIn: () => { pendingRef.current = null; setSheet(null) },
+    toggle, warm, openSignIn: () => { setError(''); setSheet({}) }, closeSignIn: () => { pendingRef.current = null; setSheet(null) },
     signInWith, sendEmailLink, signOut, deleteAccount,
-  }), [ready, user, saved, error, sheet, lastSaved, toggle, signInWith, sendEmailLink, signOut, deleteAccount])
+  }), [ready, user, saved, error, sheet, lastSaved, toggle, warm, signInWith, sendEmailLink, signOut, deleteAccount])
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>
 }
 

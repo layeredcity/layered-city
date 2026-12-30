@@ -1,5 +1,5 @@
 // The Account tab, the sign-in sheet, and the Save button.
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { useAccount } from '../utils/account'
 import { repoImage } from '../utils/covers'
 import { remote } from '../utils/remote'
@@ -46,6 +46,9 @@ function SignInOptions({ compact }) {
   const acct = useAccount()
   const [email, setEmail] = useState('')
   const [emailOpen, setEmailOpen] = useState(false)
+  // Load Firebase now, so a Google or Apple tap can open its pop-up at once.
+  const warm = acct?.warm
+  useEffect(() => { warm?.() }, [warm])
   const [sent, setSent] = useState('')
   const [busy, setBusy] = useState(false)
   const [err, setErr] = useState('')

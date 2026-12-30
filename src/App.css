@@ -1491,7 +1491,10 @@ a.artwork-viewer__credit:hover { text-decoration: underline; }
   :root { --tab-bar-h: 64px; --tab-bar-space: calc(var(--tab-bar-h) + 16px); }
   .left-tabs { display: none; }
   .tab-bar {
-    display: flex; position: fixed; z-index: 34;
+    /* Absolute in .app (the full screen, under Safari's toolbar) rather than
+       fixed: in Safari a fixed bar already stops above the toolbar, so adding
+       --bar-gap raised it twice as high. Same footing as the Map button. */
+    display: flex; position: absolute; z-index: 34;
     left: 50%; transform: translateX(-50%); width: min(calc(100% - 40px), 360px);
     bottom: calc(max(10px, env(safe-area-inset-bottom) - 6px) + var(--bar-gap));
     height: var(--tab-bar-h); padding: 4px; box-sizing: border-box; border-radius: 999px;
