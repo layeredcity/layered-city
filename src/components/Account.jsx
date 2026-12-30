@@ -11,6 +11,17 @@ const Bookmark = ({ filled }) => (
   <svg viewBox="0 0 24 24" fill={filled ? 'currentColor' : 'none'} stroke="currentColor" strokeWidth="1.9" strokeLinejoin="round"><path d="M6.5 3.5h11a1 1 0 0 1 1 1v16l-6.5-4.4-6.5 4.4v-16a1 1 0 0 1 1-1z" /></svg>
 )
 
+// The signed-in person's photo, when their sign-in shared one (Google does;
+// Apple and email links don't). Anyone without one gets `fallback`, the
+// usual person icon. If the picture fails to load, the fallback comes back.
+export function Avatar({ fallback = null, className = 'avatar' }) {
+  const acct = useAccount()
+  const url = acct?.user?.photoURL
+  const [broken, setBroken] = useState('')
+  if (!url || broken === url) return fallback
+  return <img className={className} src={url} alt="" referrerPolicy="no-referrer" onError={() => setBroken(url)} />
+}
+
 // `item` is what gets saved (see utils/account.jsx). `variant` picks the look:
 // 'pill' (light pill with a label, for dark photo headers), 'icon' (round
 // icon button, for story and landmark headers).
@@ -134,6 +145,7 @@ export function AccountPage({ onOpen }) {
   return (
     <div className="account">
       <div className="account__who">
+        <Avatar className="account__avatar" />
         <div className="account__name">{u.displayName || u.email || 'Signed in'}</div>
         {u.displayName && u.email && <div className="account__email">{u.email}</div>}
       </div>

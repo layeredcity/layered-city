@@ -1810,3 +1810,12 @@ html.theme-dark .swipe-save__row { background: var(--tint); }
 .swipe-save__action.is-armed svg { transform: scale(1.15); }
 .swipe-save__action span { white-space: nowrap; }
 .swipe-save__mark { position: absolute; top: 0; right: 14px; z-index: 2; width: 8px; height: 13px; background: var(--accent); clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 72%, 0 100%); pointer-events: none; }
+
+/* Profile photo from Google sign-in: on the Account tab in place of the person
+   icon, and at the top of the Account page. */
+.tab-avatar { width: 22px; height: 22px; border-radius: 50%; object-fit: cover; flex-shrink: 0; box-shadow: 0 0 0 1.5px currentColor; }
+.left-tabs__tab .tab-avatar { width: 20px; height: 20px; }
+.account__who:has(.account__avatar) { display: grid; grid-template-columns: auto 1fr; column-gap: 14px; align-items: center; }
+.account__who:has(.account__avatar) > :not(.account__avatar) { grid-column: 2; }
+@media (max-width: 768px) { .tab-bar__tab .tab-avatar { width: 25px; height: 25px; } }
+.account__avatar { grid-row: 1 / span 2; width: 52px; height: 52px; border-radius: 50%; object-fit: cover; }

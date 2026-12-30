@@ -30,7 +30,7 @@ import { MUSIC_GLYPH_PATH, MUSIC_GLYPH_VIEWBOX } from './mediaGlyphs'
 import { sizedAsset, squareAsset } from './utils/images'
 import { cityLandmarks, landmarkSummary } from './utils/landmarks'
 import { ACCOUNTS_ON, useAccount } from './utils/account'
-import { AccountPage, SaveButton, SignInSheet } from './components/Account'
+import { AccountPage, Avatar, SaveButton, SignInSheet } from './components/Account'
 import { cityItem, storyItem } from './utils/saveItems'
 import SwipeSave from './components/SwipeSave'
 import { upcomingEvents, eventsUpdated, groupEvents, eventDateBadge, eventDateText, eventStories, EVENT_GROUPS, eventGroupOf } from './utils/events'
@@ -1036,7 +1036,7 @@ function TabBar({ active, onSelect }) {
     <nav className={'tab-bar' + (TABS.length > 3 ? ' tab-bar--four' : '')} aria-label="Sections">
       {TABS.map(([k, label]) => (
         <button key={k} type="button" className={'tab-bar__tab' + (active === k ? ' is-active' : '')} aria-current={active === k ? 'page' : undefined} onClick={() => onSelect(k)}>
-          {TAB_ICONS[k]}
+          {k === 'account' ? <Avatar className="tab-avatar" fallback={TAB_ICONS[k]} /> : TAB_ICONS[k]}
           <span>{label}</span>
         </button>
       ))}
@@ -2656,7 +2656,7 @@ export default function App() {
             return (
               <button key={k} type="button" role="tab" aria-selected={leftTab === k} aria-label={main ? undefined : label} title={main ? undefined : label}
                 className={'left-tabs__tab' + (main ? ' left-tabs__tab--main' : ' left-tabs__tab--icon') + (k === 'about' ? ' left-tabs__tab--first-icon' : '') + (leftTab === k ? ' is-active' : '')} onClick={() => selectTab(k)}>
-                {main ? <>{TAB_ICONS[k]}<span>{label}</span></> : (k === 'about' ? INFO_ICON : TAB_ICONS[k])}
+                {main ? <>{TAB_ICONS[k]}<span>{label}</span></> : (k === 'about' ? INFO_ICON : k === 'account' ? <Avatar className="tab-avatar" fallback={TAB_ICONS[k]} /> : TAB_ICONS[k])}
               </button>
             )
           })}
