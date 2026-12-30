@@ -1805,7 +1805,9 @@ html.theme-dark .signin__btn--apple { background: #fff; color: #000; border-colo
 /* Swipe a story row left to save it (components/SwipeSave.jsx). The red
    action panel sits behind the row's right edge; saved rows get a small red
    corner ribbon. */
-.swipe-save { position: relative; overflow: hidden; background: var(--accent); }
+/* No background of its own: a red one peeked out as a hairline at row
+   edges while scrolling. The action panel carries the red. */
+.swipe-save { position: relative; overflow: hidden; }
 .swipe-save__row { position: relative; z-index: 1; background: rgb(239 246 255); touch-action: pan-y; }
 html.theme-dark .swipe-save__row { background: var(--tint); }
 .swipe-save__row.is-settling { transition: transform 0.28s cubic-bezier(0.22, 0.61, 0.36, 1); }
