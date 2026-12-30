@@ -760,15 +760,17 @@ function LandmarkStories({ story, onOpenStory, omdbCache, bookCache }) {
     .map(f => ({ f, items: story.landmark.members.filter(m => f.types.includes((m.mediaType || '').toLowerCase())) }))
     .filter(g => g.items.length)
     .sort((a, b) => landmarkOrder(a.f.label) - landmarkOrder(b.f.label))
-  return groups.flatMap(({ f, items }) => [
-    <div key={'h-' + f.label} className="story-group-heading landmark-group-heading">
-      <span className="landmark-group-heading__icon">{TYPE_ICONS[f.icon]}</span>
-      {f.label}
-    </div>,
-    ...items.map(m => (
-      <StoryItem key={m.id} story={m} onSelect={s => onOpenStory({ ...s, fromLandmark: story })} omdbData={omdbCache?.[m.imdbId]} bookData={bookCache?.[m.isbn]} />
-    )),
-  ])
+  return groups.map(({ f, items }) => (
+    <div key={'g-' + f.label} className="sticky-group">
+      <div className="story-group-heading landmark-group-heading">
+        <span className="landmark-group-heading__icon">{TYPE_ICONS[f.icon]}</span>
+        {f.label}
+      </div>
+      {items.map(m => (
+        <StoryItem key={m.id} story={m} onSelect={s => onOpenStory({ ...s, fromLandmark: story })} omdbData={omdbCache?.[m.imdbId]} bookData={bookCache?.[m.isbn]} />
+      ))}
+    </div>
+  ))
 }
 
 function BackToLandmark({ story, onOpen }) {
@@ -883,10 +885,12 @@ function EventsPanel({ city, stories: allEventStories, group, onGroup, onSelect 
   return (
     <>
       {chips}
-      {groupEvents(stories.map(s => s.event)).flatMap(g => [
-        <div key={'h-' + g.key} className="story-group-heading story-group-heading--events">{g.label}</div>,
-        ...g.events.map(e => <EventItem key={g.key + e.id} story={byId[e.id]} occurrence={e} onSelect={onSelect} />),
-      ])}
+      {groupEvents(stories.map(s => s.event)).map(g => (
+        <div key={'g-' + g.key} className="sticky-group">
+          <div className="story-group-heading story-group-heading--events">{g.label}</div>
+          {g.events.map(e => <EventItem key={g.key + e.id} story={byId[e.id]} occurrence={e} onSelect={onSelect} />)}
+        </div>
+      ))}
     </>
   )
 }
@@ -2674,7 +2678,7 @@ export default function App() {
               ...(savedRest.length ? [{ country: 'Saved', cities: savedRest, top: true, key: 'saved' }] : []),
             ]
             return [...top, ...cityGroups.map(g => (top.length && !g.country ? { ...g, country: 'All cities' } : g))]
-          })().map(group => (<Fragment key={group.key || group.country || 'all'}>
+          })().map(group => (<div className="sticky-group" key={group.key || group.country || 'all'}>
           {group.country && <div className={'city-group-heading' + (group.top ? ' city-group-heading--saved' : '')}>{group.country}</div>}
           {group.cities.map(city => (
             <div
@@ -2694,7 +2698,7 @@ export default function App() {
               </div>
             </div>
           ))}
-          </Fragment>))}
+          </div>))}
           </>)}
           {leftTab === 'threads' && (<>
           {threadCity && (
@@ -2704,7 +2708,7 @@ export default function App() {
               </span>
             </div>
           )}
-          {[...(savedThreads.length ? [['Saved', savedThreads]] : []), ...threadGroups].map(([kind, list], gi) => (<Fragment key={gi + kind}>
+          {[...(savedThreads.length ? [['Saved', savedThreads]] : []), ...threadGroups].map(([kind, list], gi) => (<div className="sticky-group" key={gi + kind}>
           <div className="story-group-heading">{kind}</div>
           {list.map(t => (
             <div key={t.slug} className={'city-item city-item--thread' + (openThreadSlug === t.slug ? ' city-item--active' : '') + (hoverCity && !THREAD_CITIES[t.slug].has(hoverCity) ? ' city-item--dimmed' : '')} onClick={() => { previewThread(null); openThread(t.slug) }}
@@ -2720,7 +2724,7 @@ export default function App() {
               </div>
             </div>
           ))}
-          </Fragment>))}
+          </div>))}
           </>)}
           {leftTab === 'account' && <AccountPage onOpen={openSaved} />}
           {leftTab === 'about' && (
@@ -2896,9 +2900,11 @@ export default function App() {
                         if (!group.length) return []
                         const label = rating === 0 ? (hasRated ? 'Not rated' : null) : QUALITY_LABELS[rating]
                         return [
-                          label ? <div key={'heading-' + rating} className="story-group-heading">{label}</div> : null,
-                          ...group.map(story => <SwipeSave key={story.id} item={storyItem(story, selectedCity, mediaTypeLabel(story.mediaType))}><StoryItem story={story} onSelect={setSelectedStory} omdbData={omdbCache[story.imdbId]} bookData={bookCache[story.isbn]} /></SwipeSave>)
-                        ].filter(Boolean)
+                          <div key={'g-' + rating} className="sticky-group">
+                            {label && <div className="story-group-heading">{label}</div>}
+                            {group.map(story => <SwipeSave key={story.id} item={storyItem(story, selectedCity, mediaTypeLabel(story.mediaType))}><StoryItem story={story} onSelect={setSelectedStory} omdbData={omdbCache[story.imdbId]} bookData={bookCache[story.isbn]} /></SwipeSave>)}
+                          </div>,
+                        ]
                       })
                     })()
                   )}

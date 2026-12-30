@@ -86,7 +86,7 @@ img.city-hero__img.is-loaded { opacity: 1; }
 .stories-scroll { flex: 1; overflow-x: hidden; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: none; background: rgb(239 246 255); }
 .stories-scroll::-webkit-scrollbar { display: none; }
 
-.story-group-heading { padding: 11px 16px 8px; font-size: 10px; font-weight: 600; color: var(--ink-light); letter-spacing: 0.09em; text-transform: uppercase; background: rgb(239 246 255); border-bottom: 1px solid var(--border); position: sticky; top: -1px; z-index: 1; }
+.story-group-heading { padding: 11px 16px 8px; font-size: 10px; font-weight: 600; color: var(--ink-light); letter-spacing: 0.09em; text-transform: uppercase; background: rgb(239 246 255); border-bottom: 1px solid var(--border); position: sticky; top: -1px; z-index: 5; will-change: transform; }
 /* Stuck one pixel above the scroller's edge (with a pixel more padding) so no
    sliver of the list shows between the header and the heading on phones. */
 
@@ -190,7 +190,7 @@ img.city-hero__img.is-loaded { opacity: 1; }
 .story-item__icon-tourstack:hover .story-item__icon-tourwrap__flash { animation: none; }
 }
 /* Music: album cover is a record sleeve; a vinyl disc slides out on hover. */
-.story-item__icon-record { position: relative; display: inline-block; line-height: 0; flex-shrink: 0; perspective: 700px; }
+.story-item__icon-record { position: relative; display: inline-block; line-height: 0; flex-shrink: 0; perspective: 700px; isolation: isolate; }
 .story-item__icon-record__vinyl {
   position: absolute; top: 0; left: 0; width: 64px; height: 64px; border-radius: 50%; z-index: 0;
   background:
@@ -206,7 +206,9 @@ img.city-hero__img.is-loaded { opacity: 1; }
   will-change: transform;
 }
 .story-item__icon-record .story-item__icon-album {
-  position: relative; z-index: 1; transform-origin: left center;
+  /* Its own layer, like the disc's: Safari otherwise draws the disc's layer
+     over the sleeve whatever the z-index. */
+  position: relative; z-index: 1; transform-origin: left center; will-change: transform;
   transition: transform 0.55s cubic-bezier(.2,.7,.2,1), box-shadow 0.55s ease;
 }
 .story-item:hover .story-item__icon-record__vinyl,
@@ -289,10 +291,10 @@ img.city-hero__img.is-loaded { opacity: 1; }
   .story-item__icon-reel:hover > :first-child { transform: none; }
 }
 /* Movie/TV: poster is a DVD/Blu-ray case; a shiny disc slides out on hover. */
-.story-item__icon-case { position: relative; display: inline-block; line-height: 0; flex-shrink: 0; perspective: 680px; --case-slide: -10px; }
+.story-item__icon-case { position: relative; display: inline-block; line-height: 0; flex-shrink: 0; perspective: 680px; isolation: isolate; --case-slide: -10px; }
 .story-item__icon-case .story-item__icon-poster,
 .story-item__icon-case .story-item__icon--placeholder-poster {
-  position: relative; z-index: 1; transform-origin: left center;
+  position: relative; z-index: 1; transform-origin: left center; will-change: transform;
   transition: transform 0.55s cubic-bezier(.2,.7,.2,1), box-shadow 0.55s ease;
 }
 .story-item__icon-case__disc {
@@ -815,7 +817,7 @@ img.city-hero__img.is-loaded { opacity: 1; }
 /* Keep the calendar rings' z-index inside the date box, so the sticky day
    headings slide over them when the list scrolls. */
 .event-item__date { isolation: isolate; }
-.story-group-heading--events { z-index: 2; }
+.story-group-heading--events { z-index: 6; }
 .city-item__near { color: var(--ink-light); }
 .city-item__saved-mark { display: inline-flex; margin-left: 6px; color: var(--accent); vertical-align: -1px; }
 .city-item__near-dot { display: inline-block; position: relative; width: 7px; height: 7px; margin: 0 5px 1px 2px; border-radius: 50%; background: #2F7BF6; vertical-align: middle; }
@@ -1822,3 +1824,7 @@ html.theme-dark .swipe-save__row { background: var(--tint); }
 .account__who:has(.account__avatar) > :not(.account__avatar) { grid-column: 2; }
 @media (max-width: 768px) { .tab-bar__tab .tab-avatar { width: 25px; height: 25px; } }
 .account__avatar { grid-row: 1 / span 2; width: 52px; height: 52px; border-radius: 50%; object-fit: cover; }
+
+/* Each heading and its rows share a wrapper, so a sticky heading stays put
+   until the end of its own group, where the next heading pushes it off. */
+.sticky-group { position: relative; }
