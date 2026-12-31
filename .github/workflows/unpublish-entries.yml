@@ -1,0 +1,27 @@
+# Unpublishes Contentful entries listed in data/patch/run-unpublish. See scripts/unpublish-entries.mjs.
+name: Unpublish entries
+on:
+  push:
+    branches: [main]
+    paths: [data/patch/run-unpublish]
+permissions:
+  contents: write
+jobs:
+  unpublish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node scripts/unpublish-entries.mjs
+        env:
+          CONTENTFUL_MANAGEMENT_TOKEN: ${{ secrets.CONTENTFUL_MANAGEMENT_TOKEN }}
+      - if: always()
+        run: |
+          git add data/patch/unpublish-log.json || true
+          git diff --cached --quiet && exit 0
+          git config user.name "Layered City unpublish"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Unpublish log"
+          git pull --rebase origin main
+          git push origin HEAD:main
