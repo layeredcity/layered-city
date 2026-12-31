@@ -56,7 +56,18 @@ const touchHover = {
   },
 }
 
+// The About tab's text, also written as /about.json so the iOS app can load
+// the current version from the website instead of waiting for an app update.
+const aboutJson = {
+  name: 'layered-city-about-json',
+  apply: 'build',
+  async generateBundle() {
+    const mod = await import(path.resolve('src/data/about.js') + '?t=' + Date.now())
+    this.emitFile({ type: 'asset', fileName: 'about.json', source: JSON.stringify({ sections: mod.default }) })
+  },
+}
+
 export default defineConfig({
-  plugins: [react(), prerender, audioMinutes],
+  plugins: [react(), prerender, audioMinutes, aboutJson],
   css: { postcss: { plugins: [touchHover] } },
 })

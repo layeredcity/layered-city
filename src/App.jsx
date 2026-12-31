@@ -2037,6 +2037,16 @@ function CityHero({ city }) {
 }
 
 export default function App() {
+  // The About tab: built in, then replaced in the app by the website's current
+  // /about.json, so FAQ edits reach the app without an app update.
+  const [aboutSections, setAboutSections] = useState(ABOUT)
+  useEffect(() => {
+    if (!IS_NATIVE) return
+    fetch(remote('/about.json'), { cache: 'no-cache' }).then(r => (r.ok ? r.json() : null))
+      .then(d => { if (Array.isArray(d?.sections) && d.sections.length) setAboutSections(d.sections) })
+      .catch(() => {})
+  }, [])
+
   const [cities, setCities] = useState([])
   const [selectedCity, setSelectedCity] = useState(null)
   const [stories, setStories] = useState([])
@@ -2737,7 +2747,7 @@ export default function App() {
                   <a className="about__tip" href={TIP_URL} target="_blank" rel="noopener noreferrer">Leave a tip</a>
                 </div>
               )}
-              {ABOUT.map((sec, i) => (
+              {aboutSections.map((sec, i) => (
                 <section key={i} className="about__section">
                   {sec.heading && <h2 className="about__heading">{sec.heading}</h2>}
                   {sec.paragraphs.map((p, j) => <p key={j} className="about__p">{p.replace('{cities}', cities.length || 'dozens of')}</p>)}

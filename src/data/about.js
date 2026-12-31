@@ -51,13 +51,13 @@ export default [
   {
     heading: 'Is any of it sponsored?',
     paragraphs: [
-      'No. I have no deals with the people who made any of it. Everything links back to the original, so if you like something, the people who made it benefit.',
+      'No. I have no deals with the people who made any of it, and nobody pays to be included. Everything links back to the original, so if you like something, the people who made it benefit. Book links go to Bookshop.org, which supports independent bookstores and pays Layered City a small commission on books bought through them. That doesn’t affect what’s included.',
     ],
   },
   {
     heading: 'What are threads?',
     paragraphs: [
-      'A thread follows one subject, like a painter, a kind of music, or a pivotal year, across several cities. Each one is narrated, so you can read it or listen to it.',
+      'A thread follows one subject, like a painter, a kind of music, or a pivotal year, across several cities. Most are narrated, so you can read them or listen to them.',
     ],
   },
   {
