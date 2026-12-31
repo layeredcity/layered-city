@@ -1,5 +1,6 @@
 import fs from 'node:fs'
 import path from 'node:path'
+import crypto from 'node:crypto'
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 
@@ -17,21 +18,59 @@ const prerender = {
 // The length in minutes of each narrated thread, read from
 // public/audio/<slug>/index.json when the site is built. The city page shows it
 // on the history's Listen button without fetching anything first.
+function readAudioMinutes() {
+  const dir = path.resolve('public/audio')
+  const out = {}
+  for (const slug of fs.existsSync(dir) ? fs.readdirSync(dir) : []) {
+    try {
+      const d = JSON.parse(fs.readFileSync(path.join(dir, slug, 'index.json'), 'utf8'))
+      const secs = (d.segments || []).reduce((s, x) => s + (x.dur || 0), 0)
+      if (secs) out[slug] = Math.max(1, Math.round(secs / 60))
+    } catch { /* not narrated */ }
+  }
+  return out
+}
 const audioMinutes = {
   name: 'layered-city-audio-minutes',
   resolveId: id => (id === 'virtual:audio-minutes' ? '\0audio-minutes' : null),
   load(id) {
     if (id !== '\0audio-minutes') return null
-    const dir = path.resolve('public/audio')
-    const out = {}
-    for (const slug of fs.existsSync(dir) ? fs.readdirSync(dir) : []) {
-      try {
-        const d = JSON.parse(fs.readFileSync(path.join(dir, slug, 'index.json'), 'utf8'))
-        const secs = (d.segments || []).reduce((s, x) => s + (x.dur || 0), 0)
-        if (secs) out[slug] = Math.max(1, Math.round(secs / 60))
-      } catch { /* not narrated */ }
+    return 'export default ' + JSON.stringify(readAudioMinutes())
+  },
+}
+
+// Live data (src/utils/liveData.js). The data files the app bundles (threads,
+// their photos, landmarks, events, cover lists, audio lengths) are also
+// published on the website at /data/v1/<name>.json, with /data/v1/index.json
+// listing a hash of each. The iOS app checks the index on launch, downloads
+// any file that changed, and uses it from the next launch on, so these edits
+// reach the app without an app update. virtual:data-hashes gives the app the
+// hashes of the copies it was built with.
+const LIVE_DATA = ['threads', 'thread-photos', 'thread-photo-labels', 'thread-thumbs', 'landmarks', 'landmark-photos', 'events', 'covers', 'food-images', 'food-audio', 'word-audio', 'story-artworks', 'story-takes', 'hero-credits', 'omdb', 'bookshop-missing', 'goodreads-missing']
+function liveDataFiles() {
+  const files = {}
+  for (const name of LIVE_DATA) files[name] = fs.readFileSync(path.resolve('src/data', name + '.json'), 'utf8')
+  files['audio-minutes'] = JSON.stringify(readAudioMinutes())
+  return files
+}
+const hashOf = s => crypto.createHash('sha1').update(s).digest('hex').slice(0, 12)
+const liveData = {
+  name: 'layered-city-live-data',
+  resolveId: id => (id === 'virtual:data-hashes' ? '\0data-hashes' : null),
+  load(id) {
+    if (id !== '\0data-hashes') return null
+    const files = liveDataFiles()
+    return 'export default ' + JSON.stringify(Object.fromEntries(Object.entries(files).map(([k, v]) => [k, hashOf(v)])))
+  },
+  generateBundle() {
+    if (process.env.VITE_NATIVE === '1') return
+    const files = liveDataFiles()
+    const index = {}
+    for (const [name, text] of Object.entries(files)) {
+      index[name] = hashOf(text)
+      this.emitFile({ type: 'asset', fileName: `data/v1/${name}.json`, source: JSON.stringify(JSON.parse(text)) })
     }
-    return 'export default ' + JSON.stringify(out)
+    this.emitFile({ type: 'asset', fileName: 'data/v1/index.json', source: JSON.stringify(index) })
   },
 }
 
@@ -68,6 +107,6 @@ const aboutJson = {
 }
 
 export default defineConfig({
-  plugins: [react(), prerender, audioMinutes, aboutJson],
+  plugins: [react(), prerender, audioMinutes, liveData, aboutJson],
   css: { postcss: { plugins: [touchHover] } },
 })

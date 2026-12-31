@@ -1,9 +1,9 @@
 import React from 'react'
 import ReactDOM from 'react-dom/client'
-import App from './App.jsx'
 import { AccountProvider } from './utils/account'
 import { installPressed } from './utils/pressed'
 import { installNativeLocation } from './utils/native-location'
+import { applyLiveData, refreshLiveData } from './utils/liveData'
 
 installPressed()
 installNativeLocation()
@@ -38,12 +38,20 @@ function AppSignin() {
   )
 }
 
-ReactDOM.createRoot(document.getElementById('root')).render(
-  <React.StrictMode>
-    {window.location.pathname === '/app-signin' ? <AppSignin /> : (
-      <AccountProvider>
-        <App />
-      </AccountProvider>
-    )}
-  </React.StrictMode>
-)
+// In the iOS app, newer data downloaded on an earlier launch is applied before
+// App and the modules it imports load (src/utils/liveData.js).
+async function start() {
+  await applyLiveData()
+  const { default: App } = await import('./App.jsx')
+  ReactDOM.createRoot(document.getElementById('root')).render(
+    <React.StrictMode>
+      {window.location.pathname === '/app-signin' ? <AppSignin /> : (
+        <AccountProvider>
+          <App />
+        </AccountProvider>
+      )}
+    </React.StrictMode>
+  )
+  setTimeout(refreshLiveData, 4000)
+}
+start()
