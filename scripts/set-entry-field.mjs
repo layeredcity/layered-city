@@ -21,7 +21,8 @@ for (const l of lines) {
     let e = await cma(`/entries/${id.trim()}`)
     const wasPublished = !!e.sys.publishedVersion && e.sys.version === e.sys.publishedVersion + 1
     const before = e.fields[field.trim()]?.[L] ?? null
-    e.fields[field.trim()] = { [L]: value }
+    // "num:3.92" sets a Number field.
+    e.fields[field.trim()] = { [L]: value.startsWith('num:') ? Number(value.slice(4)) : value }
     e = await cma(`/entries/${e.sys.id}`, { method: 'PUT', headers: { 'X-Contentful-Version': String(e.sys.version) }, body: JSON.stringify({ fields: e.fields }) })
     if (wasPublished) await cma(`/entries/${e.sys.id}/published`, { method: 'PUT', headers: { 'X-Contentful-Version': String(e.sys.version) } })
     log.push({ id: id.trim(), field: field.trim(), before, after: value, published: wasPublished })
