@@ -1,0 +1,20 @@
+{
+ "mode": "import",
+ "city": "Ljubljana",
+ "started": "2026-12-31T20:07:05.636Z",
+ "created": [
+  "book: Newcomers",
+  "book: Southern Scum Go Home!",
+  "book: Minuet for Guitar"
+ ],
+ "skipped": [
+  "city: Ljubljana already exists"
+ ],
+ "channels": [],
+ "drafts": [],
+ "warnings": [
+  "book \"Southern Scum Go Home!\": no ISBN found"
+ ],
+ "errors": [],
+ "finished": "2026-12-31T20:07:10.691Z"
+}
