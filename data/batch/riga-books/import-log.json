@@ -1,0 +1,21 @@
+{
+ "mode": "import",
+ "city": "Riga",
+ "started": "2026-12-31T22:22:33.197Z",
+ "created": [
+  "book: The Book of Riga",
+  "book: Soviet Milk",
+  "book: Walking Since Daybreak",
+  "book: City of Life, City of Death"
+ ],
+ "skipped": [
+  "city: Riga already exists"
+ ],
+ "channels": [],
+ "drafts": [],
+ "warnings": [
+  "book \"The Book of Riga\": no ISBN found"
+ ],
+ "errors": [],
+ "finished": "2026-12-31T22:22:39.255Z"
+}
