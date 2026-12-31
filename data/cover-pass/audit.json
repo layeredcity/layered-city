@@ -1,269 +1,40 @@
 [
  {
-  "city": "Bordeaux",
-  "id": "6C1LoOoM9QJaJS7MfZKIqC",
-  "type": "music",
-  "title": "Le vent nous portera",
-  "creator": "Noir Désir",
-  "year": 2001,
-  "isbn": null,
-  "published": true,
-  "candidates": [
-   {
-    "src": "itunes",
-    "label": "Noir Désir — Le Vent Nous Portera (Noir Désir en public, 2005)",
-    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4b/fd/c0/4bfdc081-5384-a645-f894-bba6cf71f42c/00602498315262.rgb.jpg/600x600bb.jpg",
-    "file": "data/cover-pass/thumbs/6C1LoOoM9QJaJS7MfZKIqC-0.jpg",
-    "bytes": 101761
-   },
-   {
-    "src": "itunes",
-    "label": "Noir Désir — Le vent nous portera (Soyons désinvoltes, n'ayons l'air de rien, 2001)",
-    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/c7/3d/e2/c73de2c3-8536-8645-e64d-ebfbbea20369/11UMGIM36569.rgb.jpg/600x600bb.jpg",
-    "file": "data/cover-pass/thumbs/6C1LoOoM9QJaJS7MfZKIqC-1.jpg",
-    "bytes": 133229
-   },
-   {
-    "src": "itunes",
-    "label": "Noir Désir — Le vent nous portera (Live) (Noir Désir en public, 2005)",
-    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/61/95/10/6195104b-f491-013f-7d44-ce89a58d8e04/00602498408070.rgb.jpg/600x600bb.jpg",
-    "file": "data/cover-pass/thumbs/6C1LoOoM9QJaJS7MfZKIqC-2.jpg",
-    "bytes": 87802
-   },
-   {
-    "src": "itunes",
-    "label": "Noir Désir — Le vent nous portera (Noir Désir en public (Version limitée), 2005)",
-    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/97/3b/3b/973b3bde-2b15-7f85-691c-332f4dd63ee1/00602498315415.rgb.jpg/600x600bb.jpg",
-    "file": "data/cover-pass/thumbs/6C1LoOoM9QJaJS7MfZKIqC-3.jpg",
-    "bytes": 101761
-   },
-   {
-    "src": "itunes",
-    "label": "Sophie Hunger — Le vent nous portera (1983, 2010)",
-    "url": "https://is1-ssl.mzstatic.com/image/thumb/Features/ae/d7/4a/dj.jmpyocqs.jpg/600x600bb.jpg",
-    "file": "data/cover-pass/thumbs/6C1LoOoM9QJaJS7MfZKIqC-4.jpg",
-    "bytes": 55031
-   }
-  ]
- },
- {
-  "city": "Bordeaux",
-  "id": "7gy6qUrevcq87Re07WQ9vE",
-  "type": "music",
-  "title": "Les Forains",
-  "creator": "Henri Sauguet",
-  "year": 1945,
-  "isbn": null,
-  "published": true,
-  "candidates": [
-   {
-    "src": "itunes",
-    "label": "Richard Galliano — Les forains (Valse(s), 2020)",
-    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/0b/ec/eb0bec10-91c4-6c94-9a0b-540a41613ced/20UMGIM61574.rgb.jpg/600x600bb.jpg",
-    "file": "data/cover-pass/thumbs/7gy6qUrevcq87Re07WQ9vE-0.jpg",
-    "bytes": 87867
-   },
-   {
-    "src": "itunes",
-    "label": "Daniel Swift & CBC Vancouver Orchestra — Les Forains (Fair Entertainers): II. Entree Des Forains (Parisian Ballets, 2009)",
-    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/b1/af/bb/mzi.xwzydoif.jpg/600x600bb.jpg",
-    "file": "data/cover-pass/thumbs/7gy6qUrevcq87Re07WQ9vE-1.jpg",
-    "bytes": 124182
-   },
-   {
-    "src": "itunes",
-    "label": "Roberto Cipelli, Paolo Fresu, Philippe Garcia, Gianmaria Testa & Attilio Zanchi — Les Forains (F. à Léo, 2008)",
-    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/ba/63/55/mzi.hdafkvhu.jpg/600x600bb.jpg",
-    "file": "data/cover-pass/thumbs/7gy6qUrevcq87Re07WQ9vE-2.jpg",
-    "bytes": 62320
-   },
-   {
-    "src": "itunes",
-    "label": "Cora Vaucaire — Les Forains (Printemps Melancolie, 1999)",
-    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a7/53/37/a7533762-38a9-7316-41be-7a3e68be3b29/L100006077.jpg/600x600bb.jpg",
-    "file": "data/cover-pass/thumbs/7gy6qUrevcq87Re07WQ9vE-3.jpg",
-    "bytes": 77882
-   },
-   {
-    "src": "itunes",
-    "label": "Cora Vaucaire — Les forains (Classics, 1999)",
-    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/08/6e/ae/mzi.vqbircpc.jpg/600x600bb.jpg",
-    "file": "data/cover-pass/thumbs/7gy6qUrevcq87Re07WQ9vE-4.jpg",
-    "bytes": 101168
-   },
-   {
-    "src": "itunes",
-    "label": "Léo Ferré — Les forains (Chansons de Léo Ferré, 1954)",
-    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7a/ba/e5/7abae500-2cf0-7061-c3cf-8e12396c6636/4251703598028_3000.jpg/600x600bb.jpg",
-    "file": "data/cover-pass/thumbs/7gy6qUrevcq87Re07WQ9vE-5.jpg",
-    "bytes": 135260
-   }
-  ]
- },
- {
-  "city": "Bordeaux",
-  "id": "40mtgKyq0lmpa0NeXL9Gpr",
-  "type": "book",
-  "title": "The Papon Affair",
-  "creator": "Richard J. Golsan (ed.)",
-  "year": 2000,
-  "isbn": "9780415923651",
-  "published": true,
-  "candidates": [
-   {
-    "src": "ol-isbn",
-    "label": "9780415923651",
-    "url": "https://covers.openlibrary.org/b/isbn/9780415923651-L.jpg?default=false",
-    "file": "data/cover-pass/thumbs/40mtgKyq0lmpa0NeXL9Gpr-0.jpg",
-    "bytes": 12379
-   }
-  ]
- },
- {
-  "city": "Bordeaux",
-  "id": "1KulULfQA14CBUdJJ9v52L",
-  "type": "book",
-  "title": "Eleanor of Aquitaine: A Life",
-  "creator": "Alison Weir",
-  "year": 1999,
-  "isbn": "9780345434876",
-  "published": true,
-  "candidates": [
-   {
-    "src": "ol-isbn",
-    "label": "9780345434876",
-    "url": "https://covers.openlibrary.org/b/isbn/9780345434876-L.jpg?default=false",
-    "file": "data/cover-pass/thumbs/1KulULfQA14CBUdJJ9v52L-0.jpg",
-    "bytes": 42077
-   },
-   {
-    "src": "openlibrary",
-    "label": "Eleanor of Aquitaine — Alison Weir (1999; eng)",
-    "url": "https://covers.openlibrary.org/b/id/208576-L.jpg",
-    "file": "data/cover-pass/thumbs/1KulULfQA14CBUdJJ9v52L-1.jpg",
-    "bytes": 31058
-   },
-   {
-    "src": "openlibrary",
-    "label": "Eleanor of Aquitaine — Alison WEIR (1999; )",
-    "url": "https://covers.openlibrary.org/b/id/138706-L.jpg",
-    "file": "data/cover-pass/thumbs/1KulULfQA14CBUdJJ9v52L-2.jpg",
-    "bytes": 44841
-   },
-   {
-    "src": "openlibrary",
-    "label": "Eleanor of Aquitaine — Alison Weir (2002; eng)",
-    "url": "https://covers.openlibrary.org/b/id/15210285-L.jpg",
-    "file": "data/cover-pass/thumbs/1KulULfQA14CBUdJJ9v52L-3.jpg",
-    "bytes": 57395
-   }
-  ]
- },
- {
   "city": "Valletta",
-  "id": "3e7dpx2d5ye1gnR5aGBpB8",
+  "id": "5VTHVTL0dCiiPibtcVgNnm",
   "type": "music",
-  "title": "Cendrillon: Overture",
-  "creator": "Nicolò Isouard",
-  "year": 1810,
+  "title": "Knights of Malta Ballet Suite: Overture",
+  "creator": "Charles Camilleri",
   "isbn": null,
   "published": true,
   "candidates": [
    {
     "src": "itunes",
-    "label": "Manhattan School of Music Opera Theater Orchestra & Pierre Vallet — Cendrillon, Act I: Overture (Isouard: Cendrillon, 2018)",
-    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/10/98/99/109899b6-195c-a426-f889-ee38dbc8d474/34061172123.jpg/600x600bb.jpg",
-    "file": "data/cover-pass/thumbs/3e7dpx2d5ye1gnR5aGBpB8-0.jpg",
-    "bytes": 143843
+    "label": "Brian Schembri & Bournemouth Symphony Orchestra — Knights of Malta Ballet Suite: Overture (Camilleri, C.: Orchestral Music, 2008)",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/d5/82/b6/d582b64a-14a5-f856-1b46-8bbcaf38e5de/809730412622.jpg/600x600bb.jpg",
+    "file": "data/cover-pass/thumbs/5VTHVTL0dCiiPibtcVgNnm-0.jpg",
+    "bytes": 150352
    },
    {
     "src": "itunes",
-    "label": "Antonio Pappano & Orchestra dell'Accademia Nazionale di Santa Cecilia — La cenerentola: Overture (Rossini: Overtures, 2014)",
-    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/11/ef/b6/11efb67a-c628-8f72-e00b-0061820ad6bd/825646243440.jpg/600x600bb.jpg",
-    "file": "data/cover-pass/thumbs/3e7dpx2d5ye1gnR5aGBpB8-1.jpg",
-    "bytes": 83361
+    "label": "Staatskapelle Berlin & Guenther Herbig — The Creatures of Prometheus, Op. 43: Overture: Adagio - Allegro molto con brio / Introduction: La tempestà - Allegro non troppo (Beethoven: The Creatures of Prometheus / Music for a ballet of Knights, 1973)",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c5/70/06/c5700677-3341-dde9-bb34-9e72713d0da4/cover.jpg/600x600bb.jpg",
+    "file": "data/cover-pass/thumbs/5VTHVTL0dCiiPibtcVgNnm-1.jpg",
+    "bytes": 102921
    },
    {
     "src": "itunes",
-    "label": "Claudio Abbado & Chamber Orchestra of Europe — La Cenerentola: Overture (Rossini: Overtures, 1991)",
-    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/41/eb/ec/41ebecb5-5faf-9287-aed3-6f77ac388c13/06UMGIM34615.rgb.jpg/600x600bb.jpg",
-    "file": "data/cover-pass/thumbs/3e7dpx2d5ye1gnR5aGBpB8-2.jpg",
-    "bytes": 182858
+    "label": "Nicolaus Esterhazy Sinfonia & Bela Drahos — Musik zu einem Ritterballet, WoO 1 (Beethoven: Overtures, Vol. 2, 1995)",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2004/m07/d30/h09/s05.zwtrbjga.jpg/600x600bb.jpg",
+    "file": "data/cover-pass/thumbs/5VTHVTL0dCiiPibtcVgNnm-2.jpg",
+    "bytes": 93829
    },
    {
     "src": "itunes",
-    "label": "Academy of St Martin in the Fields & Neville Marriner — La Cenerentola: Overture - Sinfonia (Rossini: Complete Overtures, 2003)",
-    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/c8/cb/be/c8cbbe17-2a68-2d0e-21be-3b66ec99349a/dj.rhgclcwr.jpg/600x600bb.jpg",
-    "file": "data/cover-pass/thumbs/3e7dpx2d5ye1gnR5aGBpB8-3.jpg",
-    "bytes": 53675
-   },
-   {
-    "src": "itunes",
-    "label": "Orchestra del Teatro Comunale di Bologna & Riccardo Chailly — La Cenerentola: Overture (Sinfonia) (Rossini: La Cenerentola, 1993)",
-    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/57/fc/4e/57fc4e2a-8d3a-8bc9-4eb3-b5cb046e1fe6/00028943690225.rgb.jpg/600x600bb.jpg",
-    "file": "data/cover-pass/thumbs/3e7dpx2d5ye1gnR5aGBpB8-4.jpg",
-    "bytes": 109811
-   },
-   {
-    "src": "itunes",
-    "label": "Derek Solomons & The Authentic Orchestra — Cinderella: Overture (Springtime Classics, 2011)",
-    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/b0/b6/ab/b0b6ab07-2289-d5be-0008-9be4ce7e8d57/5055283437116.jpg/600x600bb.jpg",
-    "file": "data/cover-pass/thumbs/3e7dpx2d5ye1gnR5aGBpB8-5.jpg",
-    "bytes": 132124
-   }
-  ]
- },
- {
-  "city": "Valletta",
-  "id": "6p0cbwVLG0ET79wFH1WKjL",
-  "type": "music",
-  "title": "L-Innu Malti",
-  "creator": "Robert Samut",
-  "year": 1923,
-  "isbn": null,
-  "published": true,
-  "candidates": [
-   {
-    "src": "itunes",
-    "label": "Berlin Philharmonic Orchestra & Herbert von Karajan — Lil din l-art helwa \"L-Innu Malti\" (National Anthem of Malta) (Karajan A-Z: Compilations, 2004)",
-    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bf/b5/ee/bfb5eebd-af43-1ffc-a549-01310b045b55/24UMGIM30849.rgb.jpg/600x600bb.jpg",
-    "file": "data/cover-pass/thumbs/6p0cbwVLG0ET79wFH1WKjL-0.jpg",
-    "bytes": 121690
-   },
-   {
-    "src": "itunes",
-    "label": "The One World Ensemble — L-Innu Malti (The Maltese National Anthem - Malta) (National Anthems of the World - Vol. 9, 2012)",
-    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/c7/f6/c0/c7f6c04f-d06f-b757-0550-a38650cc223c/5020959426022.jpg/600x600bb.jpg",
-    "file": "data/cover-pass/thumbs/6p0cbwVLG0ET79wFH1WKjL-1.jpg",
-    "bytes": 117795
-   },
-   {
-    "src": "itunes",
-    "label": "Sinfonietta Fanfare — L'Innu Malti (Malta National Anthem) (1914-2014 le centenaire : L'Europe commémore la Grande Guerre, 1980)",
-    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/76/a6/4a/76a64ae3-e549-d9a6-52c1-e34b44ba71a9/cover.jpg/600x600bb.jpg",
-    "file": "data/cover-pass/thumbs/6p0cbwVLG0ET79wFH1WKjL-2.jpg",
-    "bytes": 86834
-   },
-   {
-    "src": "itunes",
-    "label": "The One World Ensemble — L-Innu Malti (l-Innu Nazzjonali Malti - Malta) (L-Innu Malti (l-Innu Nazzjonali Malti - Malta) - Single, 2012)",
-    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/46/20/50/4620500e-0b36-ae61-d949-a37258c1e4f6/ECD_4384_-_MALTA.jpg/600x600bb.jpg",
-    "file": "data/cover-pass/thumbs/6p0cbwVLG0ET79wFH1WKjL-3.jpg",
-    "bytes": 63496
-   },
-   {
-    "src": "itunes",
-    "label": "Republic of Malta — L-Innu Malti (National Anthem of Malta) (L-Innu Malti (National Anthem of Malta) - Single, 2024)",
-    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/32/52/ee/3252ee19-0be5-16f3-7c55-96b9a47b85a5/8447352238224.jpg/600x600bb.jpg",
-    "file": "data/cover-pass/thumbs/6p0cbwVLG0ET79wFH1WKjL-4.jpg",
-    "bytes": 125769
-   },
-   {
-    "src": "itunes",
-    "label": "Sinfonietta Fanfare — L'innu Malti (Malta National Anthem) (European Anthems at Olympics (All European Hymns), 1980)",
-    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/06/5e/69/065e696e-d8f7-9b21-4135-8e985efb3e9a/cover.jpg/600x600bb.jpg",
-    "file": "data/cover-pass/thumbs/6p0cbwVLG0ET79wFH1WKjL-5.jpg",
-    "bytes": 91926
+    "label": "Dimitri Mitropoulos & New York Philharmonic — Romeo and Juliet Ballet, Op. 64 (Excerpts): Romeo At Juliet's Before Parting (No. 5 from Suite No. 2, Op. 64ter) (Prokofiev: Romeo and Juliet Ballet (Excerpts); Lieutenant Kijé Suite; Mussorgsky: Night On Bald Mountain [Great Performances], 2006)",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/7c/bf/d9/mzi.mcwbrfdu.jpg/600x600bb.jpg",
+    "file": "data/cover-pass/thumbs/5VTHVTL0dCiiPibtcVgNnm-3.jpg",
+    "bytes": 105145
    }
   ]
  },
