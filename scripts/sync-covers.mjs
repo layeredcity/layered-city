@@ -125,6 +125,8 @@ async function main() {
     if (prev && prev.key === w.key) {
       next[w.kind][w.id] = prev; kept++; continue
     }
+    // A cover added by hand replaces whatever Contentful has.
+    if (prev?.key?.startsWith('manual:')) { next[w.kind][w.id] = prev; kept++; continue }
     try {
       const { buf } = await download(w.urls)
       const size = SIZES[w.kind]
