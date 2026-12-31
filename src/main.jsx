@@ -2,6 +2,9 @@ import React from 'react'
 import ReactDOM from 'react-dom/client'
 import App from './App.jsx'
 import { AccountProvider } from './utils/account'
+import { installPressed } from './utils/pressed'
+
+installPressed()
 
 // Images fade in once loaded (see the img rules at the end of App.css).
 // load and error don't bubble, so listen in the capture phase. Images that

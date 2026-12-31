@@ -35,6 +35,28 @@ const audioMinutes = {
   },
 }
 
+// Touch screens keep :hover on whatever was last touched, so a row stayed in
+// its hover state after a swipe. Every :hover rule is wrapped in
+// @media (hover: hover), for mice and trackpads, and copied with :hover
+// changed to .is-pressed, which src/utils/pressed.js adds while a finger is
+// down on an element and removes when it lifts or starts to scroll.
+const touchHover = {
+  postcssPlugin: 'layered-city-touch-hover',
+  Once(root, { AtRule }) {
+    root.walkRules(rule => {
+      if (!rule.selector.includes(':hover')) return
+      if (rule.parent?.type === 'atrule' && /keyframes/.test(rule.parent.name)) return
+      if (rule.parent?.type === 'atrule' && rule.parent.params.includes('hover: hover')) return
+      const pressed = rule.clone({ selector: rule.selector.replace(/:hover/g, '.is-pressed') })
+      const media = new AtRule({ name: 'media', params: '(hover: hover)' })
+      rule.before(media)
+      media.append(rule.clone())
+      rule.replaceWith(pressed)
+    })
+  },
+}
+
 export default defineConfig({
   plugins: [react(), prerender, audioMinutes],
+  css: { postcss: { plugins: [touchHover] } },
 })
