@@ -2,6 +2,7 @@ import { useEffect, useRef } from 'react'
 import mapboxgl from 'mapbox-gl'
 import { placeholderGlyphMarkup } from '../mediaGlyphs'
 import { sizedAsset, squareAsset } from '../utils/images'
+import { mapStyle } from '../utils/theme'
 
 mapboxgl.accessToken = import.meta.env.VITE_MAPBOX_TOKEN
 
@@ -17,7 +18,7 @@ export default function MiniMap({ story, omdbData, bookData, onOpen }) {
 
     const map = new mapboxgl.Map({
       container: containerRef.current,
-      style: 'mapbox://styles/mapbox/streets-v12',
+      style: mapStyle('mapbox://styles/mapbox/streets-v12'),
       center: [lon, lat],
       zoom: 14,
       interactive: false,
