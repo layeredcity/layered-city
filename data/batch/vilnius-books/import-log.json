@@ -1,0 +1,21 @@
+{
+ "mode": "import",
+ "city": "Vilnius",
+ "started": "2026-12-31T22:49:50.684Z",
+ "created": [
+  "book: Vilnius: A Personal History",
+  "book: Vilnius Poker",
+  "book: The Baltic Revolution",
+  "book: The Rudashevski Diary"
+ ],
+ "skipped": [
+  "city: Vilnius already exists"
+ ],
+ "channels": [],
+ "drafts": [],
+ "warnings": [
+  "book \"The Rudashevski Diary\": no ISBN found"
+ ],
+ "errors": [],
+ "finished": "2026-12-31T22:49:55.728Z"
+}
