@@ -1,10 +1,20 @@
 {
- "checked": "2026-12-02",
- "stories": 4568,
- "links": 6549,
- "broken": 67,
- "check": 28,
+ "checked": "2026-12-31",
+ "stories": 4582,
+ "links": 6567,
+ "broken": 59,
+ "check": 18,
  "problems": [
+  {
+   "id": "4D7TiwKkZkQVhZjEVXe9gL",
+   "city": "Amsterdam",
+   "title": "A Tasty Stroll Around The Cool Spots of the Pijp",
+   "field": "mediaUrl",
+   "url": "https://voicemap.me/tour/amsterdam/a-tasty-stroll-around-the-cool-spots-of-the-pijp",
+   "verdict": "broken",
+   "status": 404,
+   "final": "https://voicemap.me/tour/amsterdam/a-tasty-stroll-around-the-cool-spots-of-the-pijp"
+  },
   {
    "id": "2XZqrpIyvIqkc1sbSrVi0L",
    "city": "Amsterdam",
@@ -116,16 +126,6 @@
    "final": "https://overcast.fm/+LB3f22o_U"
   },
   {
-   "id": "6arhIKXOdgMkfIQK0cA9TD",
-   "city": "Budapest",
-   "title": "The 1956 uprising that defied Soviet tanks",
-   "field": "mediaUrl",
-   "url": "https://podcasts.apple.com/us/podcast/budapest/id1549243765?i=1000548068881",
-   "verdict": "broken",
-   "status": 404,
-   "final": "https://podcasts.apple.com/us/podcast/budapest/id1549243765?i=1000548068881"
-  },
-  {
    "id": "5uVSShrMSpeEztx8mfzg58",
    "city": "Copenhagen",
    "title": "New thinking on old coffee traditions",
@@ -166,31 +166,11 @@
    "note": "YouTube video removed or private"
   },
   {
-   "id": "6i3TSEAM3R0n4YAYnPQlz9",
-   "city": "Copenhagen",
-   "title": "A half-century of life in Freetown Christiania",
-   "field": "mediaUrl",
-   "url": "https://overcast.fm/+OZqwGH8",
-   "verdict": "broken",
-   "status": 404,
-   "final": "https://overcast.fm/+OZqwGH8"
-  },
-  {
    "id": "6Lqoz6GYNAtWKAoI8sWTL3",
    "city": "Copenhagen",
    "title": "Inspired and innovative architecture from Bjarke Ingels",
    "field": "mediaUrl",
    "url": "https://youtu.be/Dc1RtjuYL9M",
-   "verdict": "broken",
-   "status": 403,
-   "note": "YouTube video removed or private"
-  },
-  {
-   "id": "24vxtP3ZqaYJn3HQqS6kvF",
-   "city": "Lisbon",
-   "title": "Shopping for uniquely Portuguese products",
-   "field": "mediaUrl",
-   "url": "https://youtu.be/c3MctNHTtqw",
    "verdict": "broken",
    "status": 403,
    "note": "YouTube video removed or private"
@@ -206,11 +186,11 @@
    "note": "YouTube video removed or private"
   },
   {
-   "id": "8ijMXVWVE2PQVjz4BgP81",
+   "id": "24vxtP3ZqaYJn3HQqS6kvF",
    "city": "Lisbon",
-   "title": "Cocktails mixed with history at Pavilhão Chinês",
+   "title": "Shopping for uniquely Portuguese products",
    "field": "mediaUrl",
-   "url": "https://youtu.be/2TG3mVFUwzs",
+   "url": "https://youtu.be/c3MctNHTtqw",
    "verdict": "broken",
    "status": 403,
    "note": "YouTube video removed or private"
@@ -221,6 +201,16 @@
    "title": "Restful and rousing places to visit in Lisbon",
    "field": "mediaUrl",
    "url": "https://youtu.be/Gmph0RDWQ2M",
+   "verdict": "broken",
+   "status": 403,
+   "note": "YouTube video removed or private"
+  },
+  {
+   "id": "8ijMXVWVE2PQVjz4BgP81",
+   "city": "Lisbon",
+   "title": "Cocktails mixed with history at Pavilhão Chinês",
+   "field": "mediaUrl",
+   "url": "https://youtu.be/2TG3mVFUwzs",
    "verdict": "broken",
    "status": 403,
    "note": "YouTube video removed or private"
@@ -276,16 +266,6 @@
    "note": "YouTube video removed or private"
   },
   {
-   "id": "7a4YJ7ifxSExDLhFoagM41",
-   "city": "London",
-   "title": "St. Paul’s Cathedral tour with travel writer Rick Steves",
-   "field": "mediaUrl",
-   "url": "https://overcast.fm/+LLgCbuXk",
-   "verdict": "broken",
-   "status": 404,
-   "final": "https://overcast.fm/+LLgCbuXk"
-  },
-  {
    "id": "1m1AzDEAACfgJJ7Zq4l3rs",
    "city": "London",
    "title": "Historic London tour with travel writer Rick Steves",
@@ -294,16 +274,6 @@
    "verdict": "broken",
    "status": 404,
    "final": "https://overcast.fm/+LLgQuJFk"
-  },
-  {
-   "id": "7a4YJ7ifxSExDLhFoagM41",
-   "city": "London",
-   "title": "St. Paul’s Cathedral tour with travel writer Rick Steves",
-   "field": "secondaryUrl",
-   "url": "https://podcasts.apple.com/us/podcast/england-st-pauls-cathedral/id354697208?i=1000080685671",
-   "verdict": "broken",
-   "status": 404,
-   "final": "https://podcasts.apple.com/us/podcast/england-st-pauls-cathedral/id354697208?i=1000080685671"
   },
   {
    "id": "1m1AzDEAACfgJJ7Zq4l3rs",
@@ -366,26 +336,6 @@
    "final": "https://overcast.fm/+LLgFSO3I"
   },
   {
-   "id": "34n5jECGVovrbI1NFPWmHJ",
-   "city": "London",
-   "title": "Westminster tour with travel writer Rick Steves",
-   "field": "mediaUrl",
-   "url": "https://overcast.fm/+LLjGYxjQ",
-   "verdict": "broken",
-   "status": 404,
-   "final": "https://overcast.fm/+LLjGYxjQ"
-  },
-  {
-   "id": "6COOngpyCDSYc2SvHn9sUu",
-   "city": "London",
-   "title": "British Museum tour with travel writer Rick Steves",
-   "field": "mediaUrl",
-   "url": "https://overcast.fm/+LLiIEpfg",
-   "verdict": "broken",
-   "status": 404,
-   "final": "https://overcast.fm/+LLiIEpfg"
-  },
-  {
    "id": "6tXTkMdS3WutGAUqE8DcD8",
    "city": "London",
    "title": "British Library tour with travel writer Rick Steves",
@@ -399,11 +349,31 @@
    "id": "34n5jECGVovrbI1NFPWmHJ",
    "city": "London",
    "title": "Westminster tour with travel writer Rick Steves",
+   "field": "mediaUrl",
+   "url": "https://overcast.fm/+LLjGYxjQ",
+   "verdict": "broken",
+   "status": 404,
+   "final": "https://overcast.fm/+LLjGYxjQ"
+  },
+  {
+   "id": "34n5jECGVovrbI1NFPWmHJ",
+   "city": "London",
+   "title": "Westminster tour with travel writer Rick Steves",
    "field": "secondaryUrl",
    "url": "https://podcasts.apple.com/us/podcast/england-westminster-walk/id354697208?i=1000080661876",
    "verdict": "broken",
    "status": 404,
    "final": "https://podcasts.apple.com/us/podcast/england-westminster-walk/id354697208?i=1000080661876"
+  },
+  {
+   "id": "6COOngpyCDSYc2SvHn9sUu",
+   "city": "London",
+   "title": "British Museum tour with travel writer Rick Steves",
+   "field": "mediaUrl",
+   "url": "https://overcast.fm/+LLiIEpfg",
+   "verdict": "broken",
+   "status": 404,
+   "final": "https://overcast.fm/+LLiIEpfg"
   },
   {
    "id": "6COOngpyCDSYc2SvHn9sUu",
@@ -506,14 +476,14 @@
    "final": "https://overcast.fm/+LLmtqcgo"
   },
   {
-   "id": "2leLMHgVh4Seu6ecGh2INg",
+   "id": "2arod3S8KXrHPTI2Bl0E4j",
    "city": "Paris",
-   "title": "Palace of Versailles tour with travel writer Rick Steves",
+   "title": "Rue Cler neighborhood tour with travel writer Rick Steves",
    "field": "secondaryUrl",
-   "url": "https://podcasts.apple.com/us/podcast/versailles-palace-audio-tour/id129700138?i=1000003791386",
+   "url": "https://podcasts.apple.com/us/podcast/rue-cler-walk-audio-tour/id129700138?i=1000404237926",
    "verdict": "broken",
    "status": 404,
-   "final": "https://podcasts.apple.com/us/podcast/versailles-palace-audio-tour/id129700138?i=1000003791386"
+   "final": "https://podcasts.apple.com/us/podcast/rue-cler-walk-audio-tour/id129700138?i=1000404237926"
   },
   {
    "id": "1Ho46o2S4UNvNIMeaihplT",
@@ -526,24 +496,14 @@
    "final": "https://podcasts.apple.com/us/podcast/louvre-museum-audio-tour/id129700138?i=1000003328457"
   },
   {
-   "id": "2arod3S8KXrHPTI2Bl0E4j",
+   "id": "2leLMHgVh4Seu6ecGh2INg",
    "city": "Paris",
-   "title": "Rue Cler neighborhood tour with travel writer Rick Steves",
+   "title": "Palace of Versailles tour with travel writer Rick Steves",
    "field": "secondaryUrl",
-   "url": "https://podcasts.apple.com/us/podcast/rue-cler-walk-audio-tour/id129700138?i=1000404237926",
+   "url": "https://podcasts.apple.com/us/podcast/versailles-palace-audio-tour/id129700138?i=1000003791386",
    "verdict": "broken",
    "status": 404,
-   "final": "https://podcasts.apple.com/us/podcast/rue-cler-walk-audio-tour/id129700138?i=1000404237926"
-  },
-  {
-   "id": "5xXUtrDzUk3FEKSwqvfPfY",
-   "city": "Paris",
-   "title": "A portrait of Berthe Morisot",
-   "field": "mediaUrl",
-   "url": "https://overcast.fm/+G5ukDFkBE",
-   "verdict": "broken",
-   "status": 404,
-   "final": "https://overcast.fm/+G5ukDFkBE"
+   "final": "https://podcasts.apple.com/us/podcast/versailles-palace-audio-tour/id129700138?i=1000003791386"
   },
   {
    "id": "3JBLEURzcZCqO8L0M9s2jd",
@@ -566,36 +526,6 @@
    "final": "https://overcast.fm/+LB3eCxMCs"
   },
   {
-   "id": "6HA2SHoeLrrt7p33auiUb",
-   "city": "Paris",
-   "title": "Haussmann remakes a city in flux",
-   "field": "mediaUrl",
-   "url": "https://overcast.fm/+G5unY6-l0",
-   "verdict": "broken",
-   "status": 404,
-   "final": "https://overcast.fm/+G5unY6-l0"
-  },
-  {
-   "id": "3jh0L3mP14Kev0KFmLf1MN",
-   "city": "Paris",
-   "title": "Père Lachaise Cemetery tour with travel writer Rick Steves",
-   "field": "mediaUrl",
-   "url": "https://overcast.fm/+LLkfTrwc",
-   "verdict": "broken",
-   "status": 404,
-   "final": "https://overcast.fm/+LLkfTrwc"
-  },
-  {
-   "id": "3jh0L3mP14Kev0KFmLf1MN",
-   "city": "Paris",
-   "title": "Père Lachaise Cemetery tour with travel writer Rick Steves",
-   "field": "secondaryUrl",
-   "url": "https://podcasts.apple.com/us/podcast/p%C3%A8re-lachaise-cemetery-audio-tour/id129700138?i=1000404237865",
-   "verdict": "broken",
-   "status": 404,
-   "final": "https://podcasts.apple.com/us/podcast/p%C3%A8re-lachaise-cemetery-audio-tour/id129700138?i=1000404237865"
-  },
-  {
    "id": "2b90tsTY3aX5LD9mLuyZKa",
    "city": "Paris",
    "title": "Historic Paris tour with travel writer Rick Steves",
@@ -604,16 +534,6 @@
    "verdict": "broken",
    "status": 404,
    "final": "https://overcast.fm/+LLkvNCwk"
-  },
-  {
-   "id": "2b90tsTY3aX5LD9mLuyZKa",
-   "city": "Paris",
-   "title": "Historic Paris tour with travel writer Rick Steves",
-   "field": "secondaryUrl",
-   "url": "https://podcasts.apple.com/us/podcast/historic-paris-walk-audio-tour/id129700138?i=1000022878847",
-   "verdict": "broken",
-   "status": 404,
-   "final": "https://podcasts.apple.com/us/podcast/historic-paris-walk-audio-tour/id129700138?i=1000022878847"
   },
   {
    "id": "UDqLQoYqcDJw7h3NwsrSX",
@@ -626,14 +546,14 @@
    "final": "https://overcast.fm/+LLkJf3Ic"
   },
   {
-   "id": "56VcFruprY6LujSxh4l7Wb",
+   "id": "2b90tsTY3aX5LD9mLuyZKa",
    "city": "Paris",
-   "title": "Living as a woman during the Belle Époque",
-   "field": "mediaUrl",
-   "url": "https://overcast.fm/+G5unxmNn8",
+   "title": "Historic Paris tour with travel writer Rick Steves",
+   "field": "secondaryUrl",
+   "url": "https://podcasts.apple.com/us/podcast/historic-paris-walk-audio-tour/id129700138?i=1000022878847",
    "verdict": "broken",
    "status": 404,
-   "final": "https://overcast.fm/+G5unxmNn8"
+   "final": "https://podcasts.apple.com/us/podcast/historic-paris-walk-audio-tour/id129700138?i=1000022878847"
   },
   {
    "id": "UDqLQoYqcDJw7h3NwsrSX",
@@ -696,6 +616,16 @@
    "final": "https://podcasts.apple.com/us/search?term=99%%20Invisible%20Sagrada%20Familia"
   },
   {
+   "id": "4bmU2bmSmTE90bIpjZIWu6",
+   "city": "Belfast",
+   "title": "Belfast’s Maritime Mile: A Walking Tour from City Center to Titanic",
+   "field": "mediaUrl",
+   "url": "https://voicemap.me/tour/belfast/belfast-s-maritime-mile-a-walking-tour-from-city-center-to-titanic",
+   "verdict": "check",
+   "status": 403,
+   "final": "https://voicemap.me/tour/belfast/belfast-s-maritime-mile-a-walking-tour-from-city-center-to-titanic"
+  },
+  {
    "id": "1Db5OxmgOF8P8cihbYMV35",
    "city": "Belfast",
    "title": "The Heart of Belfast: From Humble Beginnings to Shipbuilding Glory",
@@ -706,14 +636,14 @@
    "final": "https://voicemap.me/tour/belfast/the-heart-of-belfast-from-humble-beginnings-to-shipbuilding-glory"
   },
   {
-   "id": "Hid3uejgkSGQYHQ1RRUxK",
-   "city": "Berlin",
-   "title": "Prenzlauer Berg’s Hidden Jewish Heritage: A Berlin Walking Tour",
+   "id": "1eLZZjTMgCOqKYXj9PH5RI",
+   "city": "Bordeaux",
+   "title": "Discover Bordeaux on a walk from the Cathedral to the Garonne River",
    "field": "mediaUrl",
-   "url": "https://voicemap.me/tour/berlin/prenzlauer-berg-s-hidden-jewish-heritage-a-berlin-walking-tour",
+   "url": "https://voicemap.me/tour/bordeaux/discover-the-stone-city-of-bordeaux-on-a-walk-from-the-cathedral-to-the-garonne-river",
    "verdict": "check",
    "status": 403,
-   "final": "https://voicemap.me/tour/berlin/prenzlauer-berg-s-hidden-jewish-heritage-a-berlin-walking-tour"
+   "final": "https://voicemap.me/tour/bordeaux/discover-the-stone-city-of-bordeaux-on-a-walk-from-the-cathedral-to-the-garonne-river"
   },
   {
    "id": "3PelTblBGF5dMAfWgdJZA",
@@ -736,24 +666,14 @@
    "final": "https://voicemap.me/tour/bordeaux/bordeaux-by-a-local-a-walk-through-the-centuries"
   },
   {
-   "id": "1eLZZjTMgCOqKYXj9PH5RI",
+   "id": "1BxXopQq34j9fykKlEYk97",
    "city": "Bordeaux",
-   "title": "Discover Bordeaux on a walk from the Cathedral to the Garonne River",
+   "title": "The Best of Bordeaux: A Sightseeing Walk",
    "field": "mediaUrl",
-   "url": "https://voicemap.me/tour/bordeaux/discover-the-stone-city-of-bordeaux-on-a-walk-from-the-cathedral-to-the-garonne-river",
+   "url": "https://voicemap.me/tour/bordeaux/the-best-of-bordeaux-a-sightseeing-walk",
    "verdict": "check",
    "status": 403,
-   "final": "https://voicemap.me/tour/bordeaux/discover-the-stone-city-of-bordeaux-on-a-walk-from-the-cathedral-to-the-garonne-river"
-  },
-  {
-   "id": "7x3aOGTqFrufEH6gFiMmE",
-   "city": "Bucharest",
-   "title": "In Europe’s Shadow",
-   "field": "mediaUrl",
-   "url": "https://goodreads.com/search?q=in%20europe's%20shadow%20kaplan",
-   "verdict": "check",
-   "status": 0,
-   "note": "timeout"
+   "final": "https://voicemap.me/tour/bordeaux/the-best-of-bordeaux-a-sightseeing-walk"
   },
   {
    "id": "R9t1qjuLn1NWiEOcUsYDk",
@@ -776,26 +696,6 @@
    "final": "https://voicemap.me/tour/glasgow/stroll-through-time-a-walking-tour-of-glasgow-s-west-end"
   },
   {
-   "id": "5eLlghDAB6bLS6EaiXG3Xj",
-   "city": "Granada",
-   "title": "Enchanting Granada: A Walking Tour of the Historical Centre and Lower Albaicín",
-   "field": "mediaUrl",
-   "url": "https://voicemap.me/tour/granada/enchanting-granada-a-walking-tour-of-the-historical-centre-and-lower-albaicin",
-   "verdict": "check",
-   "status": 403,
-   "final": "https://voicemap.me/tour/granada/enchanting-granada-a-walking-tour-of-the-historical-centre-and-lower-albaicin"
-  },
-  {
-   "id": "6LIyTR5QPNg0sBNdpiQ5Fr",
-   "city": "Granada",
-   "title": "The Nasrid and Charles V Palaces: Alhambra Audio Tour with Context",
-   "field": "mediaUrl",
-   "url": "https://voicemap.me/tour/granada/the-nasrid-and-charles-v-palaces-an-alhambra-audio-tour-with-context",
-   "verdict": "check",
-   "status": 403,
-   "final": "https://voicemap.me/tour/granada/the-nasrid-and-charles-v-palaces-an-alhambra-audio-tour-with-context"
-  },
-  {
    "id": "7l6ZbChM7U0mhYDqJdmIcy",
    "city": "Helsinki",
    "title": "A government treats policy like a design problem",
@@ -816,26 +716,6 @@
    "final": "https://voicemap.me/tour/london/the-ted-lasso-way-a-richmond-walking-tour"
   },
   {
-   "id": "3DKP2ItBnjOv1t3g3V1DQ8",
-   "city": "London",
-   "title": "Diamonds, Bishops and a Daring Heist: Hatton Garden Walking Tour",
-   "field": "mediaUrl",
-   "url": "https://voicemap.me/tour/london/diamonds-bishops-and-a-daring-heist-hatton-garden-walking-tour",
-   "verdict": "check",
-   "status": 403,
-   "final": "https://voicemap.me/tour/london/diamonds-bishops-and-a-daring-heist-hatton-garden-walking-tour"
-  },
-  {
-   "id": "xoVamyukTCt59Z0iyjgVz",
-   "city": "London",
-   "title": "The Great Fire of London with Dan Snow",
-   "field": "mediaUrl",
-   "url": "https://voicemap.me/tour/london/the-great-fire-of-london-with-dan-snow",
-   "verdict": "check",
-   "status": 403,
-   "final": "https://voicemap.me/tour/london/the-great-fire-of-london-with-dan-snow"
-  },
-  {
    "id": "2NsInJq1gj2Zw0VzsHD8Ky",
    "city": "Manchester",
    "title": "A human alarm clock wakes 1860s Manchester",
@@ -844,16 +724,6 @@
    "verdict": "check",
    "status": 400,
    "final": "https://podcasts.apple.com/us/search?term=99%%20Invisible%20Matters%20of%20Time%20Manchester"
-  },
-  {
-   "id": "2JwRg3d1pDOwaIlzqo4Brp",
-   "city": "Marseille",
-   "title": "The Count of Monte Cristo",
-   "field": "mediaUrl",
-   "url": "https://goodreads.com/search?q=count%20of%20monte%20cristo%20dumas%20buss",
-   "verdict": "check",
-   "status": 0,
-   "note": "timeout"
   },
   {
    "id": "1p34gukwOa0LfiRolNVz1N",
@@ -866,16 +736,6 @@
    "final": "https://podcasts.apple.com/us/search?term=99%%20Invisible%20The%20Giftschrank"
   },
   {
-   "id": "2yiKyu5HDplHBLu7ONMLtV",
-   "city": "Oslo",
-   "title": "Kon-Tiki",
-   "field": "mediaUrl",
-   "url": "https://goodreads.com/search?q=kon-tiki%20thor%20heyerdahl",
-   "verdict": "check",
-   "status": 0,
-   "note": "timeout"
-  },
-  {
    "id": "4HEScBB9q92rmvodMYkzMY",
    "city": "Rome",
    "title": "Rome on Film: A Self-Guided Tour of La Dolce Vita Locations",
@@ -884,16 +744,6 @@
    "verdict": "check",
    "status": 403,
    "final": "https://voicemap.me/tour/rome/rome-on-film-a-self-guided-tour-of-la-dolce-vita-locations"
-  },
-  {
-   "id": "29oJIC3ButaHJDqqXWgmPO",
-   "city": "Seville",
-   "title": "Carmen",
-   "field": "mediaUrl",
-   "url": "https://goodreads.com/search?q=carmen%20prosper%20merimee",
-   "verdict": "check",
-   "status": 0,
-   "note": "timeout"
   },
   {
    "id": "7CTmATwQ2JTfeP2B7gl09e",
@@ -906,16 +756,6 @@
    "final": "https://voicemap.me/tour/sofia/mineral-springs-ruins-and-communist-echoes-a-guide-to-sofia-s-roots"
   },
   {
-   "id": "116NK9HpADqV3OtZAwhh3h",
-   "city": "Sofia",
-   "title": "Hidden Sofia: A Guide to the Ancient Capital and Its Modern Highlights",
-   "field": "mediaUrl",
-   "url": "https://voicemap.me/tour/sofia/hidden-sofia-a-guide-to-the-ancient-capital-and-its-modern-highlights",
-   "verdict": "check",
-   "status": 403,
-   "final": "https://voicemap.me/tour/sofia/hidden-sofia-a-guide-to-the-ancient-capital-and-its-modern-highlights"
-  },
-  {
    "id": "3GNJ0bah53hhXlvHd7EX2t",
    "city": "Stockholm",
    "title": "A whole country swaps sides of the road before dawn",
@@ -926,34 +766,14 @@
    "final": "https://podcasts.apple.com/us/search?term=99%%20Invisible%20H-Day"
   },
   {
-   "id": "2gBKEOYgCX8uGFFIcSac0J",
+   "id": "4WNVl0JqbkYFZLbgt4jpd4",
    "city": "Venice",
-   "title": "Zombie Tide: A Fictional Venice Walking Tour",
+   "title": "The Last Geniuses of Venice: A Casanova, Vivaldi and Tiepolo Walk",
    "field": "mediaUrl",
-   "url": "https://voicemap.me/tour/venice/zombie-tide-a-fictional-venice-walking-tour",
+   "url": "https://voicemap.me/tour/venice/the-last-geniuses-of-venice-a-casanova-vivaldi-and-tiepolo-walk",
    "verdict": "check",
    "status": 403,
-   "final": "https://voicemap.me/tour/venice/zombie-tide-a-fictional-venice-walking-tour"
-  },
-  {
-   "id": "3UhYjcIXeRIZQmT3eFzgw3",
-   "city": "Venice",
-   "title": "Banking, the Telescope, and Quarantine: A Venice Walking Tour",
-   "field": "mediaUrl",
-   "url": "https://voicemap.me/tour/venice/banking-the-telescope-and-quarantine-a-venice-walking-tour",
-   "verdict": "check",
-   "status": 403,
-   "final": "https://voicemap.me/tour/venice/banking-the-telescope-and-quarantine-a-venice-walking-tour"
-  },
-  {
-   "id": "3sQHNELRdsab0ewxpSms8x",
-   "city": "Vilnius",
-   "title": "Walk the old town of Vilnius: from Cathedral Square to the Gate of Dawn",
-   "field": "mediaUrl",
-   "url": "https://voicemap.me/tour/vilnius/walk-the-old-town-of-vilnius-from-cathedral-square-to-the-gate-of-dawn",
-   "verdict": "check",
-   "status": 403,
-   "final": "https://voicemap.me/tour/vilnius/walk-the-old-town-of-vilnius-from-cathedral-square-to-the-gate-of-dawn"
+   "final": "https://voicemap.me/tour/venice/the-last-geniuses-of-venice-a-casanova-vivaldi-and-tiepolo-walk"
   }
  ]
 }
