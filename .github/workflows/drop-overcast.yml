@@ -1,0 +1,28 @@
+# Replaces Overcast links with Apple Podcasts. See scripts/drop-overcast.mjs.
+name: Drop Overcast links
+on:
+  push:
+    branches: [main]
+    paths: [data/patch/run-drop-overcast]
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node scripts/drop-overcast.mjs
+        env:
+          CONTENTFUL_MANAGEMENT_TOKEN: ${{ secrets.CONTENTFUL_MANAGEMENT_TOKEN }}
+      - if: always()
+        run: |
+          git add data/patch/drop-overcast-log.json || true
+          git diff --cached --quiet && exit 0
+          git config user.name "Layered City drop Overcast"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Drop Overcast log"
+          git pull --rebase origin main
+          git push origin HEAD:main
