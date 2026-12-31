@@ -40,7 +40,7 @@ for (const e of stories) {
   if (!apple && oc) {
     const html = await fetch(oc, { headers: { 'User-Agent': 'Mozilla/5.0' } }).then(r => r.ok ? r.text() : '').catch(() => '')
     const t = html.match(/<meta property="og:title" content="([^"]+)"/)?.[1] || html.match(/<title>([^<]+)<\/title>/)?.[1]
-    if (t) { epTitle = t.replace(/&amp;/g, '&').replace(/&#39;|&#x27;/g, "'").replace(/&quot;/g, '"').split(' — ')[0].trim(); row.episode = epTitle }
+    if (t) { epTitle = t.replace(/&mdash;/g, '—').replace(/&rsquo;|&lsquo;|&#0?39;|&#x27;/g, "'").replace(/&ldquo;|&rdquo;|&quot;/g, '"').replace(/&amp;/g, '&').split(' — ')[0].trim(); row.episode = epTitle }
   }
   if (!apple) {
     const d = await fetch(`https://itunes.apple.com/search?media=podcast&entity=podcastEpisode&limit=50&term=${encodeURIComponent(epTitle)}`).then(r => r.ok ? r.json() : null).catch(() => null)
