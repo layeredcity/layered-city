@@ -33,13 +33,23 @@ for (const e of stories) {
   const title = f.storyTitle?.[L], show = channels[f.channel?.[L]?.sys?.id] || null
   const row = { id: e.sys.id, title, show, before: { mediaUrl: m, secondaryUrl: s } }
   let apple = [m, s].find(u => /apple\.com|itunes/.test(u))
+  // Our story titles are rewritten, so get the episode's real title from its
+  // Overcast page first.
+  let epTitle = title
+  const oc = [m, s].find(u => /overcast\.fm/.test(u))
+  if (!apple && oc) {
+    const html = await fetch(oc, { headers: { 'User-Agent': 'Mozilla/5.0' } }).then(r => r.ok ? r.text() : '').catch(() => '')
+    const t = html.match(/<meta property="og:title" content="([^"]+)"/)?.[1] || html.match(/<title>([^<]+)<\/title>/)?.[1]
+    if (t) { epTitle = t.replace(/&amp;/g, '&').replace(/&#39;|&#x27;/g, "'").replace(/&quot;/g, '"').split(' — ')[0].trim(); row.episode = epTitle }
+  }
   if (!apple) {
-    const d = await fetch(`https://itunes.apple.com/search?media=podcast&entity=podcastEpisode&limit=50&term=${encodeURIComponent(title)}`).then(r => r.ok ? r.json() : null).catch(() => null)
+    const d = await fetch(`https://itunes.apple.com/search?media=podcast&entity=podcastEpisode&limit=50&term=${encodeURIComponent(epTitle)}`).then(r => r.ok ? r.json() : null).catch(() => null)
     await sleep(600)
     const hits = (d?.results || []).filter(r => !show || norm(r.collectionName) === norm(show) || norm(r.collectionName).includes(norm(show)) || norm(show).includes(norm(r.collectionName)))
-    const exact = hits.find(r => norm(r.trackName) === norm(title)) || hits.find(r => norm(r.trackName).includes(norm(title)) || norm(title).includes(norm(r.trackName)))
+    const exact = hits.find(r => norm(r.trackName) === norm(epTitle)) || hits.find(r => norm(r.trackName).includes(norm(epTitle)) || norm(epTitle).includes(norm(r.trackName)))
     if (exact) { apple = exact.trackViewUrl.split('&uo=')[0]; row.match = `${exact.collectionName} — ${exact.trackName}` }
   }
+  if (!apple && show) { apple = `https://podcasts.apple.com/us/search?term=${encodeURIComponent(`${show} ${epTitle}`)}`; row.match = 'search link' }
   if (!apple) { row.status = 'no Apple link found'; log.push(row); continue }
   const after = { mediaUrl: apple, secondaryUrl: /overcast\.fm/.test(s) || s === apple ? '' : s }
   row.after = after
