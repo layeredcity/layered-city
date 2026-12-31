@@ -1,0 +1,28 @@
+# Fills in missing Goodreads ratings. See scripts/goodreads-ratings.mjs.
+name: Goodreads ratings
+on:
+  push:
+    branches: [main]
+    paths: [data/patch/run-goodreads]
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node scripts/goodreads-ratings.mjs
+        env:
+          CONTENTFUL_MANAGEMENT_TOKEN: ${{ secrets.CONTENTFUL_MANAGEMENT_TOKEN }}
+      - if: always()
+        run: |
+          git add data/patch/goodreads-log.json || true
+          git diff --cached --quiet && exit 0
+          git config user.name "Layered City Goodreads"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Goodreads log"
+          git pull --rebase origin main
+          git push origin HEAD:main
