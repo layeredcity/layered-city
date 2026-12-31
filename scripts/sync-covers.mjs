@@ -148,7 +148,9 @@ async function main() {
   // copy as long as the entry exists; entries deleted from Contentful lose it.
   for (const kind of Object.keys(next)) {
     for (const [id, prev] of Object.entries(old[kind] || {})) {
-      if (!next[kind][id] && liveIds.has(id) && kind !== 'story') next[kind][id] = prev
+      // Covers added by hand (key "manual:…") have no Contentful source at all;
+      // keep them too, for books and films as well as album art.
+      if (!next[kind][id] && liveIds.has(id) && (kind !== 'story' || prev.key?.startsWith('manual:'))) next[kind][id] = prev
     }
   }
 
