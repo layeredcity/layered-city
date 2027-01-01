@@ -15,7 +15,7 @@ jobs:
         with: { python-version: '3.12' }
       - run: |
           which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
-          pip install -q faster-whisper
+          pip install -q faster-whisper numpy
           python scripts/audit-audio.py
       - run: |
           git config user.name "github-actions[bot]"
