@@ -20,9 +20,23 @@ function load() {
   return loading
 }
 
+// This device is left out of the counts when it has skipgc in localStorage
+// (GoatCounter's own switch, which count.js also checks). It is set by
+// visiting any page with ?nostats (undo with ?stats), and on signing in to an
+// account marked internal.
+export function skipStats(on) {
+  try { on ? localStorage.setItem('skipgc', 't') : localStorage.removeItem('skipgc') } catch { /* */ }
+}
+const skipped = () => { try { return localStorage.getItem('skipgc') === 't' } catch { return false } }
+if (typeof location !== 'undefined') {
+  const q = new URLSearchParams(location.search)
+  if (q.has('nostats')) skipStats(true)
+  else if (q.has('stats')) skipStats(false)
+}
+
 let last = null
 export function trackPageview() {
-  if (!GOATCOUNTER_CODE || location.hostname !== 'layeredcity.com') return
+  if (!GOATCOUNTER_CODE || location.hostname !== 'layeredcity.com' || skipped()) return
   const path = location.pathname
   if (path === last) return
   last = path

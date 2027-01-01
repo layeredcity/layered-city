@@ -10,6 +10,7 @@
 // so the site works the same without them. Firebase itself is loaded only when
 // it's needed, to keep it out of the first download.
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from 'react'
+import { skipStats } from './analytics'
 import { IS_NATIVE } from './remote'
 
 // Firebase's web settings. These are public by design (they're in every
@@ -123,7 +124,7 @@ export function AccountProvider({ children }) {
     try { localStorage.setItem('lc-signed-in', '1') } catch { /* */ }
     let unsub = () => {}
     firebase().then(({ db, f }) => {
-      unsub = f.onSnapshot(f.doc(db, 'users', user.uid), snap => setSaved(snap.data()?.saved || {}), () => {})
+      unsub = f.onSnapshot(f.doc(db, 'users', user.uid), snap => { const d = snap.data(); if (d?.internal) skipStats(true); setSaved(d?.saved || {}) }, () => {})
     })
     return () => unsub()
   }, [user])

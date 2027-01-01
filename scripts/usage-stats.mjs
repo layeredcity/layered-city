@@ -48,20 +48,27 @@ if (process.env.FIREBASE_SERVICE_ACCOUNT) {
     const { getAuth } = await import('firebase-admin/auth')
     const { getFirestore } = await import('firebase-admin/firestore')
     const app = initializeApp({ credential: cert(JSON.parse(process.env.FIREBASE_SERVICE_ACCOUNT)) })
-    let total = 0, week = 0, today = 0, token
+    // Accounts marked internal (Ryan's own) are left out of every count.
+    const fs = getFirestore(app), users = []
+    let token
+    do { const page = await getAuth(app).listUsers(1000, token); users.push(...page.users); token = page.pageToken } while (token)
+    // One-off: with MARK_SOLE_USER=1 and exactly 1 account, mark that account internal.
+    if (process.env.MARK_SOLE_USER === '1') {
+      if (users.length === 1) { await fs.doc('users/' + users[0].uid).set({ internal: true }, { merge: true }); console.log('marked the sole account internal') }
+      else console.log('not marked: there is more than 1 account')
+    }
+    const docs = new Map((await fs.collection('users').get()).docs.map(d => [d.id, d.data() || {}]))
+    let total = 0, week = 0, today = 0, saves = 0
     const weekAgo = ago(7).getTime(), dayStart = Date.parse(day(now))
-    do {
-      const page = await getAuth(app).listUsers(1000, token)
-      for (const u of page.users) {
-        total++
-        const t = Date.parse(u.metadata.creationTime)
-        if (t >= weekAgo) week++
-        if (t >= dayStart) today++
-      }
-      token = page.pageToken
-    } while (token)
-    let saves = 0
-    for (const d of (await getFirestore(app).collection('users').get()).docs) saves += Object.keys(d.data()?.saved || {}).length
+    for (const u of users) {
+      const data = docs.get(u.uid) || {}
+      if (data.internal) continue
+      total++
+      const t = Date.parse(u.metadata.creationTime)
+      if (t >= weekAgo) week++
+      if (t >= dayStart) today++
+      saves += Object.keys(data.saved || {}).length
+    }
     out.accounts = { total, week, today, saves }
   } catch (e) { console.error('accounts:', short(e)); out.accountsError = true }
 }

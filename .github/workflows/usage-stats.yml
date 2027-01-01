@@ -4,7 +4,12 @@ name: Usage stats
 on:
   schedule:
     - cron: '17 * * * *'
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      mark_sole_user:
+        description: 'Mark the only account as internal (left out of stats)'
+        required: false
+        default: '0'
 permissions:
   contents: write
 jobs:
@@ -20,6 +25,7 @@ jobs:
         env:
           GOATCOUNTER_TOKEN: ${{ secrets.GOATCOUNTER_TOKEN }}
           FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+          MARK_SOLE_USER: ${{ github.event.inputs.mark_sole_user || '0' }}
       - name: Publish to the stats branch
         run: |
           mkdir -p /tmp/pub && cp stats/stats.json /tmp/pub/stats.json
