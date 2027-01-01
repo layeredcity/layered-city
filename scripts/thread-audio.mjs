@@ -39,6 +39,10 @@ const FADE = 0.06 // seconds faded out at the end of each clip before the next v
 // clip of each segment gets the same pause: without it v3 sometimes stopped
 // mid-word at the very end (Christmas, Yule Lads).
 const TAIL = ' …'
+// The last clip of a segment gets a spoken word after a long pause, which the
+// trim then cuts off. v3 often clipped the final sound of a recording ("life"
+// ending on "li"); with something after it, the real last word ends cleanly.
+const END_TAIL = ' [long pause] Goodbye.'
 const idOf = v => (typeof v === 'string' ? v : v?.voice_id)
 // Each job narrates one thread into public/audio/<dir>/. The threads list uses
 // the main voices; `trials` record a thread with other voices into a separate
@@ -139,7 +143,7 @@ try {
       const marks = []
       let dur
       if (groups.length === 1) {
-        const d = await speak(VOICES[groups[0].role], groups[0].text + TAIL)
+        const d = await speak(VOICES[groups[0].role], groups[0].text + END_TAIL)
         const raw = path.join(tmp, `${slug}-${n}-only.mp3`)
         await fs.writeFile(raw, d.audio)
         const t = await trimClip(raw, d, groups[0].text)
@@ -154,7 +158,7 @@ try {
         let offset = 0
         const durs = []
         for (const [gi, g] of groups.entries()) {
-          const d = await speak(VOICES[g.role], g.role === 'title' || gi === groups.length - 1 ? g.text + TAIL : g.text)
+          const d = await speak(VOICES[g.role], gi === groups.length - 1 ? g.text + END_TAIL : g.role === 'title' ? g.text + TAIL : g.text)
           let f = path.join(tmp, `${slug}-${n}-${gi}.mp3`)
           await fs.writeFile(f, d.audio)
           const t = await trimClip(f, d, g.text)
@@ -166,7 +170,7 @@ try {
           durs.push(await duration(f))
           offset += durs.at(-1) + (gi < groups.length - 1 ? GAP : 0)
         }
-        const filter = clips.map((_, i) => i < clips.length - 1 ? `[${i}:a]afade=t=out:st=${Math.max(0, durs[i] - FADE).toFixed(3)}:d=${FADE},apad=pad_dur=${GAP}[a${i}]` : `[${i}:a]afade=t=in:st=0:d=0.02[a${i}]`).join(';')
+        const filter = clips.map((_, i) => i < clips.length - 1 ? `[${i}:a]afade=t=out:st=${Math.max(0, durs[i] - FADE).toFixed(3)}:d=${FADE},apad=pad_dur=${GAP}[a${i}]` : `[${i}:a]afade=t=in:st=0:d=0.02,afade=t=out:st=${Math.max(0, durs[i] - 0.05).toFixed(3)}:d=0.05[a${i}]`).join(';')
           + ';' + clips.map((_, i) => `[a${i}]`).join('') + `concat=n=${clips.length}:v=0:a=1[out]`
         await run('ffmpeg', ['-y', ...clips.flatMap(f => ['-i', f]), '-filter_complex', filter, '-map', '[out]', '-c:a', 'libmp3lame', '-b:a', '128k', '-ar', '44100', `${dir}/${file}`])
         dur = await duration(`${dir}/${file}`)
