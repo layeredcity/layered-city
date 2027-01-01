@@ -1,0 +1,32 @@
+# Publishes aggregate usage numbers (scripts/usage-stats.mjs) to stats.json on
+# the `stats` branch, for the stats widget. Counts only, no personal data.
+name: Usage stats
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm install --no-save --no-package-lock firebase-admin@13
+      - run: node scripts/usage-stats.mjs
+        env:
+          GOATCOUNTER_TOKEN: ${{ secrets.GOATCOUNTER_TOKEN }}
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+      - name: Publish to the stats branch
+        run: |
+          mkdir -p /tmp/pub && cp stats/stats.json /tmp/pub/stats.json
+          cd /tmp/pub
+          git init -q -b stats
+          git config user.name "github-actions[bot]"
+          git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
+          git add stats.json
+          git commit -qm "Usage stats"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" stats
