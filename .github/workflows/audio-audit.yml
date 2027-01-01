@@ -2,7 +2,9 @@
 # find recordings whose last word was cut off. Run by hand.
 name: Audio audit
 on:
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      only: { description: 'Comma-separated slug/index to check (blank for all)', required: false, default: '' }
 permissions:
   contents: write
 jobs:
@@ -17,6 +19,8 @@ jobs:
           which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
           pip install -q faster-whisper numpy
           python scripts/audit-audio.py
+        env:
+          ONLY: ${{ inputs.only }}
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
