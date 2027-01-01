@@ -35,7 +35,9 @@ const FADE = 0.06 // seconds faded out at the end of each clip before the next v
 // The title voice sometimes clipped its last syllable just before the body
 // voice came in. Its text is recorded with a trailing pause (an ellipsis,
 // which v3 reads as a breath), and each clip fades out before the gap. The
-// pause isn't part of the hash, so existing recordings aren't redone.
+// pause isn't part of the hash, so existing recordings aren't redone. The last
+// clip of each segment gets the same pause: without it v3 sometimes stopped
+// mid-word at the very end (Christmas, Yule Lads).
 const TAIL = ' …'
 const idOf = v => (typeof v === 'string' ? v : v?.voice_id)
 // Each job narrates one thread into public/audio/<dir>/. The threads list uses
@@ -137,7 +139,7 @@ try {
       const marks = []
       let dur
       if (groups.length === 1) {
-        const d = await speak(VOICES[groups[0].role], groups[0].text)
+        const d = await speak(VOICES[groups[0].role], groups[0].text + TAIL)
         const raw = path.join(tmp, `${slug}-${n}-only.mp3`)
         await fs.writeFile(raw, d.audio)
         const t = await trimClip(raw, d, groups[0].text)
@@ -152,7 +154,7 @@ try {
         let offset = 0
         const durs = []
         for (const [gi, g] of groups.entries()) {
-          const d = await speak(VOICES[g.role], g.role === 'title' ? g.text + TAIL : g.text)
+          const d = await speak(VOICES[g.role], g.role === 'title' || gi === groups.length - 1 ? g.text + TAIL : g.text)
           let f = path.join(tmp, `${slug}-${n}-${gi}.mp3`)
           await fs.writeFile(f, d.audio)
           const t = await trimClip(f, d, g.text)
