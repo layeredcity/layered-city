@@ -89,10 +89,10 @@ async function trimClip(f, d, text) {
   if (!wordEnd) return { file: f, info: 'no timings' }
   const s = await pcm(f), FR = 160 // 10 ms frames at 16 kHz
   const loud = i => { let sum = 0; for (let j = i * FR; j < (i + 1) * FR; j++) sum += (s[j] / 32768) ** 2; return 10 * Math.log10(sum / FR + 1e-12) > -40 }
-  let i = Math.min(Math.floor((wordEnd + 0.12) * 100), Math.floor(s.length / FR) - 1)
+  let i = Math.min(Math.floor((wordEnd + 0.3) * 100), Math.floor(s.length / FR) - 1)
   while (i > 0 && !loud(i)) i--
   const lastLoud = (i + 1) / 100
-  const end = lastLoud > wordEnd - 0.4 ? Math.min(lastLoud, wordEnd + 0.12) + 0.04 : wordEnd + 0.1
+  const end = lastLoud > wordEnd - 0.4 ? Math.min(lastLoud, wordEnd + 0.3) + 0.04 : wordEnd + 0.1
   const cut = f.replace(/\.mp3$/, '-cut.mp3')
   await run('ffmpeg', ['-y', '-i', f, '-af', `atrim=end=${end.toFixed(3)},afade=t=out:st=${Math.max(0, end - 0.07).toFixed(3)}:d=0.07`, '-c:a', 'libmp3lame', '-b:a', '128k', '-ar', '44100', cut])
   return { file: cut, info: `word ends ${wordEnd.toFixed(2)}s, last sound ${lastLoud.toFixed(2)}s, cut ${end.toFixed(2)}s of ${(s.length / 16000).toFixed(2)}s` }
