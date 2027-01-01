@@ -17,13 +17,15 @@ const short = e => String(e?.message || e).replace(/\s+/g, ' ').slice(0, 160)
 
 async function gc(path) {
   const r = await fetch(GC + path, { headers: { Authorization: 'Bearer ' + process.env.GOATCOUNTER_TOKEN, 'Content-Type': 'application/json' } })
-  if (!r.ok) throw new Error(`GoatCounter ${path.split('?')[0]}: ${r.status}`)
+  if (!r.ok) throw new Error(`GoatCounter ${path.split('?')[0]}: ${r.status} ${(await r.text()).slice(0, 100)}`)
   return r.json()
 }
 
 if (process.env.GOATCOUNTER_TOKEN) {
   try {
-    const range = n => `start=${day(ago(n - 1))}&end=${day(now)}`
+    // Times in RFC 3339, rounded to the hour, as the API asks.
+    const hour = d => d.toISOString().slice(0, 13) + ':00:00Z'
+    const range = n => `start=${encodeURIComponent(day(ago(n - 1)) + 'T00:00:00Z')}&end=${encodeURIComponent(hour(new Date(now.getTime() + 3600000)))}`
     const total = await gc(`/stats/total?${range(30)}`)
     const days = (total.stats || []).map(s => ({ day: s.day, visitors: s.daily ?? 0 }))
     const sum = n => days.slice(-n).reduce((a, d) => a + d.visitors, 0)
