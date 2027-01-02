@@ -41,7 +41,7 @@ export const SLOT_CATEGORY = {
 // A fixed line shown on every city's word for these slots, above the city's own
 // context: why the word is there, or that it's one you'll hear rather than say.
 export const SLOT_NOTE = {
-  'delicious': 'Say it to warmly compliment your waiter, the owner or the chef.',
+  'delicious': 'Say it to warmly compliment your waiter, the owner, or the chef.',
   'enjoy-meal': 'You’ll hear this from the waiter. It isn’t one you need to say.',
   'bag': 'You’ll hear this from the cashier at the checkout.',
 }
