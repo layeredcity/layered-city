@@ -39,7 +39,7 @@
   "city": "Bucharest",
   "kind": "food",
   "text": "Plăcintă",
-  "round": 1
+  "round": 2
  },
  {
   "city": "Budapest",
@@ -237,7 +237,7 @@
   "city": "Bruges",
   "kind": "words",
   "text": "Goeiemorgen",
-  "round": 1
+  "round": 2
  },
  {
   "city": "Bruges",
@@ -285,6 +285,54 @@
   "city": "Belfast",
   "kind": "food",
   "text": "Champ",
+  "round": 1
+ },
+ {
+  "city": "Vilnius",
+  "kind": "words",
+  "text": "Prašau",
+  "round": 1
+ },
+ {
+  "city": "Paris",
+  "kind": "words",
+  "text": "Combien?",
+  "round": 1
+ },
+ {
+  "city": "Naples",
+  "kind": "words",
+  "text": "Scugnizzo",
+  "round": 1
+ },
+ {
+  "city": "Prague",
+  "kind": "words",
+  "text": "Prosím",
+  "round": 1
+ },
+ {
+  "city": "Bordeaux",
+  "kind": "words",
+  "text": "Trois",
+  "round": 1
+ },
+ {
+  "city": "Nice",
+  "kind": "words",
+  "text": "Combien?",
+  "round": 1
+ },
+ {
+  "city": "Brussels",
+  "kind": "words",
+  "text": "Un",
+  "round": 1
+ },
+ {
+  "city": "Prague",
+  "kind": "words",
+  "text": "Děkuji",
   "round": 1
  }
 ]
