@@ -34,11 +34,16 @@ if (typeof location !== 'undefined') {
   else if (q.has('stats')) skipStats(false)
 }
 
-let last = null
+let last = null, timer = null
+// Waits a moment before counting, so a page that changes its address first and
+// its title a render later (opening a thread) is counted once, with its own title.
 export function trackPageview() {
   if (!GOATCOUNTER_CODE || location.hostname !== 'layeredcity.com' || skipped()) return
-  const path = location.pathname
-  if (path === last) return
-  last = path
-  load()?.then(() => window.goatcounter?.count?.({ path, title: document.title }))
+  clearTimeout(timer)
+  timer = setTimeout(() => {
+    const path = location.pathname
+    if (path === last) return
+    last = path
+    load()?.then(() => window.goatcounter?.count?.({ path, title: document.title }))
+  }, 600)
 }
