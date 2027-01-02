@@ -5,7 +5,7 @@
    "slot": "deep-cut",
    "local": "Zmaj",
    "phonetic": "zmigh",
-   "context": "Dragon. The city’s symbol, on its coat of arms and the four bronze dragons of the Dragon Bridge, opened in 1901.",
+   "context": "Dragon, the symbol of Ljubljana. It’s on the city’s coat of arms, and four bronze dragons guard the Dragon Bridge, which opened in 1901.",
    "deepCutOrder": 1,
    "id": "ljubljana-deep-cut-1"
   },
@@ -13,7 +13,7 @@
    "slot": "deep-cut",
    "local": "Gostilna",
    "phonetic": "goh-STEEL-nah",
-   "context": "A traditional inn serving home cooking, often run by the same family for generations. Where to eat štruklji and sausage.",
+   "context": "A traditional inn serving home cooking, often run by the same family for generations. A good place to try local dishes like štruklji, rolled dumplings, and sausages.",
    "deepCutOrder": 2,
    "id": "ljubljana-deep-cut-2"
   },
@@ -21,7 +21,7 @@
    "slot": "deep-cut",
    "local": "Malica",
    "phonetic": "MAH-lee-tsah",
-   "context": "A mid-morning meal. Slovene workers are entitled by law to a paid half-hour break for it, and many restaurants offer a cheap malica menu.",
+   "context": "A mid-morning meal or snack. Slovenian workers are entitled to a paid half-hour break for it, and many restaurants offer a cheap malica set menu around lunchtime.",
    "deepCutOrder": 3,
    "id": "ljubljana-deep-cut-3"
   },
@@ -29,7 +29,7 @@
    "slot": "deep-cut",
    "local": "Kozolec",
    "phonetic": "KOH-zoh-lets",
-   "context": "A wooden hayrack for drying hay, built like a tall open fence or a small barn. Seen all over the countryside, and a national symbol.",
+   "context": "A wooden rack for drying hay, built like a tall open fence or a small barn. You’ll see them all over the Slovenian countryside, and they’re a national symbol.",
    "deepCutOrder": 4,
    "id": "ljubljana-deep-cut-4"
   },
@@ -37,7 +37,7 @@
    "slot": "deep-cut",
    "local": "Dvojina",
    "phonetic": "DVOY-ee-nah",
-   "context": "The dual: a grammatical form for exactly two. “Midva” means “we two.” Slovenes are proud to have kept it.",
+   "context": "The dual, a grammar form used for exactly two people or things. Besides “we,” Slovene has “midva,” meaning “we two.” Few languages still have it, and Slovenes are proud of it.",
    "deepCutOrder": 5,
    "id": "ljubljana-deep-cut-5"
   },
@@ -45,7 +45,7 @@
    "slot": "deep-cut",
    "local": "Ljubljanica",
    "phonetic": "lyoo-BLYAH-nee-tsah",
-   "context": "The river through the center, lined with Plečnik’s embankments and café terraces. In summer the whole city seems to sit beside it.",
+   "context": "The river that runs through the center, lined with café terraces and with stone embankments designed by Jože Plečnik, the architect who shaped much of the city. In summer, much of the city’s life happens along its banks.",
    "deepCutOrder": 6,
    "id": "ljubljana-deep-cut-6"
   },
@@ -76,7 +76,7 @@
    "local": "Živjo",
    "phonetic": "ZHEE-vyoh",
    "meaning": "hello (casual)",
-   "context": "Also used for goodbye. “Ojla” is even more casual.",
+   "context": "Used for hello and goodbye.",
    "id": "ljubljana-greeting-casual"
   },
   {
@@ -136,7 +136,7 @@
    "local": "Oprostite",
    "phonetic": "oh-proh-STEE-teh",
    "meaning": "excuse me (getting attention)",
-   "context": "The same word works for sorry.",
+   "context": "Also means sorry.",
    "id": "ljubljana-excuse-attention"
   },
   {
@@ -144,7 +144,7 @@
    "local": "Dovolite",
    "phonetic": "doh-voh-LEE-teh",
    "meaning": "excuse me (squeezing past)",
-   "context": "Literally “allow me.”",
+   "context": "Means “allow me.”",
    "id": "ljubljana-excuse-passing"
   },
   {
@@ -201,7 +201,7 @@
    "local": "Na zdravje",
    "phonetic": "nah ZDRAH-vyeh",
    "meaning": "cheers",
-   "context": "Look each person in the eye as you clink.",
+   "context": "Make eye contact with each person as you clink.",
    "id": "ljubljana-cheers"
   },
   {
@@ -238,7 +238,7 @@
    "local": "Vozovnica",
    "phonetic": "voh-ZOHV-nee-tsah",
    "meaning": "ticket",
-   "context": "City buses take only the Urbana card or a phone payment, not cash.",
+   "context": "City buses don’t take cash. Pay with an Urbana card, the city transit card, or with your phone.",
    "id": "ljubljana-ticket"
   },
   {
@@ -246,7 +246,7 @@
    "local": "WC",
    "phonetic": "veh-TSEH",
    "meaning": "bathroom",
-   "context": "“Stranišče” is the formal word.",
+   "context": "The usual word, and what the signs say.",
    "id": "ljubljana-bathroom"
   },
   {
@@ -296,7 +296,7 @@
    "local": "Vrečko?",
    "phonetic": "VRECH-koh",
    "meaning": "bag?",
-   "context": "Shops charge for them.",
+   "context": "Bags cost extra. If you brought your own, just hold it up.",
    "id": "ljubljana-bag"
   }
  ]

@@ -7,7 +7,7 @@
    "local": "Aye",
    "phonetic": "eye",
    "meaning": "yes",
-   "context": "Universal, at every age and in every setting. “Aye, right” — with the stress on “right” — means the opposite."
+   "context": "Used by everyone. “Aye, right,” with the stress on “right,” is sarcastic and means “no way.”"
   },
   {
    "id": "1oqVAt2YdY969DaTXYBAbd",
@@ -15,7 +15,7 @@
    "local": "Naw",
    "phonetic": "naw",
    "meaning": "no",
-   "context": "Also “nae” for “not” — “nae bother” means no problem."
+   "context": "You’ll also hear “nae,” meaning not, as in “nae bother,” no problem."
   },
   {
    "id": "4tXld7jt9stFKiNBQOHLNQ",
@@ -23,63 +23,63 @@
    "local": "How’s it gaun?",
    "phonetic": "hooz it GAWN",
    "meaning": "hello",
-   "context": "A greeting, not a question. “No bad, yersel?” closes it. “Awright?” does the same job in one word."
+   "context": "A greeting, not a real question. Reply with something like “No bad, yersel?”"
   },
   {
    "id": "1VE7AEijeL7gE4ovYfrd1W",
    "slot": "leaving",
    "local": "See ye later",
    "meaning": "leaving a shop or café",
-   "context": "“Cheerio” is still current. Shop staff often send you off with “cheers, pal” or “cheers, hen” — “pal” for men, “hen” for women."
+   "context": "Means see you later. Shop staff might say “cheers, pal” to men or “cheers, hen” to women. It’s friendly."
   },
   {
    "id": "di3H8r9fZa7Np8xPwGh7t",
    "slot": "thanks",
    "local": "Cheers",
    "meaning": "thank you",
-   "context": "Standard. “Thanks very much” is fine; “ta” is understood but sounds English."
+   "context": "The usual way to say thanks."
   },
   {
    "id": "6Mz9mgUPHEawNWHA09iLnv",
    "slot": "sorry",
    "local": "Sorry",
    "meaning": "sorry",
-   "context": "Works for apologising and for getting past. “Sorry?” also means “what did you say,” which you may need often."
+   "context": "For apologizing and for getting past people. “Sorry?” also means “what did you say?”"
   },
   {
    "id": "6ym8X6aXE9xw1k4pzM8yxw",
    "slot": "excuse-attention",
    "local": "Excuse me",
    "meaning": "getting attention",
-   "context": "Bar staff work out the order from who arrived when. A nod and eye contact are enough; waving money is not."
+   "context": "At a bar, stand where the staff can see you and wait. They keep track of who’s next, and waving money won’t help."
   },
   {
    "id": "4aBkPQacEbkZqokHX77aSa",
    "slot": "check",
    "local": "The bill, please",
    "meaning": "the check, please",
-   "context": "Asking for “the check” marks you instantly, though nobody will mind."
+   "context": "People here say “the bill,” not “the check,” but either is understood."
   },
   {
    "id": "58cRuaMqqLQUpgFk9cchNs",
    "slot": "money-surprise",
    "local": "Service charge",
    "meaning": "service charge",
-   "context": "Sometimes added for groups and shown at the bottom of the bill. Otherwise tipping around 10% for table service is normal."
+   "context": "Sometimes added for groups, at the bottom of the bill. Otherwise, a tip of about 10 percent for table service is normal."
   },
   {
    "id": "1T8wKWwluvyJ65SNxZuyvz",
    "slot": "ticket",
    "local": "Contactless",
    "meaning": "ticket",
-   "context": "Tap a bank card on most city buses. The Subway is a single circular line, nicknamed “the Clockwork Orange” after its trains."
+   "context": "Tap a bank card on most city buses. The Subway, a single loop line, takes cards too."
   },
   {
    "id": "QC2NDkuWz5WW9zUxRHfjh",
    "slot": "bathroom",
    "local": "Toilets",
    "meaning": "bathroom",
-   "context": "“Loo” works and “the cludgie” is old Glasgow slang for it. “Restroom” gets a blank look."
+   "context": "“Loo” works too."
   },
   {
    "id": "5m19WJd9Gbd8HpLw7uy1Lt",
@@ -92,35 +92,35 @@
    "slot": "door-women",
    "local": "Ladies",
    "meaning": "women",
-   "groupNote": "Standard on most doors. Gaelic signs at stations use “Fir” for men and “Mnathan” for women."
+   "groupNote": "Standard on most doors."
   },
   {
    "id": "1HSkfYBYk8T3X77iVmKrlG",
    "slot": "atm",
    "local": "Cashpoint",
    "meaning": "ATM",
-   "context": "Also “the hole in the wall.” Cash machines here dispense Scottish banknotes."
+   "context": "Also called “the hole in the wall.” Cash machines here give out Scottish banknotes."
   },
   {
    "id": "5bz7bywoT7pCDcpJvYs9Mr",
    "slot": "card",
    "local": "Card",
    "meaning": "credit card",
-   "context": "Contactless almost everywhere, including most chip shops and taxis."
+   "context": "Contactless cards work almost everywhere, including most chip shops and taxis."
   },
   {
    "id": "50PLnNl81B4ioHnY4IMXGQ",
    "slot": "cash",
    "local": "Cash",
    "meaning": "cash",
-   "context": "Three Scottish banks print their own notes. They are legal across the UK but some English shops hesitate, so spend them here."
+   "context": "Three Scottish banks print their own notes. They’re legal across the UK, but some shops in England hesitate to take them, so spend them here."
   },
   {
    "id": "1UFb6GxWccYlzLymGmQv2E",
    "slot": "bag",
    "local": "Bag?",
    "meaning": "bag?",
-   "context": "Charged. “Doing the messages” means doing the grocery shopping, so bring one if you are."
+   "context": "Bags cost extra. If you brought your own, just hold it up."
   },
   {
    "id": "7essNx284mUgihb77wz0on",
@@ -128,7 +128,7 @@
    "local": "Gallus",
    "phonetic": "GAL-us",
    "meaning": "bold, confident, a bit cheeky",
-   "context": "Glasgow’s favorite compliment for a person or a move with some swagger. Originally it meant fit for the gallows.",
+   "context": "Bold and confident. It’s Glasgow’s favorite compliment for someone with a bit of swagger. It originally meant someone who deserved the gallows.",
    "deepCutOrder": 1
   },
   {
@@ -137,7 +137,7 @@
    "local": "Wean",
    "phonetic": "wayn",
    "meaning": "a child",
-   "context": "From “wee ane,” little one. “The weans” are the kids, and “a greetin’ wean” is a crying one.",
+   "context": "From “wee ane,” little one. “The weans” means the kids.",
    "deepCutOrder": 2
   },
   {
@@ -146,7 +146,7 @@
    "local": "Ginger",
    "phonetic": "JIN-jer",
    "meaning": "any fizzy soft drink",
-   "context": "Irn-Bru, cola, lemonade — all “ginger” in Glasgow. “A bottle of ginger” has nothing to do with ginger.",
+   "context": "Any fizzy soft drink, whether it’s Irn-Bru, cola, or lemonade. “A bottle of ginger” has nothing to do with ginger.",
    "deepCutOrder": 3
   },
   {
@@ -155,7 +155,7 @@
    "local": "Boggin",
    "phonetic": "BOG-in",
    "meaning": "disgusting, filthy",
-   "context": "For a smell, a room, a pub toilet, or the weather. Also used of a person who badly needs a wash.",
+   "context": "Used for a bad smell, a messy room, a dirty toilet, or miserable weather.",
    "deepCutOrder": 4
   },
   {
@@ -164,7 +164,7 @@
    "local": "Steamin",
    "phonetic": "STEE-min",
    "meaning": "very drunk",
-   "context": "One of many Glasgow words for it, alongside “blootered” and “mortal.” Usually said with some admiration.",
+   "context": "One of many Glasgow words for being drunk. It’s usually said with a laugh.",
    "deepCutOrder": 5
   }
  ]

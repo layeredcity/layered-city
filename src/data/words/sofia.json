@@ -5,7 +5,7 @@
    "slot": "deep-cut",
    "local": "Мартеница",
    "phonetic": "mar-TEH-nee-tsah",
-   "context": "A red-and-white tassel or bracelet worn from March 1 for luck and health, then tied to a blossoming tree when you see a stork or swallow.",
+   "context": "A red-and-white tassel or bracelet, given and worn from March 1 for luck and good health. People take it off when they first see a stork, a swallow, or a tree in blossom, and tie it to a tree.",
    "deepCutOrder": 1,
    "id": "sofia-deep-cut-1"
   },
@@ -13,7 +13,7 @@
    "slot": "deep-cut",
    "local": "Имен ден",
    "phonetic": "EE-men den",
-   "context": "Name day. The feast of the saint you are named after, celebrated like a birthday. On St. George’s Day, every Georgi in the country has a party.",
+   "context": "Name day, the feast of the saint you were named after. It’s celebrated like a birthday. On St. George’s Day, May 6, people named Georgi celebrate.",
    "deepCutOrder": 2,
    "id": "sofia-deep-cut-2"
   },
@@ -21,7 +21,7 @@
    "slot": "deep-cut",
    "local": "Хоро",
    "phonetic": "hoh-ROH",
-   "context": "The circle dance at weddings and holidays, with everyone linked by the hands or belts. Strangers are expected to join in.",
+   "context": "A circle dance at weddings and holidays, with dancers holding hands or belts. Visitors are welcome to join in.",
    "deepCutOrder": 3,
    "id": "sofia-deep-cut-3"
   },
@@ -29,7 +29,7 @@
    "slot": "deep-cut",
    "local": "Чалга",
    "phonetic": "CHAHL-gah",
-   "context": "Pop-folk music with Balkan and Middle Eastern rhythms. Loved, mocked, and played in clubs all over the country.",
+   "context": "Pop-folk music that mixes Balkan and Middle Eastern rhythms. It’s hugely popular in clubs, and just as often mocked.",
    "deepCutOrder": 4,
    "id": "sofia-deep-cut-4"
   },
@@ -37,7 +37,7 @@
    "slot": "deep-cut",
    "local": "Панелка",
    "phonetic": "pah-NEL-kah",
-   "context": "A prefab concrete apartment block of the communist era. Most of Sofia still lives in one.",
+   "context": "A prefab concrete apartment block from the communist era. Much of Sofia still lives in them.",
    "deepCutOrder": 5,
    "id": "sofia-deep-cut-5"
   },
@@ -45,7 +45,7 @@
    "slot": "deep-cut",
    "local": "Баня",
    "phonetic": "BAH-nyah",
-   "context": "A bath or spa. Sofia sits on hot mineral springs, and locals fill bottles at the public taps behind the old Central Baths.",
+   "context": "A bath or spa. Sofia sits on hot mineral springs, and locals fill bottles with warm spring water at public taps behind the old Central Mineral Baths.",
    "deepCutOrder": 6,
    "id": "sofia-deep-cut-6"
   },
@@ -76,7 +76,7 @@
    "local": "Здравей",
    "phonetic": "zdrah-VAY",
    "meaning": "hello (casual)",
-   "context": "“Здравейте” (zdrah-VAY-teh) is the polite form.",
+   "context": "Casual, for one person. To be polite, say “здравейте” (zdrah-VAY-teh).",
    "id": "sofia-greeting-casual"
   },
   {
@@ -107,7 +107,7 @@
    "local": "Да",
    "phonetic": "dah",
    "meaning": "yes",
-   "context": "Often said with a side-to-side shake of the head.",
+   "context": "Bulgarians often shake their head from side to side to mean yes, the opposite of what you might expect.",
    "id": "sofia-yes"
   },
   {
@@ -115,7 +115,7 @@
    "local": "Не",
    "phonetic": "neh",
    "meaning": "no",
-   "context": "Often said with a nod.",
+   "context": "Bulgarians often nod to mean no. If in doubt, listen for the word.",
    "id": "sofia-no"
   },
   {
@@ -144,7 +144,7 @@
    "local": "Извинете",
    "phonetic": "eez-vee-NEH-teh",
    "meaning": "excuse me (squeezing past)",
-   "context": "The same word works for both.",
+   "context": "For getting past people and for saying sorry.",
    "id": "sofia-excuse-passing"
   },
   {
@@ -201,7 +201,7 @@
    "local": "Наздраве",
    "phonetic": "nahz-DRAH-veh",
    "meaning": "cheers",
-   "context": "Look each person in the eye as you clink.",
+   "context": "Make eye contact with each person as you clink.",
    "id": "sofia-cheers"
   },
   {
@@ -223,7 +223,7 @@
    "local": "Бакшиш",
    "phonetic": "bahk-SHEESH",
    "meaning": "tip",
-   "context": "About 10 percent in restaurants. Saying “thank you” as you hand over cash can mean “keep the change.”",
+   "context": "About 10 percent in restaurants. If you say “thank you” as you hand over cash, the server may take it to mean “keep the change.”",
    "id": "sofia-money-surprise"
   },
   {
@@ -245,7 +245,7 @@
    "local": "Тоалетна",
    "phonetic": "toh-ah-LET-nah",
    "meaning": "bathroom",
-   "context": "Often marked WC.",
+   "context": "Signs usually say “WC.”",
    "id": "sofia-bathroom"
   },
   {

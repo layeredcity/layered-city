@@ -7,7 +7,7 @@
    "local": "Bon dia",
    "phonetic": "bon DEE-ah",
    "meaning": "good morning",
-   "context": "Covers morning and into the early afternoon. “Buenos días” works everywhere here too."
+   "context": "Used in the morning and into early afternoon. “Buenos días,” in Spanish, works too."
   },
   {
    "id": "1gtaIR8BrKay3YpG7ZC6d9",
@@ -22,7 +22,7 @@
    "local": "Bon vespre",
    "phonetic": "bon VES-pruh",
    "meaning": "good evening",
-   "groupNote": "“Tarda” starts after lunch, “vespre” from about eight. Catalan splits the evening later than Spanish does."
+   "groupNote": "Catalan has three greetings: “bon dia” in the morning, “bona tarda” after lunch, and “bon vespre” from about eight in the evening."
   },
   {
    "id": "72TYV0zPNytpvcez9qeOn9",
@@ -30,7 +30,7 @@
    "local": "Hola",
    "phonetic": "OH-lah",
    "meaning": "hello (casual)",
-   "context": "Identical in both languages, and the safest thing to say when you’re unsure which one you’re in."
+   "context": "The same in Catalan and Spanish."
   },
   {
    "id": "4r9MiFPI0hoMqO2CO5UJmH",
@@ -38,7 +38,7 @@
    "local": "Adéu",
    "phonetic": "ah-DEW",
    "meaning": "leaving a shop or café",
-   "context": "Everyday in Catalan, unlike the Spanish “adiós,” which sounds final. “Fins després” (feens des-PRES) is “see you later.”"
+   "context": "The everyday goodbye, used when leaving a shop or café."
   },
   {
    "id": "6GsLb5XYs320VNySv6XkQZ",
@@ -46,7 +46,7 @@
    "local": "Si us plau",
    "phonetic": "see oos PLOW",
    "meaning": "please",
-   "context": "Literally “if it pleases you.” “Por favor” is understood everywhere as well."
+   "context": "“Por favor,” in Spanish, is understood everywhere too."
   },
   {
    "id": "Hwn8Ory3N2V0jnJ0m5Z6z",
@@ -54,7 +54,7 @@
    "local": "Gràcies",
    "phonetic": "GRAH-see-uhs",
    "meaning": "thank you",
-   "context": "Note the ending — it isn’t the Spanish “gracias.” “Mercès” (mer-SES) turns up too."
+   "context": "Catalan for thank you. “Gracias,” in Spanish, works too."
   },
   {
    "id": "1AxjIz9tqmPgcnq9tvUa3Q",
@@ -97,7 +97,7 @@
    "local": "Permís",
    "phonetic": "per-MEES",
    "meaning": "excuse me (squeezing past)",
-   "groupNote": "“Perdoni” gets attention, “permís” gets you past, and “ho sento” is for a real apology."
+   "groupNote": "“Permís” is for getting past people. “Perdoni” gets someone’s attention, and “ho sento” is for a real apology."
   },
   {
    "id": "6VcwXev37YdDnEH5fKjX5L",
@@ -133,7 +133,7 @@
    "local": "Carta?",
    "phonetic": "KAR-tah",
    "meaning": "menu?",
-   "context": "If you’re warm and kind, this is enough to get by. More polite version: “La carta, si us plau.”"
+   "context": "To be more polite, add “si us plau” (please): “La carta, si us plau.”"
   },
   {
    "id": "4tk7CqzqXAhEfsPooglXgV",
@@ -141,7 +141,7 @@
    "local": "Bon profit",
    "phonetic": "bon proo-FEET",
    "meaning": "enjoy your meal",
-   "context": "The Catalan version, and constant here. “Que aproveche” is the Spanish equivalent."
+   "context": "Said to people as they start eating."
   },
   {
    "id": "4WjAcpM4Z2901sbQ26uvpG",
@@ -163,15 +163,7 @@
    "local": "El compte?",
    "phonetic": "el KOMP-tuh",
    "meaning": "the check?",
-   "context": "If you’re warm and kind, this is enough to get by. More polite version: “El compte, si us plau.”"
-  },
-  {
-   "id": "3aWgulLX4CIP2SDpVUT6sJ",
-   "slot": "money-surprise",
-   "local": "Pa amb tomàquet",
-   "phonetic": "pah ahm too-MAH-ket",
-   "meaning": "bread with tomato",
-   "context": "Bread rubbed with tomato, often brought unasked and charged per head. Excellent, but check whether you ordered it."
+   "context": "To be more polite, add “si us plau” (please): “El compte, si us plau.”"
   },
   {
    "id": "7FVm9c3sVTRZHjJjjrwa2m",
@@ -186,7 +178,7 @@
    "local": "Bitllet",
    "phonetic": "bee-LYET",
    "meaning": "ticket",
-   "context": "The T-casual card covers ten journeys across metro, bus, and tram."
+   "context": "The T-casual card covers ten trips on the metro, buses, and trams."
   },
   {
    "id": "2NYrdfem6hcYD4ntMXuEQf",
@@ -209,7 +201,7 @@
    "local": "Dones",
    "phonetic": "DOH-nus",
    "meaning": "women",
-   "groupNote": "Catalan, not Spanish — “Homes” and “Dones.” Where Spanish appears instead, “M” is women, not men."
+   "groupNote": "Catalan signs say “Homes” (men) and “Dones” (women). On Spanish signs, “M” stands for “mujeres,” women, not men."
   },
   {
    "id": "BtohPZbbTMlQPr4h5oq1d",
@@ -217,7 +209,7 @@
    "local": "Caixer",
    "phonetic": "kah-SHER",
    "meaning": "ATM",
-   "context": "From Caixa, the bank. “Cajero” is the Spanish. Decline the offer to charge you in dollars."
+   "context": "If the screen offers to charge you in dollars, decline. The machine’s exchange rate is usually much worse than your bank’s."
   },
   {
    "id": "6OHOlWvhDO2D9xD4j0v6yh",
@@ -232,7 +224,7 @@
    "local": "Targeta",
    "phonetic": "tar-JEH-tah",
    "meaning": "credit card",
-   "context": "Say it as you hold the card up."
+   "context": "Hold up your card as you say it."
   },
   {
    "id": "7h7X6uBqfwmbOAG14wDM2e",
@@ -247,14 +239,14 @@
    "local": "Bossa?",
    "phonetic": "BOH-sah",
    "meaning": "bag?",
-   "context": "Charged. Say “no, gràcies” if you brought one."
+   "context": "Bags cost extra. If you brought your own, just hold it up."
   },
   {
    "id": "4dX5z5aHMVan50BNcX5duQ",
    "slot": "deep-cut",
    "local": "Seny i rauxa",
    "phonetic": "sen ee ROW-shah",
-   "context": "Level-headed good sense and sudden wild outburst. Catalans describe themselves as both, alternating between them.",
+   "context": "“Good sense and sudden recklessness.” Catalans often describe themselves this way: careful and practical most of the time, with bursts of wild celebration at festivals.",
    "deepCutOrder": 1
   },
   {
@@ -262,7 +254,7 @@
    "slot": "deep-cut",
    "local": "Vermut",
    "phonetic": "ver-MOOT",
-   "context": "The Sunday pre-lunch vermouth, with olives and tinned conserves. “Fer el vermut” is an activity, not a drink order.",
+   "context": "Vermouth, as a weekend ritual. People drink it before a late lunch, with olives, potato chips, and canned seafood. Going out for a vermut is a social outing, not just a drink.",
    "deepCutOrder": 2
   },
   {
@@ -270,7 +262,7 @@
    "slot": "deep-cut",
    "local": "Castell",
    "phonetic": "kas-TELL",
-   "context": "A human tower built by teams at festivals, with a child climbing to the top. A UNESCO-listed Catalan obsession.",
+   "context": "A human tower built by teams standing on each other’s shoulders at festivals, with a child climbing to the top. Teams practice all year, and the towers are on UNESCO’s list of cultural heritage.",
    "deepCutOrder": 3
   },
   {
@@ -278,7 +270,7 @@
    "slot": "deep-cut",
    "local": "Calçotada",
    "phonetic": "kal-soo-TAH-thah",
-   "context": "A winter feast of charred spring onions dipped in romesco, eaten with your hands over a bib. Whole towns organize around it.",
+   "context": "A winter feast of calçots, long spring onions charred over a fire, dipped in romesco sauce, and eaten with your hands. People wear bibs, and whole towns hold festivals for it.",
    "deepCutOrder": 4
   },
   {
@@ -286,7 +278,7 @@
    "slot": "deep-cut",
    "local": "Xiringuito",
    "phonetic": "shee-reen-GEE-too",
-   "context": "The beach bar. Barcelona’s summer runs on them, and the X gives away that it’s a Catalan word.",
+   "context": "A beach bar, often a simple kiosk selling drinks and snacks. Barcelona’s beaches are lined with them in summer.",
    "deepCutOrder": 5
   },
   {

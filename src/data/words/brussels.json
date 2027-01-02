@@ -22,7 +22,7 @@
    "local": "Bonsoir",
    "phonetic": "bong-SWAHR",
    "meaning": "good evening",
-   "groupNote": "The switch comes around six. “Goeiedag” and “goeienavond” are the Dutch equivalents you’ll see written."
+   "groupNote": "People switch to “bonsoir” around six in the evening."
   },
   {
    "id": "3N2gw0LNbg4twwO9dpQu6T",
@@ -30,7 +30,7 @@
    "local": "Salut",
    "phonetic": "sah-LEW",
    "meaning": "hello (casual)",
-   "context": "For friends. Too familiar with anyone behind a counter."
+   "context": "For friends only, not for people serving you."
   },
   {
    "id": "5bCzYW8DEUdJNgTaKs98ER",
@@ -38,7 +38,7 @@
    "local": "Au revoir",
    "phonetic": "oh ruh-VWAHR",
    "meaning": "leaving a shop or café",
-   "context": "Literally “until the re-seeing.” Say it leaving any shop, even empty-handed."
+   "context": "Say it when leaving any shop, even if you didn’t buy anything."
   },
   {
    "id": "1Szh7A37Zohu4sy1PfJblm",
@@ -46,7 +46,7 @@
    "local": "S’il vous plaît",
    "phonetic": "seel voo PLEH",
    "meaning": "please",
-   "context": "In Belgium it also means “here you go,” said as things are handed to you. This confuses French visitors too."
+   "context": "In Belgium it also means “here you go,” said when handing something over."
   },
   {
    "id": "4q9veVnkaAZamKkcBFb1gR",
@@ -54,7 +54,7 @@
    "local": "Merci",
    "phonetic": "mehr-SEE",
    "meaning": "thank you",
-   "context": "Attach “madame” or “monsieur” and it warms considerably. “Dank u” is the Dutch."
+   "context": "Adding “madame” or “monsieur” makes it more polite."
   },
   {
    "id": "14WwxcRvSw7Xm0pl7siX3Q",
@@ -77,7 +77,7 @@
    "local": "Parlez-vous anglais?",
    "phonetic": "par-lay VOO ahn-GLEH",
    "meaning": "do you speak English?",
-   "context": "The answer is very often yes here, more so than anywhere else in French-speaking Europe."
+   "context": "The answer is often yes in Brussels."
   },
   {
    "id": "77gcz1zfePonFOwLuQwx1I",
@@ -99,7 +99,7 @@
    "local": "Pardon",
    "phonetic": "par-DOHN",
    "meaning": "excuse me (squeezing past)",
-   "groupNote": "Three words for three jobs: “pardon” for bumping, “excusez-moi” to open a request, “désolé” for a real apology."
+   "groupNote": "“Pardon” is for bumping into someone or getting past. “Excusez-moi” is for starting a request, and “désolé” is for a real apology."
   },
   {
    "id": "7wDpvVKzfI6YyhEHQAIXfG",
@@ -144,7 +144,7 @@
    "local": "Bon appétit",
    "phonetic": "bon ah-pay-TEE",
    "meaning": "enjoy your meal",
-   "context": "“Smakelijk” (SMAH-kuh-luk) is the Dutch, and you’ll hear both in the same restaurant."
+   "context": "Said to people as they start eating."
   },
   {
    "id": "BMwO7RvWanfqbTAd2GmaM",
@@ -152,7 +152,7 @@
    "local": "Santé",
    "phonetic": "sahn-TAY",
    "meaning": "cheers",
-   "context": "Eye contact as you clink. “Schol” is the Dutch version."
+   "context": "Make eye contact as you clink glasses."
   },
   {
    "id": "5Mv2eyi40vtah2qReLOpi",
@@ -167,7 +167,7 @@
    "local": "L’addition, s’il vous plaît",
    "phonetic": "lah-dee-SYOHN",
    "meaning": "the check, please",
-   "context": "It won’t come until you ask."
+   "context": "The check won’t come until you ask for it."
   },
   {
    "id": "5Ty2EQmV9KcQc57iBT0dOA",
@@ -175,7 +175,7 @@
    "local": "Carafe d’eau",
    "phonetic": "kah-RAHF doh",
    "meaning": "jug of tap water",
-   "context": "Unlike France, there’s no obligation to serve it free. Ask and you may still get a bottle on the bill."
+   "context": "Restaurants don’t have to serve tap water for free here. If you ask, you may still get bottled water on the bill."
   },
   {
    "id": "4R6pFXPs7RRNqDFesi6JZj",
@@ -190,7 +190,7 @@
    "local": "Ticket",
    "phonetic": "tee-KEH",
    "meaning": "ticket",
-   "context": "The STIB network runs on a MOBIB card or contactless. Validate at every change, including between metro lines."
+   "context": "The metro, trams, and buses take contactless cards. Tap your card each time you board or change lines, including between metro lines."
   },
   {
    "id": "3UF9a1VN0SCgH1QIWmDQEM",
@@ -198,7 +198,7 @@
    "local": "Toilettes",
    "phonetic": "twah-LET",
    "meaning": "bathroom",
-   "context": "Often attended, with a saucer for coins. Fifty cents is normal even where you’re already eating."
+   "context": "There’s often an attendant with a dish for coins. 50 cents is normal, even in places where you’re eating."
   },
   {
    "id": "57bywqsa7rON3CCVCwUgE",
@@ -213,7 +213,7 @@
    "local": "Femmes",
    "phonetic": "fahm",
    "meaning": "women",
-   "groupNote": "Doors may be in Dutch instead — “Heren” for men, “Dames” for women. “H” is men in both languages."
+   "groupNote": "Some doors are in Dutch: “Heren” for men and “Dames” for women. “H” means men in both languages."
   },
   {
    "id": "Jzp7KzDYpS3AotM6WaXzS",
@@ -221,7 +221,7 @@
    "local": "Distributeur",
    "phonetic": "dees-tree-bew-TUR",
    "meaning": "ATM",
-   "context": "Bancontact is the Belgian debit network and its name is on nearly every terminal."
+   "context": "If the screen offers to charge you in dollars, decline. The machine’s exchange rate is usually much worse than your bank’s."
   },
   {
    "id": "5sY3G1tW7xNoTKpwIrCLyj",
@@ -236,7 +236,7 @@
    "local": "Carte",
    "phonetic": "KART",
    "meaning": "credit card",
-   "context": "Say it as you hold the card up. Same word as the menu — context does the work."
+   "context": "Hold up your card as you say it. It’s also the word for a menu."
   },
   {
    "id": "5qBonhu779aSGkukHaDXbQ",
@@ -251,14 +251,14 @@
    "local": "Sac?",
    "phonetic": "sahk",
    "meaning": "bag?",
-   "context": "Charged. Say “non merci” if you brought one."
+   "context": "Bags cost extra. If you brought your own, just hold it up."
   },
   {
    "id": "3YWxbzWe5eKJbwZhYSBO2w",
    "slot": "deep-cut",
    "local": "Zwanze",
    "phonetic": "zwahnz",
-   "context": "Brussels humor: deadpan, self-mocking, faintly absurd. The city’s standing answer to being small and overlooked.",
+   "context": "Brussels humor. It’s deadpan, self-mocking, and a little absurd, aimed at anything pompous, including the city itself. The Manneken Pis, the small statue of a peeing boy that the city dresses in costumes, is a good example.",
    "deepCutOrder": 1
   },
   {
@@ -266,7 +266,7 @@
    "slot": "deep-cut",
    "local": "Friterie",
    "phonetic": "free-tuh-REE",
-   "context": "The chip stand — “frituur” in Dutch, and both words appear on signs. Frites are fried twice and the sauce list runs to twenty.",
+   "context": "A fry stand, called “frituur” in Dutch. Belgian fries are fried twice and served in paper cones, with a long list of sauces to choose from.",
    "deepCutOrder": 2
   },
   {
@@ -274,7 +274,7 @@
    "slot": "deep-cut",
    "local": "Estaminet",
    "phonetic": "es-tah-mee-NEH",
-   "context": "A small old brown café with wooden tables and no music. Older than the pub concept and still where people sit.",
+   "context": "A small, old-fashioned café with wooden tables, serving beer and simple food. Many are over a century old and still full of regulars.",
    "deepCutOrder": 3
   },
   {
@@ -282,7 +282,7 @@
    "slot": "deep-cut",
    "local": "Brol",
    "phonetic": "brol",
-   "context": "Junk, clutter, a mess. Brussels French borrowed it from Flemish and now uses it constantly.",
+   "context": "Junk, clutter, or a mess. Brussels French borrowed it from Dutch, and people use it often.",
    "deepCutOrder": 4
   },
   {
@@ -290,7 +290,7 @@
    "slot": "deep-cut",
    "local": "Ket",
    "phonetic": "ket",
-   "context": "A Brussels lad, from the Flemish. Used affectionately, including by people who’d otherwise be speaking only French.",
+   "context": "A Brussels boy or young man, a word borrowed from the local Dutch dialect. It’s affectionate, and French speakers use it too.",
    "deepCutOrder": 5
   },
   {

@@ -5,7 +5,7 @@
    "slot": "deep-cut",
    "local": "Reien",
    "phonetic": "RAY-un",
-   "context": "The Bruges word for its canals. In Amsterdam they are grachten, but here they are reien, after the river Reie.",
+   "context": "The Bruges word for its canals, named after the Reie, the river that runs through the city.",
    "deepCutOrder": 1,
    "id": "bruges-deep-cut-1"
   },
@@ -13,7 +13,7 @@
    "slot": "deep-cut",
    "local": "Zot",
    "phonetic": "zot",
-   "context": "Fool. People from Bruges are called Brugse zotten. Legend says they asked Maximilian of Habsburg to pay for a new madhouse, and he told them to just close the city gates.",
+   "context": "Fool. People from Bruges are nicknamed “Brugse zotten,” the fools of Bruges. A local legend says that when the city asked Maximilian, the Habsburg ruler in the 1400s, to pay for a new madhouse, he told them to just close the city gates. The nickname lives on in a local beer, Brugse Zot.",
    "deepCutOrder": 2,
    "id": "bruges-deep-cut-2"
   },
@@ -21,7 +21,7 @@
    "slot": "deep-cut",
    "local": "Schild en vriend",
    "phonetic": "SKHILT en VREENT",
-   "context": "“Shield and friend.” In 1302, rebels in Bruges are said to have used it as a password, killing anyone who couldn’t pronounce it like a Fleming.",
+   "context": "“Shield and friend.” According to the story, in 1302 Flemish rebels in Bruges used it as a password to pick out French soldiers, who couldn’t pronounce it. The uprising is a proud moment in Flemish history.",
    "deepCutOrder": 3,
    "id": "bruges-deep-cut-3"
   },
@@ -29,7 +29,7 @@
    "slot": "deep-cut",
    "local": "Goedendag",
    "phonetic": "KHOO-duh-dakh",
-   "context": "“Good day.” Also the spiked club the Flemish militias carried in 1302, said to be named after the greeting.",
+   "context": "“Good day,” an old Flemish greeting. It was also the name of the spiked club carried by Flemish militias in 1302, reportedly named after the greeting.",
    "deepCutOrder": 4,
    "id": "bruges-deep-cut-4"
   },
@@ -37,7 +37,7 @@
    "slot": "deep-cut",
    "local": "Frietkot",
    "phonetic": "FREET-kot",
-   "context": "A fry stand. Every Flemish town has them, and arguing over which is best is a national pastime.",
+   "context": "A fry stand. Every Flemish town has them, selling fries in paper cones with a long list of sauces. People argue happily about which one is best.",
    "deepCutOrder": 5,
    "id": "bruges-deep-cut-5"
   },
@@ -45,7 +45,7 @@
    "slot": "deep-cut",
    "local": "Kantklossen",
    "phonetic": "KAHNT-klos-un",
-   "context": "Making bobbin lace: dozens of threads on wooden bobbins, crossed and twisted around pins. You can still watch it at the lace center.",
+   "context": "Bobbin lace making: dozens of threads wound on wooden bobbins, crossed and twisted around pins on a cushion. Bruges was famous for it, and you can still watch lacemakers at work at the Lace Centre.",
    "deepCutOrder": 6,
    "id": "bruges-deep-cut-6"
   },
@@ -54,7 +54,7 @@
    "local": "Goeiemorgen",
    "phonetic": "KHOO-yuh-MOR-khun",
    "meaning": "good morning",
-   "context": "The Flemish g is softer than the Dutch one, closer to a voiced throat sound.",
+   "context": "The g is a soft sound from the back of the throat, softer than in the Netherlands.",
    "id": "bruges-greeting-morning"
   },
   {
@@ -76,7 +76,7 @@
    "local": "Hallo",
    "phonetic": "hah-LOH",
    "meaning": "hello",
-   "context": "“Dag” (dakh) is a common short greeting in Flanders, and a goodbye too.",
+   "context": "“Dag” (dahkh) is a common short greeting here. It also means goodbye.",
    "id": "bruges-greeting-casual"
   },
   {
@@ -84,7 +84,7 @@
    "local": "Tot ziens",
    "phonetic": "tot ZEENS",
    "meaning": "leaving a shop or café",
-   "context": "Also just “dag” or “salut.”",
+   "context": "Said when leaving a shop or café. “Dag” also works.",
    "id": "bruges-leaving"
   },
   {
@@ -92,7 +92,7 @@
    "local": "Alstublieft",
    "phonetic": "AHL-stoo-BLEEFT",
    "meaning": "please",
-   "context": "Also means “here you go,” and you’ll hear it whenever something is handed to you.",
+   "context": "Also means “here you go.” You’ll hear it when something is handed to you.",
    "id": "bruges-please"
   },
   {
@@ -122,7 +122,7 @@
    "local": "Spreekt u Engels?",
    "phonetic": "spraykt oo ENG-uls",
    "meaning": "do you speak English?",
-   "context": "Nearly everyone does. Start in English rather than French.",
+   "context": "Most people do. Start in English rather than French.",
    "id": "bruges-speak-english"
   },
   {
@@ -144,7 +144,7 @@
    "local": "Pardon",
    "phonetic": "par-DON",
    "meaning": "excuse me (squeezing past)",
-   "context": "The same word works for both.",
+   "context": "For getting past people and for small apologies.",
    "id": "bruges-excuse-passing"
   },
   {
@@ -201,7 +201,7 @@
    "local": "Santé",
    "phonetic": "sahn-TAY",
    "meaning": "cheers",
-   "context": "Borrowed from French and used all over Flanders. “Gezondheid” is the Dutch word.",
+   "context": "Borrowed from French and used all over Flanders.",
    "id": "bruges-cheers"
   },
   {
@@ -224,7 +224,7 @@
    "local": "Kraantjeswater",
    "phonetic": "KRAHN-chus-vah-ter",
    "meaning": "tap water",
-   "context": "Rarely offered in restaurants. Water usually comes bottled and charged. You can ask, but some places will refuse.",
+   "context": "Restaurants rarely offer tap water, and some won’t serve it. Water usually comes bottled and appears on the bill.",
    "id": "bruges-money-surprise"
   },
   {
@@ -239,7 +239,7 @@
    "local": "Ticket",
    "phonetic": "TIK-et",
    "meaning": "ticket",
-   "context": "Said as in English. Museums often sell a combined pass.",
+   "context": "Pronounced as in English. Museums often sell a combined ticket.",
    "id": "bruges-ticket"
   },
   {
@@ -247,7 +247,7 @@
    "local": "Toilet",
    "phonetic": "twah-LET",
    "meaning": "bathroom",
-   "context": "Public toilets usually cost half a euro or more.",
+   "context": "Public toilets usually cost 50 cents or more.",
    "id": "bruges-bathroom"
   },
   {
@@ -283,7 +283,7 @@
    "local": "Bancontact",
    "phonetic": "BAHN-kon-tahkt",
    "meaning": "debit card",
-   "context": "The Belgian debit card system. Foreign credit cards are accepted almost everywhere now.",
+   "context": "The Belgian debit card system, and the name you’ll see on card machines. Foreign credit cards are accepted almost everywhere.",
    "id": "bruges-card"
   },
   {
@@ -299,7 +299,7 @@
    "local": "Zakje?",
    "phonetic": "ZAHK-yuh",
    "meaning": "bag?",
-   "context": "Shops charge for bags. Say “nee, dank u” if you brought one.",
+   "context": "Shops charge for bags. If you brought your own, just hold it up.",
    "id": "bruges-bag"
   }
  ]

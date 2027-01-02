@@ -5,7 +5,7 @@
    "slot": "deep-cut",
    "local": "Merak",
    "phonetic": "MEH-rahk",
-   "context": "Deep pleasure in small things: a long coffee, a song, a good evening with friends. Sarajevans treat it as a way of life.",
+   "context": "Pleasure in small things. It means enjoying them slowly: a long coffee, a song, an evening with friends. In Sarajevo it’s close to a way of life.",
    "deepCutOrder": 1,
    "id": "sarajevo-deep-cut-1"
   },
@@ -13,7 +13,7 @@
    "slot": "deep-cut",
    "local": "Sevdah",
    "phonetic": "SEV-dah",
-   "context": "A sweet, aching longing, usually for a love you can’t have. Also the name of the songs that express it.",
+   "context": "Lovesick longing. It’s a sweet, aching feeling, usually for a love you can’t have. It’s also the name of the traditional Bosnian love songs that express it.",
    "deepCutOrder": 2,
    "id": "sarajevo-deep-cut-2"
   },
@@ -21,7 +21,7 @@
    "slot": "deep-cut",
    "local": "Raja",
    "phonetic": "RAH-yah",
-   "context": "Your crowd: the friends and neighbors you grew up with. A very Sarajevo word.",
+   "context": "Your crowd: the friends and neighbors you grew up with. The word is especially tied to Sarajevo.",
    "deepCutOrder": 3,
    "id": "sarajevo-deep-cut-3"
   },
@@ -29,7 +29,7 @@
    "slot": "deep-cut",
    "local": "Čaršija",
    "phonetic": "CHAR-shee-yah",
-   "context": "The old bazaar, Baščaršija. Also what the town is saying: “the čaršija says…” means everyone knows.",
+   "context": "The old bazaar, Baščaršija, at the heart of the old town. People also use the word for local gossip: “the čaršija says…” means everyone in town is talking about it.",
    "deepCutOrder": 4,
    "id": "sarajevo-deep-cut-4"
   },
@@ -37,7 +37,7 @@
    "slot": "deep-cut",
    "local": "Inat",
    "phonetic": "EE-naht",
-   "context": "Spite, or stubborn defiance. Sarajevans often say inat helped them get through the siege.",
+   "context": "Spite, or stubborn defiance. Many Sarajevans say this attitude helped them get through the siege of the city from 1992 to 1996.",
    "deepCutOrder": 5,
    "id": "sarajevo-deep-cut-5"
   },
@@ -76,7 +76,7 @@
    "local": "Zdravo",
    "phonetic": "ZDRAH-voh",
    "meaning": "hello (casual)",
-   "context": "“Merhaba” and “selam” are common too.",
+   "context": "A neutral hello, fine with most people.",
    "id": "sarajevo-greeting-casual"
   },
   {
@@ -84,7 +84,7 @@
    "local": "Doviđenja",
    "phonetic": "doh-vee-JEN-yah",
    "meaning": "leaving a shop or café",
-   "context": "Casually, “ćao.”",
+   "context": "Said when leaving a shop or café.",
    "id": "sarajevo-leaving"
   },
   {
@@ -137,7 +137,7 @@
    "local": "Izvinite",
    "phonetic": "eez-VEE-nee-teh",
    "meaning": "excuse me (getting attention)",
-   "context": "The same word works for sorry.",
+   "context": "Also means sorry.",
    "id": "sarajevo-excuse-attention"
   },
   {
@@ -145,7 +145,7 @@
    "local": "Samo malo",
    "phonetic": "SAH-moh MAH-loh",
    "meaning": "excuse me (squeezing past)",
-   "context": "Literally “just a little.”",
+   "context": "Means “just a little.”",
    "id": "sarajevo-excuse-passing"
   },
   {
@@ -224,7 +224,7 @@
    "local": "KM",
    "phonetic": "kah-EM",
    "meaning": "convertible marks",
-   "context": "Prices are in marks, pegged to the euro at about two to one. Many places take euros, but change comes in marks.",
+   "context": "Bosnia’s currency is the convertible mark (KM), worth about half a euro. Many places take euros, but change comes in marks.",
    "id": "sarajevo-money-surprise"
   },
   {
@@ -282,7 +282,7 @@
    "local": "Kartica",
    "phonetic": "KAR-tee-tsah",
    "meaning": "credit card",
-   "context": "Many small shops and ćevapi places are cash only.",
+   "context": "Many small shops and ćevapi places, which serve small grilled sausages, take cash only.",
    "id": "sarajevo-card"
   },
   {

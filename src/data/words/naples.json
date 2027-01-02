@@ -14,7 +14,7 @@
    "local": "Buongiorno",
    "phonetic": "bwon-JOR-noh",
    "meaning": "good afternoon",
-   "context": "Still “buongiorno.” There’s no separate afternoon greeting in use."
+   "context": "Used all afternoon too."
   },
   {
    "id": "7g3akB3PBxnejfZbXILM54",
@@ -22,7 +22,7 @@
    "local": "Buonasera",
    "phonetic": "bwoh-nah-SEH-rah",
    "meaning": "good evening",
-   "groupNote": "The switch comes early, from about four in the afternoon."
+   "groupNote": "People switch to “buonasera” early, from about four in the afternoon."
   },
   {
    "id": "5pWjnbx6mqdJM9ow5sxRWL",
@@ -30,7 +30,7 @@
    "local": "Ciao",
    "phonetic": "chow",
    "meaning": "hello (casual)",
-   "context": "“Uè” (weh) is the Neapolitan version and you’ll hear it constantly between people who know each other."
+   "context": "Hello and goodbye among friends and people your age."
   },
   {
    "id": "6uFCQOOquFtGl714Z3CEEk",
@@ -38,7 +38,7 @@
    "local": "Arrivederci",
    "phonetic": "ah-ree-veh-DEHR-chee",
    "meaning": "leaving a shop or café",
-   "context": "Literally “until we see each other again.” “Ciao” is the casual version."
+   "context": "Said when leaving a shop or café."
   },
   {
    "id": "4VFYLQdxiTiPKZTYX0gqH4",
@@ -53,7 +53,7 @@
    "local": "Grazie",
    "phonetic": "GRAHT-see-eh",
    "meaning": "thank you",
-   "context": "Three syllables, not two."
+   "context": "Say all three syllables: GRAHT-see-eh."
   },
   {
    "id": "x7CzLYoOOXTHLTZUwB2li",
@@ -96,7 +96,7 @@
    "local": "Permesso",
    "phonetic": "per-MEHS-soh",
    "meaning": "excuse me (squeezing past)",
-   "groupNote": "Three words for three situations. “Permesso” is also what you say stepping into someone’s home."
+   "groupNote": "For getting past people. It’s also what you say when stepping into someone’s home."
   },
   {
    "id": "yKO6lC4Ahbi8jhN56OALP",
@@ -132,7 +132,7 @@
    "local": "Menù?",
    "phonetic": "meh-NOO",
    "meaning": "menu?",
-   "context": "If you’re warm and kind, this is enough to get by. More polite version: “Il menù, per favore.”"
+   "context": "To be more polite, add “per favore” (please): “Il menù, per favore.”"
   },
   {
    "id": "3B8qeTIT7V3ZeHSaD6owvS",
@@ -161,7 +161,7 @@
    "local": "Il conto?",
    "phonetic": "eel KON-toh",
    "meaning": "the check?",
-   "context": "If you’re warm and kind, this is enough to get by. More polite version: “Il conto, per favore.”"
+   "context": "To be more polite, add “per favore” (please): “Il conto, per favore.”"
   },
   {
    "id": "7XXmjfrKRP0mM850zvHVa",
@@ -169,7 +169,7 @@
    "local": "Coperto",
    "phonetic": "koh-PEHR-toh",
    "meaning": "cover charge",
-   "context": "Per person, on top of the food. Naples charges less for it than Rome — often a euro or under."
+   "context": "A charge per person for bread and the table, on top of the food. In Naples it’s often a euro or less."
   },
   {
    "id": "1eVjBW4F9wmO1dD3YJukQ6",
@@ -184,7 +184,7 @@
    "local": "Biglietto",
    "phonetic": "bee-LYET-toh",
    "meaning": "ticket",
-   "context": "Stamp it before boarding. The metro stations are worth a look in their own right."
+   "context": "Stamp your ticket before you board. Some metro stations, like Toledo, were decorated by well-known artists and are worth a look."
   },
   {
    "id": "cQ9d24X4a60YfcokXuG1j",
@@ -206,7 +206,7 @@
    "local": "Donne",
    "phonetic": "DON-neh",
    "meaning": "women",
-   "groupNote": "The plainer pair, common here. Where “Signori” and “Signore” appear, they’re one vowel apart — read carefully."
+   "groupNote": "Some doors say “Signori” (men) and “Signore” (women), which look almost the same, so read carefully."
   },
   {
    "id": "2O6tMdj0ZatW0YtEElB5DO",
@@ -214,7 +214,7 @@
    "local": "Bancomat",
    "phonetic": "BAN-koh-maht",
    "meaning": "ATM",
-   "context": "The word for any cash machine. Decline the offer to charge you in dollars."
+   "context": "If the screen offers to charge you in dollars, decline. The machine’s exchange rate is usually much worse than your bank’s."
   },
   {
    "id": "1KL29erur9iQ3UfXBGLuPP",
@@ -229,7 +229,7 @@
    "local": "Carta",
    "phonetic": "KAR-tah",
    "meaning": "credit card",
-   "context": "Say it as you hold the card up. Smaller places here are still cash-first."
+   "context": "Hold up your card as you say it. Smaller places here often prefer cash."
   },
   {
    "id": "3Ne0ZANObtARkXPVn15fz6",
@@ -244,14 +244,14 @@
    "local": "Sacchetto?",
    "phonetic": "sak-KET-toh",
    "meaning": "bag?",
-   "context": "Charged by law. Say “no grazie” if you brought one."
+   "context": "Bags cost extra by law. If you brought your own, just hold it up."
   },
   {
    "id": "1aiVlxJ11S7NARAG4hJJb8",
    "slot": "deep-cut",
    "local": "Caffè sospeso",
    "phonetic": "kaf-FEH sos-PEH-soh",
-   "context": "A coffee paid for and left for whoever needs one. You order two, drink one, and the bar keeps the count.",
+   "context": "“Suspended coffee”: a coffee paid for in advance and left for someone who can’t afford one. You pay for two, drink one, and the bar gives the other away later. The tradition started in Naples.",
    "deepCutOrder": 1
   },
   {
@@ -259,7 +259,7 @@
    "slot": "deep-cut",
    "local": "Uè",
    "phonetic": "weh",
-   "context": "The all-purpose Neapolitan greeting, exclamation, and interruption. You’ll hear it a hundred times a day.",
+   "context": "An all-purpose Neapolitan word used as a greeting, an exclamation, or a way to get attention, like “hey!” You’re likely to hear it.",
    "deepCutOrder": 2
   },
   {
@@ -267,7 +267,7 @@
    "slot": "deep-cut",
    "local": "Scugnizzo",
    "phonetic": "skoo-NYEET-tsoh",
-   "context": "A Naples street kid — quick, unsupervised, surviving on wits. Half a slur and half a civic mascot.",
+   "context": "A Naples street kid: quick-witted, cheeky, and independent. Once an insult, it’s now also used with affection, as a symbol of the city’s resourcefulness.",
    "deepCutOrder": 3
   },
   {
@@ -275,7 +275,7 @@
    "slot": "deep-cut",
    "local": "Munaciello",
    "phonetic": "moo-nah-CHYEL-loh",
-   "context": "The little monk: a household spirit who hides your keys and occasionally leaves money. Still blamed for both.",
+   "context": "“Little monk,” a household spirit from Neapolitan folklore, said to hide keys and sometimes leave money. People still jokingly blame him for both.",
    "deepCutOrder": 4
   },
   {
@@ -283,7 +283,7 @@
    "slot": "deep-cut",
    "local": "Sfogliatella",
    "phonetic": "sfo-lyah-TEL-lah",
-   "context": "The shell-shaped ricotta pastry, eaten hot and standing up. “Riccia” is the flaky one, “frolla” the smooth.",
+   "context": "A shell-shaped pastry filled with sweet ricotta, best eaten warm. There are two kinds: “riccia,” with crisp, flaky layers, and “frolla,” with a smooth, soft crust.",
    "deepCutOrder": 5
   },
   {

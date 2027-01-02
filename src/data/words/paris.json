@@ -22,7 +22,7 @@
    "local": "Bonsoir",
    "phonetic": "bong-SWAHR",
    "meaning": "good evening",
-   "groupNote": "The switch happens around six, or when it gets dark. After that, “bonjour” sounds slightly off."
+   "groupNote": "People switch to “bonsoir” around six, or when it gets dark."
   },
   {
    "id": "1SNg2L7Fts1ku8BkerVKCx",
@@ -30,7 +30,7 @@
    "local": "Salut",
    "phonetic": "sah-LEW",
    "meaning": "hello (casual)",
-   "context": "For friends only. Using it with a shopkeeper is too familiar and lands badly."
+   "context": "For friends only. Too casual for someone serving you."
   },
   {
    "id": "6yDIrRDaoy5CbR10RLByHe",
@@ -38,7 +38,7 @@
    "local": "Au revoir",
    "phonetic": "oh ruh-VWAHR",
    "meaning": "leaving a shop or café",
-   "context": "Literally “until the re-seeing.” Say it leaving any shop, even if you bought nothing."
+   "context": "Say it when leaving any shop, even if you didn’t buy anything."
   },
   {
    "id": "7AaRckm8FN4y36kTW46Z5e",
@@ -53,7 +53,7 @@
    "local": "Merci",
    "phonetic": "mehr-SEE",
    "meaning": "thank you",
-   "context": "Attach “madame” or “monsieur” and it warms considerably. Bare “merci” is fine but slightly flat."
+   "context": "Adding “madame” or “monsieur” makes it more polite."
   },
   {
    "id": "4ROUWm8FYbP86vj3pGel0P",
@@ -76,7 +76,7 @@
    "local": "Parlez-vous anglais?",
    "phonetic": "par-lay VOO ahn-GLEH",
    "meaning": "do you speak English?",
-   "context": "Greet first, then ask. Opening with this is the classic misstep and it sets the wrong tone."
+   "context": "Say “bonjour” first, then ask. Starting with the question can come across as rude."
   },
   {
    "id": "3TWPAh3vMUWTyNjZh9KHR5",
@@ -98,7 +98,7 @@
    "local": "Pardon",
    "phonetic": "par-DOHN",
    "meaning": "excuse me (squeezing past)",
-   "groupNote": "Three words for three jobs: “pardon” for bumping, “excusez-moi” to open a request, “désolé” for a real apology."
+   "groupNote": "“Pardon” is for bumping into someone or getting past. “Excusez-moi” is for starting a request, and “désolé” is for a real apology."
   },
   {
    "id": "853mOb2TBua3F8Cznfnds",
@@ -150,7 +150,7 @@
    "local": "Santé",
    "phonetic": "sahn-TAY",
    "meaning": "cheers",
-   "context": "Eye contact as you clink, with each person in turn."
+   "context": "Make eye contact with each person as you clink."
   },
   {
    "id": "4UOFyVMHBON0kncPMj7jr8",
@@ -165,7 +165,7 @@
    "local": "L’addition, s’il vous plaît",
    "phonetic": "lah-dee-SYOHN",
    "meaning": "the check, please",
-   "context": "It won’t come until you ask. Catching an eye and miming a signature works too."
+   "context": "The check won’t come until you ask for it. Catching the server’s eye and miming signing works too."
   },
   {
    "id": "4agM6Is0UIlz0TAooTLIXl",
@@ -173,7 +173,7 @@
    "local": "Carafe d’eau",
    "phonetic": "kah-RAHF doh",
    "meaning": "jug of tap water",
-   "context": "Free, and restaurants must provide it. Ask by name or you’ll be brought bottled water and charged for it."
+   "context": "Free, and restaurants must provide it. Ask for it by name, or you may be brought bottled water and charged for it."
   },
   {
    "id": "29s3HUEG7IxxKLr22juHXV",
@@ -210,7 +210,7 @@
    "local": "Femmes",
    "phonetic": "fahm",
    "meaning": "women",
-   "groupNote": "“Femmes” is “fahm,” not “fem.” Some places print “Messieurs” and “Dames” instead."
+   "groupNote": "Pronounced “fahm.” Some doors say “Messieurs” (men) and “Dames” (women) instead."
   },
   {
    "id": "24Vtgbiv6pkhWrn6edNy7U",
@@ -218,7 +218,7 @@
    "local": "Distributeur",
    "phonetic": "dees-tree-bew-TUR",
    "meaning": "ATM",
-   "context": "Short for “distributeur automatique.” Decline the offer to charge you in dollars."
+   "context": "If the screen offers to charge you in dollars, decline. The machine’s exchange rate is usually much worse than your bank’s."
   },
   {
    "id": "22CZNNtX32eX6ujacuiKjH",
@@ -233,7 +233,7 @@
    "local": "Carte",
    "phonetic": "KART",
    "meaning": "credit card",
-   "context": "Say it as you hold the card up. Note it’s the same word as the menu — context does the work."
+   "context": "Hold up your card as you say it. It’s also the word for a menu."
   },
   {
    "id": "6ZLsbA7uE649mihw8uuFXO",
@@ -248,14 +248,14 @@
    "local": "Sac?",
    "phonetic": "sahk",
    "meaning": "bag?",
-   "context": "Charged by law. Say “non merci” if you brought one."
+   "context": "Bags cost extra by law. If you brought your own, just hold it up."
   },
   {
    "id": "1lVTwgSUv6LUpMHlFGnS89",
    "slot": "deep-cut",
    "local": "Flâner",
    "phonetic": "flah-NAY",
-   "context": "To wander a city with no destination, watching. Baudelaire made it a Paris idea; a flâneur is someone who does it well.",
+   "context": "To wander around a city with no destination, just watching the streets and the people. The poet Charles Baudelaire wrote about it in the 1800s, and it became closely tied to Paris. Someone who does it is a flâneur.",
    "deepCutOrder": 1
   },
   {
@@ -263,7 +263,7 @@
    "slot": "deep-cut",
    "local": "La terrasse",
    "phonetic": "lah teh-RAHSS",
-   "context": "The sidewalk seating that fills every street. Coffee costs more there than standing at the bar, and everyone pays it.",
+   "context": "The outdoor seating in front of cafés, facing the street. Coffee costs more there than at the counter, but watching the street is part of the point.",
    "deepCutOrder": 2
   },
   {
@@ -271,7 +271,7 @@
    "slot": "deep-cut",
    "local": "L’apéro",
    "phonetic": "lah-peh-ROH",
-   "context": "The drink before dinner, with something small to eat. An hour with its own name and its own rules.",
+   "context": "A drink and a small snack before dinner, usually around six or seven. It’s a social ritual, at home or in a café, and it can stretch on for a while.",
    "deepCutOrder": 3
   },
   {
@@ -279,7 +279,7 @@
    "slot": "deep-cut",
    "local": "Râler",
    "phonetic": "rah-LAY",
-   "context": "To complain, constantly and with relish. The French treat it as a hobby rather than a flaw.",
+   "context": "To complain or grumble. The French like to joke that it’s a national pastime, and it’s usually not as serious as it sounds.",
    "deepCutOrder": 4
   },
   {
@@ -287,7 +287,7 @@
    "slot": "deep-cut",
    "local": "Boulangerie",
    "phonetic": "boo-lahn-zhuh-REE",
-   "context": "A shop legally allowed to call itself that only if it bakes bread on the premises. The sign is a guarantee, not decoration.",
+   "context": "A bakery. In France, a shop can call itself a boulangerie only if it bakes its bread on the premises, so the word on the sign is a real guarantee.",
    "deepCutOrder": 5
   },
   {

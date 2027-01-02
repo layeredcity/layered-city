@@ -5,7 +5,7 @@
    "slot": "deep-cut",
    "local": "Nissart",
    "phonetic": "nee-SAR",
-   "context": "The old language of Nice, a form of Occitan close to Italian. You’ll see it on street signs in the old town and hear it in songs.",
+   "context": "The traditional language of Nice, a form of Occitan close to Italian. You’ll see it on street signs in the old town, alongside French.",
    "deepCutOrder": 1,
    "id": "nice-deep-cut-1"
   },
@@ -13,7 +13,7 @@
    "slot": "deep-cut",
    "local": "La Prom’",
    "phonetic": "lah PROHM",
-   "context": "What locals call the Promenade des Anglais. Walking, running, or sitting on it is how the city spends its evenings.",
+   "context": "The local name for the Promenade des Anglais, the long seafront walkway. In the evening, people walk, run, cycle, or sit along it.",
    "deepCutOrder": 2,
    "id": "nice-deep-cut-2"
   },
@@ -29,7 +29,7 @@
    "slot": "deep-cut",
    "local": "Socca",
    "phonetic": "SOH-kah",
-   "context": "The chickpea pancake sold hot in the old town. Ask for it “bien poivrée,” with plenty of pepper.",
+   "context": "A thin pancake made from chickpea flour, baked in a wood oven and sold hot in the old town. Ask for it with plenty of pepper.",
    "deepCutOrder": 4,
    "id": "nice-deep-cut-4"
   },
@@ -37,7 +37,7 @@
    "slot": "deep-cut",
    "local": "L’apéro",
    "phonetic": "lah-pay-ROH",
-   "context": "The early-evening drink, usually pastis or rosé, with olives or socca. It can quietly replace dinner.",
+   "context": "The early-evening drink, usually pastis or rosé wine, with olives or socca. Sometimes it goes on long enough to replace dinner.",
    "deepCutOrder": 5,
    "id": "nice-deep-cut-5"
   },
@@ -45,7 +45,7 @@
    "slot": "deep-cut",
    "local": "Le Carnaval",
    "phonetic": "luh kar-nah-VAHL",
-   "context": "Nice’s carnival every February, one of the largest in the world, with giant floats and a battle of flowers on the Promenade.",
+   "context": "Nice’s carnival, held every February. It’s one of the largest in the world, with giant floats and a parade where flowers are thrown to the crowd along the Promenade.",
    "deepCutOrder": 6,
    "id": "nice-deep-cut-6"
   },
@@ -69,7 +69,7 @@
    "local": "Bonsoir",
    "phonetic": "bong-SWAHR",
    "meaning": "good evening",
-   "groupNote": "The switch comes around six, or when it gets dark.",
+   "groupNote": "People switch to “bonsoir” around six, or when it gets dark.",
    "id": "nice-greeting-evening"
   },
   {
@@ -77,7 +77,7 @@
    "local": "Salut",
    "phonetic": "sah-LEW",
    "meaning": "hello (casual)",
-   "context": "Fine among friends and young people, but not with someone behind a counter.",
+   "context": "Fine among friends and young people, but not with someone serving you.",
    "id": "nice-greeting-casual"
   },
   {
@@ -85,7 +85,7 @@
    "local": "Au revoir",
    "phonetic": "oh ruh-VWAHR",
    "meaning": "leaving a shop or café",
-   "context": "Literally “until the re-seeing.” Say it leaving any shop, even empty-handed.",
+   "context": "Say it when leaving any shop, even if you didn’t buy anything.",
    "id": "nice-leaving"
   },
   {
@@ -100,7 +100,7 @@
    "local": "Merci",
    "phonetic": "mehr-SEE",
    "meaning": "thank you",
-   "context": "Attach “madame” or “monsieur” and it warms considerably.",
+   "context": "Adding “madame” or “monsieur” makes it more polite.",
    "id": "nice-thanks"
   },
   {
@@ -123,7 +123,7 @@
    "local": "Parlez-vous anglais?",
    "phonetic": "par-lay VOO ahn-GLEH",
    "meaning": "do you speak English?",
-   "context": "Greet first, then ask. Opening with this sets the wrong tone.",
+   "context": "Say hello first, then ask.",
    "id": "nice-speak-english"
   },
   {
@@ -145,7 +145,7 @@
    "local": "Pardon",
    "phonetic": "par-DOHN",
    "meaning": "excuse me (squeezing past)",
-   "groupNote": "Three words for three jobs: “pardon” for bumping, “excusez-moi” to open a request, “désolé” for a real apology.",
+   "groupNote": "“Pardon” is for bumping into someone or getting past. “Excusez-moi” is for starting a request, and “désolé” is for a real apology.",
    "id": "nice-excuse-passing"
   },
   {
@@ -197,7 +197,7 @@
    "local": "Santé",
    "phonetic": "sahn-TAY",
    "meaning": "cheers",
-   "context": "Eye contact as you clink, with each person in turn.",
+   "context": "Make eye contact with each person as you clink.",
    "id": "nice-cheers"
   },
   {
@@ -212,7 +212,7 @@
    "local": "L’addition, s’il vous plaît",
    "phonetic": "lah-dee-SYOHN",
    "meaning": "the check, please",
-   "context": "It won’t come until you ask. Catching an eye and miming a signature works too.",
+   "context": "The check won’t come until you ask for it.",
    "id": "nice-check"
   },
   {
@@ -220,7 +220,7 @@
    "local": "Au comptoir",
    "phonetic": "oh kohn-TWAHR",
    "meaning": "at the counter",
-   "context": "Standing at the bar costs less than a table, which costs less than the terrace. Same coffee, three prices, all posted.",
+   "context": "Coffee costs less standing at the counter than at a table, and a table inside costs less than one outside. The prices are posted.",
    "id": "nice-money-surprise"
   },
   {
@@ -257,7 +257,7 @@
    "local": "Femmes",
    "phonetic": "fahm",
    "meaning": "women",
-   "groupNote": "“Femmes” is “fahm,” not “fem.” Some places print “Messieurs” and “Dames” instead.",
+   "groupNote": "Pronounced “fahm.” Some doors say “Messieurs” (men) and “Dames” (women) instead.",
    "id": "nice-door-women"
   },
   {
@@ -265,7 +265,7 @@
    "local": "Distributeur",
    "phonetic": "dees-tree-bew-TUR",
    "meaning": "ATM",
-   "context": "Short for “distributeur automatique.” Decline the offer to charge you in dollars.",
+   "context": "If the screen offers to charge you in dollars, decline. The machine’s exchange rate is usually much worse than your bank’s.",
    "id": "nice-atm"
   },
   {
@@ -280,7 +280,7 @@
    "local": "Carte",
    "phonetic": "KART",
    "meaning": "credit card",
-   "context": "Say it as you hold the card up. Same word as the menu — context does the work.",
+   "context": "Hold up your card as you say it. It’s also the word for a menu.",
    "id": "nice-card"
   },
   {
@@ -295,7 +295,7 @@
    "local": "Sac?",
    "phonetic": "sahk",
    "meaning": "bag?",
-   "context": "Charged by law. Say “non merci” if you brought one.",
+   "context": "Bags cost extra by law. If you brought your own, just hold it up.",
    "id": "nice-bag"
   },
   {

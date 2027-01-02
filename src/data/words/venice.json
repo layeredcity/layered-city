@@ -14,7 +14,7 @@
    "local": "Buongiorno",
    "phonetic": "bwon-JOR-noh",
    "meaning": "good afternoon",
-   "context": "Still “buongiorno.” “Buon pomeriggio” exists on paper and nobody says it."
+   "context": "Used all afternoon too."
   },
   {
    "id": "1cs4lwVl4yzpGLsYhQNsGy",
@@ -22,7 +22,7 @@
    "local": "Buonasera",
    "phonetic": "bwoh-nah-SEH-rah",
    "meaning": "good evening",
-   "groupNote": "The switch comes early — from about four, sometimes three."
+   "groupNote": "People switch to “buonasera” early, from about four in the afternoon."
   },
   {
    "id": "6Uf24To0FjMYkAJ7UwkL8r",
@@ -30,7 +30,7 @@
    "local": "Ciao",
    "phonetic": "chow",
    "meaning": "hello (casual)",
-   "context": "Hello and goodbye, for peers only. It started here, from the Venetian “s-ciào,” “your servant.”"
+   "context": "Hello and goodbye among friends and people your age."
   },
   {
    "id": "7FN07lwJW1DRWBT8rYGD1f",
@@ -38,7 +38,7 @@
    "local": "Arrivederci",
    "phonetic": "ah-ree-veh-DEHR-chee",
    "meaning": "leaving a shop or café",
-   "context": "Literally “until we see each other again.” “ArrivederLa” is the extra-formal version."
+   "context": "Said when leaving a shop or café."
   },
   {
    "id": "nSf9UDoXVnArEcwyB9Q9S",
@@ -53,7 +53,7 @@
    "local": "Grazie",
    "phonetic": "GRAHT-see-eh",
    "meaning": "thank you",
-   "context": "Three syllables, not two. GRAHT-see is the standard tourist mistake."
+   "context": "Say all three syllables: GRAHT-see-eh."
   },
   {
    "id": "Mh7g41hZIaLt1b0gCl8o7",
@@ -89,7 +89,7 @@
    "local": "Mi dispiace",
    "phonetic": "mee dees-PYAH-cheh",
    "meaning": "sorry",
-   "context": "For a real apology. If you’ve just bumped someone, “scusi” is the word."
+   "context": "For a real apology. If you bump into someone, say “scusi.”"
   },
   {
    "id": "1v9W6Ek8HaBAsnoqKLpMxq",
@@ -104,8 +104,8 @@
    "local": "Permesso",
    "phonetic": "per-MEHS-soh",
    "meaning": "excuse me (squeezing past)",
-   "context": "The one you’ll need most: on a packed vaporetto, a narrow calle, a crowded bridge.",
-   "groupNote": "Three separate words for three situations. Reaching for the wrong one is the classic tourist tell."
+   "context": "The one you’ll need most: on a crowded vaporetto, the water bus, in a narrow street, or on a busy bridge.",
+   "groupNote": "“Permesso” is for getting past people, “scusi” is for small apologies or getting attention, and “mi dispiace” is for a real apology."
   },
   {
    "id": "1aJfxAsgcetH1BaQWNX6hV",
@@ -141,7 +141,7 @@
    "local": "Menù?",
    "phonetic": "meh-NOO",
    "meaning": "menu?",
-   "context": "If you’re warm and kind, this is enough to get by. More polite version: “Il menù, per favore.”"
+   "context": "To be more polite, add “per favore” (please): “Il menù, per favore.”"
   },
   {
    "id": "yLiuVJ27qlM9wKQu2agsS",
@@ -156,7 +156,7 @@
    "local": "Salute",
    "phonetic": "sah-LOO-teh",
    "meaning": "cheers",
-   "context": "“Cin cin” (chin chin) is the lighter clinking version."
+   "context": "Said when raising a glass. Make eye contact as you clink."
   },
   {
    "id": "2qqJuQHP4x5rIIDYUmwxTz",
@@ -171,7 +171,7 @@
    "local": "Il conto?",
    "phonetic": "eel KON-toh",
    "meaning": "the check?",
-   "context": "If you’re warm and kind, this is enough to get by. More polite version: “Il conto, per favore.”"
+   "context": "To be more polite, add “per favore” (please): “Il conto, per favore.”"
   },
   {
    "id": "BepmDEowXGKVlvCGrc4mz",
@@ -179,7 +179,7 @@
    "local": "Coperto",
    "phonetic": "koh-PEHR-toh",
    "meaning": "cover charge",
-   "context": "Per person, on the menu. Some add servizio too. Sitting costs more than standing at the bar — on St. Mark’s Square, far more."
+   "context": "A charge per person for bread and the table, shown on the menu. Some places also add a service charge. Sitting down costs more than standing at the bar, and on St. Mark’s Square it costs much more."
   },
   {
    "id": "3JBX1rnNEpMnGLC2ZnW7Nv",
@@ -194,7 +194,7 @@
    "local": "Biglietto",
    "phonetic": "bee-LYET-toh",
    "meaning": "ticket",
-   "context": "Book the Doge’s Palace ahead. On busy days from April to July, day-trippers also pay a fee to enter the old city."
+   "context": "Book tickets for the Doge’s Palace ahead. On busy days in spring and summer, day visitors also have to pay a fee to enter the old city."
   },
   {
    "id": "3aWeUXRZta6S9tBJkxZvUS",
@@ -202,7 +202,7 @@
    "local": "Bagno",
    "phonetic": "BAH-nyoh",
    "meaning": "bathroom",
-   "context": "Public toilets are paid. Bars keep theirs for customers, so buy a coffee first."
+   "context": "Public toilets charge a fee. Bars keep their toilets for customers, so buy a coffee first."
   },
   {
    "id": "42nW9x7ATJr1lbCdbSCwtI",
@@ -217,7 +217,7 @@
    "local": "Signore",
    "phonetic": "see-NYOH-reh",
    "meaning": "women",
-   "groupNote": "One vowel apart, same font, adjacent doors. “Signori” is men. “Uomini” and “Donne” are the plainer pair."
+   "groupNote": "The words look alike: “Signore” is women and “Signori” is men. Some doors say “Donne” (women) and “Uomini” (men) instead."
   },
   {
    "id": "1mOFvQRndRXPHST0knbSbW",
@@ -232,7 +232,7 @@
    "local": "Contanti",
    "phonetic": "kon-TAHN-tee",
    "meaning": "cash",
-   "context": "Bacari and traghetti are where cash still matters."
+   "context": "Cash is still handy at bacari, the small wine bars, and on the traghetti, the gondola ferries across the Grand Canal."
   },
   {
    "id": "5dZPkVkJuplJjylfiHh0NF",
@@ -240,7 +240,7 @@
    "local": "Carta",
    "phonetic": "KAR-tah",
    "meaning": "credit card",
-   "context": "Say it as you hold the card up."
+   "context": "Hold up your card as you say it."
   },
   {
    "id": "2DoiNiT5DVkob8ufLcY5Db",
@@ -248,7 +248,7 @@
    "local": "Bancomat",
    "phonetic": "BAN-koh-maht",
    "meaning": "ATM",
-   "context": "The word for any cash machine, not a brand. Decline the offer to charge you in dollars."
+   "context": "If the screen offers to charge you in dollars, decline. The machine’s exchange rate is usually much worse than your bank’s."
   },
   {
    "id": "1iMHA6jHK4yf5eM0drkHiZ",
@@ -256,14 +256,14 @@
    "local": "Sacchetto?",
    "phonetic": "sak-KET-toh",
    "meaning": "bag?",
-   "context": "Charged by law. Say “no grazie” if you brought one."
+   "context": "Bags cost extra by law. If you brought your own, just hold it up."
   },
   {
    "id": "t1I3nu6ZrLlWLXJR9bfkO",
    "slot": "deep-cut",
    "local": "Bacaro",
    "phonetic": "BAH-kah-roh",
-   "context": "A small, plain wine bar with cicchetti on the counter, mostly standing room. Moving from one to the next is the “giro d’ombre.”",
+   "context": "A small, simple wine bar with cicchetti, Venetian snacks, on the counter. Most people stand. Going from one bacaro to the next for a small glass of wine at each is a Venetian tradition.",
    "deepCutOrder": 1
   },
   {
@@ -271,7 +271,7 @@
    "slot": "deep-cut",
    "local": "Campo",
    "phonetic": "KAHM-poh",
-   "context": "Every square in Venice is a “campo,” a field — most were once grass. Only St. Mark’s is a “piazza.”",
+   "context": "A square. Most squares in Venice are called “campo,” meaning field, because most were once grassy. Only St. Mark’s is called a “piazza.”",
    "deepCutOrder": 2
   },
   {
@@ -279,7 +279,7 @@
    "slot": "deep-cut",
    "local": "Sotoportego",
    "phonetic": "soh-toh-POR-teh-goh",
-   "context": "A public passage running under a building, often the only way through to the next calle. Some are low; mind your head.",
+   "context": "A public passage that runs under a building, often the only way through to the next street. Some are low, so watch your head.",
    "deepCutOrder": 3
   },
   {
@@ -287,7 +287,7 @@
    "slot": "deep-cut",
    "local": "Traghetto",
    "phonetic": "trah-GET-toh",
-   "context": "A bare gondola rowed across the Grand Canal by two gondoliers. Cheaper than a bridge detour. Locals ride it standing.",
+   "context": "A plain gondola rowed across the Grand Canal by two gondoliers, as a ferry. It costs a few euros and can save a long walk to a bridge. Locals ride standing up.",
    "deepCutOrder": 4
   },
   {
@@ -295,7 +295,7 @@
    "slot": "deep-cut",
    "local": "Acqua alta",
    "phonetic": "AH-kwah AHL-tah",
-   "context": "High water. Sirens sound before a flood tide, rising tones for higher water. Since 2020 the MOSE barriers usually keep it out.",
+   "context": "High water, the flood tides that cover parts of the city, mostly in autumn and winter. Sirens sound before a flood, with rising tones for higher water. Since 2020, the MOSE flood barriers usually keep it out.",
    "deepCutOrder": 5
   },
   {

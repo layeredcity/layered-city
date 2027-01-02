@@ -5,7 +5,7 @@
    "slot": "deep-cut",
    "local": "Tripeiro",
    "phonetic": "tree-PAY-roo",
-   "context": "“Tripe-eater.” What people from Porto call themselves, with pride, after the story that the city gave its meat to the fleet in 1415 and kept the offal.",
+   "context": "“Tripe-eater,” what people from Porto call themselves, with pride. The story goes that in 1415 the city gave its meat to a fleet setting out to conquer Ceuta, in North Africa, and kept only the tripe. Tripe stew is still a local dish.",
    "deepCutOrder": 1,
    "id": "porto-deep-cut-1"
   },
@@ -13,7 +13,7 @@
    "slot": "deep-cut",
    "local": "Invicta",
    "phonetic": "een-VEEK-tuh",
-   "context": "“Unconquered.” Porto’s nickname, earned in the long siege of 1832–33 during Portugal’s civil war. You’ll see it on signs, shops, and football banners.",
+   "context": "“Unconquered,” Porto’s nickname. It dates from the long siege of 1832 to 1833, during a Portuguese civil war, when the city held out. You’ll see it on signs, shops, and football banners.",
    "deepCutOrder": 2,
    "id": "porto-deep-cut-2"
   },
@@ -21,7 +21,7 @@
    "slot": "deep-cut",
    "local": "Cimbalino",
    "phonetic": "seem-buh-LEE-noo",
-   "context": "An espresso, in Porto only. Lisbon calls it a “bica.” Named after the Italian La Cimbali machines that brought espresso here.",
+   "context": "Porto’s word for an espresso. It comes from La Cimbali, the Italian machines that brought espresso here.",
    "deepCutOrder": 3,
    "id": "porto-deep-cut-3"
   },
@@ -29,7 +29,7 @@
    "slot": "deep-cut",
    "local": "Fino",
    "phonetic": "FEE-noo",
-   "context": "A small draft beer. Ask for an “imperial,” the Lisbon word, and you’ll be understood, and recognized as being from somewhere else.",
+   "context": "The Porto name for a small draft beer. You can order one at almost any café or bar.",
    "deepCutOrder": 4,
    "id": "porto-deep-cut-4"
   },
@@ -37,7 +37,7 @@
    "slot": "deep-cut",
    "local": "Desenrascanço",
    "phonetic": "duh-zen-rash-KAN-soo",
-   "context": "Improvising your way out of a mess with nothing to work with. Something close to a national virtue.",
+   "context": "Improvising your way out of a problem with whatever is at hand. The Portuguese see it as a national strength.",
    "deepCutOrder": 5,
    "id": "porto-deep-cut-5"
   },
@@ -45,7 +45,7 @@
    "slot": "deep-cut",
    "local": "Saudade",
    "phonetic": "sow-DAH-duh",
-   "context": "Longing for something absent: a person, a place, a version of your life that never happened. The feeling behind much Portuguese song.",
+   "context": "Longing. It’s the feeling of missing something or someone that’s gone, or that may never have been. It’s the central feeling of fado, Portugal’s traditional mournful songs.",
    "deepCutOrder": 6,
    "id": "porto-deep-cut-6"
   },
@@ -54,7 +54,7 @@
    "local": "Saco?",
    "phonetic": "SAH-koo",
    "meaning": "bag?",
-   "context": "What the checkout cashier will ask, and usually charged. Say “não, obrigado” if you brought your own.",
+   "context": "The cashier will ask, and bags usually cost extra. If you brought your own, just hold it up.",
    "id": "porto-bag"
   },
   {
@@ -69,7 +69,7 @@
    "local": "Cartão",
    "phonetic": "kar-TOWNG",
    "meaning": "credit card",
-   "context": "Say it as you hold the card up. Turns a silent gesture into a question.",
+   "context": "Hold up your card as you say it.",
    "id": "porto-card"
   },
   {
@@ -84,7 +84,7 @@
    "local": "Multibanco",
    "phonetic": "mool-tee-BAN-koo",
    "meaning": "ATM",
-   "context": "A national network, not a brand. Look for the blue MB sign.",
+   "context": "The national ATM network. Look for the blue “MB” sign.",
    "id": "porto-atm"
   },
   {
@@ -92,7 +92,7 @@
    "local": "Senhoras",
    "phonetic": "suh-NYOR-ush",
    "meaning": "women",
-   "groupNote": "Often shortened on the door to just “H” and “S.”",
+   "groupNote": "Doors are often marked just “H” (homens, men) and “S” (senhoras, women).",
    "id": "porto-door-women"
   },
   {
@@ -107,7 +107,7 @@
    "local": "Casa de banho",
    "phonetic": "KAH-zuh duh BAHN-yoo",
    "meaning": "bathroom",
-   "context": "Signs say “WC.” “Banheiro” is Brazilian and means lifeguard here.",
+   "context": "Signs usually say “WC.”",
    "id": "porto-bathroom"
   },
   {
@@ -129,7 +129,7 @@
    "local": "Couvert",
    "phonetic": "koo-VEHR",
    "meaning": "bread and olives that arrive unordered",
-   "context": "Not free, and you can wave it away with “não, obrigado.” The most common tourist friction point in Portugal.",
+   "context": "Bread, olives, or other small starters brought to your table without being ordered. They’re not free. If you don’t want them, say “não, obrigado” and they’ll be taken away.",
    "id": "porto-money-surprise"
   },
   {
@@ -137,7 +137,7 @@
    "local": "A conta?",
    "phonetic": "uh KON-tuh",
    "meaning": "the check?",
-   "context": "If you’re warm and kind, this is enough to get by. More polite version: “A conta, se faz favor.”",
+   "context": "To be more polite, add “se faz favor” (please): “A conta, se faz favor.”",
    "id": "porto-check"
   },
   {
@@ -166,7 +166,7 @@
    "local": "Ementa?",
    "phonetic": "ee-MEN-tuh",
    "meaning": "menu?",
-   "context": "If you’re warm and kind, this is enough to get by. More polite version: “A ementa, se faz favor.”",
+   "context": "To be more polite, add “se faz favor” (please): “A ementa, se faz favor.”",
    "id": "porto-menu"
   },
   {
@@ -209,7 +209,7 @@
    "local": "Se faz favor",
    "phonetic": "suh fash fuh-VOR",
    "meaning": "excuse me (getting attention)",
-   "context": "The Portuguese way to summon a waiter. Not “garçom,” which is Brazilian and lands badly here.",
+   "context": "The usual way to get a server’s attention.",
    "id": "porto-excuse-attention"
   },
   {
@@ -248,7 +248,7 @@
    "local": "Obrigado / Obrigada",
    "phonetic": "oo-bree-GAH-doo / -duh",
    "meaning": "thank you",
-   "context": "The ending matches your own gender, not the person you’re thanking. A man says “obrigado” to everyone.",
+   "context": "The ending matches your own gender, not the other person’s. A man says “obrigado,” and a woman says “obrigada.”",
    "id": "porto-thanks"
   },
   {
@@ -263,7 +263,7 @@
    "local": "Até logo",
    "phonetic": "uh-TEH LOH-goo",
    "meaning": "leaving a shop or café",
-   "context": "“Adeus” (uh-DEH-oosh) exists but sounds final. “Tchau” (chow) is the casual one.",
+   "context": "The everyday goodbye, used when leaving a shop or café.",
    "id": "porto-leaving"
   },
   {
@@ -278,7 +278,7 @@
    "local": "Boa noite",
    "phonetic": "BOH-uh NOYT",
    "meaning": "good evening",
-   "groupNote": "“Dia” becomes “tarde” around lunch. “Tarde” becomes “noite” at dark, not by the clock.",
+   "groupNote": "“Bom dia” until lunch, “boa tarde” in the afternoon, and “boa noite” once it’s dark.",
    "id": "porto-greeting-evening"
   },
   {

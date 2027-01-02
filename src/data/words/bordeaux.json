@@ -5,7 +5,7 @@
    "slot": "deep-cut",
    "local": "Chocolatine",
    "phonetic": "shoh-koh-lah-TEEN",
-   "context": "The southwest’s word for a pain au chocolat. A long-running and only half-joking rivalry with the rest of France.",
+   "context": "A chocolate croissant. It’s what southwest France calls a pain au chocolat, and which word is right is an old, friendly argument between the southwest and the rest of France.",
    "deepCutOrder": 1,
    "id": "bordeaux-deep-cut-1"
   },
@@ -13,7 +13,7 @@
    "slot": "deep-cut",
    "local": "Gavé",
    "phonetic": "gah-VAY",
-   "context": "Bordeaux slang for “very” or “a lot,” as in “gavé bon,” really good. Literally “force-fed.”",
+   "context": "Bordeaux slang for “very” or “a lot.” “Gavé bon” means really good.",
    "deepCutOrder": 2,
    "id": "bordeaux-deep-cut-2"
   },
@@ -37,7 +37,7 @@
    "slot": "deep-cut",
    "local": "Négociant",
    "phonetic": "nay-goh-SYAHN",
-   "context": "A wine merchant who buys from the châteaux and sells to the world. Their old warehouses line the Chartrons quarter.",
+   "context": "A wine merchant who buys wine from the estates and sells it abroad. Their old warehouses line the Chartrons neighborhood along the river.",
    "deepCutOrder": 5,
    "id": "bordeaux-deep-cut-5"
   },
@@ -45,7 +45,7 @@
    "slot": "deep-cut",
    "local": "Poche",
    "phonetic": "posh",
-   "context": "In Bordeaux, a plastic or paper bag, where most of France would say “sac.”",
+   "context": "The Bordeaux word for a shopping bag. Elsewhere in France it’s “sac.”",
    "deepCutOrder": 6,
    "id": "bordeaux-deep-cut-6"
   },
@@ -76,7 +76,7 @@
    "local": "Salut",
    "phonetic": "sah-LEW",
    "meaning": "hello (casual)",
-   "context": "Fine among friends and young people, but not with someone behind a counter.",
+   "context": "Fine among friends and young people, but not with someone serving you.",
    "id": "bordeaux-greeting-casual"
   },
   {
@@ -84,7 +84,7 @@
    "local": "Au revoir",
    "phonetic": "oh ruh-VWAHR",
    "meaning": "leaving a shop or café",
-   "context": "Say it leaving any shop, even empty-handed.",
+   "context": "Say it when leaving any shop, even if you didn’t buy anything.",
    "id": "bordeaux-leaving"
   },
   {
@@ -99,7 +99,7 @@
    "local": "Merci",
    "phonetic": "mehr-SEE",
    "meaning": "thank you",
-   "context": "Add “madame” or “monsieur” and it sounds much warmer.",
+   "context": "Adding “madame” or “monsieur” makes it more polite.",
    "id": "bordeaux-thanks"
   },
   {
@@ -121,7 +121,7 @@
    "local": "Parlez-vous anglais?",
    "phonetic": "par-lay VOO ahn-GLEH",
    "meaning": "do you speak English?",
-   "context": "Greet first, then ask.",
+   "context": "Say hello first, then ask.",
    "id": "bordeaux-speak-english"
   },
   {
@@ -200,7 +200,7 @@
    "local": "Santé",
    "phonetic": "sahn-TAY",
    "meaning": "cheers",
-   "context": "Look each person in the eye as you clink.",
+   "context": "Make eye contact with each person as you clink.",
    "id": "bordeaux-cheers"
   },
   {
@@ -215,7 +215,7 @@
    "local": "L’addition, s’il vous plaît",
    "phonetic": "lah-dee-SYOHN",
    "meaning": "the check, please",
-   "context": "It won’t come until you ask.",
+   "context": "The check won’t come until you ask for it.",
    "id": "bordeaux-check"
   },
   {
@@ -223,7 +223,7 @@
    "local": "Au comptoir",
    "phonetic": "oh kohn-TWAHR",
    "meaning": "at the counter",
-   "context": "Coffee standing at the bar costs less than at a table, which costs less than on the terrace.",
+   "context": "Coffee costs less standing at the counter than at a table, and a table inside costs less than one outside.",
    "id": "bordeaux-money-surprise"
   },
   {
@@ -267,7 +267,7 @@
    "local": "Distributeur",
    "phonetic": "dees-tree-bew-TUR",
    "meaning": "ATM",
-   "context": "Decline the offer to charge you in dollars.",
+   "context": "If the screen offers to charge you in dollars, decline. The machine’s exchange rate is usually much worse than your bank’s.",
    "id": "bordeaux-atm"
   },
   {
@@ -282,7 +282,7 @@
    "local": "Carte",
    "phonetic": "KART",
    "meaning": "credit card",
-   "context": "Same word as the menu. Context does the work.",
+   "context": "Also the word for a menu.",
    "id": "bordeaux-card"
   },
   {
@@ -297,7 +297,7 @@
    "local": "Sac?",
    "phonetic": "sahk",
    "meaning": "bag?",
-   "context": "In Bordeaux you will also hear “poche.” Shops charge for bags.",
+   "context": "You may also hear “poche,” the Bordeaux word. Bags cost extra. If you brought your own, just hold it up.",
    "id": "bordeaux-bag"
   }
  ]

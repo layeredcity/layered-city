@@ -22,7 +22,7 @@
    "local": "Bonsoir",
    "phonetic": "bong-SWAHR",
    "meaning": "good evening",
-   "groupNote": "The switch comes around six, or when it gets dark — which in summer here is very late."
+   "groupNote": "People switch to “bonsoir” around six, or when it gets dark."
   },
   {
    "id": "13eSDMGDhlGzku6KFIJeDM",
@@ -30,7 +30,7 @@
    "local": "Salut",
    "phonetic": "sah-LEW",
    "meaning": "hello (casual)",
-   "context": "Used more freely here than in Paris, but still not with someone behind a counter."
+   "context": "Used more freely here than in Paris, but still not with someone serving you."
   },
   {
    "id": "2FyhiQqBAWcOzSzFo8TeWW",
@@ -38,7 +38,7 @@
    "local": "Au revoir",
    "phonetic": "oh ruh-VWAHR",
    "meaning": "leaving a shop or café",
-   "context": "Literally “until the re-seeing.” Say it leaving any shop, even empty-handed."
+   "context": "Say it when leaving any shop, even if you didn’t buy anything."
   },
   {
    "id": "2E7MxUwAxyhla6iVhyUzTS",
@@ -53,7 +53,7 @@
    "local": "Merci",
    "phonetic": "mehr-SEE",
    "meaning": "thank you",
-   "context": "Attach “madame” or “monsieur” and it warms considerably."
+   "context": "Adding “madame” or “monsieur” makes it more polite."
   },
   {
    "id": "7yvsFLyCRQyyGMyL8tgt3Z",
@@ -76,7 +76,7 @@
    "local": "Parlez-vous anglais?",
    "phonetic": "par-lay VOO ahn-GLEH",
    "meaning": "do you speak English?",
-   "context": "Greet first, then ask. Opening with this sets the wrong tone here as much as in Paris."
+   "context": "Say hello first, then ask."
   },
   {
    "id": "6jjHxHFT298DKsEv3YU2Xt",
@@ -98,7 +98,7 @@
    "local": "Pardon",
    "phonetic": "par-DOHN",
    "meaning": "excuse me (squeezing past)",
-   "groupNote": "Three words for three jobs: “pardon” for bumping, “excusez-moi” to open a request, “désolé” for a real apology."
+   "groupNote": "“Pardon” is for bumping into someone or getting past. “Excusez-moi” is for starting a request, and “désolé” is for a real apology."
   },
   {
    "id": "3OqVmKiegQKuk2wQijJPwT",
@@ -150,7 +150,7 @@
    "local": "Santé",
    "phonetic": "sahn-TAY",
    "meaning": "cheers",
-   "context": "Eye contact as you clink, with each person in turn."
+   "context": "Make eye contact with each person as you clink."
   },
   {
    "id": "5T9cA9O6mDZkbOzCYBWEAq",
@@ -165,7 +165,7 @@
    "local": "L’addition, s’il vous plaît",
    "phonetic": "lah-dee-SYOHN",
    "meaning": "the check, please",
-   "context": "It won’t come until you ask. Catching an eye and miming a signature works too."
+   "context": "The check won’t come until you ask for it."
   },
   {
    "id": "6vIljsorPN0hrDEReEVbgl",
@@ -173,7 +173,7 @@
    "local": "Au comptoir",
    "phonetic": "oh kohn-TWAHR",
    "meaning": "at the counter",
-   "context": "Standing at the bar costs less than a table, which costs less than the terrace. Same coffee, three prices, all posted."
+   "context": "Coffee costs less standing at the counter than at a table, and a table inside costs less than one outside. The prices are posted."
   },
   {
    "id": "5fLh2vD7M7FaTCT8t8EOaX",
@@ -210,7 +210,7 @@
    "local": "Femmes",
    "phonetic": "fahm",
    "meaning": "women",
-   "groupNote": "“Femmes” is “fahm,” not “fem.” Some places print “Messieurs” and “Dames” instead."
+   "groupNote": "Pronounced “fahm.” Some doors say “Messieurs” (men) and “Dames” (women) instead."
   },
   {
    "id": "3n161cQTbbr0G64lmzunCX",
@@ -218,7 +218,7 @@
    "local": "Distributeur",
    "phonetic": "dees-tree-bew-TUR",
    "meaning": "ATM",
-   "context": "Short for “distributeur automatique.” Decline the offer to charge you in dollars."
+   "context": "If the screen offers to charge you in dollars, decline. The machine’s exchange rate is usually much worse than your bank’s."
   },
   {
    "id": "1pbAsWTX1rs2axc500pUSF",
@@ -233,7 +233,7 @@
    "local": "Carte",
    "phonetic": "KART",
    "meaning": "credit card",
-   "context": "Say it as you hold the card up. Same word as the menu — context does the work."
+   "context": "Hold up your card as you say it. It’s also the word for a menu."
   },
   {
    "id": "6q5INABD8agDCnD0A9GxvN",
@@ -248,14 +248,14 @@
    "local": "Sac?",
    "phonetic": "sahk",
    "meaning": "bag?",
-   "context": "Charged by law. Say “non merci” if you brought one."
+   "context": "Bags cost extra by law. If you brought your own, just hold it up."
   },
   {
    "id": "5i44j5ACfycPH6vZJwHHA0",
    "slot": "deep-cut",
    "local": "Le pastis",
    "phonetic": "luh pah-STEES",
-   "context": "Aniseed spirit cut with water until it clouds. Marseille’s drink, taken slowly in the afternoon and never rushed.",
+   "context": "An anise-flavored spirit mixed with cold water, which turns it cloudy. It’s Marseille’s drink, usually sipped slowly in the afternoon or early evening.",
    "deepCutOrder": 1
   },
   {
@@ -263,7 +263,7 @@
    "slot": "deep-cut",
    "local": "Le Mistral",
    "phonetic": "luh mee-STRAHL",
-   "context": "The cold wind that tears down the Rhône valley for days at a stretch. Blamed for bad moods, bad decisions, and headaches.",
+   "context": "A strong, cold wind that blows down the Rhône valley to the sea, often for days at a time. It clears the sky, and locals blame it for bad moods and headaches.",
    "deepCutOrder": 2
   },
   {
@@ -271,7 +271,7 @@
    "slot": "deep-cut",
    "local": "Cagole",
    "phonetic": "kah-GOL",
-   "context": "A loud, heavily made-up Marseillaise woman. An insult that locals have largely reclaimed as a badge of honor.",
+   "context": "A loud, flashy Marseille woman with lots of makeup. It started as an insult, but many locals now use it with pride.",
    "deepCutOrder": 3
   },
   {
@@ -279,7 +279,7 @@
    "slot": "deep-cut",
    "local": "Peuchère",
    "phonetic": "puh-SHEHR",
-   "context": "“Poor thing” — Provençal, delivered with genuine sympathy or heavy sarcasm depending entirely on the tone.",
+   "context": "“Poor thing,” from Provençal, the old regional language. It can be sincere sympathy or sarcasm, depending on the tone.",
    "deepCutOrder": 4
   },
   {
@@ -287,7 +287,7 @@
    "slot": "deep-cut",
    "local": "Panisse",
    "phonetic": "pah-NEES",
-   "context": "Chickpea-flour chips, fried and salted. Street food from the old Italian quarter, still sold along the Corniche.",
+   "context": "Chickpea-flour fries, fried and salted. A street food from the city’s Italian community, still sold at snack stands along the coast road.",
    "deepCutOrder": 5
   },
   {

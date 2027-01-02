@@ -14,7 +14,7 @@
    "local": "Dobar dan",
    "phonetic": "DOH-bar dahn",
    "meaning": "good afternoon",
-   "context": "The all-purpose daytime greeting from mid-morning on. The one to learn if you learn one."
+   "context": "The everyday greeting from mid-morning until dark. If you learn one greeting, learn this one."
   },
   {
    "id": "1QE4jZEm9R9c3YjgiGGsIS",
@@ -22,7 +22,7 @@
    "local": "Dobro veče",
    "phonetic": "DOH-bro VEH-cheh",
    "meaning": "good evening",
-   "groupNote": "“Jutro” until about ten, “dan” until dark, “veče” after that."
+   "groupNote": "“Dobro jutro” until about ten in the morning, “dobar dan” until dark, and “dobro veče” after that."
   },
   {
    "id": "4FbeXUtwCt6tQMkjEotb7H",
@@ -30,7 +30,7 @@
    "local": "Ćao",
    "phonetic": "chow",
    "meaning": "hello (casual)",
-   "context": "Borrowed from Italian, used for hello and goodbye among peers. “Zdravo” (ZDRAH-vo) is the neutral option."
+   "context": "Used for hello and goodbye with friends and people your age."
   },
   {
    "id": "uAhur3dZ5mCBMPzmvq8vs",
@@ -38,7 +38,7 @@
    "local": "Doviđenja",
    "phonetic": "doh-vee-JEH-nyah",
    "meaning": "leaving a shop or café",
-   "context": "Literally “until seeing.” “Ćao” is the casual version."
+   "context": "Said when leaving a shop or café."
   },
   {
    "id": "4R1JVjmqUHuwlFMpE9oFnJ",
@@ -46,7 +46,7 @@
    "local": "Molim",
    "phonetic": "MOH-leem",
    "meaning": "please",
-   "context": "Also “you’re welcome,” “pardon?” and “go ahead.” It does a great deal of work."
+   "context": "Also means “you’re welcome” and “pardon?”"
   },
   {
    "id": "2k5i7brbC5PAVOlNwCOgQF",
@@ -54,7 +54,7 @@
    "local": "Hvala",
    "phonetic": "HVAH-lah",
    "meaning": "thank you",
-   "context": "“Hvala lepo” (LEH-po) is the warmer version. The H is breathy, almost swallowed."
+   "context": "The H is soft, almost silent."
   },
   {
    "id": "2RPQFcawukjmUhnqmr6uth",
@@ -83,7 +83,7 @@
    "local": "Izvinite",
    "phonetic": "eez-VEE-nee-teh",
    "meaning": "sorry / excuse me",
-   "context": "For apologising and for getting someone’s attention. “Oprostite” is the more formal alternative."
+   "context": "For apologizing and for getting someone’s attention."
   },
   {
    "id": "5PN1vYKlQwApw8mwsoLBvw",
@@ -91,7 +91,7 @@
    "local": "Mogu li da prođem?",
    "phonetic": "MOH-goo lee dah PROH-jem",
    "meaning": "excuse me (squeezing past)",
-   "groupNote": "“Izvinite” covers apology and getting attention both. “Oprostite” is the more formal alternative."
+   "groupNote": "For getting past people. “Izvinite” also works."
   },
   {
    "id": "2xDhOFpdTjTHx62bROWvuw",
@@ -127,7 +127,7 @@
    "local": "Jelovnik?",
    "phonetic": "YEH-lov-neek",
    "meaning": "menu?",
-   "context": "If you’re warm and kind, this is enough to get by. More polite version: “Jelovnik, molim.”"
+   "context": "To be more polite, add “molim” (please): “Jelovnik, molim.”"
   },
   {
    "id": "fVVQEjnShtVZ6gpOfUyvz",
@@ -135,7 +135,7 @@
    "local": "Prijatno",
    "phonetic": "pree-YAHT-no",
    "meaning": "enjoy your meal",
-   "context": "Said by servers and by strangers passing your table on the way out. Answer with the same word."
+   "context": "Said by servers, and sometimes by people passing your table. Reply with the same word."
   },
   {
    "id": "5Nu6Eun3h5yeycbJtWWk0F",
@@ -143,7 +143,7 @@
    "local": "Živeli",
    "phonetic": "ZHEE-veh-lee",
    "meaning": "cheers",
-   "context": "Literally “may we live.” Eye contact, and don’t put the glass down before you’ve drunk."
+   "context": "Means “may we live.” Make eye contact as you clink, and take a drink before you put the glass down."
   },
   {
    "id": "4qcG5qjF2ikwwW1OxEkWk9",
@@ -158,7 +158,7 @@
    "local": "Račun?",
    "phonetic": "RAH-choon",
    "meaning": "the check?",
-   "context": "If you’re warm and kind, this is enough to get by. More polite version: “Račun, molim.”"
+   "context": "To be more polite, add “molim” (please): “Račun, molim.”"
   },
   {
    "id": "2K3ux9OBlh4uN72YgvT33W",
@@ -166,7 +166,7 @@
    "local": "Sitno",
    "phonetic": "SEET-no",
    "meaning": "small change",
-   "context": "You’ll be asked for it constantly — “imate sitno?” ATMs hand out large notes that small shops struggle to break."
+   "context": "You may be asked, “Imate sitno?” (do you have small change?). ATMs often give out large notes that small shops can find hard to change, so it helps to keep some coins and small notes."
   },
   {
    "id": "4EkXHENoSgAV4pk6AqXHKu",
@@ -202,7 +202,7 @@
    "local": "Žene",
    "phonetic": "ZHEH-neh",
    "meaning": "women",
-   "groupNote": "“M” is men, “Ž” is women — and doors may be in Cyrillic instead: “МУШКАРЦИ” and “ЖЕНЕ.”"
+   "groupNote": "“M” is men and “Ž” is women. Some doors use Cyrillic instead: МУШКАРЦИ for men and ЖЕНЕ for women."
   },
   {
    "id": "6fbmumg2oko8920yEUaLRR",
@@ -210,7 +210,7 @@
    "local": "Bankomat",
    "phonetic": "BAN-koh-maht",
    "meaning": "ATM",
-   "context": "Same word as Italy and Austria. Most dispense large notes, which is its own problem."
+   "context": "Most give out large notes. Break them at a supermarket when you can."
   },
   {
    "id": "2OmUJgsB7OAxFgFdXSGEuS",
@@ -225,7 +225,7 @@
    "local": "Kartica",
    "phonetic": "KAR-tee-tsah",
    "meaning": "credit card",
-   "context": "Say it as you hold the card up. Smaller places are cash-only."
+   "context": "Hold up your card as you say it. Smaller places may take cash only."
   },
   {
    "id": "5DTAKeuu6I4SZ9eySUh4nI",
@@ -233,7 +233,7 @@
    "local": "Keš",
    "phonetic": "kesh",
    "meaning": "cash",
-   "context": "Borrowed straight from English. “Gotovina” is the formal word. Serbia isn’t in the euro — prices are in dinars."
+   "context": "Serbia doesn’t use the euro. Prices are in Serbian dinars."
   },
   {
    "id": "7JBDdnkz4xcJG9QM3XZdeH",
@@ -241,38 +241,38 @@
    "local": "Kesa?",
    "phonetic": "KEH-sah",
    "meaning": "bag?",
-   "context": "Charged. Say “ne, hvala” if you brought one."
+   "context": "Bags cost extra. If you brought your own, just hold it up."
   },
   {
    "id": "6VkNqWDhCEigaDczwp28D",
    "slot": "deep-cut",
    "local": "Kafana",
    "phonetic": "KAH-fah-nah",
-   "context": "Not a café and not quite a bar: an old tavern with food, rakija, and usually live music. An institution with its own rules.",
-   "deepCutOrder": 1
+   "context": "A traditional Serbian tavern. It’s not quite a café and not quite a bar. Kafanas serve grilled food and rakija, and many have live folk music in the evening.",
+   "deepCutOrder": 2
   },
   {
    "id": "64oVmRjxG5OcbRS8pRVL4b",
    "slot": "deep-cut",
    "local": "Inat",
    "phonetic": "EE-naht",
-   "context": "Spite as a virtue — doing something precisely because you were told not to. Serbs claim it as a national trait.",
-   "deepCutOrder": 2
+   "context": "Spite. It means doing something precisely because you were told not to. Serbs often joke that it’s a national trait, and say it with some pride.",
+   "deepCutOrder": 3
   },
   {
    "id": "4zCMsshZs7lubGQzMozHTI",
    "slot": "deep-cut",
    "local": "Rakija",
    "phonetic": "RAH-kee-yah",
-   "context": "Fruit brandy, frequently homemade, offered rather than ordered. Refusing outright takes real effort.",
-   "deepCutOrder": 3
+   "context": "Fruit brandy, often homemade from plums. It’s usually offered rather than ordered, and it’s hard to turn down politely, so a small sip is a good compromise.",
+   "deepCutOrder": 1
   },
   {
    "id": "6DZd8QtzpRhJegY3QIJxlf",
    "slot": "deep-cut",
    "local": "Splav",
    "phonetic": "splahv",
-   "context": "A floating raft-club moored on the Sava or the Danube. A good deal of Belgrade’s nightlife happens on water.",
+   "context": "A floating club or bar on a raft, moored along the Sava or Danube rivers. Much of Belgrade’s nightlife, especially in summer, happens on them.",
    "deepCutOrder": 4
   },
   {
@@ -280,7 +280,7 @@
    "slot": "deep-cut",
    "local": "Merak",
    "phonetic": "MEH-rahk",
-   "context": "The pleasure of a small thing done slowly — one coffee, one song, one afternoon. Turkish in origin, Balkan in practice.",
+   "context": "Pleasure in small things. It means enjoying something slowly, like a coffee, a song, or an afternoon with nowhere to be. The word came from Turkish and is used across the Balkans.",
    "deepCutOrder": 5
   },
   {

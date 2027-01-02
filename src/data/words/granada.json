@@ -5,7 +5,7 @@
    "slot": "deep-cut",
    "local": "Malafollá",
    "phonetic": "mah-lah-foh-YAH",
-   "context": "Granada’s famous grumpiness: a dry, blunt, unhelpful manner that locals both complain about and boast of. If a waiter seems rude, this is the word.",
+   "context": "Grumpiness. Granada is known for a dry, blunt, unhelpful manner, which locals complain about and are also a little proud of. If a waiter seems rude, don’t take it personally.",
    "deepCutOrder": 1,
    "id": "granada-deep-cut-1"
   },
@@ -13,7 +13,7 @@
    "slot": "deep-cut",
    "local": "Carmen",
    "phonetic": "KAR-men",
-   "context": "A house in the Albaicín with a walled garden of fruit trees, vines, and fountains, hidden from the street. Many are now restaurants with Alhambra views.",
+   "context": "A house in the Albaicín, the old Moorish quarter on the hill across from the Alhambra, with a walled garden of fruit trees, vines, and fountains hidden from the street. Many are now restaurants with views of the Alhambra.",
    "deepCutOrder": 2,
    "id": "granada-deep-cut-2"
   },
@@ -21,7 +21,7 @@
    "slot": "deep-cut",
    "local": "Tapa",
    "phonetic": "TAH-pah",
-   "context": "In Granada, free. Order a drink and food arrives with it. Asking for the tapa to be left out is unheard of.",
+   "context": "A small plate of food. In many Granada bars, a tapa comes free with each drink you order.",
    "deepCutOrder": 3,
    "id": "granada-deep-cut-3"
   },
@@ -29,7 +29,7 @@
    "slot": "deep-cut",
    "local": "Zambra",
    "phonetic": "THAHM-brah",
-   "context": "The flamenco of the Sacromonte caves, based on old Romani wedding dances. Shows are held in whitewashed caves lined with copper pots.",
+   "context": "A style of flamenco from the Sacromonte caves, based on old Roma wedding dances. Shows take place in whitewashed caves decorated with copper pots.",
    "deepCutOrder": 4,
    "id": "granada-deep-cut-4"
   },
@@ -37,7 +37,7 @@
    "slot": "deep-cut",
    "local": "Duende",
    "phonetic": "DWEN-deh",
-   "context": "The dark, shivering power of great flamenco, poetry, or bullfighting. Lorca, Granada’s poet, gave a famous lecture trying to define it in 1933.",
+   "context": "A deep emotion. It’s the feeling that great flamenco, music, or poetry can stir in you, sometimes felt as a shiver. Federico García Lorca, Granada’s most famous poet, gave a well-known lecture about it in 1933.",
    "deepCutOrder": 5,
    "id": "granada-deep-cut-5"
   },
@@ -45,7 +45,7 @@
    "slot": "deep-cut",
    "local": "Tetería",
    "phonetic": "teh-teh-REE-ah",
-   "context": "A Moroccan-style tea house, with low cushions, mint tea, and pastries. The narrow streets below the Albaicín are full of them.",
+   "context": "A Moroccan-style tea house, with low cushions, mint tea, and sweet pastries. The narrow streets at the foot of the Albaicín are full of them.",
    "deepCutOrder": 6,
    "id": "granada-deep-cut-6"
   },
@@ -54,7 +54,7 @@
    "local": "Buenos días",
    "phonetic": "BWEH-noh DEE-ah",
    "meaning": "good morning",
-   "context": "The final s often vanishes in Andalusian Spanish.",
+   "context": "In Andalusian Spanish the final s is often dropped, so it sounds like “bweh-noh DEE-ah.”",
    "id": "granada-greeting-morning"
   },
   {
@@ -62,7 +62,7 @@
    "local": "Buenas tardes",
    "phonetic": "BWEH-nah TAR-deh",
    "meaning": "good afternoon",
-   "context": "Starts after lunch, which in Granada means two or three o’clock.",
+   "context": "Used from after lunch, which in Granada means about two or three o’clock.",
    "id": "granada-greeting-afternoon"
   },
   {
@@ -84,7 +84,7 @@
    "local": "Hasta luego",
    "phonetic": "AH-tah LWEH-goh",
    "meaning": "leaving a shop or café",
-   "context": "Often shortened to something like “ta-luego.” “Adiós” sounds more final.",
+   "context": "Often said quickly, like “ta-luego.” It’s the everyday goodbye.",
    "id": "granada-leaving"
   },
   {
@@ -99,7 +99,7 @@
    "local": "Gracias",
    "phonetic": "GRAH-thee-ah",
    "meaning": "thank you",
-   "context": "Granada mostly uses the “th” sound, like Madrid, but drops the final s like the rest of Andalusia.",
+   "context": "In Granada the final s is often dropped, so it can sound like “GRAH-thyah.”",
    "id": "granada-thanks"
   },
   {
@@ -184,7 +184,7 @@
    "local": "La carta, por favor",
    "phonetic": "lah KAR-tah por fah-VOR",
    "meaning": "the menu, please",
-   "context": "“El menú” is the set lunch.",
+   "context": "“El menú” is a fixed-price set lunch. The list of dishes is “la carta.”",
    "id": "granada-menu"
   },
   {
@@ -235,7 +235,7 @@
    "local": "Entrada",
    "phonetic": "en-TRAH-dah",
    "meaning": "ticket (for a sight)",
-   "context": "Alhambra tickets sell out weeks ahead in high season. Buy them only from the official site.",
+   "context": "Alhambra tickets sell out weeks ahead in busy seasons. Buy them only from the official website.",
    "id": "granada-ticket"
   },
   {
@@ -243,7 +243,7 @@
    "local": "Servicios",
    "phonetic": "ser-VEE-thee-oh",
    "meaning": "bathroom",
-   "context": "Bars expect you to have ordered first.",
+   "context": "Bars expect you to order something first.",
    "id": "granada-bathroom"
   },
   {
@@ -279,7 +279,7 @@
    "local": "Tarjeta",
    "phonetic": "tar-HEH-tah",
    "meaning": "credit card",
-   "context": "Small tapas bars are sometimes still cash only.",
+   "context": "Some small tapas bars take cash only.",
    "id": "granada-card"
   },
   {
@@ -294,7 +294,7 @@
    "local": "¿Bolsa?",
    "phonetic": "BOHL-sah",
    "meaning": "bag?",
-   "context": "Charged. Say “no, gracias” if you brought one.",
+   "context": "Bags cost extra. If you brought your own, just hold it up.",
    "id": "granada-bag"
   }
  ]

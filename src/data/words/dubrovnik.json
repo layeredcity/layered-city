@@ -5,7 +5,7 @@
    "slot": "deep-cut",
    "local": "Fjaka",
    "phonetic": "FYAH-kah",
-   "context": "The Dalmatian art of doing nothing: a drowsy, contented state on a hot afternoon. Locals will tell you it can’t be translated, and then try.",
+   "context": "Lazy contentment. It’s the drowsy, happy state of doing nothing, especially on a hot summer afternoon. It’s a word from Dalmatia, the Croatian coast, and people there are fond of it.",
    "deepCutOrder": 1,
    "id": "dubrovnik-deep-cut-1"
   },
@@ -13,7 +13,7 @@
    "slot": "deep-cut",
    "local": "Libertas",
    "phonetic": "LEE-ber-tahs",
-   "context": "“Liberty” in Latin, the motto of the old republic. It was written on its flag, and you’ll see it on everything from the Summer Festival to the fort above the sea.",
+   "context": "Latin for “liberty,” and the motto of the Republic of Ragusa, as Dubrovnik was known when it was an independent city-state for about 450 years. You’ll see it on flags and around the old town.",
    "deepCutOrder": 2,
    "id": "dubrovnik-deep-cut-2"
   },
@@ -21,7 +21,7 @@
    "slot": "deep-cut",
    "local": "Đir",
    "phonetic": "jeer",
-   "context": "A stroll, from the Italian “giro.” Going “na đir” up and down the Stradun in the evening is how the city sees and is seen.",
+   "context": "A stroll, from the Italian “giro.” In the evening, people walk up and down the Stradun, the main street, to meet friends and be seen.",
    "deepCutOrder": 3,
    "id": "dubrovnik-deep-cut-3"
   },
@@ -29,7 +29,7 @@
    "slot": "deep-cut",
    "local": "Festa",
    "phonetic": "FES-tah",
-   "context": "The Feast of St. Blaise, the city’s patron, on February 3. Held for over 1,000 years, with processions, flags, and the saint’s relics carried through town.",
+   "context": "The Feast of St. Blaise, the city’s patron saint, on February 3. It has been celebrated for over 1,000 years, with processions, flags, and the saint’s relics carried through the old town.",
    "deepCutOrder": 4,
    "id": "dubrovnik-deep-cut-4"
   },
@@ -37,7 +37,7 @@
    "slot": "deep-cut",
    "local": "Pomalo",
    "phonetic": "POH-mah-loh",
-   "context": "“Easy, slowly.” The coast’s answer to most problems, and to most requests to hurry.",
+   "context": "“Easy, slowly.” A common answer on the coast to problems, and to being asked to hurry.",
    "deepCutOrder": 5,
    "id": "dubrovnik-deep-cut-5"
   },
@@ -45,7 +45,7 @@
    "slot": "deep-cut",
    "local": "Placa",
    "phonetic": "PLAH-tsah",
-   "context": "What locals call the Stradun, the main street. Both come from Italian words: “piazza” and “strada.”",
+   "context": "The local name for the Stradun, the old town’s main street. Both names come from Italian words for square and street.",
    "deepCutOrder": 6,
    "id": "dubrovnik-deep-cut-6"
   },
@@ -61,7 +61,7 @@
    "local": "Dobar dan",
    "phonetic": "DOH-bar dahn",
    "meaning": "good afternoon",
-   "context": "The all-purpose daytime greeting from mid-morning on. The one to learn if you learn one.",
+   "context": "The everyday greeting from mid-morning until evening. If you learn one greeting, learn this one.",
    "id": "dubrovnik-greeting-afternoon"
   },
   {
@@ -70,14 +70,14 @@
    "phonetic": "DOH-brah VEH-cher",
    "meaning": "good evening",
    "id": "dubrovnik-greeting-evening",
-   "groupNote": "“Jutro” until about ten, “dan” until dark, “večer” after that."
+   "groupNote": "“Dobro jutro” until about ten in the morning, “dobar dan” during the day, and “dobra večer” in the evening."
   },
   {
    "slot": "greeting-casual",
    "local": "Bok",
    "phonetic": "bohk",
    "meaning": "hello (casual)",
-   "context": "Hello and goodbye among friends. In Dubrovnik you’ll also hear the Italian “ćao.”",
+   "context": "Hello and goodbye among friends.",
    "id": "dubrovnik-greeting-casual"
   },
   {
@@ -85,7 +85,7 @@
    "local": "Doviđenja",
    "phonetic": "doh-vee-JEH-nyah",
    "meaning": "leaving a shop or café",
-   "context": "Literally “until seeing.” “Bok” is the casual version.",
+   "context": "Said when leaving a shop or café.",
    "id": "dubrovnik-leaving"
   },
   {
@@ -93,7 +93,7 @@
    "local": "Molim",
    "phonetic": "MOH-leem",
    "meaning": "please",
-   "context": "Also “you’re welcome,” “pardon?,” and “go ahead.” It does a lot of work.",
+   "context": "Also means “you’re welcome” and “pardon?”",
    "id": "dubrovnik-please"
   },
   {
@@ -101,7 +101,7 @@
    "local": "Hvala",
    "phonetic": "HVAH-lah",
    "meaning": "thank you",
-   "context": "“Hvala lijepa” (LYEH-pah) is the warmer version. The H is breathy, almost swallowed.",
+   "context": "The H is soft, almost silent.",
    "id": "dubrovnik-thanks"
   },
   {
@@ -130,7 +130,7 @@
    "local": "Oprostite",
    "phonetic": "oh-PROH-stee-teh",
    "meaning": "sorry",
-   "context": "For apologizing, or for a bump in a crowd. “Pardon” works too.",
+   "context": "For apologizing, or for bumping into someone in a crowd.",
    "id": "dubrovnik-sorry"
   },
   {
@@ -138,7 +138,7 @@
    "local": "Molim vas",
    "phonetic": "MOH-leem vahs",
    "meaning": "excuse me (to get attention)",
-   "context": "Literally “I ask you.” Use it to catch a server’s eye or to start a question.",
+   "context": "Means “I ask you.” Use it to get a server’s attention or to start a question.",
    "id": "dubrovnik-excuse-attention"
   },
   {
@@ -188,7 +188,7 @@
    "local": "Jelovnik?",
    "phonetic": "YEH-lohv-neek",
    "meaning": "menu?",
-   "context": "If you’re warm and kind, this is enough to get by. More polite version: “Jelovnik, molim.”",
+   "context": "To be more polite, add “molim” (please): “Jelovnik, molim.”",
    "id": "dubrovnik-menu"
   },
   {
@@ -204,7 +204,7 @@
    "local": "Živjeli",
    "phonetic": "ZHEE-vyeh-lee",
    "meaning": "cheers",
-   "context": "Literally “may we live.” Look people in the eye as you clink.",
+   "context": "Means “may we live.” Make eye contact as you clink glasses.",
    "id": "dubrovnik-cheers"
   },
   {
@@ -212,7 +212,7 @@
    "local": "Fino!",
    "phonetic": "FEE-noh",
    "meaning": "delicious!",
-   "context": "The everyday word for “tasty” on the coast. “Odlično” (OD-leech-noh) means “excellent.”",
+   "context": "The everyday word for “tasty” on the coast.",
    "id": "dubrovnik-delicious"
   },
   {
@@ -220,7 +220,7 @@
    "local": "Račun?",
    "phonetic": "RAH-choon",
    "meaning": "the check?",
-   "context": "If you’re warm and kind, this is enough to get by. More polite version: “Račun, molim.”",
+   "context": "To be more polite, add “molim” (please): “Račun, molim.”",
    "id": "dubrovnik-check"
   },
   {
@@ -228,7 +228,7 @@
    "local": "Napojnica",
    "phonetic": "NAH-poy-nee-tsah",
    "meaning": "tip",
-   "context": "Not expected the way it is in the U.S. Rounding up or leaving about 10 percent for good service is normal.",
+   "context": "Tipping isn’t expected the way it is in the U.S. Rounding up, or leaving about 10 percent for good service, is normal.",
    "id": "dubrovnik-money-surprise"
   },
   {
@@ -250,7 +250,7 @@
    "local": "WC",
    "phonetic": "veh-TSEH",
    "meaning": "bathroom",
-   "context": "Said the Croatian way. “Toalet” is understood too.",
+   "context": "Pronounced “veh-tseh.” “Toalet” is understood too.",
    "id": "dubrovnik-bathroom"
   },
   {
@@ -288,7 +288,7 @@
    "local": "Kartica",
    "phonetic": "KAR-tee-tsah",
    "meaning": "credit card",
-   "context": "Say it as you hold the card up. Cards work almost everywhere.",
+   "context": "Hold up your card as you say it. Cards work almost everywhere.",
    "id": "dubrovnik-card"
   },
   {
@@ -303,7 +303,7 @@
    "local": "Vrećica?",
    "phonetic": "VREH-chee-tsah",
    "meaning": "bag?",
-   "context": "Charged at most shops. Say “ne, hvala” if you brought one.",
+   "context": "Bags cost extra at most shops. If you brought your own, just hold it up.",
    "id": "dubrovnik-bag"
   }
  ]

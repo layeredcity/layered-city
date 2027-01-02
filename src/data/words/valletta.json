@@ -5,7 +5,7 @@
    "slot": "deep-cut",
    "local": "Mela",
    "phonetic": "MEH-lah",
-   "context": "“So,” “well,” “of course.” Heard at the start of half the sentences in Malta. Answer a question with “mela!” and you sound local.",
+   "context": "An everyday word meaning “so,” “well,” or “of course.” You’ll hear it at the start of many sentences in Malta.",
    "deepCutOrder": 1,
    "id": "valletta-deep-cut-1"
   },
@@ -13,7 +13,7 @@
    "slot": "deep-cut",
    "local": "Festa",
    "phonetic": "FES-tah",
-   "context": "The summer feast of a village’s patron saint: brass bands, processions, street decorations, and huge fireworks. There is one almost every weekend from June to September.",
+   "context": "The summer feast of a town or village’s patron saint, with brass bands, processions, street decorations, and big fireworks. There’s one somewhere in Malta almost every weekend from June to September.",
    "deepCutOrder": 2,
    "id": "valletta-deep-cut-2"
   },
@@ -21,7 +21,7 @@
    "slot": "deep-cut",
    "local": "Luzzu",
    "phonetic": "LOOT-tsoo",
-   "context": "The brightly painted wooden fishing boat with an eye on its bow, said to protect against bad luck. Marsaxlokk harbor is full of them.",
+   "context": "A traditional wooden fishing boat, brightly painted, with an eye on its bow said to protect it from bad luck. The harbor at Marsaxlokk, a fishing village in the south, is full of them.",
    "deepCutOrder": 3,
    "id": "valletta-deep-cut-3"
   },
@@ -29,7 +29,7 @@
    "slot": "deep-cut",
    "local": "Pastizzerija",
    "phonetic": "pah-stit-tseh-REE-yah",
-   "context": "A shop selling pastizzi and other hot pastries, often open very early or very late. Where everyone goes after a night out.",
+   "context": "A shop selling pastizzi, flaky pastries filled with ricotta or mushy peas, and other hot snacks. Many open very early or stay open late, and people stop by after a night out.",
    "deepCutOrder": 4,
    "id": "valletta-deep-cut-4"
   },
@@ -37,7 +37,7 @@
    "slot": "deep-cut",
    "local": "Kinnie",
    "phonetic": "KIN-nee",
-   "context": "The bitter orange soda Malta drinks instead of cola. People abroad have it shipped.",
+   "context": "A bitter orange soda made in Malta, often drunk instead of cola. Maltese people living abroad often miss it.",
    "deepCutOrder": 5,
    "id": "valletta-deep-cut-5"
   },
@@ -45,7 +45,7 @@
    "slot": "deep-cut",
    "local": "Għana",
    "phonetic": "AH-nah",
-   "context": "Maltese folk singing: two singers improvising witty, often insulting verses at each other over guitar. Heard in village bars.",
+   "context": "Traditional Maltese folk singing, in which two singers trade improvised, witty, and often teasing verses, accompanied by guitars. You may hear it in village bars.",
    "deepCutOrder": 6,
    "id": "valletta-deep-cut-6"
   },
@@ -61,7 +61,7 @@
    "local": "Bonġu",
    "phonetic": "BON-joo",
    "meaning": "good afternoon",
-   "context": "Still “bonġu.” Maltese has no common separate afternoon greeting.",
+   "context": "Used all afternoon too.",
    "id": "valletta-greeting-afternoon"
   },
   {
@@ -76,7 +76,7 @@
    "local": "Ħello",
    "phonetic": "HEL-loh",
    "meaning": "hello (casual)",
-   "context": "Borrowed from English, and used everywhere.",
+   "context": "Borrowed from English and used everywhere.",
    "id": "valletta-greeting-casual"
   },
   {
@@ -84,7 +84,7 @@
    "local": "Ċaw",
    "phonetic": "chow",
    "meaning": "leaving a shop or café",
-   "context": "From the Italian “ciao.” “Saħħa” (SAH-hah) is also a goodbye.",
+   "context": "From the Italian “ciao.” It’s the casual goodbye.",
    "id": "valletta-leaving"
   },
   {
@@ -121,7 +121,7 @@
    "local": "Titkellem bl-Ingliż?",
    "phonetic": "tit-KEL-lem bil-in-GLEEZ",
    "meaning": "do you speak English?",
-   "context": "Rarely needed: English is an official language.",
+   "context": "Rarely needed. English is an official language in Malta.",
    "id": "valletta-speak-english"
   },
   {
@@ -199,7 +199,7 @@
    "local": "Saħħa",
    "phonetic": "SAH-hah",
    "meaning": "cheers",
-   "context": "Literally “health.” The same word works as a goodbye.",
+   "context": "Means “health.” It can also mean goodbye.",
    "id": "valletta-cheers"
   },
   {
@@ -264,7 +264,7 @@
    "local": "ATM",
    "phonetic": "ay-tee-EM",
    "meaning": "ATM",
-   "context": "Said the English way. Use bank machines, not the private ones with high fees.",
+   "context": "Pronounced as in English. Use bank machines rather than private ones, which charge high fees.",
    "id": "valletta-atm"
   },
   {
@@ -286,7 +286,7 @@
    "local": "Flus",
    "phonetic": "floos",
    "meaning": "cash",
-   "context": "Literally “money.”",
+   "context": "Means “money.”",
    "id": "valletta-cash"
   },
   {
@@ -294,7 +294,7 @@
    "local": "Borża?",
    "phonetic": "BOR-zah",
    "meaning": "bag?",
-   "context": "Charged at most shops. Say “le, grazzi” if you brought one.",
+   "context": "Bags cost extra at most shops. If you brought your own, just hold it up.",
    "id": "valletta-bag"
   }
  ]

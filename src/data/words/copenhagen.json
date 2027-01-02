@@ -14,7 +14,7 @@
    "local": "Goddag",
    "phonetic": "go-DA",
    "meaning": "good afternoon",
-   "context": "Formal and increasingly old-fashioned. Most people just say “hej” at any hour."
+   "context": "Formal and a bit old-fashioned. Most people just say “hej” at any time of day."
   },
   {
    "id": "4Tjd9Loh07Uh1O08xMnjML",
@@ -22,7 +22,7 @@
    "local": "Godaften",
    "phonetic": "go-AF-ten",
    "meaning": "good evening",
-   "groupNote": "All three are fading from casual speech. “Hej” has taken over nearly everything."
+   "groupNote": "These are fading from everyday speech. Most people just say “hej.”"
   },
   {
    "id": "4LS1ExM1Bhg9E3NUbvt4kP",
@@ -30,7 +30,7 @@
    "local": "Hej",
    "phonetic": "high",
    "meaning": "hello",
-   "context": "Sounds like English “hi” by coincidence, not descent. Works with anyone, any time of day."
+   "context": "Works with anyone, at any time of day."
   },
   {
    "id": "3uGDGcLRNmIzHWjOL2KscZ",
@@ -38,7 +38,7 @@
    "local": "Hej hej",
    "phonetic": "high high",
    "meaning": "leaving a shop or café",
-   "context": "The doubled version is goodbye. “Farvel” (far-VEL) exists but sounds final."
+   "context": "Said twice, it means goodbye."
   },
   {
    "id": "z5hDJtXSY8yqfTlriwRqc",
@@ -46,7 +46,7 @@
    "local": "Må jeg bede om…",
    "phonetic": "moh yai BEH om",
    "meaning": "may I have…",
-   "context": "Danish has no everyday word for please. This is the polite request form; otherwise politeness is carried by tone."
+   "context": "Danish has no everyday word for please. This phrase is the polite way to ask for something, and a friendly tone does the rest."
   },
   {
    "id": "5BTuw6K5GtQ2UOebvij97U",
@@ -54,7 +54,7 @@
    "local": "Tak",
    "phonetic": "tahk",
    "meaning": "thank you",
-   "context": "Does enormous work — thanks, please, and yes please. “Tusind tak” (TOO-sen tahk) is “a thousand thanks.”"
+   "context": "Used for thanks, and often where English would say please. “Tusind tak” (TOO-sen tahk), “a thousand thanks,” is a bigger thank you."
   },
   {
    "id": "6lJaAAvZmejtJKyOgXXWTx",
@@ -76,7 +76,7 @@
    "local": "Taler du engelsk?",
    "phonetic": "TAY-la doo ENG-elsk",
    "meaning": "do you speak English?",
-   "context": "“Du” is fine with anyone. Danish dropped the formal “you” decades ago and never brought it back."
+   "context": "The informal “you,” which is fine with anyone in Denmark."
   },
   {
    "id": "7nRa7USnsKqlqNBvy7PMyd",
@@ -84,7 +84,7 @@
    "local": "Undskyld",
    "phonetic": "OON-skyl",
    "meaning": "sorry / excuse me",
-   "context": "For apologising and for getting someone’s attention.",
+   "context": "For apologizing and for getting someone’s attention.",
    "phoneticApproximate": true
   },
   {
@@ -93,7 +93,7 @@
    "local": "Må jeg lige komme forbi?",
    "phonetic": "moh yai lee KOM-uh for-BEE",
    "meaning": "excuse me (squeezing past)",
-   "groupNote": "“Undskyld” covers both apology and getting attention. Danish doesn’t split them the way Italian does."
+   "groupNote": "For getting past people. “Undskyld” also works."
   },
   {
    "id": "6N04vNGlawEAqQ6FYdtboD",
@@ -129,7 +129,7 @@
    "local": "Menukortet?",
    "phonetic": "meh-NEW-kor-tet",
    "meaning": "menu?",
-   "context": "If you’re warm and kind, this is enough to get by. More polite version: “Menukortet, tak.”"
+   "context": "To be more polite, add “tak” (thanks), which Danes use where English says please: “Menukortet, tak.”"
   },
   {
    "id": "6IXvppGmzuGY7tqKB9q3po",
@@ -137,7 +137,7 @@
    "local": "Velbekomme",
    "phonetic": "VEL-be-kom-uh",
    "meaning": "enjoy your meal",
-   "context": "Said after the meal rather than before — closer to “you’re welcome” for the food."
+   "context": "Said after a meal, a bit like “you’re welcome” for the food."
   },
   {
    "id": "3mdNK28deDfziwiL7nnymh",
@@ -145,7 +145,7 @@
    "local": "Skål",
    "phonetic": "skoal",
    "meaning": "cheers",
-   "context": "Eye contact before you drink and again after you lower the glass. The second one is what people forget."
+   "context": "Make eye contact before you drink, and again after you lower your glass."
   },
   {
    "id": "494yJuyG8wuCmMsBBPpada",
@@ -160,7 +160,7 @@
    "local": "Regningen?",
    "phonetic": "RY-ning-en",
    "meaning": "the check?",
-   "context": "If you’re warm and kind, this is enough to get by. More polite version: “Må jeg bede om regningen?”"
+   "context": "To be more polite, ask “Må jeg bede om regningen?” (may I have the check?)."
   },
   {
    "id": "6HQkA3wXDkfcZ8iAuklFFW",
@@ -168,7 +168,7 @@
    "local": "Gebyr",
    "phonetic": "geh-BEER",
    "meaning": "surcharge",
-   "context": "Shops may add a fee for foreign cards, shown on screen before you confirm. Danish cards are exempt from it."
+   "context": "Some shops add a fee for foreign cards. It shows on the screen before you confirm."
   },
   {
    "id": "6OxYXzyuiszI3NGWXtpPQn",
@@ -204,7 +204,7 @@
    "local": "Damer",
    "phonetic": "DAY-muh",
    "meaning": "women",
-   "groupNote": "“H” is men, “D” is women. Some places print only the single letters."
+   "groupNote": "“H” (Herrer) is men and “D” (Damer) is women. Some doors show only the letters."
   },
   {
    "id": "4OphADO9hoJQbTPs2bpY1A",
@@ -212,7 +212,7 @@
    "local": "Hæveautomat",
    "phonetic": "HEH-vuh-ow-toh-maht",
    "meaning": "ATM",
-   "context": "Denmark isn’t in the euro. Prices are in kroner, and euros are rarely accepted."
+   "context": "Denmark doesn’t use the euro. Prices are in kroner, and euros are rarely accepted."
   },
   {
    "id": "5TcmrkN7IcHk2u5nF1nVhP",
@@ -227,7 +227,7 @@
    "local": "Kort",
    "phonetic": "kort",
    "meaning": "credit card",
-   "context": "Say it as you hold the card up. Denmark is close to cashless."
+   "context": "Hold up your card as you say it. Almost everywhere takes cards, and some places don’t take cash."
   },
   {
    "id": "355Sh9pWDpoNFSi98eVgfD",
@@ -242,14 +242,14 @@
    "local": "Pose?",
    "phonetic": "POH-suh",
    "meaning": "bag?",
-   "context": "Charged. Say “nej tak” if you brought one."
+   "context": "Bags cost extra. If you brought your own, just hold it up."
   },
   {
    "id": "3LiMIEYUyHmxcechdFcVlh",
    "slot": "deep-cut",
    "local": "Hygge",
    "phonetic": "HOO-guh",
-   "context": "Warmth, candles, low light, people you like, nowhere to be. Marketed to death abroad and still taken seriously here.",
+   "context": "Coziness. It’s the comfort of candles, low light, good food, and people you like, with nowhere else to be. It’s been heavily marketed abroad, but Danes still value it, especially in the long, dark winters.",
    "deepCutOrder": 1
   },
   {
@@ -257,7 +257,7 @@
    "slot": "deep-cut",
    "local": "Pyt",
    "phonetic": "pyt",
-   "context": "Said out loud when something small goes wrong and you’re choosing to let it go. Some offices keep a button to press.",
+   "context": "Said when something small goes wrong and you decide to let it go, a bit like “oh well.” Some Danish schools and offices even have a “pyt button” to press.",
    "deepCutOrder": 2
   },
   {
@@ -265,7 +265,7 @@
    "slot": "deep-cut",
    "local": "Janteloven",
    "phonetic": "YAN-tuh-lo-ven",
-   "context": "The Law of Jante: don’t imagine you’re anyone special. An unwritten rule Danes both live by and complain about.",
+   "context": "An unwritten social rule: don’t think you’re better or more special than anyone else. It comes from a 1933 novel set in a town called Jante. Danes both follow it and complain about it, and it’s one reason showing off is frowned on.",
    "deepCutOrder": 3
   },
   {
@@ -273,7 +273,7 @@
    "slot": "deep-cut",
    "local": "Arbejdsglæde",
    "phonetic": "AR-bites-gleh-thuh",
-   "context": "Happiness at work, treated as a normal expectation rather than a lucky accident.",
+   "context": "Happiness at work. Danes expect a job to be reasonably enjoyable, with sensible hours and a good atmosphere, rather than seeing that as a lucky extra.",
    "phoneticApproximate": true,
    "deepCutOrder": 4
   },
@@ -282,7 +282,7 @@
    "slot": "deep-cut",
    "local": "Fredagsbar",
    "phonetic": "FRE-das-bar",
-   "context": "Friday bar. Workplaces and universities open one at the end of the week, and attendance is more or less assumed.",
+   "context": "“Friday bar.” Many workplaces and universities hold a casual bar with cheap drinks at the end of the week, and many people go.",
    "deepCutOrder": 5
   },
   {

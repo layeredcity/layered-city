@@ -14,7 +14,7 @@
    "local": "Buenas tardes",
    "phonetic": "BWEH-nahs TAR-dehs",
    "meaning": "good afternoon",
-   "context": "Doesn’t start until after lunch, and Madrid eats lunch at two or three. At noon it’s still “días.”"
+   "context": "Used after lunch, which in Madrid is around two or three o’clock. Before that, it’s still “buenos días.”"
   },
   {
    "id": "5ZBSDqBgHN516KsD4cEnES",
@@ -36,7 +36,7 @@
    "local": "Hasta luego",
    "phonetic": "AH-stah LWEH-goh",
    "meaning": "leaving a shop or café",
-   "context": "Usually slurred to “ta-LWEH-goh.” “Adiós” exists but sounds final and almost nobody uses it."
+   "context": "Often said quickly, like “ta-LWEH-goh.” It’s the everyday goodbye."
   },
   {
    "id": "6HIy0xU3AhSMyVOxBbAcNs",
@@ -51,7 +51,7 @@
    "local": "Gracias",
    "phonetic": "GRAH-thee-ahs",
    "meaning": "thank you",
-   "context": "That “th” is Castilian. Latin America says GRAH-see-ahs, and it’s the fastest way to sound like you learned elsewhere."
+   "context": "In Madrid, the “c” is pronounced like “th,” so it sounds like GRAH-thee-ahs."
   },
   {
    "id": "4Kv2nFARDgEgDxAx4LZhjx",
@@ -94,7 +94,7 @@
    "local": "Con permiso",
    "phonetic": "kohn pehr-MEE-soh",
    "meaning": "excuse me (squeezing past)",
-   "groupNote": "Spanish splits these less sharply than Portuguese or Italian. “Perdón” covers most of the ground."
+   "groupNote": "“Con permiso” is for getting past people. “Perdón” works for most other situations."
   },
   {
    "id": "6mUHsB6r3WlhUu3AYFgCb9",
@@ -130,7 +130,7 @@
    "local": "Carta?",
    "phonetic": "KAR-tah",
    "meaning": "menu?",
-   "context": "Order “la carta” — “el menú” is the set lunch. More polite version: “La carta, por favor.”"
+   "context": "“El menú” is a fixed-price set lunch. For the list of dishes, ask for “la carta.” To be more polite, add “por favor” (please): “La carta, por favor.”"
   },
   {
    "id": "2wKpk62jx3reDvWUnwuOuY",
@@ -138,7 +138,7 @@
    "local": "Que aproveche",
    "phonetic": "keh ah-proh-VEH-cheh",
    "meaning": "enjoy your meal",
-   "context": "Said by servers, and by strangers on their way out past your table."
+   "context": "Said by servers, and sometimes by people passing your table."
   },
   {
    "id": "25yHWAViWBQC4HQF86Vcq6",
@@ -160,7 +160,7 @@
    "local": "La cuenta?",
    "phonetic": "lah KWEHN-tah",
    "meaning": "the check?",
-   "context": "If you’re warm and kind, this is enough to get by. More polite version: “La cuenta, por favor.”"
+   "context": "To be more polite, add “por favor” (please): “La cuenta, por favor.”"
   },
   {
    "id": "6QW3f4Y6Y9EN4SFqYwBgGw",
@@ -168,7 +168,7 @@
    "local": "Tapa",
    "phonetic": "TAH-pah",
    "meaning": "small plate that arrives with a drink",
-   "context": "Madrid inverts the usual trick: this one is free. Ordering food you were about to be given is the error here."
+   "context": "In many Madrid bars, a small plate of food comes free with your drink."
   },
   {
    "id": "56Nf33TQ35x00cg60E5z4D",
@@ -190,7 +190,7 @@
    "local": "Aseos",
    "phonetic": "ah-SEH-ohs",
    "meaning": "bathroom",
-   "context": "What the sign says. “El baño” works fine out loud."
+   "context": "What the signs say. “El baño” works fine when you ask."
   },
   {
    "id": "3XauSerlCAlEmn5Tfs3Am7",
@@ -205,7 +205,7 @@
    "local": "Señoras",
    "phonetic": "seh-NYOH-rahs",
    "meaning": "women",
-   "groupNote": "Bars and older places use these instead of “Hombres” and “Mujeres.” Note that “M” is women, not men."
+   "groupNote": "Some places use “Caballeros” and “Señoras” instead of “Hombres” and “Mujeres.” Note that “M” stands for women (mujeres), not men."
   },
   {
    "id": "4Kp1QppLjjwxwnFQngQRd9",
@@ -227,7 +227,7 @@
    "local": "Tarjeta",
    "phonetic": "tar-HEH-tah",
    "meaning": "credit card",
-   "context": "Say it as you hold the card up. Turns a silent gesture into a question."
+   "context": "Hold up your card as you say it."
   },
   {
    "id": "4V8TCn7nB8N7dP3agA3ueL",
@@ -242,14 +242,14 @@
    "local": "¿Bolsa?",
    "phonetic": "BOHL-sah",
    "meaning": "bag?",
-   "context": "The one thing the cashier reliably asks. Usually charged — say “no, gracias” if you brought your own."
+   "context": "The cashier will ask, and bags usually cost extra. If you brought your own, just hold it up."
   },
   {
    "id": "mEtmmynfQxqrG8gJnMrkc",
    "slot": "deep-cut",
    "local": "Sobremesa",
    "phonetic": "soh-breh-MEH-sah",
-   "context": "The hour spent still at the table after the food is gone, talking. Not dessert, not lingering — its own named activity.",
+   "context": "Time spent at the table after a meal, talking. It can go on for an hour or more, and in Spain it’s an expected part of a long lunch or dinner, so staff won’t rush you.",
    "deepCutOrder": 1
   },
   {
@@ -257,7 +257,7 @@
    "slot": "deep-cut",
    "local": "Caña",
    "phonetic": "KAH-nyah",
-   "context": "A small draft beer, maybe 200ml. Ordered small on purpose so the next one is cold too.",
+   "context": "A small glass of draft beer, around 200 milliliters. People order small glasses so each one stays cold.",
    "deepCutOrder": 2
   },
   {
@@ -265,7 +265,7 @@
    "slot": "deep-cut",
    "local": "Gato",
    "phonetic": "GAH-toh",
-   "context": "“Cat” — someone whose family has been in Madrid for generations. Almost nobody qualifies.",
+   "context": "“Cat,” a nickname for someone whose family has lived in Madrid for generations. Since so many people in Madrid come from elsewhere, few really qualify.",
    "deepCutOrder": 3
   },
   {
@@ -273,7 +273,7 @@
    "slot": "deep-cut",
    "local": "Madrugada",
    "phonetic": "mah-droo-GAH-dah",
-   "context": "The stretch between midnight and dawn, treated as its own time of day. A city that eats at ten needs a word for it.",
+   "context": "The hours between midnight and dawn, treated as a time of day in its own right. Madrid eats dinner late, so a lot happens then.",
    "deepCutOrder": 4
   },
   {
@@ -281,7 +281,7 @@
    "slot": "deep-cut",
    "local": "Castizo",
    "phonetic": "kahs-TEE-thoh",
-   "context": "Old-Madrid authentic: the tiled taverns, the vermouth on tap, the neighborhoods that never got renovated.",
+   "context": "Traditional, old-fashioned Madrid: tiled taverns, vermouth on tap, and old neighborhoods like La Latina and Lavapiés.",
    "deepCutOrder": 5
   },
   {

@@ -5,7 +5,7 @@
    "slot": "deep-cut",
    "local": "Vana Toomas",
    "phonetic": "VAH-nah TOH-mahs",
-   "context": "Old Thomas, the soldier on the Town Hall’s weathervane since 1530 and the city’s guardian. Replicas are everywhere.",
+   "context": "“Old Thomas,” the figure of a soldier on the Town Hall weathervane, in place since 1530. He’s the city’s symbol and guardian, and you’ll see his image on souvenirs all over town.",
    "deepCutOrder": 1,
    "id": "tallinn-deep-cut-1"
   },
@@ -13,7 +13,7 @@
    "slot": "deep-cut",
    "local": "Laulupidu",
    "phonetic": "LOW-loo-pee-doo",
-   "context": "The song festival, held every five years with tens of thousands of singers. Estonians credit it with keeping the nation alive.",
+   "context": "The Song Festival, held every five years, with tens of thousands of singers on one stage. Mass singing played a big part in Estonia’s peaceful push for independence from the Soviet Union in the late 1980s, known as the Singing Revolution.",
    "deepCutOrder": 2,
    "id": "tallinn-deep-cut-2"
   },
@@ -21,7 +21,7 @@
    "slot": "deep-cut",
    "local": "Jaanipäev",
    "phonetic": "YAH-nee-pa-ev",
-   "context": "Midsummer, June 24. Cities empty as people head to the country for bonfires, beer, and the shortest night of the year.",
+   "context": "Midsummer, celebrated on the night of June 23 and on June 24. People leave the cities for the countryside to light bonfires, drink beer, and stay up through the shortest night of the year.",
    "deepCutOrder": 3,
    "id": "tallinn-deep-cut-3"
   },
@@ -29,7 +29,7 @@
    "slot": "deep-cut",
    "local": "Saun",
    "phonetic": "sown",
-   "context": "The sauna, taken seriously. Many apartments have one, and a smoke sauna in the countryside is the real thing.",
+   "context": "The sauna, an important part of Estonian life. Many apartments have one, and the traditional smoke sauna, heated by a wood fire with no chimney, is on UNESCO’s list of cultural heritage.",
    "deepCutOrder": 4,
    "id": "tallinn-deep-cut-4"
   },
@@ -37,7 +37,7 @@
    "slot": "deep-cut",
    "local": "Mõnus",
    "phonetic": "MUH-noos",
-   "context": "Pleasant, cozy, just right: a warm sauna, a good meal, a quiet evening. A high compliment.",
+   "context": "Pleasant and cozy. It means just right: a warm sauna, a good meal, a quiet evening. It’s high praise.",
    "deepCutOrder": 5,
    "id": "tallinn-deep-cut-5"
   },
@@ -45,7 +45,7 @@
    "slot": "deep-cut",
    "local": "Pandipakend",
    "phonetic": "PAHN-dee-pah-kend",
-   "context": "Deposit packaging. Bottles and cans carry a small deposit you get back from machines in supermarkets.",
+   "context": "Deposit packaging. Bottles and cans carry a small deposit, which you get back by returning them to machines in supermarkets.",
    "deepCutOrder": 6,
    "id": "tallinn-deep-cut-6"
   },
@@ -61,7 +61,7 @@
    "local": "Tere päevast",
    "phonetic": "TEH-reh PA-eh-vahst",
    "meaning": "good afternoon",
-   "context": "Just “tere” works all day and is what most people say.",
+   "context": "Just “tere” (TEH-reh) works all day, and it’s what most people say.",
    "id": "tallinn-greeting-afternoon"
   },
   {
@@ -76,7 +76,7 @@
    "local": "Tšau",
    "phonetic": "chow",
    "meaning": "hello (casual)",
-   "context": "Hello and goodbye among friends. “Tere” is the safe choice with strangers.",
+   "context": "Hello and goodbye among friends. With strangers, say “tere.”",
    "id": "tallinn-greeting-casual"
   },
   {
@@ -84,7 +84,7 @@
    "local": "Head aega",
    "phonetic": "HEH-ahd AH-eh-gah",
    "meaning": "leaving a shop or café",
-   "context": "Literally “good time.” “Nägemist” (NA-geh-mist) means “see you.”",
+   "context": "The everyday goodbye, used when leaving a shop or café.",
    "id": "tallinn-leaving"
   },
   {
@@ -129,7 +129,7 @@
    "local": "Vabandust",
    "phonetic": "VAH-bahn-doost",
    "meaning": "sorry",
-   "context": "For a bump in a crowd, or to get past.",
+   "context": "For bumping into someone or getting past people.",
    "id": "tallinn-sorry"
   },
   {
@@ -193,7 +193,7 @@
    "local": "Head isu",
    "phonetic": "HEH-ahd EE-soo",
    "meaning": "enjoy your meal",
-   "context": "Literally “good appetite.”",
+   "context": "Means “good appetite.”",
    "id": "tallinn-enjoy-meal"
   },
   {
@@ -201,7 +201,7 @@
    "local": "Terviseks",
    "phonetic": "TEHR-vee-seks",
    "meaning": "cheers",
-   "context": "Literally “to health.” Look people in the eye.",
+   "context": "Means “to health.” Make eye contact as you clink.",
    "id": "tallinn-cheers"
   },
   {
@@ -223,7 +223,7 @@
    "local": "Jootraha",
    "phonetic": "YOHT-rah-hah",
    "meaning": "tip",
-   "context": "Literally “drinking money.” Not expected, but rounding up or leaving about 10 percent for good service is common.",
+   "context": "Means “drinking money.” Tipping isn’t expected, but rounding up or leaving about 10 percent for good service is common.",
    "id": "tallinn-money-surprise"
   },
   {
@@ -238,7 +238,7 @@
    "local": "Pilet",
    "phonetic": "PEE-let",
    "meaning": "ticket",
-   "context": "Public transport is free for registered residents. Visitors pay by tapping a bank card or with a card from a kiosk.",
+   "context": "Public transport is free for registered residents. Visitors can pay by tapping a bank card, or buy a travel card at a kiosk.",
    "id": "tallinn-ticket"
   },
   {
@@ -246,7 +246,7 @@
    "local": "Tualett",
    "phonetic": "too-ah-LETT",
    "meaning": "bathroom",
-   "context": "“WC” on the door.",
+   "context": "Signs say “WC.”",
    "id": "tallinn-bathroom"
   },
   {
@@ -262,14 +262,14 @@
    "phonetic": "NIGH-sed",
    "meaning": "women",
    "id": "tallinn-door-women",
-   "groupNote": "Doors are often just marked “M” and “N.”"
+   "groupNote": "Doors are often just marked “M” (mehed, men) and “N” (naised, women)."
   },
   {
    "slot": "atm",
    "local": "Pangaautomaat",
    "phonetic": "PAHN-gah-ow-toh-maht",
    "meaning": "ATM",
-   "context": "Rarely needed: cards work almost everywhere, even at market stalls.",
+   "context": "Rarely needed. Cards work almost everywhere, even at market stalls.",
    "id": "tallinn-atm"
   },
   {
@@ -298,7 +298,7 @@
    "local": "Kott?",
    "phonetic": "kott",
    "meaning": "bag?",
-   "context": "Charged at the checkout. Say “ei, aitäh” if you brought one.",
+   "context": "Bags cost extra at the checkout. If you brought your own, just hold it up.",
    "id": "tallinn-bag"
   }
  ]

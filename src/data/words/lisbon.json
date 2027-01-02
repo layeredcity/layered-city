@@ -6,7 +6,7 @@
    "slot": "deep-cut",
    "local": "Alfacinha",
    "phonetic": "al-fuh-SEEN-yuh",
-   "context": "“Little lettuce” — what people born in Lisbon call themselves.",
+   "context": "“Little lettuce.” A nickname for people born in Lisbon, possibly from the vegetable gardens that once surrounded the city.",
    "deepCutOrder": 5
   },
   {
@@ -14,7 +14,7 @@
    "slot": "deep-cut",
    "local": "Desenrascanço",
    "phonetic": "duh-zen-rash-KAN-soo",
-   "context": "Improvising your way out of a mess with nothing to work with. Something close to a national virtue.",
+   "context": "Improvising your way out of a problem with whatever is at hand. The Portuguese see it as a national strength.",
    "deepCutOrder": 4
   },
   {
@@ -22,7 +22,7 @@
    "slot": "deep-cut",
    "local": "Miradouro",
    "phonetic": "mee-ruh-DOH-roo",
-   "context": "A viewpoint. Lisbon is built on hills and has dozens of them; the word is on every map.",
+   "context": "A viewpoint. Lisbon is built on hills and has dozens of them, many with a café or kiosk. You’ll see the word on maps and signs.",
    "deepCutOrder": 3
   },
   {
@@ -30,7 +30,7 @@
    "slot": "deep-cut",
    "local": "Bica",
    "phonetic": "BEE-kuh",
-   "context": "An espresso, but only in Lisbon. Porto calls it a “cimbalino.” Order one standing at the counter for about a euro.",
+   "context": "The Lisbon word for an espresso. Order one standing at the counter for about a euro.",
    "deepCutOrder": 2
   },
   {
@@ -38,7 +38,7 @@
    "slot": "deep-cut",
    "local": "Saudade",
    "phonetic": "sow-DAH-duh",
-   "context": "Longing for something absent — a person, a place, a version of your life that never happened. The engine of fado music.",
+   "context": "Longing. It’s the feeling of missing something or someone that’s gone, or that may never have been. It’s the central feeling of fado, Portugal’s traditional mournful songs.",
    "deepCutOrder": 1
   },
   {
@@ -47,7 +47,7 @@
    "local": "Saco?",
    "phonetic": "SAH-koo",
    "meaning": "bag?",
-   "context": "What the checkout cashier will ask, and usually charged. Say “não, obrigado” if you brought your own."
+   "context": "The cashier will ask, and bags usually cost extra. If you brought your own, just hold it up."
   },
   {
    "id": "GxfL3a5ia0FyB0zycyw4P",
@@ -62,7 +62,7 @@
    "local": "Cartão",
    "phonetic": "kar-TOWNG",
    "meaning": "credit card",
-   "context": "Say it as you hold the card up. Turns a silent gesture into a question."
+   "context": "Hold up your card as you say it."
   },
   {
    "id": "3qALPlfY92TAVNIV4RlgoE",
@@ -77,7 +77,7 @@
    "local": "Multibanco",
    "phonetic": "mool-tee-BAN-koo",
    "meaning": "ATM",
-   "context": "A national network, not a brand. Look for the blue MB sign."
+   "context": "The national ATM network. Look for the blue “MB” sign."
   },
   {
    "id": "7Aq1FiAtmyyvpAKFyb9GZO",
@@ -85,7 +85,7 @@
    "local": "Senhoras",
    "phonetic": "suh-NYOR-ush",
    "meaning": "women",
-   "groupNote": "Often shortened on the door to just “H” and “S.”"
+   "groupNote": "Doors are often marked just “H” (homens, men) and “S” (senhoras, women)."
   },
   {
    "id": "1Fa6BAMtai4Rgi0eBWuQCH",
@@ -100,7 +100,7 @@
    "local": "Casa de banho",
    "phonetic": "KAH-zuh duh BAHN-yoo",
    "meaning": "bathroom",
-   "context": "Signs say “WC.” “Banheiro” is Brazilian and means lifeguard here."
+   "context": "Signs usually say “WC.”"
   },
   {
    "id": "4isb6Gba7qd1D0Bjik0Owy",
@@ -122,7 +122,7 @@
    "local": "Couvert",
    "phonetic": "koo-VEHR",
    "meaning": "bread and olives that arrive unordered",
-   "context": "Not free, and you can wave it away with “não, obrigado.” The most common tourist friction point in Portugal."
+   "context": "Bread, olives, or other small starters brought to your table without being ordered. They’re not free. If you don’t want them, say “não, obrigado” and they’ll be taken away."
   },
   {
    "id": "5pa2UemxKqXPJQS4nr39iS",
@@ -130,7 +130,7 @@
    "local": "A conta?",
    "phonetic": "uh KON-tuh",
    "meaning": "the check?",
-   "context": "If you’re warm and kind, this is enough to get by. More polite version: “A conta, se faz favor.”"
+   "context": "To be more polite, add “se faz favor” (please): “A conta, se faz favor.”"
   },
   {
    "id": "7gATVaE5mtP2oeEY6BJfc7",
@@ -159,7 +159,7 @@
    "local": "Ementa?",
    "phonetic": "ee-MEN-tuh",
    "meaning": "menu?",
-   "context": "If you’re warm and kind, this is enough to get by. More polite version: “A ementa, se faz favor.”"
+   "context": "To be more polite, add “se faz favor” (please): “A ementa, se faz favor.”"
   },
   {
    "id": "4JuIj0UnWyKf80tdJfNGEG",
@@ -202,7 +202,7 @@
    "local": "Se faz favor",
    "phonetic": "suh fash fuh-VOR",
    "meaning": "excuse me (getting attention)",
-   "context": "The Portuguese way to summon a waiter. Not “garçom,” which is Brazilian and lands badly here."
+   "context": "The usual way to get a server’s attention."
   },
   {
    "id": "2lJa0dYAFWNooqngtEmagI",
@@ -241,7 +241,7 @@
    "local": "Obrigado / Obrigada",
    "phonetic": "oo-bree-GAH-doo / -duh",
    "meaning": "thank you",
-   "context": "The ending matches your own gender, not the person you’re thanking. A man says “obrigado” to everyone."
+   "context": "The ending matches your own gender, not the other person’s. A man says “obrigado,” and a woman says “obrigada.”"
   },
   {
    "id": "14axiDWHdU06mN9RF2bjfB",
@@ -256,7 +256,7 @@
    "local": "Até logo",
    "phonetic": "uh-TEH LOH-goo",
    "meaning": "leaving a shop or café",
-   "context": "“Adeus” (uh-DEH-oosh) exists but sounds final. “Tchau” (chow) is the casual one."
+   "context": "The everyday goodbye, used when leaving a shop or café."
   },
   {
    "id": "41TsMe9fnjJ9E0mH2FZBiL",
@@ -271,7 +271,7 @@
    "local": "Boa noite",
    "phonetic": "BOH-uh NOYT",
    "meaning": "good evening",
-   "groupNote": "“Dia” becomes “tarde” around lunch. “Tarde” becomes “noite” at dark, not by the clock."
+   "groupNote": "“Bom dia” until lunch, “boa tarde” in the afternoon, and “boa noite” once it’s dark."
   },
   {
    "id": "6lQRd8TGIIZQs1NYbZYCMU",

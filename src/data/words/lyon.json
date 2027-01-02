@@ -13,7 +13,7 @@
    "slot": "deep-cut",
    "local": "Traboule",
    "phonetic": "trah-BOOL",
-   "context": "A covered passage through a building and its courtyard, linking one street to the next. The silk workers used them to carry cloth out of the rain.",
+   "context": "A covered passage through a building and its courtyard, linking one street to the next. Silk workers used them to carry cloth without getting it wet. Many in the old town and the Croix-Rousse are open to visitors during the day.",
    "deepCutOrder": 2,
    "id": "lyon-deep-cut-2"
   },
@@ -21,7 +21,7 @@
    "slot": "deep-cut",
    "local": "Mâchon",
    "phonetic": "mah-SHOHN",
-   "context": "A big morning meal of charcuterie, offal, and wine, first eaten by silk workers after a night shift. A few bouchons still serve one.",
+   "context": "A big morning meal of cold cuts, offal, and wine, first eaten by silk workers after a night shift. A few bouchons still serve one.",
    "deepCutOrder": 3,
    "id": "lyon-deep-cut-3"
   },
@@ -29,7 +29,7 @@
    "slot": "deep-cut",
    "local": "Canut",
    "phonetic": "kah-NEW",
-   "context": "A silk weaver of the Croix-Rousse. Their revolts in 1831 and 1834 were among the first workers’ uprisings of the industrial age.",
+   "context": "A silk weaver from the Croix-Rousse, the hillside neighborhood where the weavers lived and worked. Their revolts in 1831 and 1834 were among the first workers’ uprisings of the industrial age.",
    "deepCutOrder": 4,
    "id": "lyon-deep-cut-4"
   },
@@ -37,7 +37,7 @@
    "slot": "deep-cut",
    "local": "Gone",
    "phonetic": "gun",
-   "context": "Lyon slang for a kid, from the old Lyonnais dialect. Locals sometimes use it for themselves.",
+   "context": "Lyon slang for a child, from the old local dialect. People from Lyon sometimes use it for themselves.",
    "deepCutOrder": 5,
    "id": "lyon-deep-cut-5"
   },
@@ -45,7 +45,7 @@
    "slot": "deep-cut",
    "local": "Pot",
    "phonetic": "poh",
-   "context": "The 46-centiliter bottle of house wine in a bouchon. “Un pot de Beaujolais” is the standard order.",
+   "context": "A thick-bottomed bottle holding 46 centiliters of house wine, a bit more than half a regular bottle. It’s the standard way to order wine in a bouchon.",
    "deepCutOrder": 6,
    "id": "lyon-deep-cut-6"
   },
@@ -76,7 +76,7 @@
    "local": "Salut",
    "phonetic": "sah-LEW",
    "meaning": "hello (casual)",
-   "context": "Fine among friends and young people, but not with someone behind a counter.",
+   "context": "Fine among friends and young people, but not with someone serving you.",
    "id": "lyon-greeting-casual"
   },
   {
@@ -84,7 +84,7 @@
    "local": "Au revoir",
    "phonetic": "oh ruh-VWAHR",
    "meaning": "leaving a shop or café",
-   "context": "Say it leaving any shop, even empty-handed.",
+   "context": "Say it when leaving any shop, even if you didn’t buy anything.",
    "id": "lyon-leaving"
   },
   {
@@ -99,7 +99,7 @@
    "local": "Merci",
    "phonetic": "mehr-SEE",
    "meaning": "thank you",
-   "context": "Add “madame” or “monsieur” and it sounds much warmer.",
+   "context": "Adding “madame” or “monsieur” makes it more polite.",
    "id": "lyon-thanks"
   },
   {
@@ -121,7 +121,7 @@
    "local": "Parlez-vous anglais?",
    "phonetic": "par-lay VOO ahn-GLEH",
    "meaning": "do you speak English?",
-   "context": "Greet first, then ask.",
+   "context": "Say hello first, then ask.",
    "id": "lyon-speak-english"
   },
   {
@@ -200,7 +200,7 @@
    "local": "Santé",
    "phonetic": "sahn-TAY",
    "meaning": "cheers",
-   "context": "Look each person in the eye as you clink.",
+   "context": "Make eye contact with each person as you clink.",
    "id": "lyon-cheers"
   },
   {
@@ -215,7 +215,7 @@
    "local": "L’addition, s’il vous plaît",
    "phonetic": "lah-dee-SYOHN",
    "meaning": "the check, please",
-   "context": "It won’t come until you ask.",
+   "context": "The check won’t come until you ask for it.",
    "id": "lyon-check"
   },
   {
@@ -223,7 +223,7 @@
    "local": "Au comptoir",
    "phonetic": "oh kohn-TWAHR",
    "meaning": "at the counter",
-   "context": "Coffee standing at the bar costs less than at a table, which costs less than on the terrace.",
+   "context": "Coffee costs less standing at the counter than at a table, and a table inside costs less than one outside.",
    "id": "lyon-money-surprise"
   },
   {
@@ -267,7 +267,7 @@
    "local": "Distributeur",
    "phonetic": "dees-tree-bew-TUR",
    "meaning": "ATM",
-   "context": "Decline the offer to charge you in dollars.",
+   "context": "If the screen offers to charge you in dollars, decline. The machine’s exchange rate is usually much worse than your bank’s.",
    "id": "lyon-atm"
   },
   {
@@ -282,7 +282,7 @@
    "local": "Carte",
    "phonetic": "KART",
    "meaning": "credit card",
-   "context": "Same word as the menu. Context does the work.",
+   "context": "Also the word for a menu.",
    "id": "lyon-card"
   },
   {
@@ -297,7 +297,7 @@
    "local": "Sac?",
    "phonetic": "sahk",
    "meaning": "bag?",
-   "context": "Shops charge for bags. Say “non merci” if you brought one.",
+   "context": "Shops charge for bags. If you brought your own, just hold it up.",
    "id": "lyon-bag"
   }
  ]
