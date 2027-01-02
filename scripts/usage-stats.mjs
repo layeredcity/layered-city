@@ -39,6 +39,12 @@ if (process.env.GOATCOUNTER_TOKEN) {
       pages: (hits.hits || []).filter(h => !h.event).map(h => ({ path: h.path, title: h.title || h.path, count: h.count ?? 0 })),
       countries: (places.stats || []).map(s => ({ name: s.name || s.id, count: s.count ?? 0 })),
     }
+    // Where visitors came from this week: other sites by name, campaigns (?ref=…,
+    // utm_source=…), and "Direct" for visits with no referrer.
+    try {
+      const refs = await gc(`/stats/toprefs?${range(7)}&limit=8`)
+      out.site.sources = (refs.stats || []).map(s => ({ name: s.name || 'Direct', count: s.count ?? 0 }))
+    } catch (e) { console.error('sources:', short(e)) }
   } catch (e) { console.error('site:', short(e)); out.siteError = true }
 }
 
