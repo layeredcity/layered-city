@@ -1,0 +1,48 @@
+# Transcribes every Words phrase and dish name clip (scripts/audit-words.py)
+# to find ones whose ending was cut off. Run by hand; `only` rechecks some ids.
+name: Words audit
+on:
+  workflow_dispatch:
+    inputs:
+      only: { description: 'Comma-separated word or food ids to recheck (blank for all)', required: false, default: '' }
+permissions:
+  contents: write
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: |
+          which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+          pip install -q faster-whisper numpy unidecode
+          if [ -n "$ONLY" ] && [ "$SHARD" != "0" ]; then exit 0; fi
+          if [ -n "$ONLY" ]; then SHARDS=1 python scripts/audit-words.py; else SHARDS=6 python scripts/audit-words.py; fi
+        env:
+          ONLY: ${{ inputs.only }}
+          SHARD: ${{ matrix.shard }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: words-audit-${{ matrix.shard }}
+          path: data/audio-audit/words-*.json
+          if-no-files-found: ignore
+  save:
+    needs: audit
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: /tmp/parts, pattern: words-audit-*, merge-multiple: true }
+      - run: |
+          mkdir -p data/audio-audit && cp /tmp/parts/*.json data/audio-audit/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
+          git add data/audio-audit
+          git commit -qm "Words audit" || exit 0
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
