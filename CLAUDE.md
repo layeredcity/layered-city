@@ -17,6 +17,7 @@ Words (`src/data/words/<city>.json`) gives travelers a few useful local words pe
 - Quote another local word only when the traveler will need to say or read it (the reply “no, thanks,” the word on the door). Don’t add other words to show range: regional variants, “the Dutch equivalent,” and extra-formal versions stay out.
 - No word origins or “Literally…” unless the meaning helps the traveler remember or use the word.
 - No unexplained names. Say what a place, event, or idea is in a few words, or leave it out.
+- Don’t overstate. Use “may,” “many,” or “often” unless something really happens every time; avoid “you’ll hear it constantly,” “everyone,” and “everywhere.”
 - Say what to do, not how you’ll be judged. Avoid “marks you as a tourist,” “the classic misstep,” “lands badly,” “sounds off.”
 - Plain words over writerly ones: no “warms considerably,” “absurdly,” or lines written to sound clever. Use periods rather than em dashes.
 - Deep cuts (entries with `deepCutOrder`) are words a traveler may not say but that show something about the city. They can be longer: explain the word sincerely and fully enough that it isn’t cryptic, in plain sentences, with the definition first.
