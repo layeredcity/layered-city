@@ -16,6 +16,7 @@ jobs:
       - run: node scripts/set-entry-field.mjs
         env:
           CONTENTFUL_MANAGEMENT_TOKEN: ${{ secrets.CONTENTFUL_MANAGEMENT_TOKEN }}
+          CDA_TOKEN: ${{ secrets.VITE_CONTENTFUL_TOKEN }}
       - if: always()
         run: |
           git add data/patch/set-entry-field-log.json || true

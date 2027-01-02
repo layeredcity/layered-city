@@ -19,6 +19,14 @@ for (const l of lines) {
   const value = rest.join('|').trim()
   try {
     let e = await cma(`/entries/${id.trim()}`)
+    // "id|__publish__|" publishes the entry as it stands; the log lists the fields that differ from the published version.
+    if (field.trim() === '__publish__') {
+      const pub = await fetch(`https://cdn.contentful.com/spaces/yl6xhrcd616q/environments/master/entries/${e.sys.id}?access_token=${process.env.CDA_TOKEN || ''}`).then(r => r.ok ? r.json() : null).catch(() => null)
+      const changed = pub ? Object.keys(e.fields).filter(k => JSON.stringify(e.fields[k]?.[L]) !== JSON.stringify(pub.fields?.[k])) : 'unknown'
+      await cma(`/entries/${e.sys.id}/published`, { method: 'PUT', headers: { 'X-Contentful-Version': String(e.sys.version) } })
+      log.push({ id: e.sys.id, published: true, fieldsDifferingFromLive: changed })
+      continue
+    }
     const wasPublished = !!e.sys.publishedVersion && e.sys.version === e.sys.publishedVersion + 1
     const before = e.fields[field.trim()]?.[L] ?? null
     // "num:3.92" sets a Number field.
